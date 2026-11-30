@@ -1,7 +1,7 @@
 name = "patterns"
 version = "0.1.0"
 keywords = ["math"]
-defaultTargets = ["Patterns", "Pilot"]
+defaultTargets = ["Patterns", "Pilot", "CollapseFromObservation"]
 
 [leanOptions]
 pp.unicode.fun = true # pretty-prints `fun a ↦ b`
@@ -19,3 +19,7 @@ name = "Patterns"
 
 [[lean_lib]]
 name = "Pilot"
+
+[[lean_lib]]
+name = "CollapseFromObservation"
+srcDir = "collapse/collapse-from-observation"
