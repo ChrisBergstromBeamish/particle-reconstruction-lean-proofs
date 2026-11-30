@@ -35,7 +35,7 @@ In the author's words: "it's possible that the geometry cannot be completely num
 
 ## Check it yourself
 
-Every certified theorem rests only on Lean's three standard axioms, `propext`, `Classical.choice` and `Quot.sound`, with no `sorry` and no added axiom. The toolchain and mathlib are pinned (`lean-toolchain`, `lake-manifest.json`). A GitHub workflow that rebuilds the whole library from a clean machine on every change will be added shortly. To rebuild it on your own machine:
+Every certified theorem rests only on Lean's three standard axioms, `propext`, `Classical.choice` and `Quot.sound`, with no `sorry` and no added axiom. The toolchain and mathlib are pinned (`lean-toolchain`, `lake-manifest.json`). GitHub rebuilds the whole library from a clean machine on every change (the Lean workflow, `.github/workflows/lean.yml`). To rebuild it on your own machine:
 
 ```sh
 lake exe cache get
