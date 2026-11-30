@@ -1,6 +1,6 @@
 # Gravitational coupling: the claims and their Lean status
 
-The document: [its publication page](https://chrisbergstrombeamish.github.io/general-relativity/Internal-Spaces/Gravitational-Coupling/Patterns.html). The Lean library of this repository builds with `lake build`; GitHub rebuilds it on every change.
+The document: [its publication page](https://chrisbergstrombeamish.github.io/general-relativity/Internal-Spaces/Gravitational-Coupling/Patterns.html). The Lean library of this repository builds with `lake build`, on the pinned toolchain and mathlib.
 
 **How to read the status.** VERIFIED UNDER STATED PREMISES: a faithful formal statement with a checked proof, conditional on the premises it names at their labels. BLOCKED: the document derives it; the exact missing Lean definition, bridge or computation is named in the independent audit. NON-FORMAL CLAIM: empirical, historical or interpretive, outside this mathematical verification. FORMALIZATION MISMATCH: the audit found that the Lean theorem offered proved a different statement; where the repair round proved the faithful statement, the row says so. Lean checks the mathematics; it does not by itself establish empirical truth, and it does not check the translation of prose into mathematics: that is what the independent audit (`reports/LEAN-3_audit.md`) did, claim by claim.
 
