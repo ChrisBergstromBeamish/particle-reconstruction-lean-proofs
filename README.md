@@ -1,5 +1,7 @@
 # Particle Reconstruction: the Lean proofs of the internal spaces
 
+**DOI (all versions):** [10.5281/zenodo.24670941](https://doi.org/10.5281/zenodo.24670941) · **v1.1.0:** [10.5281/zenodo.24671728](https://doi.org/10.5281/zenodo.24671728) · **v1.0.0:** [10.5281/zenodo.24670942](https://doi.org/10.5281/zenodo.24670942)
+
 This repository holds the Lean 4 verification of the seven internal spaces of *Physics: Particle Reconstruction and General Relativity*, and of the manuscript that ties them together. Each space's document is published on the site, [chrisbergstrombeamish.github.io/general-relativity](https://chrisbergstrombeamish.github.io/general-relativity/), under Internal Spaces. This repository holds its mathematics, checked by Lean's kernel.
 
 | Space | Claims page | Document |
