@@ -1,0 +1,50 @@
+{
+ "Electric-Charge": {
+  "VERIFIED UNDER STATED PREMISES": 46,
+  "BLOCKED": 38,
+  "NON-FORMAL CLAIM": 9,
+  "VERIFIED (faithful statement, repair round; not yet re-audited)": 3
+ },
+ "Color": {
+  "VERIFIED UNDER STATED PREMISES": 34,
+  "BLOCKED": 43,
+  "NON-FORMAL CLAIM": 19,
+  "VERIFIED (faithful statement, repair round; not yet re-audited)": 4
+ },
+ "Flavor": {
+  "VERIFIED UNDER STATED PREMISES": 41,
+  "BLOCKED": 35,
+  "NON-FORMAL CLAIM": 16,
+  "VERIFIED (faithful statement, repair round; not yet re-audited)": 7
+ },
+ "Spin-from-Internal-Geometry": {
+  "VERIFIED UNDER STATED PREMISES": 30,
+  "BLOCKED": 47,
+  "NON-FORMAL CLAIM": 16,
+  "VERIFIED (faithful statement, repair round; not yet re-audited)": 6
+ },
+ "Inertia": {
+  "NON-FORMAL CLAIM": 18,
+  "BLOCKED": 53,
+  "VERIFIED UNDER STATED PREMISES": 31,
+  "VERIFIED (faithful statement, repair round; not yet re-audited)": 6
+ },
+ "Gravitational-Coupling": {
+  "VERIFIED UNDER STATED PREMISES": 28,
+  "BLOCKED": 33,
+  "NON-FORMAL CLAIM": 18,
+  "VERIFIED (faithful statement, repair round; not yet re-audited)": 2
+ },
+ "Charge-Coupling": {
+  "VERIFIED UNDER STATED PREMISES": 27,
+  "BLOCKED": 30,
+  "NON-FORMAL CLAIM": 25,
+  "VERIFIED (faithful statement, repair round; not yet re-audited)": 7
+ },
+ "Seven-Spaces": {
+  "VERIFIED UNDER STATED PREMISES": 133,
+  "NON-FORMAL CLAIM": 49,
+  "BLOCKED": 56,
+  "VERIFIED (faithful statement, repair round; not yet re-audited)": 8
+ }
+}

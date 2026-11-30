@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+title: "Particle Reconstruction: the Lean proofs of the internal spaces"
+message: "If you reference or build on this work, please cite it using the metadata in this file."
+type: software
+authors:
+  - family-names: Bergstrom
+    given-names: Chris
+version: "1.0.0"
+date-released: "2026-11-29"
+license: Apache-2.0
+url: "https://chrisbergstrombeamish.github.io/general-relativity/"
+repository-code: "https://github.com/ChrisBergstromBeamish/particle-reconstruction-lean-proofs"
