@@ -1,0 +1,935 @@
+{
+ "unit": "QS-03",
+ "units": "model units of III-up.md section III-18 (L = pi, v = mu = s_* = 1, alpha = 2/pi, omega_n = n)",
+ "checks": [
+  {
+   "check": "thirds J_Q",
+   "route": "A exact",
+   "value": "1",
+   "target": "1",
+   "error": 0.0,
+   "tolerance": 0,
+   "pass": true
+  },
+  {
+   "check": "thirds E_n",
+   "route": "A exact",
+   "value": "114",
+   "target": "114",
+   "error": 0.0,
+   "tolerance": 0,
+   "pass": true
+  },
+  {
+   "check": "thirds I = sum E_n/omega_n",
+   "route": "A exact",
+   "value": "5/3",
+   "target": "5/3",
+   "error": 0.0,
+   "tolerance": 0,
+   "pass": true
+  },
+  {
+   "check": "thirds E_Q",
+   "route": "A exact",
+   "value": "3",
+   "target": "3",
+   "error": 0.0,
+   "tolerance": 0,
+   "pass": true
+  },
+  {
+   "check": "least placement energy, thirds proton (modes 1..7)",
+   "route": "A exact enumeration",
+   "value": "3",
+   "target": "3",
+   "error": 0.0,
+   "tolerance": 0,
+   "pass": true
+  },
+  {
+   "check": "least placement energy, halves (modes 1..6)",
+   "route": "A exact enumeration",
+   "value": "3/2",
+   "target": "3/2",
+   "error": 0.0,
+   "tolerance": 0,
+   "pass": true
+  },
+  {
+   "check": "least placement energy, single circle (modes 1..5)",
+   "route": "A exact enumeration",
+   "value": "1",
+   "target": "1",
+   "error": 0.0,
+   "tolerance": 0,
+   "pass": true
+  },
+  {
+   "check": "least placement energy, thirds neutron (modes 1..7)",
+   "route": "A exact enumeration",
+   "value": "7/3",
+   "target": "7/3",
+   "error": 0.0,
+   "tolerance": 0,
+   "pass": true
+  },
+  {
+   "check": "least placement energy, pi+ (modes 1..6)",
+   "route": "A exact enumeration",
+   "value": "4/3",
+   "target": "4/3",
+   "error": 0.0,
+   "tolerance": 0,
+   "pass": true
+  },
+  {
+   "check": "least placement energy, Delta++ (modes 1..7)",
+   "route": "A exact enumeration",
+   "value": "4",
+   "target": "4",
+   "error": 0.0,
+   "tolerance": 0,
+   "pass": true
+  },
+  {
+   "check": "least placement energy, deuteron as six shares (modes 1..10)",
+   "route": "A exact enumeration",
+   "value": "9",
+   "target": "9",
+   "error": 0.0,
+   "tolerance": 0,
+   "pass": true
+  },
+  {
+   "check": "readout thirds proton k=1",
+   "route": "B Simpson N=512 in xi, 48 epochs in tau",
+   "value": 0.6666666666666664,
+   "target": 0.6666666666666666,
+   "error": 2.220446049250313e-16,
+   "tolerance": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "readout thirds proton k=2",
+   "route": "B Simpson N=512 in xi, 48 epochs in tau",
+   "value": 0.6666666666666662,
+   "target": 0.6666666666666666,
+   "error": 4.440892098500626e-16,
+   "tolerance": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "readout thirds proton k=3",
+   "route": "B Simpson N=512 in xi, 48 epochs in tau",
+   "value": -0.33333333333333354,
+   "target": -0.3333333333333333,
+   "error": 2.220446049250313e-16,
+   "tolerance": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "readout thirds proton k=4",
+   "route": "B Simpson N=512 in xi, 48 epochs in tau",
+   "value": -4.8235272389231225e-18,
+   "target": 0,
+   "error": 4.8235272389231225e-18,
+   "tolerance": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "readout halves k=1",
+   "route": "B Simpson N=512 in xi, 48 epochs in tau",
+   "value": 0.5000000000000001,
+   "target": 0.5,
+   "error": 1.1102230246251565e-16,
+   "tolerance": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "readout halves k=2",
+   "route": "B Simpson N=512 in xi, 48 epochs in tau",
+   "value": 0.5,
+   "target": 0.5,
+   "error": 0.0,
+   "tolerance": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "readout halves k=3",
+   "route": "B Simpson N=512 in xi, 48 epochs in tau",
+   "value": -3.082409808011047e-17,
+   "target": 0,
+   "error": 3.082409808011047e-17,
+   "tolerance": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "readout halves k=4",
+   "route": "B Simpson N=512 in xi, 48 epochs in tau",
+   "value": 7.764419255177082e-18,
+   "target": 0,
+   "error": 7.764419255177082e-18,
+   "tolerance": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "readout single circle k=1",
+   "route": "B Simpson N=512 in xi, 48 epochs in tau",
+   "value": 1.0000000000000007,
+   "target": 1,
+   "error": 6.661338147750939e-16,
+   "tolerance": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "readout single circle k=2",
+   "route": "B Simpson N=512 in xi, 48 epochs in tau",
+   "value": -1.0964260230383041e-16,
+   "target": 0,
+   "error": 1.0964260230383041e-16,
+   "tolerance": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "readout single circle k=3",
+   "route": "B Simpson N=512 in xi, 48 epochs in tau",
+   "value": 6.12225799528102e-17,
+   "target": 0,
+   "error": 6.12225799528102e-17,
+   "tolerance": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "readout single circle k=4",
+   "route": "B Simpson N=512 in xi, 48 epochs in tau",
+   "value": -1.6457478789399816e-17,
+   "target": 0,
+   "error": 1.6457478789399816e-17,
+   "tolerance": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "readout thirds neutron k=1",
+   "route": "B Simpson N=512 in xi, 48 epochs in tau",
+   "value": 0.666666666666667,
+   "target": 0.6666666666666666,
+   "error": 3.3306690738754696e-16,
+   "tolerance": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "readout thirds neutron k=2",
+   "route": "B Simpson N=512 in xi, 48 epochs in tau",
+   "value": -0.3333333333333332,
+   "target": -0.3333333333333333,
+   "error": 1.1102230246251565e-16,
+   "tolerance": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "readout thirds neutron k=3",
+   "route": "B Simpson N=512 in xi, 48 epochs in tau",
+   "value": -0.33333333333333354,
+   "target": -0.3333333333333333,
+   "error": 2.220446049250313e-16,
+   "tolerance": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "readout thirds neutron k=4",
+   "route": "B Simpson N=512 in xi, 48 epochs in tau",
+   "value": 3.1949461595607754e-18,
+   "target": 0,
+   "error": 3.1949461595607754e-18,
+   "tolerance": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "readout Delta++ k=1",
+   "route": "B Simpson N=512 in xi, 48 epochs in tau",
+   "value": 0.6666666666666663,
+   "target": 0.6666666666666666,
+   "error": 3.3306690738754696e-16,
+   "tolerance": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "readout Delta++ k=2",
+   "route": "B Simpson N=512 in xi, 48 epochs in tau",
+   "value": 0.6666666666666669,
+   "target": 0.6666666666666666,
+   "error": 2.220446049250313e-16,
+   "tolerance": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "readout Delta++ k=3",
+   "route": "B Simpson N=512 in xi, 48 epochs in tau",
+   "value": 0.6666666666666669,
+   "target": 0.6666666666666666,
+   "error": 2.220446049250313e-16,
+   "tolerance": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "readout Delta++ k=4",
+   "route": "B Simpson N=512 in xi, 48 epochs in tau",
+   "value": -5.773866706111029e-17,
+   "target": 0,
+   "error": 5.773866706111029e-17,
+   "tolerance": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "readout antiproton k=1",
+   "route": "B Simpson N=512 in xi, 48 epochs in tau",
+   "value": -0.6666666666666664,
+   "target": -0.6666666666666666,
+   "error": 2.220446049250313e-16,
+   "tolerance": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "readout antiproton k=2",
+   "route": "B Simpson N=512 in xi, 48 epochs in tau",
+   "value": -0.6666666666666662,
+   "target": -0.6666666666666666,
+   "error": 4.440892098500626e-16,
+   "tolerance": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "readout antiproton k=3",
+   "route": "B Simpson N=512 in xi, 48 epochs in tau",
+   "value": 0.33333333333333354,
+   "target": 0.3333333333333333,
+   "error": 2.220446049250313e-16,
+   "tolerance": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "readout antiproton k=4",
+   "route": "B Simpson N=512 in xi, 48 epochs in tau",
+   "value": 4.8235272389231225e-18,
+   "target": 0,
+   "error": 4.8235272389231225e-18,
+   "tolerance": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "wave energy thirds proton t=0.00",
+   "route": "C Simpson N=512",
+   "value": 2.9999999999999964,
+   "target": 3.0,
+   "error": 3.552713678800501e-15,
+   "tolerance": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "wave energy thirds proton t=1.37",
+   "route": "C Simpson N=512",
+   "value": 2.9999999999999982,
+   "target": 3.0,
+   "error": 1.7763568394002505e-15,
+   "tolerance": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "wave energy halves t=0.00",
+   "route": "C Simpson N=512",
+   "value": 1.4999999999999982,
+   "target": 1.5,
+   "error": 1.7763568394002505e-15,
+   "tolerance": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "wave energy halves t=1.37",
+   "route": "C Simpson N=512",
+   "value": 1.499999999999999,
+   "target": 1.5,
+   "error": 1.1102230246251565e-15,
+   "tolerance": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "wave energy single circle t=0.00",
+   "route": "C Simpson N=512",
+   "value": 1.000000000000005,
+   "target": 1.0,
+   "error": 5.10702591327572e-15,
+   "tolerance": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "wave energy single circle t=1.37",
+   "route": "C Simpson N=512",
+   "value": 1.000000000000005,
+   "target": 1.0,
+   "error": 5.10702591327572e-15,
+   "tolerance": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "probe inverse J_n trial 0",
+   "route": "D closed form, double precision",
+   "value": -10.442159590450128,
+   "target": -10.442159590450128,
+   "error": 0.0,
+   "tolerance": 1e-12,
+   "pass": true
+  },
+  {
+   "check": "probe inverse X_n,1 trial 0",
+   "route": "D closed form, double precision",
+   "value": 0.6672204872295637,
+   "target": 0.6672204872295637,
+   "error": 0.0,
+   "tolerance": 1e-12,
+   "pass": true
+  },
+  {
+   "check": "probe inverse J_n trial 1",
+   "route": "D closed form, double precision",
+   "value": -0.07211327764540403,
+   "target": -0.07211327764540401,
+   "error": 1.3877787807814457e-17,
+   "tolerance": 1e-12,
+   "pass": true
+  },
+  {
+   "check": "probe inverse X_n,1 trial 1",
+   "route": "D closed form, double precision",
+   "value": 0.19048124173818945,
+   "target": 0.19048124173818892,
+   "error": 5.273559366969494e-16,
+   "tolerance": 1e-12,
+   "pass": true
+  },
+  {
+   "check": "probe inverse J_n trial 2",
+   "route": "D closed form, double precision",
+   "value": 0.018466452189618957,
+   "target": 0.018466452189618822,
+   "error": 1.3530843112619095e-16,
+   "tolerance": 1e-12,
+   "pass": true
+  },
+  {
+   "check": "probe inverse X_n,1 trial 2",
+   "route": "D closed form, double precision",
+   "value": -0.8312286141890304,
+   "target": -0.8312286141890304,
+   "error": 0.0,
+   "tolerance": 1e-12,
+   "pass": true
+  },
+  {
+   "check": "probe inverse J_n trial 3",
+   "route": "D closed form, double precision",
+   "value": 9.360664813421923,
+   "target": 9.360664813421927,
+   "error": 3.552713678800501e-15,
+   "tolerance": 1e-12,
+   "pass": true
+  },
+  {
+   "check": "probe inverse X_n,1 trial 3",
+   "route": "D closed form, double precision",
+   "value": -0.13475320262750207,
+   "target": -0.13475320262750132,
+   "error": 7.494005416219807e-16,
+   "tolerance": 1e-12,
+   "pass": true
+  },
+  {
+   "check": "probe inverse J_n trial 4",
+   "route": "D closed form, double precision",
+   "value": 1.5945977764964188,
+   "target": 1.5945977764964183,
+   "error": 4.440892098500626e-16,
+   "tolerance": 1e-12,
+   "pass": true
+  },
+  {
+   "check": "probe inverse X_n,1 trial 4",
+   "route": "D closed form, double precision",
+   "value": 0.4279042140457736,
+   "target": 0.42790421404577367,
+   "error": 5.551115123125783e-17,
+   "tolerance": 1e-12,
+   "pass": true
+  },
+  {
+   "check": "probe work on the wave trial 0 n=1 axis 1",
+   "route": "D2 Simpson N=512 of the probe force against the wave",
+   "value": 0.20843959653844862,
+   "target": 0.20843959653844837,
+   "error": 2.498001805406602e-16,
+   "tolerance": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "probe work on the wave trial 0 n=1 axis 2",
+   "route": "D2 Simpson N=512 of the probe force against the wave",
+   "value": 0.9117364066623491,
+   "target": 0.9117364066623481,
+   "error": 9.992007221626409e-16,
+   "tolerance": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "probe work on the wave trial 0 n=2 axis 1",
+   "route": "D2 Simpson N=512 of the probe force against the wave",
+   "value": 2.8243974354163632,
+   "target": 2.8243974354163637,
+   "error": 4.440892098500626e-16,
+   "tolerance": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "probe work on the wave trial 0 n=2 axis 2",
+   "route": "D2 Simpson N=512 of the probe force against the wave",
+   "value": -0.6493382761136346,
+   "target": -0.6493382761136348,
+   "error": 2.220446049250313e-16,
+   "tolerance": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "probe work on the wave trial 0 n=3 axis 1",
+   "route": "D2 Simpson N=512 of the probe force against the wave",
+   "value": 0.9469905116818818,
+   "target": 0.9469905116818793,
+   "error": 2.4424906541753444e-15,
+   "tolerance": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "probe work on the wave trial 0 n=3 axis 2",
+   "route": "D2 Simpson N=512 of the probe force against the wave",
+   "value": -2.110174736779573,
+   "target": -2.11017473677957,
+   "error": 3.1086244689504383e-15,
+   "tolerance": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "probe work on the wave trial 0 n=4 axis 1",
+   "route": "D2 Simpson N=512 of the probe force against the wave",
+   "value": -2.949316804902352e-16,
+   "target": 0.0,
+   "error": 2.949316804902352e-16,
+   "tolerance": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "probe work on the wave trial 0 n=4 axis 2",
+   "route": "D2 Simpson N=512 of the probe force against the wave",
+   "value": 1.7810875186611322e-15,
+   "target": 0.0,
+   "error": 1.7810875186611322e-15,
+   "tolerance": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "probe work on the wave trial 0 n=5 axis 1",
+   "route": "D2 Simpson N=512 of the probe force against the wave",
+   "value": 0.9716825200170014,
+   "target": 0.9716825200170011,
+   "error": 3.3306690738754696e-16,
+   "tolerance": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "probe work on the wave trial 0 n=5 axis 2",
+   "route": "D2 Simpson N=512 of the probe force against the wave",
+   "value": 6.040669554625977,
+   "target": 6.04066955462598,
+   "error": 2.6645352591003757e-15,
+   "tolerance": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "probe work on the wave trial 1 n=1 axis 1",
+   "route": "D2 Simpson N=512 of the probe force against the wave",
+   "value": -1.1426396260668161,
+   "target": -1.1426396260668161,
+   "error": 0.0,
+   "tolerance": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "probe work on the wave trial 1 n=1 axis 2",
+   "route": "D2 Simpson N=512 of the probe force against the wave",
+   "value": -1.4573010828191146,
+   "target": -1.4573010828191133,
+   "error": 1.3322676295501878e-15,
+   "tolerance": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "probe work on the wave trial 1 n=2 axis 1",
+   "route": "D2 Simpson N=512 of the probe force against the wave",
+   "value": -1.204037247324632,
+   "target": -1.2040372473246326,
+   "error": 6.661338147750939e-16,
+   "tolerance": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "probe work on the wave trial 1 n=2 axis 2",
+   "route": "D2 Simpson N=512 of the probe force against the wave",
+   "value": -4.526479746465339,
+   "target": -4.526479746465334,
+   "error": 4.440892098500626e-15,
+   "tolerance": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "probe work on the wave trial 1 n=3 axis 1",
+   "route": "D2 Simpson N=512 of the probe force against the wave",
+   "value": 4.258674679448089,
+   "target": 4.258674679448089,
+   "error": 0.0,
+   "tolerance": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "probe work on the wave trial 1 n=3 axis 2",
+   "route": "D2 Simpson N=512 of the probe force against the wave",
+   "value": 5.67633337779263,
+   "target": 5.676333377792627,
+   "error": 2.6645352591003757e-15,
+   "tolerance": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "probe work on the wave trial 1 n=4 axis 1",
+   "route": "D2 Simpson N=512 of the probe force against the wave",
+   "value": 5.351809497412769e-16,
+   "target": 0.0,
+   "error": 5.351809497412769e-16,
+   "tolerance": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "probe work on the wave trial 1 n=4 axis 2",
+   "route": "D2 Simpson N=512 of the probe force against the wave",
+   "value": 2.971576081513596e-16,
+   "target": 0.0,
+   "error": 2.971576081513596e-16,
+   "tolerance": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "probe work on the wave trial 1 n=5 axis 1",
+   "route": "D2 Simpson N=512 of the probe force against the wave",
+   "value": -0.7265886066802202,
+   "target": -0.7265886066802199,
+   "error": 3.3306690738754696e-16,
+   "tolerance": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "probe work on the wave trial 1 n=5 axis 2",
+   "route": "D2 Simpson N=512 of the probe force against the wave",
+   "value": 1.1018380869384752,
+   "target": 1.1018380869384725,
+   "error": 2.6645352591003757e-15,
+   "tolerance": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "probe work on the wave trial 2 n=1 axis 1",
+   "route": "D2 Simpson N=512 of the probe force against the wave",
+   "value": 1.0490916968736477,
+   "target": 1.0490916968736481,
+   "error": 4.440892098500626e-16,
+   "tolerance": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "probe work on the wave trial 2 n=1 axis 2",
+   "route": "D2 Simpson N=512 of the probe force against the wave",
+   "value": 0.005003082980170615,
+   "target": 0.005003082980170746,
+   "error": 1.3097162243624894e-16,
+   "tolerance": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "probe work on the wave trial 2 n=2 axis 1",
+   "route": "D2 Simpson N=512 of the probe force against the wave",
+   "value": 0.992201612675462,
+   "target": 0.9922016126754654,
+   "error": 3.3306690738754696e-15,
+   "tolerance": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "probe work on the wave trial 2 n=2 axis 2",
+   "route": "D2 Simpson N=512 of the probe force against the wave",
+   "value": 1.8162610721924204,
+   "target": 1.8162610721924195,
+   "error": 8.881784197001252e-16,
+   "tolerance": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "probe work on the wave trial 2 n=3 axis 1",
+   "route": "D2 Simpson N=512 of the probe force against the wave",
+   "value": 4.888341518140543,
+   "target": 4.888341518140539,
+   "error": 4.440892098500626e-15,
+   "tolerance": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "probe work on the wave trial 2 n=3 axis 2",
+   "route": "D2 Simpson N=512 of the probe force against the wave",
+   "value": 1.0532132422473848,
+   "target": 1.0532132422473846,
+   "error": 2.220446049250313e-16,
+   "tolerance": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "probe work on the wave trial 2 n=4 axis 1",
+   "route": "D2 Simpson N=512 of the probe force against the wave",
+   "value": -1.1120066440782382e-15,
+   "target": 0.0,
+   "error": 1.1120066440782382e-15,
+   "tolerance": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "probe work on the wave trial 2 n=4 axis 2",
+   "route": "D2 Simpson N=512 of the probe force against the wave",
+   "value": 2.59488903310753e-16,
+   "target": 0.0,
+   "error": 2.59488903310753e-16,
+   "tolerance": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "probe work on the wave trial 2 n=5 axis 1",
+   "route": "D2 Simpson N=512 of the probe force against the wave",
+   "value": 5.3378784902050995,
+   "target": 5.3378784902050995,
+   "error": 0.0,
+   "tolerance": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "probe work on the wave trial 2 n=5 axis 2",
+   "route": "D2 Simpson N=512 of the probe force against the wave",
+   "value": 0.7203247824118776,
+   "target": 0.7203247824118773,
+   "error": 3.3306690738754696e-16,
+   "tolerance": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "probe work on the wave trial 3 n=1 axis 1",
+   "route": "D2 Simpson N=512 of the probe force against the wave",
+   "value": -0.08148349639004668,
+   "target": -0.08148349639004653,
+   "error": 1.5265566588595902e-16,
+   "tolerance": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "probe work on the wave trial 3 n=1 axis 2",
+   "route": "D2 Simpson N=512 of the probe force against the wave",
+   "value": -1.6776473742288855,
+   "target": -1.677647374228885,
+   "error": 4.440892098500626e-16,
+   "tolerance": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "probe work on the wave trial 3 n=2 axis 1",
+   "route": "D2 Simpson N=512 of the probe force against the wave",
+   "value": -1.691211398193827,
+   "target": -1.691211398193828,
+   "error": 8.881784197001252e-16,
+   "tolerance": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "probe work on the wave trial 3 n=2 axis 2",
+   "route": "D2 Simpson N=512 of the probe force against the wave",
+   "value": 1.5704047624468749,
+   "target": 1.5704047624468742,
+   "error": 6.661338147750939e-16,
+   "tolerance": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "probe work on the wave trial 3 n=3 axis 1",
+   "route": "D2 Simpson N=512 of the probe force against the wave",
+   "value": -0.8241689842559072,
+   "target": -0.8241689842559081,
+   "error": 8.881784197001252e-16,
+   "tolerance": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "probe work on the wave trial 3 n=3 axis 2",
+   "route": "D2 Simpson N=512 of the probe force against the wave",
+   "value": 5.911778826739268,
+   "target": 5.911778826739273,
+   "error": 4.440892098500626e-15,
+   "tolerance": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "probe work on the wave trial 3 n=4 axis 1",
+   "route": "D2 Simpson N=512 of the probe force against the wave",
+   "value": 4.543896717748047e-16,
+   "target": 0.0,
+   "error": 4.543896717748047e-16,
+   "tolerance": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "probe work on the wave trial 3 n=4 axis 2",
+   "route": "D2 Simpson N=512 of the probe force against the wave",
+   "value": -7.20012531580863e-16,
+   "target": 0.0,
+   "error": 7.20012531580863e-16,
+   "tolerance": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "probe work on the wave trial 3 n=5 axis 1",
+   "route": "D2 Simpson N=512 of the probe force against the wave",
+   "value": -4.809462647519489,
+   "target": -4.809462647519491,
+   "error": 2.6645352591003757e-15,
+   "tolerance": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "probe work on the wave trial 3 n=5 axis 2",
+   "route": "D2 Simpson N=512 of the probe force against the wave",
+   "value": 4.234316384004667,
+   "target": 4.234316384004668,
+   "error": 8.881784197001252e-16,
+   "tolerance": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "wave energy minus floor (circles: zero) trial 0",
+   "route": "C2 Simpson N=512 against the modal floor",
+   "value": -1.9984014443252818e-15,
+   "target": 0.0,
+   "error": 1.9984014443252818e-15,
+   "tolerance": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "wave energy minus floor (circles: zero) trial 1",
+   "route": "C2 Simpson N=512 against the modal floor",
+   "value": 2.220446049250313e-16,
+   "target": 0.0,
+   "error": 2.220446049250313e-16,
+   "tolerance": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "wave energy minus floor (circles: zero) trial 2",
+   "route": "C2 Simpson N=512 against the modal floor",
+   "value": -2.220446049250313e-15,
+   "target": 0.0,
+   "error": 2.220446049250313e-15,
+   "tolerance": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "wave energy minus floor (circles: zero) trial 3",
+   "route": "C2 Simpson N=512 against the modal floor",
+   "value": 8.881784197001252e-16,
+   "target": 0.0,
+   "error": 8.881784197001252e-16,
+   "tolerance": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "e^{4 pi i/3} real",
+   "route": "E cmath",
+   "value": -0.5000000000000004,
+   "target": -0.5,
+   "error": 4.440892098500626e-16,
+   "tolerance": 1e-15,
+   "pass": true
+  },
+  {
+   "check": "e^{4 pi i/3} imag",
+   "route": "E cmath",
+   "value": -0.8660254037844385,
+   "target": -0.8660254037844386,
+   "error": 1.1102230246251565e-16,
+   "tolerance": 1e-15,
+   "pass": true
+  },
+  {
+   "check": "e^{-4 pi i/3} imag",
+   "route": "E cmath",
+   "value": 0.8660254037844385,
+   "target": 0.8660254037844386,
+   "error": 1.1102230246251565e-16,
+   "tolerance": 1e-15,
+   "pass": true
+  },
+  {
+   "check": "whole return",
+   "route": "E cmath",
+   "value": 2.4492935982947064e-16,
+   "target": 0.0,
+   "error": 2.4492935982947064e-16,
+   "tolerance": 1e-15,
+   "pass": true
+  },
+  {
+   "check": "two ups phi=0.0000 J",
+   "route": "F direct",
+   "value": 2.666666666666666,
+   "target": 2.6666666666666665,
+   "error": 4.440892098500626e-16,
+   "tolerance": 1e-12,
+   "pass": true
+  },
+  {
+   "check": "two ups phi=1.0472 J",
+   "route": "F direct",
+   "value": 2.0000000000000004,
+   "target": 2.0,
+   "error": 4.440892098500626e-16,
+   "tolerance": 1e-12,
+   "pass": true
+  },
+  {
+   "check": "two ups phi=1.5708 J",
+   "route": "F direct",
+   "value": 1.3333333333333333,
+   "target": 1.3333333333333333,
+   "error": 0.0,
+   "tolerance": 1e-12,
+   "pass": true
+  },
+  {
+   "check": "two ups phi=3.1416 J",
+   "route": "F direct",
+   "value": 0.0,
+   "target": 0.0,
+   "error": 0.0,
+   "tolerance": 1e-12,
+   "pass": true
+  }
+ ],
+ "passed": 103,
+ "total": 103
+}

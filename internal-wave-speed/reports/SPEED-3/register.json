@@ -1,0 +1,440 @@
+{
+  "unit": "SPEED-3",
+  "edition": 1,
+  "author_setup": [
+    {
+      "locator": "msg_878",
+      "date": "2026-11-30",
+      "ruling_id": null,
+      "label": "HINT",
+      "words": "Two notes... I don't think an electric wave can travel independently. Also, if it's travelling in an internal dimension/space, it's possibly and probably fine. We can also look at what would fix the wave speed at C and not 2C. I don't think GR specifically requires C for internal dimensions, just m3,1."
+    },
+    {
+      "locator": "msg_860",
+      "date": "2026-11-30",
+      "ruling_id": null,
+      "label": "HINT",
+      "words": "My intuition is that the wave is vibrating at a speed of C, but this is just a guess."
+    },
+    {
+      "locator": "msg_872",
+      "date": "2026-11-30",
+      "ruling_id": null,
+      "label": "HINT",
+      "words": "C can be the units that all speed is expressed as. It defines speed as a measure between \"stopped\" and \"the fastest possible speed\"."
+    },
+    {
+      "locator": "msg_714",
+      "date": "2026-11-28",
+      "ruling_id": null,
+      "label": "HINT",
+      "words": "Yes, and remember that our premise that it collapses everywhere at once and separately in each internal dimension"
+    },
+    {
+      "locator": "msg_871",
+      "date": "2026-11-30",
+      "ruling_id": null,
+      "label": "HINT",
+      "words": "The collapse happens on either (a) every space, or (b) every dimension. So, if we have 26 dimensions, there would be 26 different collapses. Finally, remember that it happens in all times as well. This is how motion is carried to the next frame (t+1). When we collapse at t, we also collapse at t+1, t-1, etc. This allows collapse to know where to use as a center of mass for t+1. Otherwise, there's no way to encode motion in the geometry.  So, collapse is a massive event. I think we might need to include this other premsise (how collapse encoded velicity vectors) via collasing at all points in time. This also shapens the idea that the wave function cannot interfere with the past and future versions of itself."
+    },
+    {
+      "locator": "msg_864",
+      "date": "2026-11-30",
+      "ruling_id": null,
+      "label": "HINT",
+      "words": "We chose a minimum positive action before, and this twas derived from the wave function interferring with itself in thre past and future. We needed a minimum distance in space and time so that the internal spaces of the particle didn't interfere with themselves."
+    },
+    {
+      "locator": "msg_856",
+      "date": "2026-11-30",
+      "ruling_id": null,
+      "label": "HINT",
+      "words": "It's not a requirement to be able to read one internal space directly all the time. Check my logic, but we can only observe things by bouncing particles off them, and look at how the particle changed. So, our observations are limited by the particles that we can bounce off internal waves. Particles are standing waves in all the internal spaces, and I don't think we've often be able to observe just one interal wave or space."
+    },
+    {
+      "locator": "msg_865",
+      "date": "2026-11-30",
+      "ruling_id": null,
+      "label": "HINT",
+      "words": "The science can tell us, but we need a standing wave in all internal dimensions, and it can't interfere with itself in the past and future. There's a (very unlikely) chance that a pattern in a single dimension or space (a subset of the full standing wave)  can exist if and only iff it's part of a larger standing wave (frequency components cancel in that one wave but are carried by other internal spaces), but it doubt it. But, we need to allow for this idea."
+    }
+  ],
+  "premises": [
+    {
+      "id": "SPEED-UNIT",
+      "label": "HINT",
+      "statement": "C as the unit of speed, the author's anchor (msg_872). The proofs hold for every C > 0. It is the reference of every 'C versus 2C' statement.",
+      "reference": "msg_872 above. SPEED-2 SpeedUnit (speed_coordinate, unit_orbit).",
+      "what_rests_on_it": "The reading of every comparison of an internal coefficient with C in A to E."
+    },
+    {
+      "id": "FORM",
+      "label": "UNTRACED",
+      "statement": "Rule 10, first kind. A registered mode on its own-clock, positive-metric Form obeys ω²=v²λ/r². An index belongs to one space of one whole.",
+      "reference": "SPEED-1 Dispersion.lean, Mode.domain/eigenvalue/factor. Q P1–P4, CC-P01/02, F P1–P3, round-spin Form, IP1/2/4, GP2–4, EQP2.",
+      "what_rests_on_it": "A1, A2 (interpretation of the frequencies), DIL, B2, C, D, E2."
+    },
+    {
+      "id": "METRIC",
+      "label": "UNTRACED",
+      "statement": "Link the same whole's frequency and metric channels to the stated internally indexed mode in commensurable rulers and ticks. For spin, SIZE-S identifies a physical radius a_S with v_S=a_S Ω_S. Colour has v_C=a_C ν_C. Gravity uses the known frozen factor F>0.",
+      "reference": "SPEED-1 Dispersion.lean and README §A. Inertia/Patterns.md §N5. Edition-1 observations.json, missing_maps.",
+      "what_rests_on_it": "A1, A2, B1, B2, C, D, E. Every comparison of an internal coefficient with C. Without METRIC, v_s/C carries the unregistered ratio of internal to external length units. At fixed rulers the dilation of A2 is the same change as rescaling the internal ruler (dispersion_dilate). SIZE-S is needed only for a physical spin ruler."
+    },
+    {
+      "id": "HIST",
+      "label": "IMPORT",
+      "statement": "The archive uses three reduced logarithmic readings. Their registered rows read log κ_Q+log s_Q, −log κ_Q and log G. The reductions and calibrations enter here.",
+      "reference": "Quarks.Core.Evidence.Row.anchorValue and Obs.anchorRow. Millikan 1913, Millikan 1916, Cavendish 1798 as indexed in quarks/reports/observations.json.",
+      "what_rests_on_it": "A2, for the physical meaning of the three rows."
+    },
+    {
+      "id": "WINDOW",
+      "label": "IMPORT",
+      "statement": "Four evaluated neutral-meson beat windows in rad/ns and the MX-P05 rest-clock comparison, at the status of SPEED-1. An interval constrains gap times spacing.",
+      "reference": "Quarks.Core.Evidence.Row.mesonWindow and holds.window. SPEED-1 README §A and window analysis.",
+      "what_rests_on_it": "A2, for the interpretation of the four windows."
+    },
+    {
+      "id": "READOUT",
+      "label": "UNTRACED",
+      "statement": "MX-P06 identifies integer gaps with beats. The modal charge sum and spin-sector readout refer to the entire tagged whole. The registered total uses its owned stores and signed binding once. The archive has no entered rest-energy value.",
+      "reference": "Quarks.Core.Evidence.holds, Row.edition1, observations.json predicate_rows and missing_maps. Ownership identity OP02-E3 for identified terms.",
+      "what_rests_on_it": "A2. The simultaneous seed and dilation use the actual frozen predicate."
+    },
+    {
+      "id": "ROSTER",
+      "label": "OBSERVED",
+      "statement": "Reported whole charges for the 41 roster tags and reported whole spins for five, at the status of edition 1.",
+      "reference": "Quarks.Core.Evidence.Row.rosterQ and measuredTwiceSpin. observations.json ROSTER-…-Q and SPIN-… rows.",
+      "what_rests_on_it": "A2, archive domain."
+    },
+    {
+      "id": "PRODUCT-EXT",
+      "label": "IMPORT",
+      "statement": "The external block τ² − C²|k|² of the whole wave's second-order operator: the local light cone of M^{3,1} at the one invariant speed C. Local special relativity (RP premise 2, OPL-0010, and the IP3 clock, OPL-0195), general relativity's local premise on M^{3,1}. On a product mode it gives the IP3 clock q²=1−(V/C)² and the centre equations Hq=E, P=EV/(C²q), H−PV=sqω of inertia §M (2) at any internal coefficient (external_block_gives_clock).",
+      "reference": "SpeedFix.symbol (external block), external_block_gives_clock. Same content as CLOCK. Split out of the producer's PRODUCT row in the edit round (review finding F1).",
+      "what_rests_on_it": "B1: it fixes A=C², the value the internal isotropy carries into the internal spaces. Not derived from the conservation laws here (OP-G2)."
+    },
+    {
+      "id": "PRODUCT-ISO",
+      "label": "UNTRACED",
+      "statement": "Rule 10, first kind. One spatial coefficient for every internal direction of the normalized second-order operator on the product, equal to the external one, in registered metric rulers. The common coefficient A is initially unknown. All internal coefficients use the same registered clock as the external coefficient. This unit's premise, not general relativity's: general relativity makes no statement about the internal spaces (msg_878).",
+      "reference": "SPEED-3(b), operator proposed for this test. SpeedFix.OneSpeedProduct and WholeWaveEquation. Split out of the producer's PRODUCT row in the edit round (review finding F1).",
+      "what_rests_on_it": "B1 only. With PRODUCT-EXT and METRIC it is equivalent to v_s=C on all seven spaces (one_speed_product_iff)."
+    },
+    {
+      "id": "SEPARATE",
+      "label": "UNTRACED",
+      "statement": "Rule 10, first kind. Each registered Form may have its own positive coefficient. In particular, the one whole may have different electric and external coefficients.",
+      "reference": "SPEED-1 Dispersion.lean · SPEED-3(b) weak comparison, SeparateForms.",
+      "what_rests_on_it": "B2. No cross-space metric identity enters."
+    },
+    {
+      "id": "TURN-I",
+      "label": "UNTRACED",
+      "statement": "Select the fundamental inertia oscillator and the one-unit time/common-phase comparison on this pure mode, E/ω=s>0. The action is entirely on the inertia space. The choice of physical cycle and its application to a tagged wave retain the TRIP-1 premises.",
+      "reference": "TRIP-1 WHOLE_TURN.md §B, TripsCycles.circle_closings and inertia_cycles_differ. ROUTE-TURN, TRIP-PHASE, EXIST-READING and the registered domain on the provisional ANCHOR-EXT (OBSERVED on its external route domain). SPEED-1 WholeEnergy.ground_amplitude and time_return_energy. Inertia/Patterns.md §§M, D1.",
+      "what_rests_on_it": "C-ID only (the identity H−PV=sqω). TRIP-1's integer result is conditional on its route premises. E=sω on this branch follows by multiplication. On a whole with B≠0 the one-unit closing applied to the inertia store inside the whole extends TRIP-1's TRIP-DOMAIN for an isolated wave (UNTRACED; WHOLE_TURN.md: 'a mode inside a whole is not one'). The non-forcing claim C does not rest on TURN-I: it holds for every s>0, hence at every E>0."
+    },
+    {
+      "id": "CAL",
+      "label": "OBSERVED, used as the anchor",
+      "statement": "Planck's constant is OBSERVED, used as the anchor (msg_874). The proofs quantify over any positive s in its own action units.",
+      "reference": "Author's decision, msg_874, 30 November 2026. MIN-1 Units and FUND-1 Fundamental.lean.",
+      "what_rests_on_it": "Optional numerical identification of s only. No numerical value of this anchor enters A–D."
+    },
+    {
+      "id": "CLOCK",
+      "label": "IMPORT",
+      "statement": "IP3 local timelike centre clock q²=1−(V/C)², q>0, for the chosen external frame. Own-clock mode rate ω therefore reads qω in that frame.",
+      "reference": "Local special relativity as registered in I-in/IP3, OPL-0195, Inertia/Patterns.md §M (2) and §3. SPEED-2 SpeedUnit.ClockEnergy.",
+      "what_rests_on_it": "C-ID and the setting of C. Granting it leaves v_I free (C). D permits any q>0. Its worked example also satisfies this clock. PRODUCT-EXT has the same content."
+    },
+    {
+      "id": "COUPLING",
+      "label": "UNTRACED",
+      "statement": "Uniform IP3 coupling L=qL*(u,u_t/q). The centre variation gives Hq=E, P=EV/(C²q) and the small-velocity inertial coefficient E/C² for the specified carried energy.",
+      "reference": "Inertia/Patterns.md §M (1)–(2), §3 · SPEED-2 centre_from_momentum.",
+      "what_rests_on_it": "C. Extending the external account to an identified remainder B requires that it too runs on q."
+    },
+    {
+      "id": "INVENTORY",
+      "label": "DERIVED",
+      "statement": "Count each identified rest-energy contribution once in the external whole. In the extended account B is the fixed net remainder after removing this identified inertia store. The physical identification and carriage of B are hypotheses.",
+      "reference": "work/OP-02.md, OP02-E3. Inertia/Patterns.md §M (4) and D2.",
+      "what_rests_on_it": "C's optional whole-centre extension. No mixed internal mode action enters."
+    },
+    {
+      "id": "I03-TIME",
+      "label": "UNTRACED",
+      "statement": "The CE common-time construction is conditional on COL-P08–P16, C-LIFT, C-DOMAIN and the CE preparation. At every closed balance, a jump changing energy or momentum requires compensation at its own time unless supplied by continuous exchange. Equation (T) permits balanced intermediates and is blind to changes invisible to the totals.",
+      "reference": "Agreed work/I-03.md, 28 November 2026, I03-TIME §§ 'What can be used from conservation', 'Mathematical traceability'. OP-02 E2/P2 on their CE domains. OPL-0005.",
+      "what_rests_on_it": "D, physical event domain. The all-times extension is a separate premise."
+    },
+    {
+      "id": "I03-SPACE",
+      "label": "UNTRACED",
+      "statement": "On CE/DY the separate component maps on a permitted correlated outcome are conditionally constructed on GEO-E06, LT-P04–P09, FC57, COL-P17, the CE common event and the initiating premises where used. Equation (S) restricts equal-total endpoints. It leaves physical support and the component maps undetermined.",
+      "reference": "Agreed work/I-03.md, 28 November 2026, I03-SPACE. DY §9, CE §17, OPL-0007. OPL-0006 refers to the author's HINT.",
+      "what_rests_on_it": "D, physical event domain."
+    },
+    {
+      "id": "COLLAPSE-HINT",
+      "label": "HINT",
+      "statement": "The author's collapse premise under test in (d): the collapse happens on every space (or every dimension), everywhere at once and separately in each internal dimension, and in all times as well; this carries motion to the next frame and sharpens the idea that the wave function cannot interfere with its past and future versions.",
+      "reference": "msg_714 and msg_871, word for word in author_setup; msg_864 for the minimum distance in space and time.",
+      "what_rests_on_it": "D is a test of it. ALL-TIMES and KEEP-STEP are its UNTRACED formal readings. Its time clause is formalized; its non-self-interference clause, the one place that carries a length per time, is not (gap D-COLLAPSE)."
+    },
+    {
+      "id": "CEILING",
+      "label": "HINT",
+      "statement": "Rule 10, first kind, a HINT reading of msg_872's second sentence on the internal coefficients: every internal characteristic speed satisfies v_s ≤ C.",
+      "reference": "msg_872 above. SpeedFix.ceiling_excludes_two_not_forces. Added in the edit round (review finding F2). SPEED-2's ceiling concerns the centre speeds of wholes with E>0 on the IP3 clock (IMPORT); no derivation on file relates a centre speed to an internal coefficient.",
+      "what_rests_on_it": "E1 only."
+    },
+    {
+      "id": "ALL-TIMES",
+      "label": "UNTRACED",
+      "statement": "Rule 10, first kind. At T one permitted joint outcome sets a centre and one phase origin per participating space, throughout their past and future histories. The example preserves incoming increments while recentering each history at T. This is an explicit realization of the temporal test. Each map can be indexed by space or by its participating dimension.",
+      "reference": "HINTs msg_714 and msg_871 above. Mathematical realization in SpeedFix.History.atOutcome and SupportedUpdate.",
+      "what_rests_on_it": "D. There is no probability, occurrence or spatial propagation prescription in the hypothesis."
+    },
+    {
+      "id": "KEEP-STEP",
+      "label": "UNTRACED",
+      "statement": "Rule 10, first kind. Centre displacement is V dt on the uniform-motion test. Each phase advances on the same centre time by ω_s q dt. The witness even admits ω_s=ω>0 on all seven modes.",
+      "reference": "SPEED-3(d) candidate. SpeedFix.KeepsStep and SameFrequency. Inertia/Patterns.md §4 gives the one-space own/lab clock conversion.",
+      "what_rests_on_it": "D. Equal rates and correlated origins can be chosen simultaneously."
+    },
+    {
+      "id": "OP02-BALANCE",
+      "label": "IMPORT",
+      "statement": "Unrestricted conservation of complete energy and momentum in a closed system is the RP input OPL-0003/0004 to the inherited tests (T) and (S). OP-02 derives the balances on its specified apparatus and transfer domains.",
+      "reference": "Agreed work/OP-02.md and work/I-03.md, section 'What can be used from conservation'. I03-TIME and I03-SPACE retain their stated conditional domains.",
+      "what_rests_on_it": "Provenance of the I-03 balance and its necessity stops. The SPEED-3 temporal witness uses only the explicitly given supported event and clock constraints."
+    }
+  ],
+  "claims": [
+    {
+      "id": "A1",
+      "status": "PROVED ON",
+      "statement": "On the registered positive mode and same-tag readings the unique speed is rω/f. A line has f=nπ. An ordinary circle has f=h>0. The inverse distinguishes C and 2C when the respective uncertainty ranges are disjoint.",
+      "premises": [
+        "FORM",
+        "METRIC"
+      ],
+      "theorems": [
+        "InternalWaveSpeed.SpeedFix.tagged_pair_iff",
+        "InternalWaveSpeed.SpeedFix.line_and_circle_inverses",
+        "InternalWaveSpeed.SpeedFix.pair_tests",
+        "InternalWaveSpeed.SpeedFix.pair_bounds"
+      ],
+      "kind": "Second-kind candidate measurement. Its inverse is DERIVED on the selected Form.",
+      "gr_premise": "none for internal speeds."
+    },
+    {
+      "id": "A2",
+      "status": "PROVED",
+      "statement": "At every prescribed C>0, the frozen predicate admits two points with identical angular frequencies on all tags and every admissible index, and with every metric size and speed doubled. No exact independent tagged size/rate pair is determined on this evidence domain. Even at fixed full spectrum the tagged size takes every positive value.",
+      "premises": [
+        "HIST",
+        "WINDOW",
+        "READOUT",
+        "ROSTER",
+        "FORM",
+        "METRIC"
+      ],
+      "theorems": [
+        "InternalWaveSpeed.SpeedFix.dilate_onFile",
+        "InternalWaveSpeed.SpeedFix.dilate_readings",
+        "InternalWaveSpeed.SpeedFix.onFile_any_tagged_size",
+        "InternalWaveSpeed.SpeedFix.onFile_no_tagged_pair",
+        "InternalWaveSpeed.SpeedFix.ledger_forms",
+        "InternalWaveSpeed.SpeedFix.ledger_two_speeds"
+      ],
+      "kind": "A mathematical theorem about edition 1. Historical, window and readout provenance qualify the physical interpretations. The spin radius is the free SIZE-S extension.",
+      "gr_premise": "none for internal speeds."
+    },
+    {
+      "id": "A3",
+      "status": "STOPPED AT",
+      "statement": "Fixing an actual speed by measurement awaits calibrated joint size and own-clock frequency readings with an identified index on the same tagged whole, with the internal ruler registered against the external one.",
+      "premises": [
+        "FORM",
+        "METRIC"
+      ],
+      "theorems": [],
+      "kind": "Second-kind measurement, pending the primary readings, common ruler and clock, uncertainties and probe registration.",
+      "gr_premise": "none for internal speeds."
+    },
+    {
+      "id": "DIL",
+      "status": "PROVED",
+      "statement": "Doubling a speed and its size together leaves every Form's frequency relation unchanged. Any premise on the indexed own-clock frequencies, together with the Forms, holds again at twice every speed and size. A premise that fixes C rather than 2C must therefore read an internal length, or the coefficient itself in registered rulers.",
+      "premises": [],
+      "theorems": [
+        "InternalWaveSpeed.SpeedFix.dispersion_dilate",
+        "InternalWaveSpeed.SpeedFix.frequency_premise_not_forcing"
+      ],
+      "kind": "Mathematics on the Form relation (any premise P). Added in the edit round (review findings F3, F5).",
+      "gr_premise": "none."
+    },
+    {
+      "id": "B1",
+      "status": "PROVED ON",
+      "statement": "A single isotropic principal part normalized in external and internal metric units is equivalent to v_s=C for all seven spaces (one_speed_product_iff): SPEED-C on every space stated as one Geometry premise of the product. The external-axis symbol fixes A=C². The seven internal-axis evaluations fix v_s²=A, and positivity fixes the sign. whole_equation_forces uses only the symbol premise; the equation conjunct alone forces nothing, since the zero wave solves it at electric coefficient 2C (pde_conjunct_idle). On a product of modes, one per space, the symbol gives one rest frequency with Ω_0² = Σ_s ω_s² (product_mode_rest_frequency).",
+      "premises": [
+        "PRODUCT-EXT",
+        "PRODUCT-ISO",
+        "METRIC"
+      ],
+      "theorems": [
+        "InternalWaveSpeed.SpeedFix.one_speed_product_iff",
+        "InternalWaveSpeed.SpeedFix.whole_equation_forces",
+        "InternalWaveSpeed.SpeedFix.pde_conjunct_idle",
+        "InternalWaveSpeed.SpeedFix.product_mode_rest_frequency"
+      ],
+      "kind": "First-kind Geometry constraint: PRODUCT-ISO and METRIC UNTRACED, PRODUCT-EXT IMPORT. The forcing is a consequence of these premises, not of the observations, and not a premise of general relativity.",
+      "gr_premise": "Uses general relativity's local premise on M^{3,1}, one invariant speed C (local special relativity, the content of the IP3 clock: external_block_gives_clock), in the external block PRODUCT-EXT. The isotropy that carries C into the internal spaces is this unit's premise; general relativity makes no statement about internal spaces (msg_878). The local premise is not derived from the conservation laws here (OP-G2), and the burden is on it. The observation that decides: an independently tracked speed and clock ratio of a whole with E>0 (clock_speed_inverse), compared with the optical c."
+    },
+    {
+      "id": "B2",
+      "status": "PROVED",
+      "statement": "Non-forcing on separate equations: every positive vector of speeds occurs with the same indexed spectrum. An explicit whole has electric coefficient 2C and the other six C, and fails the isotropic symbol.",
+      "premises": [
+        "FORM",
+        "SEPARATE",
+        "METRIC"
+      ],
+      "theorems": [
+        "InternalWaveSpeed.SpeedFix.separate_forms_any_speed",
+        "InternalWaveSpeed.SpeedFix.separate_forms_not_forced"
+      ],
+      "kind": "First-kind weaker Geometry constraint, UNTRACED. The listed premises define the candidate; the counter-model satisfies all of them, so the non-forcing is PROVED (review finding F3).",
+      "gr_premise": "none for internal speeds."
+    },
+    {
+      "id": "B3",
+      "status": "STOPPED AT",
+      "statement": "A derivation of the registered normalized product operator for physical wholes from the objects (its external block PRODUCT-EXT and its internal isotropy PRODUCT-ISO), or independent directional measurements distinguishing its coefficients. Deriving the external block from the objects would derive the IP3 clock (OP-G2).",
+      "premises": [
+        "PRODUCT-EXT",
+        "PRODUCT-ISO",
+        "METRIC"
+      ],
+      "theorems": [],
+      "kind": "First-kind Geometry identification. The conditional equivalence B1 is complete.",
+      "gr_premise": "As B1 for the external block; none for the internal isotropy."
+    },
+    {
+      "id": "C",
+      "status": "PROVED",
+      "statement": "Non-forcing of the inertia link: for every C,s,κ,ω>0 and |V/C|<1, any positive v_I occurs at a_I=v_I/ω with identical amplitude, ω, qω, E, E/C², q, P and H, and every premise of the candidate holds at v_I=C and at v_I=2C. At fixed co-carried remainder B the whole's H,P are likewise identical. The non-forcing holds for every s>0, hence at every E>0, and does not rest on TURN-I. It also holds when the moving wave is read as one product mode with the external block of B1 (external_block_gives_clock).",
+      "premises": [
+        "FORM",
+        "TURN-I",
+        "CLOCK",
+        "COUPLING",
+        "INVENTORY",
+        "METRIC"
+      ],
+      "theorems": [
+        "InternalWaveSpeed.SpeedFix.moving_family",
+        "InternalWaveSpeed.SpeedFix.moving_two_speeds",
+        "InternalWaveSpeed.SpeedFix.whole_centre_account",
+        "InternalWaveSpeed.SpeedFix.external_block_gives_clock"
+      ],
+      "kind": "The candidate is a first-kind Geometry constraint, the consistency of the moving inertia wave, built on the inertia Form (UNTRACED), TURN-I (UNTRACED), the uniform coupling (UNTRACED) and the IP3 clock (IMPORT, not a Geometry premise). The counter-model satisfies every premise, so the non-forcing is PROVED (review finding F3). Without METRIC, v_I/C carries the unregistered ratio of internal to external length units, and the non-forcing holds a fortiori.",
+      "gr_premise": "Uses general relativity's local premise on M^{3,1} as the IP3 clock (IMPORT). Granting it leaves v_I free."
+    },
+    {
+      "id": "C-ID",
+      "status": "PROVED ON",
+      "statement": "On the moving inertia equations: E=sω, H−PV=s qω, H²=E²+(CP)², V=C²P/H; with an identified remainder B on the same clock, H_whole q = E+B and H_whole − P_whole V = s qω + Bq.",
+      "premises": [
+        "FORM",
+        "TURN-I",
+        "CLOCK",
+        "COUPLING",
+        "INVENTORY"
+      ],
+      "theorems": [
+        "InternalWaveSpeed.SpeedFix.moving_consistency",
+        "InternalWaveSpeed.SpeedFix.whole_centre_account"
+      ],
+      "kind": "Identities on the inertia Form, TURN-I and COUPLING (UNTRACED) and the IP3 clock (IMPORT). Split from claim C in the edit round (review finding F3).",
+      "gr_premise": "Uses general relativity's local premise on M^{3,1} as the IP3 clock (IMPORT)."
+    },
+    {
+      "id": "D",
+      "status": "PROVED",
+      "statement": "Non-forcing of the all-times collapse, for the candidate as formalized: the same nontrivial permitted all-times update on one tagged whole gives identical centre and seven phase histories at v_Q=C and v_Q=2C, with only the electric length doubled. It preserves V across all intervals and can give all seven occupied modes the same positive ω and qω. The update may be indexed per space or per participating dimension, covering every space. The formalization covers the time clause of msg_871; its non-self-interference clause is not formalized (gap D-COLLAPSE).",
+      "premises": [
+        "COLLAPSE-HINT",
+        "FORM",
+        "METRIC",
+        "I03-TIME",
+        "I03-SPACE",
+        "ALL-TIMES",
+        "KEEP-STEP"
+      ],
+      "theorems": [
+        "InternalWaveSpeed.SpeedFix.coefficient_norm",
+        "InternalWaveSpeed.SpeedFix.update_keeps_step",
+        "InternalWaveSpeed.SpeedFix.same_frequency_any_speed",
+        "InternalWaveSpeed.SpeedFix.all_times_countermodels"
+      ],
+      "kind": "First-kind temporal constraint on the Geometry's update. The premise under test is the author's (COLLAPSE-HINT, HINT); ALL-TIMES and KEEP-STEP are its UNTRACED formal readings. The counter-model uses any q>0 and any given permitted joint outcome and satisfies every premise of the formal candidate, so the non-forcing is PROVED for it (review finding F3).",
+      "gr_premise": "none. The update is at one T on all times and has no propagation speed."
+    },
+    {
+      "id": "E1",
+      "status": "PROVED ON",
+      "statement": "On CEILING (v_s ≤ C on every internal coefficient), 2C is excluded on every space.",
+      "premises": [
+        "CEILING",
+        "SPEED-UNIT"
+      ],
+      "theorems": [
+        "InternalWaveSpeed.SpeedFix.ceiling_excludes_two_not_forces"
+      ],
+      "kind": "First-kind Geometry constraint, a HINT reading of msg_872. Added in the edit round (review finding F2).",
+      "gr_premise": "none. CEILING is the author's HINT read on internal coefficients, not a premise of general relativity, which makes no statement about internal spaces (msg_878)."
+    },
+    {
+      "id": "E2",
+      "status": "PROVED",
+      "statement": "CEILING does not fix C: at the same C the frozen edition-1 predicate admits every internal speed equal to C/2.",
+      "premises": [
+        "HIST",
+        "WINDOW",
+        "READOUT",
+        "ROSTER",
+        "FORM",
+        "METRIC"
+      ],
+      "theorems": [
+        "InternalWaveSpeed.SpeedFix.ceiling_excludes_two_not_forces"
+      ],
+      "kind": "A mathematical theorem about edition 1, as A2. What is not yet understood: whether an internal coefficient is a speed in the sense of msg_872, and what would fix the coefficients at C from below (gap E-CEILING).",
+      "gr_premise": "none."
+    }
+  ],
+  "measurement_contract": {
+    "domain": "Same preparation, identified space and nonzero known factor f. Positive metric size and positive angular frequency in compatible length and own-time units. For a signed seam h denotes the magnitude of the half-integer index.",
+    "forward": "ω=fv/r",
+    "inverse": "v=rω/f. With a known C, v=C exactly at rω=fC and v=2C exactly at rω=2fC.",
+    "uncertainty": "For rectangular positive bounds [r−,r+]×[ω−,ω+], the speed is in [r−ω−/f,r+ω+/f]. For correlated readings use the image of the joint allowed set. Include the error on C when using v/C. No measured central value or uncertainty is supplied.",
+    "remaining": "Each other space retains its own coefficient. An unknown index or unknown frozen factor leaves a corresponding ambiguity. The spin scalar zero frequency carries no inverse.",
+    "held_out": "Use the separately identified second mode of the same space to predict ω′=f′v/r in calibrated units. Compare with its own independent reading and error budget.",
+    "eligibility": "A probe of the whole can supply either reading through a derived response map. A numerical product/coupling read-back, a beat window with unassigned gap, and an evaluated listing cannot by themselves supply the independent metric reading."
+  },
+  "event_input": {
+    "date": "2026-11-28",
+    "binding": "QS-01 §7, Event, agreed work/I-03.md and work/OP-02.md",
+    "I03_sha256": "3af32c82a3fabfbd2e627d3d6b971c0fb629a8dfd2b2590232c636605185e3f7",
+    "OP02_sha256": "bc6abdd3183a21279e227815cd99555a89b135e8674887cab0475fd03d85a490"
+  },
+  "obligation_test": "No internal speed ceiling, transmission speed for a Collapse, separate travelling component, body held at rest or common cross-frame horizon is required by any calculation. Candidate (e) tests the author's own msg_872 reading as a HINT candidate (CEILING); it places no obligation. No GR premise is tested by SPEED-C or speed_not_forced. General relativity's local premise on M^{3,1} enters only as the IP3 clock (C) and the external block of the product symbol (B1), both IMPORT."
+}

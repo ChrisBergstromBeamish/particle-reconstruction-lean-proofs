@@ -1,0 +1,139 @@
+
+==============================================================================
+1. Electric shares inside wholes: modal readings, quadrature and return
+==============================================================================
+p, thirds (u,u,d)        J_n=[0.666667, 0.666667, -0.333333]  E_n=[0.666667, 1.333333, 1.0]  J=1.000000 E=3.000000 I=1.666667  e^(2 pi i J)=+1.000000-0.000000i
+p, AS halves             J_n=[0.5, 0.5]  E_n=[0.5, 1.0]  J=1.000000 E=1.500000 I=1.000000  e^(2 pi i J)=+1.000000-0.000000i
+p, one unit circle       J_n=[1.0]  E_n=[1.0]  J=1.000000 E=1.000000 I=1.000000  e^(2 pi i J)=+1.000000-0.000000i
+n, thirds (u,d,d)        J_n=[0.666667, -0.333333, -0.333333]  E_n=[0.666667, 0.666667, 1.0]  J=0.000000 E=2.333333 I=1.333333  e^(2 pi i J)=+1.000000+0.000000i
+pi+, (u, dbar)           J_n=[0.666667, 0.333333]  E_n=[0.666667, 0.666667]  J=1.000000 E=1.333333 I=1.000000  e^(2 pi i J)=+1.000000-0.000000i
+pi- = D(pi+)             J_n=[-0.666667, -0.333333]  E_n=[0.666667, 0.666667]  J=-1.000000 E=1.333333 I=1.000000  e^(2 pi i J)=+1.000000+0.000000i
+Delta++, (u,u,u)         J_n=[0.666667, 0.666667, 0.666667]  E_n=[0.666667, 1.333333, 2.0]  J=2.000000 E=4.000000 I=2.000000  e^(2 pi i J)=+1.000000-0.000000i
+pbar = D(p)              J_n=[-0.666667, -0.666667, 0.333333]  E_n=[0.666667, 1.333333, 1.0]  J=-1.000000 E=3.000000 I=1.666667  e^(2 pi i J)=+1.000000+0.000000i
+separated up             J_n=[0.666667]  E_n=[0.666667]  J=0.666667 E=0.666667 I=0.666667  e^(2 pi i J)=-0.500000-0.866025i
+
+==============================================================================
+2. The Fourier readout of the circulation density: <J[cos 2k xi]> = -J_k/2
+==============================================================================
+p thirds       recovered (J_1..J_4) = [0.666667, 0.666667, -0.333333, -0.0]
+p halves       recovered (J_1..J_4) = [0.5, 0.5, 0.0, 0.0]
+p one circle   recovered (J_1..J_4) = [1.0, 0.0, 0.0, 0.0]
+n thirds       recovered (J_1..J_4) = [0.666667, -0.333333, -0.333333, 0.0]
+Delta++        recovered (J_1..J_4) = [0.666667, 0.666667, 0.666667, -0.0]
+pbar           recovered (J_1..J_4) = [-0.666667, -0.666667, 0.333333, 0.0]
+
+==============================================================================
+3. Same-mode coherent shares: cross terms in charge and energy
+==============================================================================
+phi=0.000000: J=2.666667  E=2.666667  factor |1+e^(i phi)|^2=4.000000
+phi=1.570796: J=1.333333  E=1.333333  factor |1+e^(i phi)|^2=2.000000
+phi=3.141593: J=0.000000  E=0.000000  factor |1+e^(i phi)|^2=0.000000
+phi=1.047198: J=2.000000  E=2.000000  factor |1+e^(i phi)|^2=3.000000
+u+ubar same mode: J=0, E=4/3 (=E_u+E_ubar); u+(-u): J=0, E=0; linear I=4/3: J=0, E=4/3
+
+==============================================================================
+4. Return multiplier of share collections versus the dictionary baryon count
+==============================================================================
+256 collections: exp(2 pi i Q) = exp(-2 pi i B) and Q integral <=> B integral; Q+B = N_U
+
+==============================================================================
+5. Least electric energy over mode placements of a share list (omega_n = n)
+==============================================================================
+p (2/3,2/3,-1/3)           least E_Q = 3.000000 omega_1 s_*  at modes (1, 2, 3)
+n (2/3,-1/3,-1/3)          least E_Q = 2.333333 omega_1 s_*  at modes (1, 2, 3)
+pi+ (2/3,1/3)              least E_Q = 1.333333 omega_1 s_*  at modes (1, 2)
+Delta++ (2/3,2/3,2/3)      least E_Q = 4.000000 omega_1 s_*  at modes (1, 2, 3)
+d as six shares            least E_Q = 9.000000 omega_1 s_*  at modes (1, 2, 4, 3, 5, 6)
+p halves (1/2,1/2)         least E_Q = 1.500000 omega_1 s_*  at modes (1, 2)
+
+==============================================================================
+6. Charged complete-product tuples allowed by the electric capacity
+==============================================================================
+sum m = 1, sum |m| <= 1: [(1,)]
+sum m = 1, sum |m| <= 2: [(1,)]
+sum m = 1, sum |m| <= 3: [(1,), (1, 1, -1), (2, -1)]
+
+==============================================================================
+7. Colour loop lines (M=1, nu=2): energies, signed readings, trial counts
+==============================================================================
+three-line wave: E_C=0.5, J_C=0.25, trial count J_C/J_* = 1.0; each line 1/3; reflection -> -1
+q line + reflected line in the same band: J_C = 0, E_C = 1/3 (energy of both lines retained)
+
+==============================================================================
+8. Spin: shares of one lowest doublet and the complete-packet test
+==============================================================================
+whole Q = 1, S_z = 1/2; three coherent thirds of b: sum of share actions = 0.333333, sum of share S_z = 0.166667; the cross terms 2 sum Re(b_i^dag b_j) carry 0.666667
+complete spin packet closes only for integer Q/s_*: 1/3 and 1/2 fail, 1 and 2 pass
+
+==============================================================================
+9. EQP4 receiver with J_Q = 1 (thirds proton): pulse lambda = sin^2 t on [0, pi]
+==============================================================================
+  up mode 1: share of receiver impulse = -0.225186047  (fraction 0.6666666666666666)
+  up mode 2: share of receiver impulse = -0.225186047  (fraction 0.6666666666666666)
+  down mode 3: share of receiver impulse = 0.112593024  (fraction -0.3333333333333333)
+z=-0.286967010141 z'=0.001316359474 W=0.041175898856 E_0, added phase=-0.0304933327844 rad, total impulse=-0.337779071174
+antiproton (J_Q=-1): z=0.286967010141, impulse=0.337779071174 (initial acceleration reversed)
+controller work = 0.041175898856; final receiver energy = 0.041175898856; residual = 4.63e-14
+electric branch residuals: classified n -> p e antinu: 0; electron omitted: +1
+
+==============================================================================
+10. GP6 stroke: z'' + f z = 0, f = 5/4 + s/2, s in [0,1]
+==============================================================================
+(z,z')_1 = (0.374772244260, -1.153976177487); W_act = 0.163727964788
+passive rotation: T_ee unchanged; physical tilt: dT_ee/dtheta = (T2 - T1) sin 2 theta
+
+==============================================================================
+11. Flavour ports: (sqrt2, 0) -> (0, 1) in T = 2 pi, I_F = omega_1 = 1
+==============================================================================
+x(T) = (0.000000000, 1.000000000); port works (-1.000000000, 2.000000000); net supplied 1.000000000
+
+==============================================================================
+12. Colour scan E = 2 + 2 H(R) Re D, H = exp(-R^2/(8 sigma^2)), delta = 0, phi = pi/2, R = 2 sigma
+==============================================================================
+E = 2.52527096, -dE/dR = 0.26263548/sigma, -dE/d delta = -0.26263548
+reversed: E''(0) = 0.43301269 = sqrt3/4 per sigma^2; contrast = 1.73205081
+CE owner totals: before 27/4, after + 27/4, after - 27/4
+
+==============================================================================
+13. Kinematics (MeV, c = 1). Inputs quoted in HD and DY, IMPORT as evaluations
+==============================================================================
+pi+ -> mu+ nu: p = 29.792141, E_mu = 109.778249, T_mu = 4.119874, E_nu = 29.792141
+n -> p e (antineutrino at zero energy): electron T_max = 0.781249, proton recoil T = 0.000751
+antineutrino + p -> e+ + n threshold: E_nu = 1.805732
+implied proton rest energy m_p = m_n - m_e - Q_beta = 938.272401; m_d = 1875.612801
+pi+ p: p_beam =  200.0 -> sqrt(s) = 1165.1164, p* = 161.0607, proton lab T at theta*=90 deg = 27.6471
+pi+ p: p_beam =  298.0 -> sqrt(s) = 1231.8038, p* = 226.9884, proton lab T at theta*=90 deg = 54.9134
+pi+ p: p_beam =  400.0 -> sqrt(s) = 1301.8581, p* = 288.2872, proton lab T at theta*=90 deg = 88.5771
+p + n (at rest) -> d + gamma: E_gamma = 2.223682 (recoil correction 1.318172e-03)
+pi+ decay constant lambda = r p = 1/tau = 3.841278e+07 s^-1 (tau IMPORT, DY)
+invariant energy 1232.0 MeV is reached at p_beam = 298.2845 MeV/c
+(sqrt15 - sqrt3) = 2.140933; candidate Omega s_* = (1232 - m_p)/(sqrt15 - sqrt3) = 137.1961 MeV (UNTRACED use)
+
+==============================================================================
+14. BN-E01 rows with up content: D_h = 2(Q - I3) - B - H_f, u = Q + B, d = 2B - Q
+==============================================================================
+p                        Q=    1 I3=  1/2 B=    1 H_f= 0  D_h=0  (u,d)=(2,1)  sum r = 2I3+B+S+C+B' = 2 = 2Q
+n                        Q=    0 I3= -1/2 B=    1 H_f= 0  D_h=0  (u,d)=(1,2)  sum r = 2I3+B+S+C+B' = 0 = 2Q
+pbar                     Q=   -1 I3= -1/2 B=   -1 H_f= 0  D_h=0  (u,d)=(-2,-1)  sum r = 2I3+B+S+C+B' = -2 = 2Q
+pi+                      Q=    1 I3=    1 B=    0 H_f= 0  D_h=0  (u,d)=(1,-1)  sum r = 2I3+B+S+C+B' = 2 = 2Q
+pi0                      Q=    0 I3=    0 B=    0 H_f= 0  D_h=0  (u,d)=(0,0)  sum r = 2I3+B+S+C+B' = 0 = 2Q
+pi-                      Q=   -1 I3=   -1 B=    0 H_f= 0  D_h=0  (u,d)=(-1,1)  sum r = 2I3+B+S+C+B' = -2 = 2Q
+Delta++                  Q=    2 I3=  3/2 B=    1 H_f= 0  D_h=0  (u,d)=(3,0)  sum r = 2I3+B+S+C+B' = 4 = 2Q
+Delta+                   Q=    1 I3=  1/2 B=    1 H_f= 0  D_h=0  (u,d)=(2,1)  sum r = 2I3+B+S+C+B' = 2 = 2Q
+Delta0                   Q=    0 I3= -1/2 B=    1 H_f= 0  D_h=0  (u,d)=(1,2)  sum r = 2I3+B+S+C+B' = 0 = 2Q
+Delta-                   Q=   -1 I3= -3/2 B=    1 H_f= 0  D_h=0  (u,d)=(0,3)  sum r = 2I3+B+S+C+B' = -2 = 2Q
+K+                       Q=    1 I3=  1/2 B=    0 H_f= 1  D_h=0  (u,d)=(1,-1)  sum r = 2I3+B+S+C+B' = 2 = 2Q
+K-                       Q=   -1 I3= -1/2 B=    0 H_f=-1  D_h=0  (u,d)=(-1,1)  sum r = 2I3+B+S+C+B' = -2 = 2Q
+Sigma+                   Q=    1 I3=    1 B=    1 H_f=-1  D_h=0  (u,d)=(2,1)  sum r = 2I3+B+S+C+B' = 2 = 2Q
+Lambda0                  Q=    0 I3=    0 B=    1 H_f=-1  D_h=0  (u,d)=(1,2)  sum r = 2I3+B+S+C+B' = 0 = 2Q
+Xi0                      Q=    0 I3=  1/2 B=    1 H_f=-2  D_h=0  (u,d)=(1,2)  sum r = 2I3+B+S+C+B' = 0 = 2Q
+D0                       Q=    0 I3= -1/2 B=    0 H_f= 1  D_h=0  (u,d)=(0,0)  sum r = 2I3+B+S+C+B' = 0 = 2Q
+B+                       Q=    1 I3=  1/2 B=    0 H_f= 1  D_h=0  (u,d)=(1,-1)  sum r = 2I3+B+S+C+B' = 2 = 2Q
+u (comparison entry)     Q=  2/3 I3=  1/2 B=  1/3 H_f= 0  D_h=0  (u,d)=(1,0)  sum r = 2I3+B+S+C+B' = 4/3 = 2Q
+ubar (comparison entry)  Q= -2/3 I3= -1/2 B= -1/3 H_f= 0  D_h=0  (u,d)=(-1,0)  sum r = 2I3+B+S+C+B' = -4/3 = 2Q
+all listed rows have D_h = 0; for p, n, pi+ the BN-E15 dictionary gives (2,1), (1,2), (1,-1)
+
+==============================================================================
+SUMMARY
+==============================================================================
+414 assertions passed.

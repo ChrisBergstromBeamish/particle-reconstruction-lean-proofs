@@ -1,0 +1,388 @@
+{
+  "unit": "SPEED-1",
+  "date": "2026-11-30",
+  "role": "producer",
+  "library": "InternalWaveSpeed",
+  "toolchain": "leanprover/lean4:v4.37.0-rc1",
+  "setup": {
+    "date": "2026-11-30",
+    "message": "msg_860",
+    "label": "HINT",
+    "ruling_id": null,
+    "words": "Yeah, what sets the length and frequency of an internal wave? My intuition is that the wave is vibrating at a speed of C, but this is just a guess.",
+    "authorization": {
+      "message": "msg_861",
+      "words": "good. Let's test it with lean."
+    }
+  },
+  "result": "The registered rows admit SPEED-C and also admit a different electric speed at the same C. Every tested size has an agreeing partner. No conflicting observation is identified.",
+  "parts": [
+    {
+      "id": "A",
+      "status": "PROVED ON",
+      "premises": [
+        "seven selected Forms",
+        "SPEED-C",
+        "SIZE-S for a physical spin ruler"
+      ],
+      "theorems": [
+        "InternalWaveSpeed.frequency",
+        "InternalWaveSpeed.frequency_speedC",
+        "InternalWaveSpeed.factor_sq",
+        "InternalWaveSpeed.published_rates",
+        "InternalWaveSpeed.rate_radius",
+        "InternalWaveSpeed.indexed_inverses"
+      ],
+      "statement": "All seven dispersions, five direct speed substitutions, colour and spin scale relations. Absolute SI uses RP premise 2 and internal registration."
+    },
+    {
+      "id": "B-Electric",
+      "status": "PROVED ON",
+      "premises": [
+        "electric Form",
+        "CU-P11 or TRIP-1's stated finite own-trip hypotheses",
+        "SPEED-C for size"
+      ],
+      "theorems": [
+        "InternalWaveSpeed.electric_whole",
+        "InternalWaveSpeed.electric_realization",
+        "InternalWaveSpeed.trip_electric_minimum",
+        "InternalWaveSpeed.electric_size"
+      ],
+      "statement": "The signed action floor is sharp for all summable electric states with nonzero whole value. Precisely the first circular mode saturates."
+    },
+    {
+      "id": "B-Spin",
+      "status": "PROVED ON",
+      "premises": [
+        "spin A1–A3",
+        "C-LIFT",
+        "C-DOMAIN",
+        "SPEED-C on SIZE-S for sizes"
+      ],
+      "theorems": [
+        "InternalWaveSpeed.spin_whole",
+        "InternalWaveSpeed.spin_lowest",
+        "InternalWaveSpeed.doublet_rest_size"
+      ],
+      "statement": "Every complete eigenchannel in the stated domain has E=n s_S ω_l. The lowest occupied doublet frequency is √3 Ω_S."
+    },
+    {
+      "id": "B-Other",
+      "status": "PROVED ON",
+      "premises": [
+        "relevant Form",
+        "specified common-phase, time or signed-translation comparison of that space",
+        "SPEED-C for size"
+      ],
+      "theorems": [
+        "InternalWaveSpeed.modal_minimum",
+        "InternalWaveSpeed.ground_amplitude",
+        "InternalWaveSpeed.whole_action_minimum",
+        "InternalWaveSpeed.complete_size",
+        "InternalWaveSpeed.time_return_energy",
+        "InternalWaveSpeed.colour_signed_size",
+        "InternalWaveSpeed.translation_minimum",
+        "InternalWaveSpeed.subunit_ground"
+      ],
+      "statement": "Positive-action and signed-current minima with their different equality cases. The twisted fundamental has factor one half."
+    },
+    {
+      "id": "B-Admission",
+      "status": "STOPPED AT",
+      "premises": [
+        "missing physical complete-packet comparison, tag domain and action unit"
+      ],
+      "theorems": [],
+      "statement": "Unselected closings on colour, flavour, inertia, GC and EC and unspecified spin families."
+    },
+    {
+      "id": "C-Electric",
+      "status": "PROVED ON",
+      "premises": [
+        "SPEED-C",
+        "electric Form",
+        "CU-P11",
+        "P5",
+        "primitive signed charge step",
+        "CAP"
+      ],
+      "theorems": [
+        "InternalWaveSpeed.rest_size",
+        "InternalWaveSpeed.unit_charge_size",
+        "InternalWaveSpeed.historical_electric_numerator"
+      ],
+      "statement": "At the evaluated S003M centre, 1213.1551177 fm using modern SI ħ, 1202.710642 fm using the historical reduction. RP premise 2 and registration for SI. PDG-S003M is IMPORT. Without SPEED-C or RP premise 2 the same premises give the rate bound v_Q/L_Q ≤ 2.47118e20 s^-1 at s_Q = ħ (review finding R2)."
+    },
+    {
+      "id": "C-Flavour",
+      "status": "PROVED ON",
+      "premises": [
+        "SPEED-C",
+        "F P1–P3",
+        "MX-P05",
+        "MX-P06",
+        "four evaluated windows with source's admitted-width convention"
+      ],
+      "theorems": [
+        "InternalWaveSpeed.flavour_window_size"
+      ],
+      "statement": "Exact reciprocal of the disconnected spacing set; lower endpoint 0.1777379108 m on RP2."
+    },
+    {
+      "id": "C-Spin",
+      "status": "PROVED ON",
+      "premises": [
+        "SPEED-C on SIZE-S",
+        "C-LIFT/C-DOMAIN",
+        "tagged, owned doublet on every positive-weight component",
+        "CAP",
+        "normalized endpoint reduction and stated upper limit"
+      ],
+      "theorems": [
+        "InternalWaveSpeed.neutrino_effective",
+        "InternalWaveSpeed.doublet_rest_size"
+      ],
+      "statement": "a_S > 7.595119e-7 m times s_S/ħ, on evaluated S066MAE at 90% and RP2. Contains no assumption that all components have energies below the effective limit. Without SPEED-C, RP premise 2 or SIZE-S the same premises give the rate bound s_S Ω_S < 0.259808 eV (review finding R2)."
+    },
+    {
+      "id": "C-TaggedRest",
+      "status": "STOPPED AT",
+      "premises": [
+        "no OBSERVED absolute whole-rest-energy row in edition 1 (evaluations IMPORT; sorting for quantum electrodynamics and general relativity QS-10B)",
+        "missing nonzero whole-action tags or units where specified"
+      ],
+      "theorems": [],
+      "statement": "A bound anchored to an eligible absolute tagged rest energy, and the lightest nonzero whole on each incompletely registered space. The conditional algebra and evaluated comparisons stand. For the electron, FARNHAM 1995's cyclotron ratio carries no bound electron; its eligibility turns on the conversion from u to MeV (2022 CODATA, MOHR 2025)."
+    },
+    {
+      "id": "D-Budget",
+      "status": "PROVED",
+      "premises": [],
+      "theorems": [
+        "InternalWaveSpeed.cap_iff_remainder",
+        "InternalWaveSpeed.signed_binding",
+        "InternalWaveSpeed.budget_iff",
+        "InternalWaveSpeed.shared_sizes",
+        "InternalWaveSpeed.shared_sizes_with_windows"
+      ],
+      "statement": "Algebraic existence and sharp joint criterion on the stated inventories. Applying it physically uses the store identifications and the chosen sign domain."
+    },
+    {
+      "id": "D-Evidence",
+      "status": "PROVED ON",
+      "premises": [
+        "Row.edition1 forward maps",
+        "SPEED-C",
+        "specified store floors and inventory",
+        "PH travelling branch and WM MS-P3 for the null photon",
+        "stated endpoint hypotheses for neutrinos"
+      ],
+      "theorems": [
+        "InternalWaveSpeed.photon_empty",
+        "InternalWaveSpeed.photon_excludes_internal_spin",
+        "InternalWaveSpeed.seed_agrees",
+        "InternalWaveSpeed.onFile_nonempty",
+        "InternalWaveSpeed.shared_sizes_with_windows",
+        "InternalWaveSpeed.speed_not_forced"
+      ],
+      "statement": "No supplied observation forces a conflict. Every finite positive budget has shared sizes, including the windows. Exact zero on PH is a branch result; external helicity carries no required co-moving spin floor."
+    },
+    {
+      "id": "E",
+      "status": "PROVED",
+      "premises": [],
+      "theorems": [
+        "InternalWaveSpeed.size_partner",
+        "InternalWaveSpeed.twiceSize_agrees",
+        "InternalWaveSpeed.twiceSize_lengths",
+        "InternalWaveSpeed.twiceSize_speed",
+        "InternalWaveSpeed.twiceSize_spacing",
+        "InternalWaveSpeed.spin_energy_partner",
+        "InternalWaveSpeed.indexed_inverses",
+        "InternalWaveSpeed.minimum_energy_inverse",
+        "InternalWaveSpeed.onFile_nonempty"
+      ],
+      "statement": "Strong non-identification in the tested agreement predicate including SPEED-C, any fixed C and all floor bounds. The inverses give identifiable sizes for the stated prospective readings on the named Forms."
+    }
+  ],
+  "unreviewed_laws_and_imports_per_part": {
+    "A": "Seven chosen Forms and internal ruler/clock registration (UNTRACED), SPEED-C (HINT). SIZE-S for a physical spin length (UNTRACED). The SI substitution uses RP premise 2 (IMPORT).",
+    "B": "Electric CU-P11 and P5 when reading charge (UNTRACED), or the named conditional TRIP-1 route. Spin C-LIFT/C-DOMAIN (UNTRACED). The hypothetical closing of each remaining space is named separately, with TRIP-SIGN only for one colour alternative. No external occupation law enters the modal inequalities.",
+    "C": "Tagged count, CAP, primitive charge and physical ownership (UNTRACED). Stokes/slip, sodium work reduction, RP2 and the PDG evaluations (IMPORT). s_Q=h/(2π), the Planck anchor, is OBSERVED, used as the anchor (the author's decision, 30 November 2026, msg_874; IMPORT before it). Spin additionally needs SPIN-TAG and SIZE-S. The independent flavour comparison needs the evaluated windows and MX-P05 (IMPORT), MX-P06 (UNTRACED).",
+    "D": "Actual tag ownership and signed interaction (UNTRACED). NONNEG-BIND is an additional branch. Photon uses the PH channel (UNTRACED), WM MS-P3 and optical PH-P07 (IMPORT). The neutrino comparison uses the endpoint weights/reduction (IMPORT) and component CAP and spin registration (UNTRACED). Pure budget theorems have no imported law.",
+    "E": "No unreviewed law or import in the partner and inverse algebra. Physical interpretation inherits the exact ledger forward maps, the chosen Forms, SPEED-C, named floor and tag hypotheses, and needs registered C for a length in metres."
+  },
+  "counts": {
+    "authored_theorems": 48,
+    "theorems_per_module": {
+      "InternalWaveSpeed.Branches": 7,
+      "InternalWaveSpeed.Dispersion": 8,
+      "InternalWaveSpeed.Identification": 7,
+      "InternalWaveSpeed.OnFile": 4,
+      "InternalWaveSpeed.RestEnergy": 10,
+      "InternalWaveSpeed.WholeEnergy": 12
+    },
+    "kernel_replayed_modules": 8,
+    "environment_declarations_including_generated": 323,
+    "uncertified_target_definitions": 5,
+    "registered_claim_groups": 12,
+    "law_rows": 34,
+    "gap_rows": 8,
+    "ledger_rows": 14826,
+    "observed_rows": 510,
+    "eligible_absolute_whole_rest_energy_rows": 0,
+    "frozen_point_rows": 78,
+    "distinct_frozen_point_values": 39,
+    "wider_point_rows": 622,
+    "frozen_and_wider_central_locations": [
+      87,
+      1000
+    ]
+  },
+  "validation": {
+    "build_InternalWaveSpeed": "PASS",
+    "build_Quarks": "PASS",
+    "build_Targets": "PASS, separate from certified imports",
+    "print_axioms": {
+      "count": 48,
+      "allowed_and_found": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "result": "PASS, every printout matches the elaborated environment"
+    },
+    "source_scan": "PASS, zero proof placeholders, added axioms, unsafe declarations or native_decide in the unit",
+    "direct_kernel_replay": {
+      "result": "PASS",
+      "command": "lakec.cmd env leanchecker --verbose InternalWaveSpeed",
+      "modules": [
+        "InternalWaveSpeed",
+        "InternalWaveSpeed.WholeEnergy",
+        "InternalWaveSpeed.Targets",
+        "InternalWaveSpeed.RestEnergy",
+        "InternalWaveSpeed.OnFile",
+        "InternalWaveSpeed.Identification",
+        "InternalWaveSpeed.Dispersion",
+        "InternalWaveSpeed.Branches"
+      ]
+    },
+    "quarks_guard": {
+      "result": "STOPPED AT G5 unknown unit SPEED-1",
+      "exit_code": 1,
+      "details": "The frozen Quarks contract registers QS units. Its unknown-unit return precedes all kernel checks. See guard.json and the separate kernel replay in build.log."
+    },
+    "freeze": {
+      "result": "PASS",
+      "checked": 194,
+      "changed_or_missing": 0,
+      "manifest_sha256": "178507d6260e44c5cc1b1bd1436f780b9a438b495e5ab98403b615e3dc4f7a61"
+    },
+    "numeric": {
+      "result": "PASS",
+      "inputs": "Frozen PDG 2026 bundle and evidence edition 1",
+      "details": "reports/numeric.json"
+    },
+    "build_log_description": "Command summaries, unit-local linter messages, exit codes, kernel replay, guard and freeze results. The successful Lean builds include source-style advisories."
+  },
+  "GR_premise": "RP premise 2 (OPL-0010), the local special-relativistic clock/ruler identification C=c, is IMPORT for the SI conversions and WM local moving-body comparison. No result tests a cross-frame identification of one horizon. A registered internal speed at known C separates the equal-speed and unequal-speed witnesses.",
+  "obligations_outside_conservation": [
+    "All internal characteristic speeds must equal the external light speed.",
+    "Every external helicity reading must have an occupied co-moving spin store.",
+    "Every closed cycle must use one universal action unit."
+  ],
+  "physical_stops": [
+    "D1 Internal rulers and clocks in external SI units; whether each physical wave speed equals C.",
+    "D2 Complete-packet comparison and unit on flavour, inertia and the two periodic receivers.",
+    "D3 Choice of the colour cycle and identification of a tagged nonzero reading.",
+    "D4 The electric value-plane trip phase and tagged unit, and applicability of the spin lift to a tagged occupied family.",
+    "D5 The tag's seven owned stores and signed interactions, including the sign of the full remainder for a chosen store.",
+    "D6 No OBSERVED absolute tagged whole-rest-energy row in edition 1 (all PDG rest energies are evaluations, IMPORT; their sorting is QS-10B). Neutrino endpoint limits do not identify six individual energies or co-moving spin stores.",
+    "D7 A physical spin radius and the value of s_S in SI.",
+    "D8 An observed frequency or minimum-energy store reading for each remaining size."
+  ],
+  "inputs_sha256": {
+    "Internal-Spaces/Charge-Coupling/Patterns.md": "7099b9a7f139f639a58a25ad420b1e46ec5b64e2899ef6446afd629dc48d3434",
+    "Internal-Spaces/Color/Patterns.md": "edfe3ed4dcf1e53fe12880058d55ba78178f5745e351cf9b1f35710c768a20d0",
+    "Internal-Spaces/Electric-Charge/Patterns.md": "4133b2a76181bda077abb5a386097b7374747a2a7b77b435fd20449dde02c4e0",
+    "Internal-Spaces/Flavor/Patterns.md": "44bdae086dda88a3a1e6fdfb4b5605213acfbaf0629ba3ed51915eb869ca0aa4",
+    "Internal-Spaces/Gravitational-Coupling/Patterns.md": "a8b663222eaf7ee7bb1b750e006eebfa9efd39199e6b498903ede995cd830833",
+    "Internal-Spaces/Inertia/Patterns.md": "913527c1e2a9a12df3d78d6d7c21fb67d067e0fe1e1b965b39ac2a908bf9f70f",
+    "Internal-Spaces/Spin-from-Internal-Geometry/Patterns.md": "d192484dca44e222908abc4fc3d301a75ee720d2024129a8ab1e1172b2958038",
+    "appendices/I-q.md": "8f472e3f8c4205bfc24f397d15acdf1fcacb2b18bc9cde81d655de11aa5c5617",
+    "appendices/I-col.md": "42233cc248491e45318aa93955c60bb51b9b335e9f6455f64864247a28c5ee0b",
+    "appendices/I-fl.md": "ce5a94a93436daff9d6606b909021b6042a8abcebc93d69ee2a55a900e7581bf",
+    "appendices/I-sp.md": "7beaaecbf8628082e84899e7f3f3d633019112953c56020bb6ce45bcfa3305e3",
+    "appendices/I-in.md": "22c47f0f43498fc529ae95ccff50ae0bbad70ecaabb59898cdd1a7edd0e70232",
+    "appendices/I-gc.md": "f19d02e642b414f19e89b676c661732cb3ec6ebb0f4299ceb4ba68186a8c2a43",
+    "appendices/I-ec.md": "3645ba07ab9f9fb8fa7de4cfd7a1660032ba51f642e179da6156d891f42b2b0d",
+    "closing manuscript/III-patterns_manuscript.md": "ca2c741b677361f2e2c35fdb538236d7bf91639391ae6fbe933b77486722a108",
+    "reports/pilot/P/REPORT.md": "5ccb3f05c4481597bc6d03c89ac1353623bf9b3017f2124e425b27da4e1936a4",
+    "Pilot/P/Constants.lean": "a580908cd2c0f99edb4648f423a01dccc610beefd071a8856b0b1bbdef8d34fe",
+    "Pilot/P/ManualFlavour.lean": "b8b09f6cd84e772a54c5e8f15c18d09d06b72fae4848d254bc072486cd4064af",
+    "quarks/Quarks/Core/Evidence.lean": "3110fb1c8781c64a1f11a8c4937988776742425ba49cada33ac67abc52815e4f",
+    "quarks/reports/observations.json": "07452bac0d9a9c22165f6f115790aae24e5dbfbb3f765f6b049edd6720f793ff",
+    "collapse/collapse-from-observation/WHOLE_TURN.md": "d90d12a81864455c4aafbd2d7261f9f3d329cefd97ca519e156b08db6b0bea91",
+    "collapse/collapse-from-observation/CollapseFromObservation/TripsColour.lean": "3e8697cb827f0acd9ebbc4dce8c1b2135076cc6175de61d416d1b2cad6b3cc05",
+    "collapse/collapse-from-observation/CollapseFromObservation/TripsCycles.lean": "bf662d46292814fd294801ec6f4ebcbbe5e8f027d47545a484ba6f4e563d687f",
+    "collapse/collapse-from-observation/CollapseFromObservation/TripsFibreData.lean": "4d2e7ebbf8e9bdbe445f647ed421368e15a582a15bbc54ab18cc25c5b3e36805",
+    "collapse/collapse-from-observation/CollapseFromObservation/TripsMath.lean": "b4ee0ca098b4f2e971cbb8ae850c9dd6a2476d3a8e9be6a2951ab9a006d8e4f5",
+    "collapse/collapse-from-observation/CollapseFromObservation/TripsTargets.lean": "dcdebb8f4a8cd3cb0f5d2158d6089061490ee37bcf9d6b9387b51612b46e9837",
+    "collapse/collapse-from-observation/CollapseFromObservation/TripsWholeTurn.lean": "6bb4cceb8b9f248e6d53a35cd9625a2ab6c6b0af2c8b4f6c7aaf1b5de2f16a42",
+    "evidence/III-pat/sources.md": "d5baf81d2c710bc6272fdff24aa5a31049e233cffe5f9a128c691c0c41709ef5",
+    "evidence/III-pat/particles_summary.md": "da22670e6a1c8af02e19ad715498130d96d34ea7d3cc2257d537ee4f2cf40ea7",
+    "evidence/III-pat/all_particles_2026.md": "87f7bc894a23367bd066036963dbaa6da76bf89436be7670dbd68293537c064c",
+    "evidence/III-pat/properties_leptons.md": "5c3d889db8d25569c6f89363479af8a6419670426f2b4f78b63069a0658165f0",
+    "evidence/III-pat/properties_baryons.md": "46f82c720a47d28b84dabb5260d508798d5c830e9036fe6056f47889b873057d",
+    "evidence/III-pat/properties_bosons.md": "3e7d3dacf48de3672852ffbe5089c53d4ad033510595738dc64f3b0d490bba57",
+    "evidence/III-pat/neutrinos.md": "f034fb12e7d0d5f63800d2589df0429bf4b17ae9af04de362ea17ad3396a7df4",
+    "evidence/III-pat/primary_calibrations.md": "556527f29ebe2ce25cc4747879d42434c6146874ad424653a6962d3b84f78b0e",
+    "evidence/III-pat/searches.md": "961f5b84c0089693cc246822f4ec97a12a5311f79cd802b5e1c007e266786295"
+  },
+  "files_relative_to_library": [
+    "InternalWaveSpeed.lean",
+    "InternalWaveSpeed/Branches.lean",
+    "InternalWaveSpeed/Dispersion.lean",
+    "InternalWaveSpeed/Identification.lean",
+    "InternalWaveSpeed/OnFile.lean",
+    "InternalWaveSpeed/RestEnergy.lean",
+    "InternalWaveSpeed/Targets.lean",
+    "InternalWaveSpeed/WholeEnergy.lean",
+    "README.md",
+    "reports/Axioms.lean",
+    "reports/axioms.txt",
+    "reports/build.log",
+    "reports/check_numeric.py",
+    "reports/deps.json",
+    "reports/gaps.json",
+    "reports/guard.json",
+    "reports/laws.json",
+    "reports/numeric.json",
+    "reports/receipt.json",
+    "reports/register.json"
+  ],
+  "artifact_sha256_except_self": {
+    "InternalWaveSpeed/Branches.lean": "ca9c2377eff9eadc84baf93a8cb97c9bf7fa5b11c9d2ec6400828d7ef6c86686",
+    "InternalWaveSpeed/Dispersion.lean": "a526a175501ea3c4db3c41140b38e235a6c0c9af84f76e92cb2c8835a464ffab",
+    "InternalWaveSpeed/Identification.lean": "7e6a767fcb19affca7ca69684a17d958c6b45bf7136fbfa5932da6a6cdb7cddf",
+    "InternalWaveSpeed/OnFile.lean": "b79e6ec2f67b9f8bf8dfb0531cb365e8b190ae6f92f64bfcdda5409ca12f9b4d",
+    "InternalWaveSpeed/RestEnergy.lean": "a22a035ed350db7aa8555c1208aee013c037ecb0bde727b9e08e74d5182ee415",
+    "InternalWaveSpeed/Targets.lean": "affa12a4d57aae6a7425b91a3d5d7022fbe411857a5cd0d402bd406b052196e8",
+    "InternalWaveSpeed/WholeEnergy.lean": "f811acfa8b3d8bc8111a7df9a2c95e694d6f5c209970b979445afdee0a2a4b71",
+    "InternalWaveSpeed.lean": "32b084ae092e5825b900ba616d84654d1ff2198ed8b202a4baf30f4d2064d67b",
+    "README.md": "5adfb48ff2391111943df86c74446e3914bc8a5d2b349ecfee22127996721a4c",
+    "reports/Axioms.lean": "1cd8741ea0bec57a6acac64441333e45ba78ee968278cd5f7cec0bc2045ae72a",
+    "reports/axioms.txt": "8f973eb37327000ce9117b29801a22ce456aca8ad4923b6ae0965bb162e5a1a3",
+    "reports/build.log": "d526b88477722dbac65e46c58164c24932bbdf79d741dc4467be2cae1e74cff0",
+    "reports/check_numeric.py": "eec496043f6d15dd7c667f4f407b350a854443b9f437f5ff587a20771d35c4af",
+    "reports/deps.json": "c9107f29eba569227f1d31b08b54ce5648ab071f9dd81b35737bae129b28a927",
+    "reports/gaps.json": "dc668c9ce0a6fe68f5beccf70228cb84b8b1424dbf37692d2a1439a5f0477f70",
+    "reports/guard.json": "35e36fd8569bd9df46331eab8c38df56c9885ed0d0a17a268235caaf9a20abd4",
+    "reports/laws.json": "75d7a9814313558d407791013b882c92ceada32cc68225c9c05563b64f464c7d",
+    "reports/numeric.json": "21469a5ce1ab213aca1b07f07553de242aec82cd41f1748b91e83f9ef01c28e8",
+    "reports/register.json": "f9d5392c61188389995da5a7593135d8582d5c76c6ed2045758fe456e4768760"
+  },
+  "handoff": "Independent Claude review and review disposition belong to the real project. No producer review performed.",
+  "review_round_note": "The artifact hashes above are the producer's. The files changed in the one review round, and their new hashes, are listed in reports/review_disposition.json."
+}

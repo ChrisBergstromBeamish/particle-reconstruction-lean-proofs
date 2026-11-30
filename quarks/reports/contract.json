@@ -1,0 +1,237 @@
+{
+ "contract": "The scope contract of the quark construction sequence (QS-02A)",
+ "edition": 3,
+ "date": "2026-11-30",
+ "writer": "QS-02A, a Claude agent (editions 1 and 2); QS-02B, a Claude agent (edition 3)",
+ "status": "Frozen by QS-02A with freeze.json (and freeze.json.sha256). Edition 2 is edition 1 after the unit's one independent review (quarks/reports/QS-02A/review.json) and its one edit round (quarks/reports/QS-02A/review_disposition.json). Edition 3 (QS-02B, closing gap QS-02A-D5, which wrote 'contract edition 2' before QS-02A's own edit round took that number): the reserved interface names now exist in Quarks.Core.Evidence, Quarks.Core.H and Quarks.Core.Types.<Space>.Port; QS-08's IN atoms are named (units.QS-08.code_atoms); nothing else changes. A change is a new edition with its own hash, and a rerun of the guard on every unit already passed.",
+ "edition_3_changes": ["units.QS-08.code_atoms.IN: the three individually named IN atoms of the own-clock release, by their claims.json IDs: 'IP3 (coupling)' (Quarks.Core.H.IP3_coupling, UNTRACED), 'WM-ownership' (Quarks.Core.H.WM_ownership, UNTRACED), 'RP-P2' (Quarks.Core.H.RP_P2, IMPORT, held by the author); code_atoms_note updated", "interface._note: the names are created (QS-02B); the evidence interface is Agrees d θ, AgreesOn rows d θ, Admissible d, OmissionWitness rows d x θ θ'", "registers.schema unchanged; claims_schema gains the optional fields the QS-02B claims.json carries (unit, conditions, stop, reserved_atoms, label_notes, qs08_in_atoms, domains, map), which the guard does not read"],
+ "plan": "reports\\quarks\\QS-01_plan.md",
+ "plan_sections": "Sections 2 (file conventions, input bindings), 4 (register and cards), 5 (common block), 6 (guard and physical boundary), 7 (tests), 8 (page)",
+ "decisions": "msg_853 (29 November 2026): \"go. I accept all your suggestions.\" The library Quarks is published in particle-reconstruction-lean-proofs as the folder quarks/ beside internal-spaces/; each quark's page goes first to the author's <local folder>, then to the site in a new section beside Internal Spaces, each as its own release; the sequence has 19 prompts (QS-02A to QS-18).",
+ "labels_of_this_contract": "EXPLANATION of the method (the file layout, the namespaces, the guard's policy, the prompt order). Unreviewed physical laws and imports for these decisions: none. The contract carries no physical hypothesis; it limits where hypotheses may enter and which may.",
+
+ "project": {
+  "root": ".",
+  "library": "Quarks",
+  "srcDir": "quarks",
+  "lakefile_entry": "[[lean_lib]] name = \"Quarks\", srcDir = \"quarks\" (added by the session; the copy before the change is reports/quarks/lakefile.toml.before_quarks)",
+  "toolchain": "leanprover/lean4:v4.37.0-rc1",
+  "lake": "5.0.0-src+0b77e12",
+  "mathlib": {"inputRev": "v4.37.0-rc1", "rev": "31ce06eaadf4a200c0e1407c5f10953cf606b8f8"},
+  "build": "lake build Quarks.<Module> from the project root, offline, against the prebuilt mathlib in .lake/packages",
+  "never": ["lake update", "lake exe cache", "lake clean", "lake build with no target", "a change to lakefile.toml, lake-manifest.json or lean-toolchain", "a change to any file of the libraries Patterns, Pilot or CollapseFromObservation"],
+  "reader": "lake env lean --run quarks/tools/ReadDeps.lean <out.json> Quarks -- <Module>...",
+  "kernel_replay": "lake env leanchecker <Module> (in the pinned toolchain; replays every declaration of the module through the kernel)"
+ },
+
+ "foundations": ["propext", "Classical.choice", "Quot.sound"],
+ "labels": ["DERIVED", "OBSERVED", "EXPLANATION", "HINT", "IMPORT", "UNTRACED"],
+ "leaf_kinds": ["M", "H", "R", "O"],
+
+ "flavours": ["Up", "Down", "Strange", "Charm", "Bottom", "Top"],
+ "spaces": {
+  "Electric": {"code": "EL", "types": "Quarks.Core.Types.Electric"},
+  "Colour": {"code": "CO", "types": "Quarks.Core.Types.Colour"},
+  "Flavour": {"code": "FL", "types": "Quarks.Core.Types.Flavour"},
+  "Spin": {"code": "SP", "types": "Quarks.Core.Types.Spin"},
+  "Inertia": {"code": "IN", "types": "Quarks.Core.Types.Inertia"},
+  "GravCoupling": {"code": "GC", "types": "Quarks.Core.Types.GravCoupling"},
+  "ChargeCoupling": {"code": "EC", "types": "Quarks.Core.Types.ChargeCoupling"}
+ },
+ "common_types": "Quarks.Core.Types.Common",
+ "space_words_new": ["Isospin", "Hypercharge", "Weak", "Strong", "Chirality", "Helicity", "Parity", "Mass", "Strangeness", "Baryon", "Lepton", "Space"],
+ "steps": {
+  "space": ["Electric", "Colour", "Flavour", "Spin", "Inertia", "GravCoupling", "ChargeCoupling"],
+  "multi": ["Wholes", "Constants", "Anti", "Export"],
+  "order": ["Electric", "Colour", "Flavour", "Spin", "Inertia", "GravCoupling", "ChargeCoupling", "Wholes", "Constants", "Anti", "Export"]
+ },
+
+ "modules": {
+  "root": {"module": "Quarks", "rule": "imports only modules whose units have passed (certified modules); never a Targets module, a read driver, a fixture or a tool; declares nothing"},
+  "core": {
+   "Quarks.Core.Types": {"namespace": "Quarks.Core.Types", "creator": "QS-02B"},
+   "Quarks.Core.Premises": {"namespace": "Quarks.Core.H", "creator": "QS-02B"},
+   "Quarks.Core.Evidence": {"namespace": "Quarks.Core.Evidence", "creator": "QS-02B"}
+  },
+  "targets": {"pattern": "Quarks.<F>.Targets.<S>", "namespace": "Quarks.<F>.Targets.<S>", "creator": {"Up": "QS-02B", "other": "QS-12"}, "finisher": {"Up": "QS-02B", "Down": "QS-13", "Strange": "QS-14", "Charm": "QS-15", "Bottom": "QS-16", "Top": "QS-17"}},
+  "steps": {"pattern": "Quarks.<F>.<S> and Quarks.<F>.<S>.<Sub>", "namespace": "Quarks.<F>.<S>"},
+  "all": {"Quarks.All.Constants": {"namespace": "Quarks.All", "creator": "QS-18"}, "Quarks.All.Table": {"namespace": "Quarks.All", "creator": "QS-18"}},
+  "tools": "quarks/tools/ (assemble.py, guard_quarks.py, ReadDeps.lean, test_guard.py, audit_assembler.py, make_skeletons.py, render.py, fixtures/) is not part of the library and is never imported",
+  "other": "Any other .lean file under quarks/ fails closed (G4)"
+ },
+
+ "roles": {
+  "_note": "A declaration of a step namespace Quarks.<F>.<S> (or of Quarks.All) is either a definition directly under it or under a declared name (a construction, data, an export, a structure and its members, an instance) or lies in one role namespace Quarks.<F>.<S>.<Role>; any other sub-namespace fails closed. Hypothesis heads are read from the elaborated declaration, after the lets of its statement are unfolded: every propositional binder; every propositional position inside the type of a non-propositional binder (through PLift, Subtype, PSigma, functions, lets; not inside the arguments of Decidable, DecidableEq, DecidablePred, DecidableRel); every propositional field of a structure or inductive of a physics library that a binder's type names, to depth 3; and every premise-class constant in the type of any binder. A generated declaration (known from the environment: constructor, recursor, auxiliary recursor, noConfusion, matcher, projection, equation theorem, or no declaration range of its own) is not a role declaration; its uses count as uses of the hand-written declaration it was made for; a hand-written declaration under a reserved generated name fails G5.",
+  "_strict": "Proof, Split, Closed, ForAll, Unfixed, Fixes, Needed, Nonempty and Minimal are strict roles: a Proof binds nothing (the leaf carries its own quantifiers); every other strict role binds only variables its statement uses, of no uninhabited type, with no instance argument outside _strict_instance_classes.",
+  "_strict_instance_classes": ["DecidableEq", "Decidable", "DecidablePred", "DecidableRel", "Fintype"],
+  "_uninhabited_heads": ["Empty", "PEmpty", "False"],
+  "Leaf": {"kinds": ["def"], "prop_valued": true, "rule": "a registered leaf of kind M, R or O (an H leaf is a Quarks.Core.H atom), with its docstring; a leaf is a statement, never a proof"},
+  "Proof": {"kinds": ["theorem"], "allowed_heads": [], "rule": "None at theorem entry, and no binder of any kind: its statement is the registered M leaf itself, which carries its own quantifiers and domain."},
+  "Split": {"kinds": ["theorem"], "allowed_heads": "exactly the registered M/H/R/O leaf names of that split", "rule": "the set of hypothesis heads equals the split's registered leaves; the conclusion is its registered goal; no leaf is definitionally its goal"},
+  "Closed": {"kinds": ["theorem"], "allowed_heads": "only the named H heads assigned to that claim in claims.json, with the source's conditions on the explicit scalar, function or preparation (the claim's condition heads), each as a propositional binder (never packed)", "rule": "concludes the claim's frozen target by name; every argument of the target is a registered construction of the claim (or, for a claim with none, a bound variable); when the claim freezes closure_type_sha256, the whole statement equals it"},
+  "ForAll": {"kinds": ["theorem"], "allowed_heads": "as Closed", "rule": "a claim for every value of a free scalar or function: every argument of the target is a bound variable or a registered construction; as Closed otherwise"},
+  "Unfixed": {"kinds": ["theorem"], "allowed_heads": ["Quarks.Core.Evidence.Agrees"]},
+  "Fixes": {"kinds": ["theorem"], "allowed_heads": ["Quarks.Core.Evidence.Agrees", "Eq"], "rule": "every equality hypothesis is between registered observable applications (both sides have a head among the registered observables); the conclusion is an equality of the constants, never of the observables; an observable that reads the constant directly may be definitionally the conclusion, never syntactically"},
+  "Needed": {"kinds": ["theorem"], "allowed_heads": ["Quarks.Core.Evidence.AgreesOn", "Quarks.Core.Evidence.Admissible"]},
+  "Nonempty": {"kinds": ["theorem"], "allowed_heads": ["Quarks.Core.Evidence.AgreesOn", "Quarks.Core.Evidence.Admissible"]},
+  "Minimal": {"kinds": ["theorem"], "allowed_heads": ["Quarks.Core.Evidence.AgreesOn", "Quarks.Core.Evidence.Admissible", "Quarks.Core.Evidence.OmissionWitness"], "rule": "omission witnesses belong here only"},
+  "Lemma": {"kinds": ["theorem"], "allowed_heads": "any head that is not premise-class", "rule": "auxiliary mathematics only: no premise, evidence predicate, target, H/R/O leaf, pilot leaf or pilot agreement predicate as a hypothesis"},
+  "definition": {"kinds": ["def", "inductive", "ctor", "rec"], "allowed_heads": "any head that is not premise-class", "rule": "constructions, data, exports and generated code acquire no physical hypothesis; a propositional field of a structure or inductive must be registered (packed_fields); a typeclass instance must be registered (instances); no theorem lies outside a role namespace"}
+ },
+ "premise_class": {
+  "_note": "A constant is premise-class when it can carry a physical assumption into a hypothesis: one of the classes below, or a proposition-valued definition of the library that reaches one of them through the library's own definitions (an alias is premise-class). The goal class, the comparison class and the space of a name are closed the same way.",
+  "prefixes": ["Quarks.Core.H.", "Pilot.Leaf.", "Pilot.Fits.", "Patterns.Finite.Targets.", "Patterns.Analysis.Targets."],
+  "evidence_predicates": "every proposition-valued definition under Quarks.Core.Evidence",
+  "targets": "every declaration under Quarks.<F>.Targets.<S>",
+  "leaves": "every declaration under a .Leaf. role namespace, and every registered leaf of kind H, R or O"
+ },
+ "interface": {
+  "_note": "Names reserved for QS-02B's Core modules. The guard's policy refers to them; QS-02B created them under these names (contract edition 3): Agrees d θ, AgreesOn rows d θ, Admissible d, OmissionWitness rows d x θ θ', Obs.*, Row.*, Comparison.* in Quarks.Core.Evidence; the atoms in Quarks.Core.H; the ports Quarks.Core.Types.Electric.Port.* and Quarks.Core.Types.Inertia.Port.*.",
+  "agrees": "Quarks.Core.Evidence.Agrees",
+  "agrees_on": "Quarks.Core.Evidence.AgreesOn",
+  "admissible": "Quarks.Core.Evidence.Admissible",
+  "omission_witness": "Quarks.Core.Evidence.OmissionWitness",
+  "observable_prefix": "Quarks.Core.Evidence.Obs.",
+  "row_prefix": "Quarks.Core.Evidence.Row.",
+  "comparison_prefix": "Quarks.Core.Evidence.Comparison.",
+  "premise_prefix": "Quarks.Core.H.",
+  "port_infix": ".Port."
+ },
+ "ports": [
+  {"to": "ChargeCoupling", "from": "Electric", "names": "Quarks.Core.Types.Electric.Port.*", "source": "QS-01_plan.md section 4, QS-09: the electric signed reading as a typed input"},
+  {"to": "GravCoupling", "from": "Inertia", "names": "Quarks.Core.Types.Inertia.Port.*", "source": "QS-01_plan.md section 4, QS-08: the individually named IN atoms for an own-clock release"}
+ ],
+
+ "sequence": ["QS-02A", "QS-02B", "QS-03", "QS-04", "QS-05", "QS-06", "QS-07", "QS-08", "QS-09", "QS-10A", "QS-10B", "QS-11", "QS-12", "QS-13", "QS-14", "QS-15", "QS-16", "QS-17", "QS-18"],
+ "units": {
+  "QS-02A": {"goal": "scope contract, guard, dependency reader, fixtures, assembler audit", "modules": ["Quarks"], "roles": [], "expects_declarations": false, "physical_hypotheses": "none"},
+  "QS-02B": {"goal": "the up claims in Lean: Core modules, up targets, claims.json, observations.json", "modules": ["Quarks.Core.Types", "Quarks.Core.Premises", "Quarks.Core.Evidence", "Quarks.Up.Targets.*"], "roles": [], "expects_declarations": true, "physical_hypotheses": "statement phase: the source register as propositions with labels; definitions only, no theorem"},
+  "_reuse_note": "A named upstream theorem brings the pilot goals and leaves its own statement names (read from the elaborated statements by quarks/tools/ReadDeps.lean, 30 November 2026), so that a closure may unfold the goal it reuses; a pilot goal is never a hypothesis (G7).",
+  "QS-03": {"flavour": "Up", "steps": ["Electric"], "codes": ["EL", "HIST"], "reuse": {"modules": ["Patterns.Analysis.Electric", "Patterns.Analysis.Spectra", "Pilot.R.Charge"], "names": {"Pilot.Closed.signed_cosine_readout_finite_energy_goal_closed": "Pilot.MA.Assembled", "Pilot.Closed.electric_modal_identification_goal_closed": "Pilot.MA.Assembled", "Patterns.Analysis.Targets.signed_cosine_readout_finite_energy_goal": "Patterns.Analysis.Targets", "Patterns.Analysis.Targets.electric_modal_identification_goal": "Patterns.Analysis.Targets"}}},
+  "QS-04": {"flavour": "Up", "steps": ["Colour"], "codes": ["CO"], "reuse": {"modules": ["Patterns.Analysis.Colour", "Patterns.Finite.Algebra"], "names": {"Pilot.Closed.colour_fibre_function_space_goal_closed": "Pilot.MA.Closures", "Patterns.Analysis.Targets.colour_fibre_function_space_goal": "Patterns.Analysis.Targets"}}},
+  "QS-05": {"flavour": "Up", "steps": ["Flavour"], "codes": ["FL", "UP"], "code_atoms": {"UP": ["UP-N1"]}, "reuse": {"modules": ["Patterns.Analysis.Flavour", "Patterns.Finite.Flavour", "Pilot.P.ManualFlavour"], "names": {"Pilot.Closed.dirichlet_spectrum_interval_goal_closed": "Pilot.MA.Closures", "Patterns.Analysis.Targets.dirichlet_spectrum_interval_goal": "Patterns.Analysis.Targets"}}},
+  "QS-06": {"flavour": "Up", "steps": ["Spin"], "codes": ["SP", "TAB"], "codes_note": "TAB only for the whole-spin tests (card 06); the per-claim lists in claims.json hold that restriction", "reuse": {"modules": ["Patterns.Analysis.Spin", "Patterns.Analysis.Spectra", "Pilot.R.SpinChart", "Pilot.R.SpinScalar"], "names": {"Pilot.Closed.spin_axis_witness_goal_closed": "Pilot.MA.Closures", "Patterns.Analysis.Targets.spin_axis_witness_goal": "Patterns.Analysis.Targets", "Pilot.Split.projective_phase_lift_goal_split": "Pilot.MF.Splits", "Pilot.Leaf.ppl_integrality": "Pilot.MF.Splits", "Pilot.Leaf.ppl_tensor_power": "Pilot.MF.Splits", "Patterns.Finite.Targets.projective_phase_lift_goal": "Patterns.Finite.Targets"}}},
+  "QS-07": {"flavour": "Up", "steps": ["Inertia"], "codes": ["IN"], "reuse": {"modules": ["Patterns.Analysis.Inertia", "Pilot.R.Centre"], "names": {"Pilot.Closed.inertia_centre_vector_goal_closed": "Pilot.MA.Closures", "Pilot.Closed.inertia_modal_identification_goal_closed": "Pilot.MA.Closures", "Patterns.Analysis.Targets.inertia_centre_vector_goal": "Patterns.Analysis.Targets", "Patterns.Analysis.Targets.inertia_modal_identification_goal": "Patterns.Analysis.Targets"}}},
+  "QS-08": {"flavour": "Up", "steps": ["GravCoupling"], "codes": ["GC", "IN"], "code_atoms": {"IN": ["IP3 (coupling)", "WM-ownership", "RP-P2"]}, "code_atoms_note": "IN: only the individually named atoms of the own-clock release (card 08), named by QS-02B in contract edition 3: the IP3 coupling (own-clock carriage), WM ownership and RP premise 2 for the moving clock (III-up.md section III-10, 'Status': the release of a moving whole is conditional on [WM ownership, RP premise 2, OP-G2], on the own-clock coupling)", "reuse": {"modules": ["Patterns.Finite.Gravity", "Patterns.Analysis.Receivers", "Pilot.R.Receiver"], "names": {"Patterns.Analysis.IVP.gc_stroke_exists": "Patterns.Analysis.IVP", "Patterns.Analysis.IVP.gc_stroke_unique": "Patterns.Analysis.IVP", "Patterns.Analysis.IVP.stroke_energy": "Patterns.Analysis.IVP", "Pilot.Closed.tidal_stroke_goal_closed": "Pilot.MA.Assembled", "Pilot.Closed.stroke_series_goal_closed": "Pilot.MA.Assembled", "Pilot.Closed.external_moment_bound_goal_closed": "Pilot.MA.Assembled", "Patterns.Analysis.Targets.tidal_stroke_goal": "Patterns.Analysis.Targets", "Patterns.Analysis.Targets.stroke_series_goal": "Patterns.Analysis.Targets", "Patterns.Analysis.Targets.external_moment_bound_goal": "Patterns.Analysis.Targets"}}},
+  "QS-09": {"flavour": "Up", "steps": ["ChargeCoupling"], "codes": ["EC"], "reuse": {"modules": ["Patterns.Analysis.Receivers", "Pilot.R.Receiver"], "names": {"Patterns.Analysis.IVP.ec_pulse_exists": "Patterns.Analysis.IVP", "Patterns.Analysis.IVP.ec_pulse_unique": "Patterns.Analysis.IVP", "Patterns.Analysis.IVP.ec_pulse_work": "Patterns.Analysis.IVP", "Pilot.Split.ec_pulse_endpoint_goal_split": "Pilot.MA.Splits", "Pilot.Leaf.MA.pulse_approx": "Pilot.MA.Leaves", "Patterns.Analysis.Targets.ec_pulse_endpoint_goal": "Patterns.Analysis.Targets"}}},
+  "QS-10A": {"flavour": "Up", "steps": ["Wholes"], "codes": ["EL", "CO", "FL", "SP", "IN", "GC", "EC", "TAB", "UP", "EV", "COND", "ROW"], "space_atoms_only_through": ["QS-03", "QS-04", "QS-05", "QS-06", "QS-07", "QS-08", "QS-09"], "space_atoms_note": "card 10A: EL to EC only through the certified exports of QS-03 to QS-09; a space atom in a Wholes hypothesis must be a hypothesis of a space-step declaration the theorem uses", "reuse": {"modules": ["Patterns.Finite.Joint", "Patterns.Finite.Roster", "Pilot.R.Events"], "names": {"Pilot.Closed.roster_name_spin_goal_closed": "Pilot.MF.DataClosures", "Patterns.Finite.Targets.roster_name_spin_goal": "Patterns.Finite.Targets"}}},
+  "QS-10B": {"flavour": "Up", "steps": ["Constants"], "codes": ["HIST", "TAB", "COND"], "reuse": {"modules": ["Patterns.Finite.Ranks", "Patterns.Finite.Historical", "Pilot.P.Constants", "Pilot.P.SpinStores", "Pilot.P.P4Yield", "Pilot.P.InertiaHiggs", "Pilot.P.ManualFlavour"], "names": {}, "forbidden_modules": ["Pilot.P.HistTest"]}},
+  "QS-11": {"flavour": "Up", "steps": ["Anti", "Export"], "codes": ["REV", "EV", "EL", "CO", "FL", "SP", "IN", "GC", "EC", "TAB", "UP", "COND"], "codes_note": "REV and EV, and the codes of the exact premises of the reused results; the per-claim lists in claims.json name them", "reuse": {"modules": [], "names": {}, "note": "the exact premises of the reused results, named in the unit register"}},
+  "QS-12": {"flavour": "Generator", "flavours": ["Down", "Strange", "Charm", "Bottom", "Top"], "modules": ["Quarks.<F>.Targets.*", "Quarks.<F>.<S> shells"], "roles": [], "physical_hypotheses": "none: generation has no physical hypothesis heads", "reuse": {"modules": [], "names": {}}},
+  "QS-13": {"flavour": "Down", "steps": "all eleven", "codes": ["ROW", "EL", "CO", "FL", "SP", "IN", "GC", "EC", "TAB", "UP", "REV", "EV", "HIST", "COND"], "reuse": {"modules": [], "names": {}, "note": "the QS-12 manifest's source-independent certified constructions, named in the unit register"}},
+  "QS-14": {"flavour": "Strange", "steps": "all eleven", "codes": ["ROW", "EL", "CO", "FL", "SP", "IN", "GC", "EC", "TAB", "UP", "REV", "EV", "HIST", "COND"], "reuse": {"modules": [], "names": {}}},
+  "QS-15": {"flavour": "Charm", "steps": "all eleven", "codes": ["ROW", "EL", "CO", "FL", "SP", "IN", "GC", "EC", "TAB", "UP", "REV", "EV", "HIST", "COND"], "reuse": {"modules": [], "names": {}}},
+  "QS-16": {"flavour": "Bottom", "steps": "all eleven", "codes": ["ROW", "EL", "CO", "FL", "SP", "IN", "GC", "EC", "TAB", "UP", "REV", "EV", "HIST", "COND"], "reuse": {"modules": [], "names": {}}},
+  "QS-17": {"flavour": "Top", "steps": "all eleven", "codes": ["ROW", "EL", "CO", "FL", "SP", "IN", "GC", "EC", "TAB", "UP", "REV", "EV", "HIST", "COND"], "reuse": {"modules": [], "names": {}}},
+  "QS-18": {"flavour": "All", "steps": [], "modules": ["Quarks.All.Constants", "Quarks.All.Table"], "codes": ["HIST", "TAB", "COND", "ROW"], "reuse": {"modules": ["Patterns.Finite.Ranks", "Patterns.Finite.Historical", "Pilot.P.Constants"], "names": {}}}
+ },
+ "up_step_units": {"Electric": "QS-03", "Colour": "QS-04", "Flavour": "QS-05", "Spin": "QS-06", "Inertia": "QS-07", "GravCoupling": "QS-08", "ChargeCoupling": "QS-09", "Wholes": "QS-10A", "Constants": "QS-10B", "Anti": "QS-11", "Export": "QS-11"},
+ "flavour_units": {"Down": "QS-13", "Strange": "QS-14", "Charm": "QS-15", "Bottom": "QS-16", "Top": "QS-17"},
+ "space_codes": {"EL": "Electric", "CO": "Colour", "FL": "Flavour", "SP": "Spin", "IN": "Inertia", "GC": "GravCoupling", "EC": "ChargeCoupling"},
+ "upstream_space": {
+  "_note": "Upstream modules that belong to one internal space. A space step that uses another space's module uses that space's action (G8).",
+  "Patterns.Analysis.Electric": "Electric", "Pilot.R.Charge": "Electric", "Pilot.R.Algebra2": "Electric",
+  "Patterns.Analysis.Colour": "Colour",
+  "Patterns.Analysis.Flavour": "Flavour", "Patterns.Finite.Flavour": "Flavour", "Pilot.P.ManualFlavour": "Flavour",
+  "Patterns.Analysis.Spin": "Spin", "Pilot.R.SpinChart": "Spin", "Pilot.R.SpinScalar": "Spin", "Pilot.P.SpinStores": "Spin",
+  "Patterns.Analysis.Inertia": "Inertia", "Pilot.R.Centre": "Inertia", "Pilot.P.InertiaHiggs": "Inertia",
+  "Patterns.Finite.Gravity": "GravCoupling"
+ },
+ "upstream_libraries": ["Patterns", "Pilot"],
+ "math_libraries": ["Init", "Std", "Lean", "Mathlib", "Batteries", "Aesop", "Qq", "ProofWidgets", "Plausible", "ImportGraph", "LeanSearchClient"],
+
+ "tokens": {
+  "_note": "Searched in every .lean file of the library after comments and string literals are removed (G2). A partial def compiles to an opaque constant and fails G3 like an opaque declaration.",
+  "forbidden": {
+   "sorry": "\\bsorry\\b", "admit": "\\badmit\\b",
+   "axiom declaration": "^\\s*(?:@\\[[^\\]]*\\]\\s*)?(?:(?:private|protected|noncomputable|unsafe|partial|nonrec|public)\\s+)*axiom\\b",
+   "opaque declaration": "^\\s*(?:@\\[[^\\]]*\\]\\s*)?(?:(?:private|protected|noncomputable|unsafe|partial|public)\\s+)*opaque\\b",
+   "native_decide": "\\bnative_decide\\b", "decide +native": "\\+\\s*native\\b", "native := true": "\\bnative\\s*:=\\s*true\\b",
+   "Lean.ofReduceBool": "\\bofReduceBool\\b", "Lean.ofReduceNat": "\\bofReduceNat\\b", "Lean.trustCompiler": "\\btrustCompiler\\b",
+   "unsafe": "\\bunsafe\\b", "extern": "\\bextern\\b", "implemented_by": "\\bimplemented_by\\b",
+   "kernel-skipping option": "\\bdebug\\.skipKernelTC\\b", "debug option": "set_option\\s+debug\\.",
+   "#eval": "#eval\\b", "run_cmd": "\\brun_(?:cmd|elab|meta|tac)\\b", "elab": "^\\s*(?:@\\[[^\\]]*\\]\\s*)?(?:(?:local|scoped)\\s+)?elab(?:_rules)?\\b",
+   "initialize": "^\\s*(?:builtin_)?initialize\\b", "addDecl": "\\badd(?:Decl|AndCompile|DeclWithoutChecking)\\b"
+  }
+ },
+ "scope": {
+  "flavour_or_core_segments": ["Core", "All", "Up", "Down", "Strange", "Charm", "Bottom", "Top"],
+  "leptons": ["Electron", "Positron", "Muon", "Antimuon", "Tau", "Antitau", "Neutrino", "Antineutrino", "Lepton", "Leptons"],
+  "bosons": ["Photon", "Gluon", "Gluons", "Boson", "Bosons", "W", "Z", "WBoson", "ZBoson", "Higgs", "Graviton"],
+  "hadrons": ["Hadron", "Hadrons", "Baryon", "Baryons", "Meson", "Mesons", "Proton", "Antiproton", "Neutron", "Antineutron", "Pion", "Pions", "Kaon", "Kaons", "Delta", "Lambda", "Sigma", "Xi", "Omega", "Eta", "Rho", "Jpsi", "Upsilon", "Deuteron"],
+  "hadron_note": "Hadrons enter only as observed wholes inside a quark step (for example declarations of Quarks.Up.Wholes); a namespace segment at the track or step level that names a lepton, boson or hadron opens a separate track and fails (G12).",
+  "gr_markers": "(?i)(einstein|schwarzschild|field[ _]?equations?|event[ _]?horizon|general[ _]?relativity|kerr[ _]?metric|^GR$)",
+  "gr_note": "General relativity enters only at the comparison locators already in the appendices, in prose; no Lean declaration derives it (G12).",
+  "paper1_markers": "(?i)(paper[ _#]?(1|one)\\b|photon[ _]?thought|thought[ _]?experiment|impossible[ _]?to[ _]?escape|escape[ _]?from[ _]?a?[ _]?black[ _]?hole)",
+  "paper1_note": "Paper 1 (\"Why Is It Impossible to Escape from a Black Hole?\", its Appendix A and the Photon Thought Experiment document) is never a source, premise, constraint or judge (G12).",
+  "known_false": [
+   {"entry": "U-1", "statement": "Einstein's field equations follow from the conservation laws alone.", "markers": "(?i)(einstein.{0,40}(conservation|bianchi)|(conservation|bianchi).{0,40}einstein|field[ _]?equations?.{0,20}(from|follow).{0,20}conservation)", "cited_when": ["U-1", "conservation_and_bianchi_do_not_imply_einstein"], "proof": "Proofs.KnownFalse.conservation_and_bianchi_do_not_imply_einstein (PROOF-1)"},
+   {"entry": "U-2", "statement": "One mass for the source, a number fixed far away and the same for every frame, with one metric and one static clock for every observer, keeps the count of mass-energy.", "markers": "(?i)(hidden[ _]?static[ _]?constant|static[ _]?constant.{0,40}(keeps?|count)|one[ _]?mass.{0,30}every[ _]?frame|mass[ _]?fixed[ _]?far[ _]?away)", "cited_when": ["U-2", "hidden_static_constant_does_not_keep_count"], "proof": "Proofs.KnownFalse.HiddenStaticConstant.hidden_static_constant_does_not_keep_count (PROOF-2, PROOF-3)"}
+  ],
+  "known_false_note": "A mechanical marker check on declaration names, docstrings and the text of registers and claims. A text that cites the entry as false (it names the entry or its proof, as the standing note requires) is a citation, not a statement. The semantic check (that no derivation's conclusion is an entry) belongs to the independent reviewer; the markers stop the plain cases.",
+  "forbidden_dependencies": ["CollapseFromObservation"],
+  "forbidden_dependencies_note": "CollapseFromObservation is not a dependency of Quarks (QS-01_plan.md section 6)."
+ },
+ "observations_schema": {
+  "_note": "The guard's check of observations.json (QS-02B writes it): a list of rows, or an object whose \"rows\" is that list (anything else fails G9). Each row has every field of row_fields, with class in classes and use in uses. From QS-02B on, an audit without the ledger fails G9 and an audit without claims.json fails G7.",
+  "row_fields": ["id", "label", "class", "use", "source"],
+  "uses": ["anchor", "constraint", "test", "held-out", "comparison", "candidate", "census"],
+  "classes": ["primary", "reduction", "evaluated", "comparison", "assignment", "dictionary", "template", "estimate", "candidate"],
+  "not_observed_classes": ["evaluated", "comparison", "assignment", "dictionary", "template", "estimate"],
+  "not_anchor_classes": ["evaluated", "comparison", "assignment", "dictionary", "template", "estimate", "candidate"],
+  "rule": "A row of a class in not_observed_classes is never labelled OBSERVED; a row of a class in not_anchor_classes is never used as an anchor; a Lean declaration under the comparison prefix is never used by an evidence predicate, an observable, an observation row, a premise atom or the statement of a role theorem (G9)."
+ },
+ "registers": {
+  "_note": "Each unit writes quarks/reports/QS-NN/register.json. The guard reads every register given to it.",
+  "schema": {
+   "unit": "QS-NN",
+   "leaves": [{"name": "full Lean name", "kind": "M|H|R|O", "status": "proved|open|cited|missing", "label": "for H: one of the labels", "premise": "for H: the atom ID", "source": "file and section", "goal": "the target or gap it serves", "statement": "for R and O: what is missing, in the model's variables"}],
+   "splits": [{"theorem": "full name", "goal": "the target or leaf it concludes", "leaves": ["the leaf names, exactly"]}],
+   "closures": [{"theorem": "full name", "claim": "claim ID in claims.json"}],
+   "constructions": [{"name": "full name", "claim": "claim ID", "source": "the passage that describes it"}],
+   "observables": ["full names under Quarks.Core.Evidence.Obs. used by Fixes"],
+   "packed_fields": [{"structure": "full name", "field": "field name", "source": "why the field is there"}],
+   "instances": [{"name": "full name", "source": "why"}],
+   "claimed": ["every theorem the unit claims as certified"],
+   "cross_flavour_reuse": [{"name": "full name of an Up declaration reused", "source": "the QS-12 manifest line"}]
+  }
+ },
+ "claims_schema": {
+  "_note": "QS-02B writes quarks/reports/claims.json (later editions add the other flavours).",
+  "atoms": [{"name": "Quarks.Core.H.<id>", "id": "source atom ID", "code": "EL|CO|FL|SP|IN|GC|EC|TAB|UP|REV|EV|HIST|ROW|COND", "flavour": "for a ROW atom: Up|Down|Strange|Charm|Bottom|Top (a ROW atom of one flavour is refused in another flavour's unit)", "label": "one of the labels", "source": "file and section"}],
+  "claims": [{"id": "claim ID", "target": "full name of the frozen target", "h_heads": ["the allowed Quarks.Core.H names"], "condition_heads": ["the allowed condition heads on explicit arguments"], "constructions": ["registered construction names"], "closure_type_sha256": "optional: sha256 of the canonical statement of the closure (ReadDeps typeCanon); when given, the closure's whole statement must equal it", "source": "the owning passage"}],
+  "targets": [{"name": "full name", "type_sha256": "sha256 of the canonical statement written by ReadDeps", "value_sha256": "sha256 of the canonical body", "source_ids": ["..."]}]
+ },
+ "checks": {
+  "G1": "a changed frozen byte or a missing frozen file (freeze.json and every other manifest given)",
+  "G2": "a forbidden token: sorry, admit, an axiom or opaque declaration, native_decide and its aliases, unsafe, extern, implemented_by, kernel-skipping and debug options, and the metaprogramming commands that could add an unchecked declaration",
+  "G3": "a declaration of kind axiom, opaque or quot, or a declaration resting on an axiom outside propext, Classical.choice and Quot.sound (from the elaborated reading and from the #print axioms log, which must name every claimed theorem)",
+  "G4": "an undeclared module (a file path outside the layout), a module of a unit that has not run, an import of a later unit's module, a forbidden import, an upstream module or name outside the unit's reuse list, a root that imports an uncertified module",
+  "G5": "an unregistered namespace (fails closed), a declaration outside its module's namespace, a theorem outside a role namespace, a declaration of the wrong kind for its role, a role the unit may not use",
+  "G6": "a foreign hypothesis head for the declaration's role, including heads packed in structure fields and premise-class constants in binder types, and an equality between unregistered observables in Fixes",
+  "G7": "a goal used as evidence (a target as a hypothesis or registered as a leaf), a target module holding anything but documented proposition definitions, a target statement that differs from its frozen form, a closure that does not conclude its frozen target by name at a registered construction",
+  "G8": "a second space's action, types, steps or atoms used in a space step or in a space's Core types (other than a registered port), a space block that imports another space's block, a new internal space, or a space merged from two",
+  "G9": "a comparison assignment promoted to an observation (a comparison name used by an evidence predicate, observable, row, atom or role theorem; an evaluated or comparison row labelled OBSERVED or used as an anchor)",
+  "G10": "a register entry that does not match the code (an unregistered leaf, atom, instance or packed field; an H leaf without its premise and label; an M leaf marked proved without its proof; a split whose leaves differ from the register; a claimed theorem missing)",
+  "G11": "a theorem assuming its conclusion, or a leaf merely renaming its goal (a hypothesis definitionally equal to the conclusion; undecided fails closed)",
+  "G12": "out of scope: a lepton, boson or hadron construction opened as its own track, a new general-relativity derivation, paper 1, a known-false statement (with its entry and proof), CollapseFromObservation as a dependency",
+  "G13": "the kernel replay (leanchecker) rejects a module",
+  "G14": "coverage: a producing unit whose modules read zero declarations, or a module of the library on disk that was not read"
+ },
+ "outputs": {
+  "contract": "quarks/reports/contract.json",
+  "freeze": "quarks/reports/freeze.json",
+  "claims": "quarks/reports/claims.json (QS-02B)",
+  "observations": "quarks/reports/observations.json (QS-02B)",
+  "unit_receipts": "quarks/reports/QS-NN/ (register.json, laws.json, gaps.json, deps.json, numeric.json, axioms.txt, build.log, review.json, receipt.json)",
+  "pages": "quarks/pages/<flavour>/ (index.html, quark.svg, quark.png, motion.html, scene.json)",
+  "all": "quarks/reports/all/ (constants.json, minimal-sets.json, six-by-seven.md, differences.md, gaps.md)"
+ },
+ "unit_procedure": [
+  "lake build Quarks.<Module> for every module of the unit (never without a target)",
+  "lake env lean --run quarks/tools/ReadDeps.lean quarks/reports/QS-NN/deps.json Quarks -- <every module of the library on disk, the root included> (G14 fails a module left out, so every register is checked against the code)",
+  "python -I -B quarks/tools/guard_quarks.py axioms-file --deps quarks/reports/QS-NN/deps.json --register quarks/reports/QS-NN/register.json --out quarks/reports/QS-NN/Axioms.lean, then lake env lean quarks/reports/QS-NN/Axioms.lean > quarks/reports/QS-NN/axioms.txt",
+  "python -I -B quarks/tools/guard_quarks.py audit --unit QS-NN --deps quarks/reports/QS-NN/deps.json --register <every register so far> --claims quarks/reports/claims.json --observations quarks/reports/observations.json --axioms quarks/reports/QS-NN/axioms.txt --kernel",
+  "a unit is done only when audit exits 0; then it adds its certified modules to quarks/Quarks.lean"
+ ]
+}

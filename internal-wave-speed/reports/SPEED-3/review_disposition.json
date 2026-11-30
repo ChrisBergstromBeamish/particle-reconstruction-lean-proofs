@@ -1,0 +1,168 @@
+{
+  "unit": "SPEED-3",
+  "role": "integrator, one consolidated round of edits after the independent Claude review",
+  "date": "2026-11-30",
+  "review": "reports/SPEED-3/review.json",
+  "review_verdict": "PASS WITH FINDINGS (0 blocking, 2 major, 13 minor); the reviewer marked no fix as weakening a result",
+  "rounds": 1,
+  "summary": "All fifteen findings applied in one round, three with a change of wording (F1, F2, F11), recorded below. No result is weakened. Three findings make results stronger or wider: F3 states the non-forcing of B2, (c) and (d) as PROVED instead of PROVED ON; F2 adds candidate (e); F1 adds the theorem that the external block gives the IP3 clock, so the non-forcing of (c) also holds on the product-mode reading. Six theorems added to SpeedFix.lean, all on standard axioms: dispersion_dilate and frequency_premise_not_forcing (reviewer R1, R2), product_mode_rest_frequency (new, F11), pde_conjunct_idle (R3), external_block_gives_clock (R4), ceiling_excludes_two_not_forces (R5). Build, targets, 28 axiom printouts, dependency dump, numerics and the frozen-file check rerun after the edits.",
+  "dispositions": [
+    {
+      "id": "F1",
+      "severity": "major",
+      "disposition": "APPLIED WITH ONE CHANGE OF WORDING",
+      "where": "register.json and laws.json (PRODUCT split into PRODUCT-EXT, IMPORT, and PRODUCT-ISO, UNTRACED; claims B1, B3; gr_comparison); receipt.json (B1, B3, gr); README (b) status line and first paragraph, and the GR paragraph after (e); SpeedFix.lean header comment and the docstrings of symbol and OneSpeedProduct; Targets.lean product_symbol_from_objects docstring; gaps.json B-GEOMETRY",
+      "what": "The external block τ² − C²|k|² is labelled IMPORT (local special relativity, OPL-0010, general relativity's local premise on M^{3,1}) and named as the GR premise B1 uses; the internal isotropy stays UNTRACED, this unit's premise, which alone carries C into the internal spaces. README line 304's 'tests no GR premise' paragraph is replaced by the reviewer's text: no result tests a premise of general relativity about internal spaces; two results use its local premise on M^{3,1}; granting it leaves every internal speed free; only the internal isotropy fixes them at C; the burden is on the local premise (OP-G2), with clock_speed_inverse as the deciding observation. The reviewer's R4 is added to SpeedFix as external_block_gives_clock and cited in (b) and (c).",
+      "change": "The reviewer's sentence 'Between Collapses the external block gives the whole wave propagation at speed C in M^{3,1}' is written 'On PRODUCT-EXT the external block sets the characteristic speed C of the whole wave's operator on M^{3,1}, a property of the wave between Collapses', which is what the symbol shows (at zero internal covector it vanishes exactly at τ = ±C|k|), followed by 'The Collapse update of (d) is at one T on all times (msg_871, HINT) and has no propagation speed. They are different objects, and SPEED-3 uses no speed for the update.' Nothing in the text says or implies that general relativity requires, forces or prefers C for an internal wave.",
+      "weakens": false
+    },
+    {
+      "id": "F2",
+      "severity": "major",
+      "disposition": "APPLIED WITH ONE CHANGE OF WORDING",
+      "where": "README: msg_872 quoted in full in the opening paragraph; new section '(e) The fastest possible speed, read on the internal coefficients'; register.json premise CEILING (HINT) and claims E1, E2; laws.json CEILING and CEILING-TEST; receipt.json claim E; gaps.json E-CEILING; SpeedFix.lean section (e) with ceiling_excludes_two_not_forces (reviewer R5)",
+      "what": "Candidate (e): read as a first-kind Geometry premise on every internal coefficient (CEILING, HINT reading), v_s ≤ C excludes 2C on every space (PROVED ON CEILING) and does not fix C (PROVED: the frozen ledger admits every internal speed C/2 at the same C). What is not yet understood: whether an internal coefficient is a speed in the sense of msg_872; SPEED-2's ceiling concerns centre speeds on the IP3 clock (IMPORT) and nothing on file relates the two.",
+      "change": "The reviewer's last sentence 'Together with any premise giving v_s ≥ C, this reading would fix C' is written 'On this reading the ceiling bounds the coefficients from above only, and what would fix them at C from below is not yet understood.' Same mathematical content; the new wording does not propose a further premise (rule 10).",
+      "weakens": false
+    },
+    {
+      "id": "F3",
+      "severity": "minor",
+      "disposition": "APPLIED",
+      "where": "README (b) separate-Forms paragraph, (c) status line, (d) status line; register.json claims B2, C, D (status PROVED) and new claim C-ID (PROVED ON) for the identities of (c); receipt.json B2, C, D",
+      "what": "The non-forcing answers are written PROVED: each counter-model satisfies every premise of its candidate, which is a mathematical fact independent of the premises' physical truth. (c) and (d) carry 'for the candidate as formalized'. The identities H − PV = sqω and H = √(E² + (CP)²) stay PROVED ON their premises. The general reason is added as claim DIL with dispersion_dilate and frequency_premise_not_forcing (reviewer R1, R2).",
+      "weakens": false
+    },
+    {
+      "id": "F4",
+      "severity": "minor",
+      "disposition": "APPLIED",
+      "where": "README opening summary and (b); register.json and receipt.json B1; SpeedFix.lean WholeWaveEquation docstring; pde_conjunct_idle added (reviewer R3)",
+      "what": "B1 is stated as an equivalence (one_speed_product_iff): the isotropic symbol holds exactly when v_s = C on all seven spaces, SPEED-C on every space stated as one Geometry premise of the product. whole_equation_forces uses only the symbol conjunct; the zero wave solves the equation conjunct at electric coefficient 2C (pde_conjunct_idle). No theorem changed.",
+      "weakens": false
+    },
+    {
+      "id": "F5",
+      "severity": "minor",
+      "disposition": "APPLIED",
+      "where": "register.json premise SPEED-UNIT (HINT) and METRIC's 'what rests on it'; METRIC added to claim C; laws.json SPEED-UNIT; README opening paragraphs and (a)",
+      "what": "C as the unit of speed (HINT, msg_872) has its row and is named the reference of every 'C versus 2C'. METRIC is in claim C with the note that without it v_I/C carries the unregistered ratio of length units and the non-forcing holds a fortiori. README (a) and the opening say that v_s/C is defined on METRIC, that at fixed rulers the dilation is the same change as rescaling the internal ruler (dispersion_dilate), and that a premise fixing C rather than 2C must read an internal length or the coefficient itself in registered rulers.",
+      "weakens": false
+    },
+    {
+      "id": "F6",
+      "severity": "minor",
+      "disposition": "APPLIED",
+      "where": "register.json and laws.json, CAL",
+      "what": "Label field set to 'OBSERVED, used as the anchor' (msg_874).",
+      "weakens": false
+    },
+    {
+      "id": "F7",
+      "severity": "minor",
+      "disposition": "APPLIED",
+      "where": "register.json premise COLLAPSE-HINT (HINT) and claim D; laws.json COLLAPSE-HINT; receipt.json D; README (d)",
+      "what": "The author's collapse premise (msg_714, msg_871) is listed as HINT, the premise under test; ALL-TIMES and KEEP-STEP are named as its UNTRACED formal readings.",
+      "weakens": false
+    },
+    {
+      "id": "F8",
+      "severity": "minor",
+      "disposition": "APPLIED",
+      "where": "README (c) status paragraph; register.json and receipt.json claim C kind",
+      "what": "'These are first-kind constraints' replaced: the candidate is a first-kind Geometry constraint (the consistency of the moving inertia wave), built on the inertia Form, TURN-I and the coupling (UNTRACED) and the IP3 clock (IMPORT, not a Geometry premise).",
+      "weakens": false
+    },
+    {
+      "id": "F9",
+      "severity": "minor",
+      "disposition": "APPLIED",
+      "where": "register.json and laws.json TURN-I; register.json claim C; README (c); SpeedFix.lean whole_centre_account docstring",
+      "what": "On a whole with B ≠ 0 the one-unit closing applied to the inertia store inside the whole extends TRIP-1's TRIP-DOMAIN for an isolated wave (UNTRACED; WHOLE_TURN.md line 76: 'a mode inside a whole is not one'). The non-forcing holds for every s > 0, hence at every E > 0, and does not rest on TURN-I; only the identity H − PV = sqω does.",
+      "weakens": false
+    },
+    {
+      "id": "F10",
+      "severity": "minor",
+      "disposition": "APPLIED",
+      "where": "README (d): msg_871 quoted in full from its point 2, msg_864's two sentences quoted, the counter-model said to cover the time clause, and the open question stated; register.json and laws.json author_setup / HINT rows msg_871 (full) and msg_864; gaps.json D-COLLAPSE",
+      "what": "What is not yet understood: whether the non-self-interference of the all-times collapse (msg_871, msg_864, HINT) gives each internal space a minimum length per minimum time step, and what that ratio is; if it does, it is the spatial coupling the counter-model lacks; (d) as formalized reads no length.",
+      "weakens": false
+    },
+    {
+      "id": "F11",
+      "severity": "minor",
+      "disposition": "APPLIED WITH ONE CHANGE",
+      "where": "README (b), new paragraph after the equivalence; SpeedFix.lean product_mode_rest_frequency (new theorem); register.json and receipt.json B1; laws.json PRINCIPAL",
+      "what": "On a product of modes, one in each space, the symbol at zero external covector vanishes exactly at one rest frequency with Ω_0² = Σ_s ω_s² (product_mode_rest_frequency); the separate own-clock frequencies of (a), (c) and (d) are then not each a frequency of that whole wave, and reading one space's ω_s from it is part of METRIC; the forcing v_s = C concerns the operator's coefficients and holds whatever modes are occupied.",
+      "change": "The reviewer's alternative 'On a sum of single-space modes each mode keeps its own ω_s' is not written. A mode carried by one space alone needs the zero mode in every other space, and in the Form table (Mode.factor) only spin's degree zero has factor zero: the fixed-end lines, the colour seam and the mean-zero circles have none. So that alternative is not available on PRODUCT with the seven Forms as selected, and writing it would state something the Forms do not supply. The statement kept is the one Lean proves. This agrees with msg_865 (HINT), now quoted in (b): a pattern in a single space exists only as part of a larger standing wave.",
+      "weakens": false
+    },
+    {
+      "id": "F12",
+      "severity": "minor",
+      "disposition": "APPLIED",
+      "where": "Targets.lean, docstrings of measured_mode_pair and product_symbol_from_objects",
+      "what": "Each docstring now says that the predicate records the output form only and that its content lies in what supplies its function arguments (the calibrated channels; the construction from the objects). The definitions are unchanged.",
+      "weakens": false
+    },
+    {
+      "id": "F13",
+      "severity": "minor",
+      "disposition": "APPLIED",
+      "where": "README (d), I03-TIME sentence",
+      "what": "The compensation statement is now introduced as I-03's derivation on RP's two balance laws (OPL-0003/0004, IMPORT in unrestricted form at OP-02's agreed status), with 'No SPEED-3 result rests on it.'",
+      "weakens": false
+    },
+    {
+      "id": "F14",
+      "severity": "minor",
+      "disposition": "APPLIED",
+      "where": "register.json author_setup and laws.json HINT rows (msg_856, msg_865, word for word); README (a) quotes msg_856, README (b) quotes msg_865",
+      "what": "The two hints that bear on (a) and (b) are in the setup, labelled HINT, and quoted where those candidates use them.",
+      "weakens": false
+    },
+    {
+      "id": "F15",
+      "severity": "minor",
+      "disposition": "APPLIED",
+      "where": "README, last two paragraphs of the section; build.log integration section",
+      "what": "The producer's checks are said to be from the writable copy patterns_codex2. A 'Checks in the project itself' paragraph gives the project's build, 28 axiom printouts, source scan, numerics and frozen-file check, says that no kernel replay or guard audit was run in the project for this unit (the session runs those), and reports the review and this disposition.",
+      "weakens": false
+    }
+  ],
+  "integrator_changes_outside_findings": [
+    {
+      "what": "Integration step: `import InternalWaveSpeed.SpeedFix` added to the root internal-wave-speed/InternalWaveSpeed.lean, and SPEED-3 named in its doc comment.",
+      "where": ["internal-wave-speed/InternalWaveSpeed.lean"]
+    },
+    {
+      "what": "Axiom file extended to the 28 theorems in source order; axioms.txt replaced by the project's output; deps.json regenerated (338 declarations: SpeedFix 328, Targets 10).",
+      "where": ["reports/SPEED-3/Axioms.lean", "reports/SPEED-3/axioms.txt", "reports/SPEED-3/deps.json"]
+    },
+    {
+      "what": "receipt.json: result, counts (with the producer's values kept in counts_note), claims B1, B2, B3, C, D, new claim E and claims_note, and gr updated to match register.json after the edits.",
+      "where": ["reports/SPEED-3/receipt.json"]
+    },
+    {
+      "what": "FORM and METRIC 'what rests on it' extended to the new claims (DIL, C, E, E2) in register.json and laws.json; new law rows DILATION, EXTERNAL-BLOCK and CEILING-TEST; PRINCIPAL extended to pde_conjunct_idle and product_mode_rest_frequency.",
+      "where": ["reports/SPEED-3/register.json", "reports/SPEED-3/laws.json"]
+    },
+    {
+      "what": "README opening summary of the section rewritten to carry F3, F4, F5 and F2 together: the dilation result, what a fixing premise must read, B1 as an equivalence, and (e).",
+      "where": ["internal-wave-speed/README.md, section 'What would fix the internal speeds at C'"]
+    }
+  ],
+  "not_changed": "check_numeric.py, numeric.json (byte-identical on every rerun) and guard.json (the producer's G5). The reviewed README sections above SPEED-3, with their msg_878 corrections and the labels 'OBSERVED, used as the anchor' (msg_874) and C as speed unit HINT (msg_872). SPEED-1 and SPEED-2 modules and reports. lakefile.toml, quarks/, collapse/, minimum-scale/, delta-spin/ and every other library. Codex's staged output under reports/quarks/codex_out/SPEED-3. The reviewer's review_work/ files are kept as the reviewer wrote them.",
+  "checks_after_edits": {
+    "build_InternalWaveSpeed": "PASS (diagnostics for the unit: mathlib header style lint on SpeedFix.lean and two long lines that are verbatim author quotations)",
+    "build_Targets": "PASS",
+    "print_axioms": {"SPEED-3": 28, "union": ["propext", "Classical.choice", "Quot.sound"]},
+    "source_scan": "no sorry, admit, axiom declaration or native_decide; no certified module imports InternalWaveSpeed.Targets",
+    "kernel_replay": "not run in the project (brief: no leanchecker; the session runs kernel audits); the producer's replay in patterns_codex2 passed for the 22 original theorems' module",
+    "numeric": "PASS, numeric.json byte-identical to the producer's",
+    "quarks_guard": "not run in the project (brief); the producer's result is G5 unknown unit SPEED-3, expected for a side proof",
+    "freeze": "PASS, 194 files",
+    "final_rerun_after_disposition": "build up to date (exit 0), 28 axiom lines unchanged, numeric.json byte-identical"
+  }
+}

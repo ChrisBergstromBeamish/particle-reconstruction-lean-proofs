@@ -1,0 +1,724 @@
+{
+  "unit": "FUND-1",
+  "reviewer": "Claude, independent R(u)",
+  "date": "2026-11-30",
+  "protocol": "IRON MAN PROTOCOL (one edit round), with G.1 and G.2 and the reviewer orientation; the author's rules 7 to 10 (PHYSICS_RULES.md, PREMISE_RULE.md), the unfounded-objections list, the obligation test, the known-false list (PHYSICS_KNOWN_FALSE.md) and the author's audit text (PHYSICS_FINAL_REVIEW_PROMPT.md) applied in the same pass. No Lean or lake command was run; no file other than this one was written. Edits are given as exact old/new pairs; old strings were checked to occur exactly once in their files as they stand. Where a proposed Lean addition is not adopted, each README edit names the wording to use instead.",
+  "files_read": [
+    "reports/quarks/dispatch/FUND-1_codex_message.md (the brief, in full)",
+    "design-engine-round-loop/PHYSICS_RULES.md (handed in full by the harness)",
+    "design-engine-round-loop/PREMISE_RULE.md",
+    "design-engine-round-loop/PHYSICS_KNOWN_FALSE.md",
+    "design-engine-round-loop/PHYSICS_FINAL_REVIEW_PROMPT.md",
+    "design-engine-round-loop/PHYSICS_SPRINT_ONE_v0.1/wp39_second_paper/codex_engine/exchanges/fund1/01/reply.md (claimed statuses only)",
+    "minimum-scale/MinimumScale/Fundamental.lean (in full)",
+    "minimum-scale/MinimumScale.lean",
+    "minimum-scale/README.md (in full; the FUND-1 section from line 193 under review, MIN-1 text for context and conventions)",
+    "minimum-scale/reports/FUND-1/receipt.json, register.json, laws.json, gaps.json, numeric.json, check_numeric.py, Axioms.lean, axioms.txt, build.log, guard.json (deps.json searched for local paths only)",
+    "minimum-scale/MinimumScale/Units.lean, Forms.lean, Action.lean (in full)",
+    "internal-wave-speed/InternalWaveSpeed/Dispersion.lean (in full), Identification.lean (CommonSpeed, size_partner, speed_not_forced), SpeedUnit.lean (header, frozen_allows_C, finite_energy_domain, finite_speed_supremum, clock_speed_inverse), OnFile.lean (seed, anchor_readings)",
+    "Pilot/P/Constants.lean (Obs, Con, row, onFile, Pilot.Fits.Constants, nonempty, Pilot.Unfixed.Constants header entries), Pilot/P/ManualLeaves.lean (P5 leaves, Pilot.Split.P5.constants)",
+    "quarks/Quarks/Core/Evidence.lean (Const, Anchor, Theta, Data, RowKey, Obs, holds, Agrees, Row.edition1)",
+    "quarks/reports/observations.json (predicate_rows, missing_maps, counts)",
+    "reports/pilot/P/REPORT.md and reports/pilot/P/tables/Constants.json (candidate rows cQ_energy, cS_flip, cI_clock, cG_tide, cE_cycle, cE_force)",
+    "minimum-scale/reports/register.json, laws.json, review.json, review_disposition.json (MIN-1 conventions for the Planck label and the review format)"
+  ],
+  "verdict": {
+    "result": "PASS WITH EDITS",
+    "blocking": 0,
+    "should_fix": 11,
+    "minor": 12,
+    "note": "Every Lean statement cited by the page says what the page says, with three exceptions in the page's favour of the math (the page understates double_speed_partner, frozen_replace_constant and pilot_not_forced) and one step the page states more firmly than Lean carries it (the step from a distinguishing input to an observation rests on an unnamed scope premise). No label contradicts the author's decisions, but the Planck label is incomplete in two register fields and the historical calibration route loses its IMPORT and UNTRACED labels on the page. No rule of physics is imposed. No known-false entry is stated. Paper 1 is used nowhere. No local user path appears. The numerics test what the receipt says and recompute byte-identically."
+  },
+  "audit_text": {
+    "overall_verdict": "PASS",
+    "violations_found": "None. Rule 1: no sentence says or implies that conservation laws require, forbid or decide a GR-specific feature; the only mention of conservation is laws.json obligation_test, which says no conservation derivation requiring the speed identification is supplied. Rule 2: the GR- and SR-specific items that occur are fenced: the IP3 moving clock q^2 = 1 - V^2/C^2 (IMPORT, used only in the T510 candidate inverse and in the SPEED-2 comparison [0, C)), RP premise 2 matching C with locally timed light (IMPORT, optical interpretation only), the universal local optical speed GR-LOCAL (IMPORT, comparison only). No retarded propagation at c, no single shared metric, no covariant stress-energy conservation, no field equation and no regularity condition is introduced. The README says in so many words that the ratio proof and the 24 partners use neither the clock law nor the optical identification, which the Lean confirms (Fundamental.lean uses no IP3 hypothesis outside the imported SpeedUnit module, and none of the cited theorems names H_ip3_clock).",
+    "changelog_check": "No changelog yet; the edits proposed below were checked against both audit rules: none introduces a GR requirement, and the GR sentences added in S9 are fenced as comparison or as premises neither used nor supported.",
+    "boundary_check": [
+      "(i) Layer 1: FUND-1's claims rest on mathematics (well-founded relations, positive-unit algebra, cancellation in ratios) applied to the seven registered Forms and to the ledger's forward maps; none is claimed to follow from conservation alone, and none needs it.",
+      "(ii) Layer 2: the model's added identifications are labelled UNTRACED and listed on the law list for the author's review: the Form selections (L-FORMS), action-normalized amplitudes (L-ACTION), the turn cycle (L-TURN), the vibration registration (L-VIB), the primitive step (L-PRIMITIVE), the ledger readouts (L-MAPS), the candidate forward maps (L-CAND) and the carried-energy coupling (L-CARRIAGE).",
+      "(iii) Layer 3: IP3, RP premise 2, GR-LOCAL and Ecan are labelled IMPORT and isolated as comparison or as named conditions of single candidate inverses (T510, T512); no FUND-1 theorem outside those candidate interpretations rests on them."
+    ]
+  },
+  "findings": [
+    {
+      "id": "S1",
+      "severity": "should-fix",
+      "category": "observed-step",
+      "file": "minimum-scale/README.md",
+      "location": "FUND-1 section, table 'Where a dimensional result gets its scale', row 3 premises cell (line 218) and the paragraph after the table (line 220); also reports/FUND-1/receipt.json claim F2-ROOT, reports/FUND-1/register.json premises, MinimumScale/Fundamental.lean after dimensional_derivation_has_anchor (line 301)",
+      "issue": "dimensional_derivation_has_anchor proves that some reachable underived input holds at p and fails at p.atUnits u. Its leaves are arbitrary predicates claim a: the theorem does not say that the distinguishing leaf is an observation. The step to an observation uses three further facts: the Forms and every ratio reading keep their truth under the rescaling (forms_at_units, ratio_invariant, proved), a statement of mathematics does not mention the units (trivial), and a scope premise: every underived input of a physical derivation is mathematics, a Form or an observation. The page states the scope only as 'In a physical derivation from the Forms and observations' and files the step under 'PROVED, DERIVED mathematics'. A number assigned to the unit by convention is a non-invariant leaf of none of those kinds; the paragraph mentions it ('Assigning a numerical value by convention chooses a coordinate') without saying why it is excluded. 'A mathematical identity can hold at every scale' is weaker than the fact (a statement that does not mention the units has the same truth value at both points). The receipt's F2-ROOT carries the same unstated premise under status PROVED. The brief (part 2) asks to prove that the anchors at the bottom are observed, not mathematical: the 'not mathematical' half is proved; the 'observed' half is proved on the scope premise, which the edit names and, with the proposed corollary, carries in Lean.",
+      "rule": "Iron Man 3 (state the exact conditional status); Iron Man 1 (name the exact fuel); rule 7 (label every premise); brief item g",
+      "edits": [
+        {
+          "file": "minimum-scale/README.md",
+          "old": "**PROVED**, DERIVED mathematics. In a physical derivation from the Forms and observations, the required distinction must come from an observation carrying dimensional information. |",
+          "new": "**PROVED**, DERIVED mathematics. The step to an observation is **PROVED ON** the scope premise KINDS: every underived input of a physical derivation is mathematics, a Form or an observation, the load-bearing kinds of rule 7 (**HINT**). Then the distinguishing input is an observation whose reading changes under the rescaling: a dimensional observation (`distinguishing_input_is_observation`). |"
+        },
+        {
+          "file": "minimum-scale/README.md",
+          "old": "A mathematical identity can hold at every scale and needs no measured number. Assigning a numerical value by convention chooses a coordinate. Identifying the scale of a physical preparation requires the distinguishing reading.",
+          "new": "A statement of mathematics does not mention the units, so it has the same truth value at both points and cannot be that input. The Forms and every ratio reading keep their truth under the rescaling (`forms_at_units`, `ratio_invariant`), so neither can be that input. On the scope premise KINDS, that every underived input of a physical derivation is mathematics, a Form or an observation (the author's rule 7, **HINT**: \"only math/physics can be load bearing\"), the input is therefore an observation whose reading changes under the rescaling: a dimensional observation, an anchor. A number assigned to the unit by convention, with no observation behind it, would also separate the two points. It is none of those kinds: it names the unit without identifying the scale of any physical preparation."
+        },
+        {
+          "file": "minimum-scale/MinimumScale/Fundamental.lean",
+          "old": "  obtain ⟨a, path, ha, hf⟩ := descent root (fun h => different (result q hq h))\n  exact ⟨a, path, ha, leaves a path ha, hf⟩\n",
+          "new": "  obtain ⟨a, path, ha, hf⟩ := descent root (fun h => different (result q hq h))\n  exact ⟨a, path, ha, leaves a path ha, hf⟩\n\n/-- On the scope premise that every reachable underived input either keeps its truth under\nevery rescaling of every agreeing point (mathematics, the Forms, ratio readings) or is one of\nthe observations `obs`, the distinguishing input is an observation whose truth changes under\nthe rescaling: it carries dimensional information. -/\ntheorem distinguishing_input_is_observation {X Y : Type*} {R : X → X → Prop}\n    (wf : WellFounded R) (claim : X → World → Prop) (root : X) (obs : Set X) {p : World}\n    (hp : AgreesRatios rows allowed p)\n    (kinds : ∀ a, Relation.ReflTransGen R a root → Underived R a →\n      a ∈ obs ∨ ∀ q, AgreesRatios rows allowed q → ∀ v, (claim a (q.atUnits v) ↔ claim a q))\n    (leaves : ∀ a, Relation.ReflTransGen R a root → Underived R a → claim a p)\n    (step : ∀ b, ¬ Underived R b → ∀ q, AgreesRatios rows allowed q →\n      (∀ a, R a b → claim a q) → claim b q)\n    (value : Triple → Y) (u : Triple) (different : value u ≠ value p.units)\n    (result : ∀ q, AgreesRatios rows allowed q → claim root q → value q.units = value p.units) :\n    ∃ a ∈ obs, Relation.ReflTransGen R a root ∧ Underived R a ∧ claim a p ∧\n      ¬ claim a (p.atUnits u) := by\n  obtain ⟨a, path, leaf, ha, hna⟩ :=\n    dimensional_derivation_has_anchor wf claim root hp leaves step value u different result\n  rcases kinds a path leaf with hobs | hinv\n  · exact ⟨a, hobs, path, leaf, ha, hna⟩\n  · exact absurd ((hinv p hp u).mpr ha) hna\n"
+        },
+        {
+          "file": "minimum-scale/reports/FUND-1/receipt.json",
+          "old": "\"id\": \"F2-ROOT\",\n      \"status\": \"PROVED\",\n      \"claim\": \"A sound well-founded derivation that fixes a scale-changing coordinate has a reachable underived input whose truth differs between the original and rescaled point. An empirical identification from the Forms and observations therefore needs a reading carrying dimensional information.\",",
+          "new": "\"id\": \"F2-ROOT\",\n      \"status\": \"PROVED; the step to an observation PROVED ON KINDS\",\n      \"claim\": \"A sound well-founded derivation that fixes a scale-changing coordinate has a reachable underived input whose truth differs between the original and rescaled point. Mathematics, the Forms and every ratio reading keep their truth under the rescaling. On the scope premise KINDS (every underived input is mathematics, a Form or an observation) that input is an observation whose reading changes under the rescaling: a dimensional observation.\","
+        },
+        {
+          "file": "minimum-scale/reports/FUND-1/receipt.json",
+          "old": "      \"premises\": [\n        \"WF\",\n        \"SOUND\",\n        \"UNIT\",\n        \"RATIO\"\n      ],",
+          "new": "      \"premises\": [\n        \"WF\",\n        \"SOUND\",\n        \"UNIT\",\n        \"RATIO\",\n        \"FORMS (physical scope)\",\n        \"KINDS (the step to an observation)\"\n      ],"
+        },
+        {
+          "file": "minimum-scale/reports/FUND-1/register.json",
+          "old": "    {\n      \"id\": \"FORMS\",",
+          "new": "    {\n      \"id\": \"KINDS\",\n      \"label\": \"HINT\",\n      \"reference\": \"The author's rule 7 of 12 November 2026 (PHYSICS_RULES.md; PREMISE_RULE.md item 1). Used by distinguishing_input_is_observation and the README step to an observation.\",\n      \"statement\": \"Scope premise of the step from a distinguishing input to an observation: every underived input of a physical derivation is mathematics, one of the selected Forms, or an observation. Mathematics, the Forms and every ratio reading keep their truth under the rescaling (proved), so the distinguishing input is an observation whose reading changes under the rescaling. A number assigned to a unit by convention is none of these kinds.\"\n    },\n    {\n      \"id\": \"FORMS\","
+        }
+      ],
+      "lean_note": "If the corollary is adopted: add '#print axioms MinimumScale.Fundamental.distinguishing_input_is_observation' to Axioms.lean, rebuild, regenerate axioms.txt, add the name to receipt F2-ROOT theorems, and update the theorem counts (README producer checks, receipt counts). If it is not adopted, drop '(`distinguishing_input_is_observation`)' from the first README edit and write instead 'as the paragraph below shows from `dimensional_derivation_has_anchor`, `forms_at_units` and `ratio_invariant`'.",
+      "weakens": false,
+      "rule9_statement": "Not a weakening. The page already conditions the step on 'a physical derivation from the Forms and observations'. The edit names that condition as the scope premise KINDS, adds mathematics to it, and proposes a Lean corollary that proves the step on it. The mathematical result keeps status PROVED. No premise of general relativity is assumed."
+    },
+    {
+      "id": "S2",
+      "severity": "should-fix",
+      "category": "not-forced-scope (rule 9 underclaim; rule 7 alarm)",
+      "file": "minimum-scale/README.md",
+      "location": "FUND-1 section, 'Which statements the observations force', first paragraph (line 246); also receipt.json claim F4-SPEED; MinimumScale/Fundamental.lean section Ledger",
+      "issue": "Two points. (1) Underclaim. double_speed_partner and move_logs_agrees are proved for every d : Data, not only edition 1: every agreeing common-speed point of any data set of the ledger's row kinds (any values of the three historical rows, the four windows, the charges, the spins, and any rest energies, which the ledger reads through owned, storeEnergy and binding, untouched by moveLogs) has the same-C double-speed partner. The page says only 'frozen edition 1'. laws.json L-MAPS already notes 'including rest-energy rows on a general dataset'. Leaving it out writes the result as weaker than the math (rule 9). (2) Hint alarm (rule 7). The page says the rows admit 'an electric mode with v_Q = 2C'. Next to msg_872 ('the fastest possible speed') and msg_860 ('vibrating at a speed of C'), a reader can take this as a result against the hints. Premises listed first: the witness exists because no row of the ledger reads v_Q at all (Obs.anchor reads κQ, sQ, G; the windows read vF - LF; the charge, spin and rest-energy rows read no constant), on MAPS (UNTRACED), HIST-RED and WINDOWS (IMPORT). It shows that the rows do not read this speed; it shows nothing about what speed an internal wave has. The page should say so, so that no conflict with a hint is read into a not-forced result.",
+      "rule": "Rule 9 (leaving a result out); rule 7 (a conflict with a hint is an alarm: list the premises first); brief item f(i)",
+      "edits": [
+        {
+          "file": "minimum-scale/README.md",
+          "old": "Edition 1 has no tagged rest-energy value. **PROVED ON** the edition-1 forward maps.",
+          "new": "Edition 1 has no tagged rest-energy value. **PROVED ON** the edition-1 forward maps. The partner exists at every agreeing common-speed point of **every** data set of the ledger's row kinds: any values of the historical rows, windows, charges and spins, and any rest energies supplied through the ownership map. So no values of these rows force common internal speed wherever such a point exists (`double_speed_partner` with `partner_precludes_forcing`; `ledger_cannot_force_speed`). No row of these kinds reads an electric speed: $v_Q$ enters no forward map, and $2C$ is one explicit witness. The witness shows which speed the rows do not read. It does not show that an internal wave moves faster than $C$, and it decides nothing about msg_872's \"the fastest possible speed\" or msg_860's guess."
+        },
+        {
+          "file": "minimum-scale/MinimumScale/Fundamental.lean",
+          "old": "  exact fun h => hn (h q ⟨hq, he ▸ hc⟩).1\n\nend Ledger",
+          "new": "  exact fun h => hn (h q ⟨hq, he ▸ hc⟩).1\n\n/-- On *every* data set of the ledger's row kinds, at each agreeing common-speed point, the\nagreeing points with the same C do not force common internal speed. No row reads v_Q. -/\ntheorem ledger_cannot_force_speed {d : Data} {p : Theta} (hp : Agrees d p) (hc : CommonSpeed p) :\n    ¬ Forced (fun q => Agrees d q ∧ q.c .C = p.c .C) CommonSpeed := by\n  obtain ⟨q, hq, he, _, hn⟩ := InternalWaveSpeed.speed_not_forced hp hc\n  exact fun h => hn (h q ⟨hq, he⟩).1\n\nend Ledger"
+        },
+        {
+          "file": "minimum-scale/reports/FUND-1/receipt.json",
+          "old": "and a partner with physical electric speed exactly 2C satisfies the same rows, retains C itself and preserves the electric indexed rate.",
+          "new": "and a partner with physical electric speed exactly 2C satisfies the same rows, retains C itself and preserves the electric indexed rate. The partner exists at every agreeing common-speed point of every data set of the ledger's row kinds; no row of these kinds reads the electric speed."
+        }
+      ],
+      "lean_note": "If ledger_cannot_force_speed is not adopted, drop '; `ledger_cannot_force_speed`' from the README edit; the sentence then rests on the composition of two certified theorems, which it names. If adopted, add its #print axioms line and update the counts.",
+      "weakens": false,
+      "rule9_statement": "Not a weakening: the edit states the not-forced result at its full proved scope (every data set of the ledger's row kinds) and adds what the witness does not show, so that it is not overread against a hint. The not-forced result itself is unchanged. No premise of general relativity is assumed."
+    },
+    {
+      "id": "S3",
+      "severity": "should-fix",
+      "category": "not-forced-scope (rule 9 underclaim)",
+      "file": "minimum-scale/README.md",
+      "location": "FUND-1 section, paragraph before the T506-T512 table (line 248); also receipt.json claim F4-PILOT; MinimumScale/Fundamental.lean after frozen_constant_not_forced",
+      "issue": "The page says each NotForced theorem uses its Pilot proof 'on the Pilot's data' and that frozen_replace_constant 'changes that constant on the full frozen predicate, at every agreeing point'. Lean proves more: pilot_not_forced holds for every value vector v and every bound b (whatever the three historical readings read), and frozen_replace_constant moves the constant to any prescribed value z, at every agreeing point of every d : Data, not only edition 1. The receipt F4-PILOT says 'Each also has a partner on the full edition-1 predicate', also narrower than the Lean. The exact reason the 24 are not forced is not stated: no row of the ledger reads them, except the windows through log vF - log LF.",
+      "rule": "Rule 9 (writing a result as weaker than the math shows); brief item f(i)",
+      "edits": [
+        {
+          "file": "minimum-scale/README.md",
+          "old": "Each uses its named `Pilot.Unfixed.Constants.<name>` proof on the Pilot's data. `frozen_replace_constant` also changes that constant on the full frozen predicate, at every agreeing point.",
+          "new": "Each uses its named `Pilot.Unfixed.Constants.<name>` proof on the Pilot's data, for **every** value of the three historical readings and **every** flavour-spacing bound (`pilot_not_forced`). `frozen_replace_constant` also moves that constant to **any prescribed value** on the full ledger predicate, at every agreeing point of **every** data set of the ledger's row kinds, rest energies supplied through the ownership map included (`ledger_cannot_force_constant`). No row of these kinds reads the 24 constants, except the four windows, which read $\\log v_F-\\log L_F$."
+        },
+        {
+          "file": "minimum-scale/MinimumScale/Fundamental.lean",
+          "old": "  exact ⟨q, hq, fun h => by have := Real.exp_injective h; linarith⟩\n\n/-- The Pilot logarithmic constant",
+          "new": "  exact ⟨q, hq, fun h => by have := Real.exp_injective h; linarith⟩\n\n/-- The same on *every* data set of the ledger's row kinds that has an agreeing point. -/\ntheorem ledger_cannot_force_constant (k : Idx) (hk : k ∈ openKeys)\n    {d : Quarks.Core.Evidence.Data} {p : Quarks.Core.Evidence.Theta}\n    (hp : Quarks.Core.Evidence.Agrees d p) (z : ℝ) :\n    ¬ Forced (Quarks.Core.Evidence.Agrees d) (fun q => Real.exp (q.c (frozenKey k)) = z) := by\n  obtain ⟨q, hq, he⟩ := frozen_replace_constant k hk hp (p.c (frozenKey k) + 1)\n  apply partner_precludes_forcing hp (value := fun x => Real.exp (x.c (frozenKey k))) _ z\n  exact ⟨q, hq, fun h => by have := Real.exp_injective h; linarith⟩\n\n/-- The Pilot logarithmic constant"
+        },
+        {
+          "file": "minimum-scale/reports/FUND-1/receipt.json",
+          "old": "Each also has a partner on the full edition-1 predicate, preserving individual flavour beats and the other row types.",
+          "new": "Each also has a partner at any prescribed value on the full ledger predicate, on every data set of its row kinds (edition 1 included), preserving individual flavour beats and the other row types."
+        }
+      ],
+      "lean_note": "If ledger_cannot_force_constant is not adopted, replace '(`ledger_cannot_force_constant`)' with '(with `partner_precludes_forcing`)'.",
+      "weakens": false
+    },
+    {
+      "id": "S4",
+      "severity": "should-fix",
+      "category": "page-structure (brief) / Iron Man 6",
+      "file": "minimum-scale/README.md",
+      "location": "FUND-1 section, before '### Appendix D. Open Gaps and What Is Required to Close Each (FUND-1)' (line 262)",
+      "issue": "The brief's page specification is 'Plain words first, then each statement with its Lean name and its premises' labels, then what is shown and what is not yet shown.' The section has no 'what is shown and what is not yet shown' part. Rule 8 also asks to say what is shown and what is not yet shown. In particular nothing says that FUND-1 traces only the dimensional scale to observations: a dimensionless result of the Forms rests on the Form selection (UNTRACED), and which observations select the Forms is not addressed here. The heading 'Why every derivation rests on an observation' is the brief's; the block below states its proved scope beside it.",
+      "rule": "Brief ('The page'); rule 8 ('Say what is shown and what is not yet shown'); Iron Man 6",
+      "edits": [
+        {
+          "file": "minimum-scale/README.md",
+          "old": "### Appendix D. Open Gaps and What Is Required to Close Each (FUND-1)",
+          "new": "### What is shown, and what is not yet shown\n\n**Shown, in Lean.** Every well-founded derivation reaches underived inputs; without any underived quantity an infinite descent starts at every quantity. The seven registered Forms and every ratio reading, mathematical constants included, keep their truth under every positive change of the length, time and energy units, so from every agreeing point every positive unit triple is reached and no set of ratio readings forces a unit. A sound derivation of a scale-changing value has an underived input whose truth changes under the rescaling; on the scope premise KINDS it is a dimensional observation. Planck's action (**OBSERVED, used as the anchor**), $C$ as the speed unit (**HINT**, msg_872) and one registered vibration are needed, enough and independent. Edition 1 allows common internal speed $C$ at each $C>0$. On every data set of the ledger's row kinds with an agreeing point (for the speed, an agreeing common-speed point), neither common internal speed nor any of the 24 Pilot constants is forced. The three historical readings with the 24 T506–T512 readings force all 27 constants on their stated forward maps.\n\n**Not yet shown.** That the underived inputs of a particular physical derivation are only mathematics, Forms and observations, and which observations select the Forms themselves; a dimensionless result of the Forms rests on that selection (D-KINDS). A measured third reading for an identified internal vibration (D-VIB). The speed of a named internal wave (D-SPEED). The values of the 24 constants (D-CONSTANTS). The moving clock in the objects' own variables (D-CLOCK). Whether census observations without a forward map read these constants (D-CENSUS).\n\n### Appendix D. Open Gaps and What Is Required to Close Each (FUND-1)"
+        }
+      ],
+      "weakens": false,
+      "rule9_statement": "Not a weakening: every 'shown' sentence is at the full strength of its theorem; every 'not yet shown' item is something no FUND-1 theorem derives. The sentence on dimensionless results states the proved scope of the observed-anchor result; it assumes no premise of general relativity."
+    },
+    {
+      "id": "S5",
+      "severity": "should-fix",
+      "category": "anchors-as-anchors",
+      "file": "minimum-scale/README.md",
+      "location": "FUND-1 section, plain-words paragraph (line 208)",
+      "issue": "The author asked (msg_876): 'I think we need to explain this anchors are anchors, not proofs'. The page implies it ('The observation supplies the scale. The proof tells us exactly what that observation fixes.') but never says it in words. Nothing on the page presents an anchor's value as derived, so this is an omission, not an error. The author's own two kinds of observation (rule 10, 27 November 2026) are the natural frame: FUND-1 proves which observations can be anchors of a unit.",
+      "rule": "Brief item d; msg_876; rule 10 (the author's words on constraints and anchors)",
+      "edits": [
+        {
+          "file": "minimum-scale/README.md",
+          "old": "The observation supplies the scale. The proof tells us exactly what that observation fixes.",
+          "new": "The observation supplies the scale. The proof tells us exactly what that observation fixes. An anchor is an observed value, not a proof: no theorem here derives the value of Planck's action, of $C$ or of a vibration. The theorems prove that a derivation fixing a scale needs an observed dimensional value (on the scope premise stated below), that these three are enough, that none of them follows from the other two, and what each one fixes once it is read. On the registered Forms, ratio readings, however many, fix no unit. In the author's words of 27 November 2026 (**HINT**): \"The observations above can be one of two things. 1. Constraints used to help us choose geomery, or 2. observations that can be used as anchors to fully numerically define the geometry.\" FUND-1 proves that only an observation whose reading changes when the units are rescaled can anchor a unit."
+        }
+      ],
+      "weakens": false
+    },
+    {
+      "id": "S6",
+      "severity": "should-fix",
+      "category": "labels",
+      "file": "minimum-scale/README.md",
+      "location": "FUND-1 section: line 242 (historical calibration), line 248 (candidate readings), line 246 (historical identifications), line 224 (modal action and energy), line 236 (Enough row, C)",
+      "issue": "(a) 'MIN-1 gives the historical action calibration (OBSERVED, used as the anchor)' puts the anchor label on the whole Millikan route. The Planck anchor is OBSERVED, used as the anchor (msg_874), but the route from Millikan's readings to its value carries the apparatus reductions (HIST-RED, IMPORT) and the primitive-step identification Δ = κQ sQ (HIST-STEP, UNTRACED), as register.json and MIN-1's own premise table say. (b) 'The candidate readings below come from the documents.' gives no label; a document is not a source (rule 7): the forward maps are CAND, UNTRACED, with IP3 and Ecan IMPORT. (c) The edition-1 paragraph names the IMPORT and UNTRACED labels but leaves out HIST-STEP (UNTRACED), on which the oil row's reading rests. (d) The modal action |b|^2 and energy ω|b|^2 are identifications (AMPL, UNTRACED), unlabelled on the page. (e) The Enough row labels the choice of C (HINT) but not its value: under the unit's own theorem the value of C is a dimensional reading; NotForced.C shows the observations on file do not force it, and T510 names a reading that would (on IP3, IMPORT). Saying this keeps C an anchor, not a proof (brief item d).",
+      "rule": "Rule 7 (label every premise; a document is not a source); brief items c and d; msg_874",
+      "edits": [
+        {
+          "file": "minimum-scale/README.md",
+          "old": "MIN-1 gives the historical action calibration (**OBSERVED, used as the anchor**), its uncertainty and its reserved oil-drop and lithium checks above.",
+          "new": "MIN-1 gives the historical action calibration of the Planck anchor (**OBSERVED, used as the anchor**; its Millikan route carries the apparatus reductions, **IMPORT**, and the primitive-step identification $\\Delta=\\kappa_Qs_Q$, **UNTRACED**), its uncertainty and its reserved oil-drop and lithium checks above."
+        },
+        {
+          "file": "minimum-scale/README.md",
+          "old": "The candidate readings below come from the documents.",
+          "new": "The candidate readings and their forward maps below come from the documents (III-patterns T506–T512) and are **UNTRACED** (CAND) until registered; T510 uses IP3 and T512 uses Ecan, both **IMPORT**."
+        },
+        {
+          "file": "minimum-scale/README.md",
+          "old": "The historical reductions and evaluated windows are **IMPORT**, the modal and carried-clock identifications are **UNTRACED**,",
+          "new": "The historical reductions and evaluated windows are **IMPORT**, the primitive-step identification $\\Delta=\\kappa_Qs_Q$ and the modal and carried-clock identifications are **UNTRACED**,"
+        },
+        {
+          "file": "minimum-scale/README.md",
+          "old": "Mode action $|b|^2$ gains the factor $et$ and energy $\\omega|b|^2$ gains $e$.",
+          "new": "Mode action $|b|^2$ gains the factor $et$ and energy $\\omega|b|^2$ gains $e$ (reading $|b|^2$ as the mode's action and $\\omega|b|^2$ as its wave's energy is **UNTRACED**, AMPL)."
+        },
+        {
+          "file": "minimum-scale/README.md",
+          "old": "Choosing $C$ is **HINT** (msg_872).",
+          "new": "Choosing $C$ as the speed unit is **HINT** (msg_872); its value is a dimensional reading like the other two: `NotForced.C` shows the observations on file do not force it, and T510 names a reading that would, on IP3 (**IMPORT**)."
+        }
+      ],
+      "weakens": false,
+      "rule9_statement": "Not a weakening: the Planck anchor keeps 'OBSERVED, used as the anchor'; the added labels are those the register and MIN-1 already give the reductions and identifications on its route. No premise of general relativity is assumed."
+    },
+    {
+      "id": "S7",
+      "severity": "should-fix",
+      "category": "labels (msg_874)",
+      "file": "minimum-scale/reports/FUND-1/register.json",
+      "location": "register.json premise PLANCK, field label (line 102); laws.json L-CAL, field label (line 79)",
+      "issue": "The author's decision (msg_874): label the Planck anchor 'OBSERVED, used as the anchor' wherever it appears. The label fields of register premise PLANCK and law L-CAL read 'OBSERVED' only (the full phrase sits in their statements). MIN-1's register and law list, after review, use the full phrase in the label field and record the value's provenance beside it (Millikan readings OBSERVED with reductions IMPORT; the SI definition IMPORT; the agreed appendices' labels side by side). FUND-1 should match.",
+      "rule": "msg_874; brief item c; consistency with MIN-1's established convention (brief item j)",
+      "edits": [
+        {
+          "file": "minimum-scale/reports/FUND-1/register.json",
+          "old": "\"id\": \"PLANCK\",\n      \"label\": \"OBSERVED\",",
+          "new": "\"id\": \"PLANCK\",\n      \"label\": \"OBSERVED, used as the anchor (msg_874; the author's 7 November 2026 standing ruling). Value: OBSERVED (Millikan 1913, 1916) with the HIST-RED reductions IMPORT and the HIST-STEP identification UNTRACED; the SI value is IMPORT (SI definition of h). The agreed appendices file CAL as IMPORT (II-collapse) and the identification s*=ℏ as UNTRACED (II-granularity OPL-0381).\","
+        },
+        {
+          "file": "minimum-scale/reports/FUND-1/laws.json",
+          "old": "\"id\": \"L-CAL\",\n      \"label\": \"OBSERVED\",",
+          "new": "\"id\": \"L-CAL\",\n      \"label\": \"OBSERVED, used as the anchor (msg_874)\","
+        }
+      ],
+      "weakens": false
+    },
+    {
+      "id": "S8",
+      "severity": "should-fix",
+      "category": "gaps-appendix (Iron Man 6)",
+      "file": "minimum-scale/README.md",
+      "location": "FUND-1 Appendix D table (lines 264-268); reports/FUND-1/gaps.json",
+      "issue": "(a) gaps.json lists D-CLOCK with its four items; the README table folds it into one clause of the Pilot row ('Deriving the IP3 clock from the objects is OP-G2'), so the README appendix lacks that gap's four items. (b) Two open gaps are logged nowhere: D-KINDS, the scope premise of the step to an observation and the observational basis of the Form selections (see S1, S4); and D-CENSUS: the not-forced results cover the rows with a forward map, while the author's words (msg_876) say 'every observation on file', and the frozen census registers about 14,800 rows, most with missing forward maps (observations.json missing_maps: listings of rest energies, decays, lifetimes and searches; R-ratio and structure-function data). (c) 'Both C and 2C pass every frozen row' can be read as every census row; the result is every row of the agreement predicate, and the partner exists on every data set of its kinds. (d) README rows carry no gap IDs while gaps.json does.",
+      "rule": "Iron Man 6 (never hide an incomplete derivation; four items per gap); brief items f(i) and i",
+      "edits": [
+        {
+          "file": "minimum-scale/README.md",
+          "old": "| Three anchors. Which measured",
+          "new": "| Three anchors (D-VIB). Which measured"
+        },
+        {
+          "file": "minimum-scale/README.md",
+          "old": "| Internal speed. Which speed",
+          "new": "| Internal speed (D-SPEED). Which speed"
+        },
+        {
+          "file": "minimum-scale/README.md",
+          "old": "| Pilot constants. Which candidate",
+          "new": "| Pilot constants (D-CONSTANTS). Which candidate"
+        },
+        {
+          "file": "minimum-scale/README.md",
+          "old": "Both $C$ and $2C$ pass every frozen row at the same $C$.",
+          "new": "Both $C$ and $2C$ pass every row of the edition-1 agreement predicate at the same $C$, and the partner exists on every data set of the ledger's row kinds."
+        },
+        {
+          "file": "minimum-scale/README.md",
+          "old": "Deriving the IP3 clock from the objects is OP-G2. |",
+          "new": "Deriving the IP3 clock from the objects is OP-G2. |\n| Clock and optical speed (D-CLOCK). Is the T510 clock's $C$ the locally timed optical speed, and what gives the moving clock in the objects' own variables? | Decides whether a kinematic T510 reading fixes the same $C$ as the optical comparison. | On IP3 (**IMPORT**), measured $V$ and $0<q<1$ give $C=\\lvert V\\rvert/\\sqrt{1-q^2}$; RP premise 2 (**IMPORT**) identifies it with optical $c$. Neither enters the three-anchor theorem, the ratio proof or the 24 partners. | Derive the moving clock in the objects' own variables (OP-G2), or use the T510 route at its IMPORT label. Compare a second speed and an independently timed optical transit in the registered units, carrying both uncertainties. |\n| Which inputs a derivation rests on (D-KINDS). The step from a distinguishing input to an observation, and the Forms. | KINDS carries that step. A dimensionless result of the Forms rests on their selection. | Mathematics, the seven Forms and every ratio reading keep their truth under every rescaling, so none is the distinguishing input. The step to an observation is **PROVED ON** KINDS. The Forms carry no dimensional constant of their own; their selection is **UNTRACED**. | For a named derivation, show that each underived input is mathematics, a Form or a registered observation. Derive the Forms from the Geometry; a Form with its own dimensional constant would add a constant needing its own anchor. |\n| Observations on file without a forward map (D-CENSUS). Do the census rows read $v_Q$, $C$ or the 24 constants? | The not-forced results cover the rows with a forward map; msg_876 says every observation on file. | The partners exist on every data set of the ledger's row kinds, rest energies through the ownership map included. Listings of rest energies, decays, lifetimes and searches, and R-ratio and structure-function data, enter no agreement row. | Derive each listed quantity's forward map from the seven waves of a tagged whole (a rest energy with each store energy written in the constants), add the row, and test whether a partner survives. |"
+        },
+        {
+          "file": "minimum-scale/reports/FUND-1/gaps.json",
+          "old": "    }\n  ],\n  \"mathematical_stops\": [],",
+          "new": "    },\n    {\n      \"id\": \"D-KINDS\",\n      \"where\": \"dimensional_derivation_has_anchor, distinguishing_input_is_observation, README row 3 of the first FUND-1 table; the seven Forms (L-FORMS).\",\n      \"exact_gap\": \"Whether the underived inputs of a named physical derivation are only mathematics, Forms and observations (the scope premise KINDS), and which observations select the Forms themselves.\",\n      \"why_it_matters\": \"KINDS carries the step from a distinguishing input to a dimensional observation. A dimensionless result of the Forms rests on their selection, which FUND-1 does not trace to observations.\",\n      \"current_status\": \"PROVED that mathematics, the seven Forms and every ratio reading keep their truth under every rescaling, so none of them is the distinguishing input; the step to an observation is PROVED ON KINDS. The registered Forms carry no dimensional constant of their own; their physical selection is UNTRACED.\",\n      \"required\": \"For a named derivation, list its underived inputs and show each is mathematics, a Form or a registered observation. Derive the Forms from the Geometry; a Form with a dimensional constant of its own would add a constant needing its own anchor, to be named with its observation.\"\n    },\n    {\n      \"id\": \"D-CENSUS\",\n      \"where\": \"speed_allowed_not_forced, double_speed_partner, frozen_replace_constant; quarks/reports/observations.json missing_maps.\",\n      \"exact_gap\": \"Whether census observations on file without a forward map (listings of rest energies, decays, lifetimes and searches; R-ratio and structure-function data) read the electric speed, C or any of the 24 constants.\",\n      \"why_it_matters\": \"The not-forced results cover the rows with a forward map. The author's words (msg_876) say every observation on file.\",\n      \"current_status\": \"PROVED that the partners exist on every data set of the ledger's row kinds, rest energies supplied through the ownership map included. The other census rows enter no agreement row.\",\n      \"required\": \"Derive the forward map from the seven waves of a tagged whole to each listed quantity (for example a rest energy through the ownership map, with each store energy written in the constants), add the row, and test whether a partner survives.\"\n    }\n  ],\n  \"mathematical_stops\": [],"
+        }
+      ],
+      "weakens": false,
+      "rule9_statement": "Not a weakening: no gap lists as open anything FUND-1 derives. D-CENSUS states the proved scope of the not-forced results against the wider words of the hint; D-KINDS names the premise of a step the page already conditions. No premise of general relativity is assumed."
+    },
+    {
+      "id": "S9",
+      "severity": "should-fix",
+      "category": "gr-premise (rule 8, G.1, G.2)",
+      "file": "minimum-scale/README.md",
+      "location": "FUND-1 section, 'GR comparison' paragraph (line 260)",
+      "issue": "Rule 8 asks, for every result, the premise of general relativity it touches. The paragraph names one (the universal local optical speed, with IP3 and RP premise 2). Two more are touched by the unit's math and are not named. (1) No speed exceeds c (the light-cone bound of special and general relativity): the double-speed witness admits an internal electric phase speed 2C on the rows on file, because no row reads v_Q; the bound is neither used nor tested by those rows; SPEED-2's [0, C) holds only for carried positive-rest-energy speeds on IP3 (IMPORT). The deciding observation is an electric timing with an indexed wavelength or ruler and an independent C. (2) One metric shared by every observer (the part under attack): each anchor fixes one observer's units (World has one units triple), and no step carries one observer's anchored units to another; the step under attack is neither used nor supported. As a recorded difference from established physics (reviewer orientation 5): the standard natural units take the third unit from G with ħ and c; here unique_units fixes the units from (s, C, y) without G, and G is one of the 27 constants, read by the torsion row. The wording keeps to what the math shows (Iron Man 3): no verdict words, no invented burden.",
+      "rule": "Rule 8; G.1, G.2; Iron Man 2 and 3; reviewer orientation 5",
+      "edits": [
+        {
+          "file": "minimum-scale/README.md",
+          "old": "FUND-1 makes no cross-frame horizon comparison.",
+          "new": "FUND-1 makes no cross-frame horizon comparison. Two further premises are touched. *No speed exceeds $c$* (the light-cone bound of special and general relativity): no row on file reads an internal phase speed, so the rows neither use nor test it there; on IP3 (**IMPORT**) the bound $[0,C)$ holds for carried positive-rest-energy speeds. Electric timing with an indexed wavelength or ruler and an independent $C$ would decide $v_Q$ against $C$. *One metric shared by every observer*: each anchor here fixes one observer's units, and no step carries one observer's anchored units to another, so the step under attack is neither used nor supported. **Difference from established physics** (comparison only, **IMPORT**): the standard natural units take the third unit from the gravitational constant $G$ with $\\hbar$ and $c$; here the third anchor is one registered internal vibration, and $G$ is one of the 27 constants, read by the torsion row."
+        }
+      ],
+      "weakens": false
+    },
+    {
+      "id": "S10",
+      "severity": "should-fix",
+      "category": "general-statement scope",
+      "file": "minimum-scale/README.md",
+      "location": "FUND-1 section, 'What survives every rescaling', ratio paragraph (line 228)",
+      "issue": "'On a nonempty body of such readings, a function of the units is forced ...' can be read as 'a nonempty set of ratio rows'. The hypothesis of ratios_force_iff_constant (and ratio_partner) is an agreeing point: some World satisfies the Forms and the readings. The family of rows may be empty, finite or infinite (with an empty family the statement is about the Forms alone). The brief (item f ii) asks for the exact nonemptiness.",
+      "rule": "Iron Man 3 (exact domain); brief item f(ii)",
+      "edits": [
+        {
+          "file": "minimum-scale/README.md",
+          "old": "On a nonempty body of such readings, a function of the units is forced",
+          "new": "When at least one point agrees with the Forms and the readings (the family of readings may itself be empty, finite or infinite), a function of the units is forced"
+        }
+      ],
+      "weakens": false
+    },
+    {
+      "id": "S11",
+      "severity": "should-fix",
+      "category": "premise-and-law-list (rule 7)",
+      "file": "minimum-scale/reports/FUND-1/receipt.json",
+      "location": "receipt.json claims F2 and F3, fields premises and unreviewed_laws",
+      "issue": "F2 and F3 list premises UNIT and RATIO only, with unreviewed_laws empty. Their agreement predicate is AgreesRatios, which contains p.forms: the physical scope is the seven registered Forms (FORMS, UNTRACED; L-FORMS on the law list), as the README itself says ('The physical scope is the registered Forms (UNTRACED)'). F3's physical anchors are PLANCK and C-UNIT. Rule 7: every result names the unreviewed laws it rests on.",
+      "rule": "Rule 7 (premise table and law list; every report names the unreviewed laws and imports, or says none)",
+      "edits": [
+        {
+          "file": "minimum-scale/reports/FUND-1/receipt.json",
+          "old": "      \"premises\": [\n        \"UNIT\",\n        \"RATIO\"\n      ],\n      \"unreviewed_laws\": [],\n      \"imports\": [],\n      \"gr_premise\": \"none\",\n      \"domain\": \"A nonempty agreement set.",
+          "new": "      \"premises\": [\n        \"UNIT\",\n        \"RATIO\",\n        \"FORMS (physical scope)\"\n      ],\n      \"unreviewed_laws\": [\n        \"L-FORMS (physical scope only)\"\n      ],\n      \"imports\": [],\n      \"gr_premise\": \"none\",\n      \"domain\": \"A nonempty agreement set."
+        },
+        {
+          "file": "minimum-scale/reports/FUND-1/receipt.json",
+          "old": "      \"premises\": [\n        \"UNIT\",\n        \"RATIO\"\n      ],\n      \"unreviewed_laws\": [],\n      \"imports\": [],\n      \"gr_premise\": \"none\",\n      \"anchor_use\":",
+          "new": "      \"premises\": [\n        \"UNIT\",\n        \"RATIO\",\n        \"FORMS (physical scope)\",\n        \"PLANCK (OBSERVED, used as the anchor)\",\n        \"C-UNIT (HINT)\"\n      ],\n      \"unreviewed_laws\": [\n        \"L-FORMS (physical scope only)\"\n      ],\n      \"imports\": [],\n      \"gr_premise\": \"none\",\n      \"anchor_use\":"
+        }
+      ],
+      "weakens": false
+    },
+    {
+      "id": "M1",
+      "severity": "minor",
+      "category": "convention",
+      "file": "minimum-scale/README.md",
+      "location": "FUND-1 section, the three HINT headers (lines 195, 200, 204)",
+      "issue": "The FUND-1 headers name the author ('**HINT**, Chris, ...'). MIN-1's section on the same page, the brief and every FUND-1 report use no name ('**HINT**, 30 November 2026, msg_864.'; 'the author').",
+      "rule": "Brief item j (consistency with MIN-1's conventions on the same page)",
+      "edits": [
+        {
+          "file": "minimum-scale/README.md",
+          "old": "**HINT**, Chris, 30 November 2026, msg_876.",
+          "new": "**HINT**, 30 November 2026, msg_876."
+        },
+        {
+          "file": "minimum-scale/README.md",
+          "old": "**HINT**, Chris, 13 November 2026, msg_75.",
+          "new": "**HINT**, 13 November 2026, msg_75."
+        },
+        {
+          "file": "minimum-scale/README.md",
+          "old": "**HINT**, Chris, 30 November 2026, msg_872.",
+          "new": "**HINT**, 30 November 2026, msg_872."
+        }
+      ],
+      "weakens": false
+    },
+    {
+      "id": "M2",
+      "severity": "minor",
+      "category": "rule-10 / convention",
+      "file": "minimum-scale/reports/FUND-1/laws.json",
+      "location": "laws.json, the eleven dispositions beginning 'Goes to Chris'",
+      "issue": "Rule 10: where a derivation stops, say what is not yet understood. The UNTRACED laws' dispositions say only 'Goes to Chris ...'. MIN-1's law list uses 'on the law list for the author's review' and says what is not yet understood. The edits keep every disposition's content and add, for each UNTRACED law, what is not yet understood.",
+      "rule": "Rule 10; brief item j",
+      "edits": [
+        {"file": "minimum-scale/reports/FUND-1/laws.json", "old": "Goes to Chris as a physical selection.", "new": "On the law list for the author's review, as a physical selection; what selects these Forms physically is not yet understood."},
+        {"file": "minimum-scale/reports/FUND-1/laws.json", "old": "Goes to Chris for the physical registration.", "new": "On the law list for the author's review, for the physical registration; what identifies an actual mode with this b is not yet understood."},
+        {"file": "minimum-scale/reports/FUND-1/laws.json", "old": "Goes to Chris for the physical cycle and admissible domain.", "new": "On the law list for the author's review, for the physical cycle and admissible domain; which physical cycle carries this phase is not yet understood."},
+        {"file": "minimum-scale/reports/FUND-1/laws.json", "old": "Goes to Chris as a physical identification. On the actual registration,", "new": "On the law list for the author's review, as a physical identification; which instrument reading identifies the indexed mode is not yet understood. On the actual registration,"},
+        {"file": "minimum-scale/reports/FUND-1/laws.json", "old": "Goes to Chris for the historical interpretations.", "new": "On the law list for the author's review, for the historical interpretations."},
+        {"file": "minimum-scale/reports/FUND-1/laws.json", "old": "Goes to Chris as a physical identification. This is separate", "new": "On the law list for the author's review, as a physical identification; what identifies the measured spacing with κQ sQ is not yet understood. This is separate"},
+        {"file": "minimum-scale/reports/FUND-1/laws.json", "old": "Goes to Chris at the source label.", "new": "On the law list for the author's review, at the source label."},
+        {"file": "minimum-scale/reports/FUND-1/laws.json", "old": "Goes to Chris as physical forward maps.", "new": "On the law list for the author's review, as physical forward maps; the laboratory-to-mode registration behind them is not yet understood."},
+        {"file": "minimum-scale/reports/FUND-1/laws.json", "old": "Goes to Chris at the label of each Form and readout.", "new": "On the law list for the author's review, at the label of each Form and readout; the registrations behind the 24 forward maps are not yet understood."},
+        {"file": "minimum-scale/reports/FUND-1/laws.json", "old": "Goes to Chris for carrying a specified wave's energy.", "new": "On the law list for the author's review, for carrying a specified wave's energy; how a carried wave's energy couples to its clock is not yet understood."},
+        {"file": "minimum-scale/reports/FUND-1/laws.json", "old": "Goes to Chris for this candidate.", "new": "On the law list for the author's review, for this candidate."}
+      ],
+      "weakens": false
+    },
+    {
+      "id": "M3",
+      "severity": "minor",
+      "category": "terminology",
+      "file": "minimum-scale/MinimumScale/Fundamental.lean",
+      "location": "Fundamental.lean lines 70, 74, 76 (private def stage); README line 272 and receipt.json checks.guard.reason ('kernel stage'); README line 240 ('experimental weight')",
+      "issue": "The author's word list: never 'stage', for the Geometry or anything else (7 November 2026); never 'weight'. FUND-1 uses 'stage' as a Lean helper name and in 'kernel stage', and 'carry no experimental weight'. (MIN-1's line 187 also says 'kernel stage'; it is outside this review and is noted only.) The Lean rename is private and local; rebuild after it.",
+      "rule": "Brief item j (the author's words)",
+      "edits": [
+        {"file": "minimum-scale/MinimumScale/Fundamental.lean", "old": "private def stage : Quantity → ℕ", "new": "private def prereqDepth : Quantity → ℕ"},
+        {"file": "minimum-scale/MinimumScale/Fundamental.lean", "old": "apply Subrelation.wf (r := fun p q => stage p < stage q) _ (measure stage).wf", "new": "apply Subrelation.wf (r := fun p q => prereqDepth p < prereqDepth q) _ (measure prereqDepth).wf"},
+        {"file": "minimum-scale/MinimumScale/Fundamental.lean", "old": "cases q <;> cases p <;> simp_all [Uses, stage]", "new": "cases q <;> cases p <;> simp_all [Uses, prereqDepth]"},
+        {"file": "minimum-scale/README.md", "old": "before its kernel stage because", "new": "before its kernel step because"},
+        {"file": "minimum-scale/reports/FUND-1/receipt.json", "old": "The guard returns before its kernel stage.", "new": "The guard returns before its kernel step."},
+        {"file": "minimum-scale/README.md", "old": "These numbers illustrate the theorem and carry no experimental weight.", "new": "These numbers illustrate the theorem and are not observations."}
+      ],
+      "weakens": false
+    },
+    {
+      "id": "M4",
+      "severity": "minor",
+      "category": "author's words",
+      "file": "minimum-scale/README.md",
+      "location": "FUND-1 section: msg_75 quotation (line 202); before 'Forced means that' (line 246); register.json author_setup (msg_75 and msg_874 entries)",
+      "issue": "(a) The brief archives two msg_75 passages; the page and the register quote only the second. The first, 'It's not going to be derived. Instead, it will be anchored on observations ...', is the author's own statement that anchors are not derived. (b) The second msg_876 passage ('internal waves at C are allowed by every observation on file, but not forced; ...') is the setup of the not-forced part; it is in the register but not on the page before that calculation (rule 7: state the setup in the author's words before calculating). (c) The register gives as msg_874's 'words' the line 'So: label the Planck anchor ... wherever it appears.', which in the brief is the instruction line recording the decision; the brief states the decision as 'his decision: the Planck anchor is labelled OBSERVED, used as the anchor'. A note avoids attributing that line to the author.",
+      "rule": "Rule 7 (state the setup in the author's exact words; an assistant's restatement is the assistant's); brief item j",
+      "edits": [
+        {
+          "file": "minimum-scale/README.md",
+          "old": "> It should also be noted that all derivations need to be anchored to an anchanor. Otherwise, we get into an infinite derivation loop.",
+          "new": "> It's not going to be derived. Instead, it will be anchored on observations and it can be used to help contruct Geometry, Granularity and Collapse.\n\nAnd:\n\n> It should also be noted that all derivations need to be anchored to an anchanor. Otherwise, we get into an infinite derivation loop."
+        },
+        {
+          "file": "minimum-scale/README.md",
+          "old": "`Forced` means that a statement holds",
+          "new": "**HINT**, 30 November 2026, msg_876, second passage.\n\n> internal waves at C are allowed by every observation on file, but not forced;\n> We can also prove that some things cannot be force, and this is one of them.\n\n`Forced` means that a statement holds"
+        },
+        {
+          "file": "minimum-scale/reports/FUND-1/register.json",
+          "old": "  \"author_setup\": [\n    {\n      \"id\": \"msg_75\",",
+          "new": "  \"author_setup\": [\n    {\n      \"id\": \"msg_75 (first passage)\",\n      \"date\": \"2026-11-13\",\n      \"label\": \"HINT\",\n      \"words\": \"It's not going to be derived. Instead, it will be anchored on observations and it can be used to help contruct Geometry, Granularity and Collapse.\",\n      \"ruling_id\": null\n    },\n    {\n      \"id\": \"msg_75\","
+        },
+        {
+          "file": "minimum-scale/reports/FUND-1/register.json",
+          "old": "\"decision\": true,",
+          "new": "\"decision\": true,\n      \"note\": \"The words field is the brief's instruction line recording the decision. The brief states the decision itself as: the Planck anchor is labelled OBSERVED, used as the anchor.\","
+        }
+      ],
+      "weakens": false
+    },
+    {
+      "id": "M5",
+      "severity": "minor",
+      "category": "lean-statement fidelity",
+      "file": "minimum-scale/README.md",
+      "location": "FUND-1 section, 'Why these three are fundamental' table, rows Needed and Independent (lines 237-238)",
+      "issue": "The Needed row cites without_action/without_speed/without_vibration, which prove DifferentAnchor, the content of the Independent clause; the Needed clause itself (the units are not forced on the points sharing the other two readings) is proved inside fundamental_of_rescaling from anchor_partner. The Independent row describes replace_anchor (stronger than the clause) but not the clause. The Needed row also drops the hypothesis 0 < f, which without_* carry.",
+      "rule": "Brief items a and b (each clause exactly as defined and proved)",
+      "edits": [
+        {
+          "file": "minimum-scale/README.md",
+          "old": "| **Needed** | `without_action`, `without_speed` and `without_vibration` each give a partner with the other two readings identical and a different omitted value. | **PROVED** for every agreeing point, in **all three** channels, with any body of ratio readings. |",
+          "new": "| **Needed** | `Needed`: with any one reading dropped, the agreeing points that share the other two readings do not force the unit triple (from `anchor_partner`, inside `fundamental_of_rescaling`). `without_action`, `without_speed` and `without_vibration` give the partner for each, with the other two readings identical and a different omitted value. | **PROVED** for every agreeing point, in **all three** channels, with any body of ratio readings and a known positive factor $f$. |"
+        },
+        {
+          "file": "minimum-scale/README.md",
+          "old": "| **Independent** | `replace_anchor` realizes",
+          "new": "| **Independent** | `Independent`: for each reading, two agreeing points share the other two readings and differ in it (`DifferentAnchor`), so none follows from the other two together with the Forms and the ratio readings. `replace_anchor` realizes"
+        }
+      ],
+      "weakens": false
+    },
+    {
+      "id": "M6",
+      "severity": "minor",
+      "category": "fundamental scope / precision",
+      "file": "minimum-scale/README.md",
+      "location": "FUND-1 section, paragraph after the numerical example (line 242)",
+      "issue": "'The proof also permits equivalent dimensional readings with an invertible relation to them' is vague: no theorem covers other readings; the fact is that the map composed with unique_units fixes the same triple. Brief item b asks that 'fundamental' mean exactly needed, enough and independent, not 'the only possible anchors'; one sentence says so. The interval inverse is monotone arithmetic, not formalized; MIN-1 marks such statements 'not formalized'.",
+      "rule": "Brief item b; Iron Man 3",
+      "edits": [
+        {
+          "file": "minimum-scale/README.md",
+          "old": "These are three independent scale readings for the three base units. The proof also permits equivalent dimensional readings with an invertible relation to them.",
+          "new": "These are three independent scale readings for the three base units. \"Fundamental\" means exactly the three clauses of `IsFundamental` for this set of readings; it does not say that no other set could serve. Three dimensional readings related to these by an invertible map fix the same unit triple (that map composed with `unique_units`; not formalized separately)."
+        },
+        {
+          "file": "minimum-scale/README.md",
+          "old": "For energy it gives $[fsC/y_+,fsC/y_-]$.",
+          "new": "For energy it gives $[fsC/y_+,fsC/y_-]$ (monotone arithmetic; not formalized)."
+        }
+      ],
+      "weakens": false,
+      "rule9_statement": "Not a weakening: IsFundamental proves needed, enough and independent for this set; no theorem proves uniqueness of the anchor set, and the page never claimed it. No premise of general relativity is assumed."
+    },
+    {
+      "id": "M7",
+      "severity": "minor",
+      "category": "lean-statement fidelity",
+      "file": "minimum-scale/README.md",
+      "location": "FUND-1 section, line 248 ('observations needed') and T506 row (line 252)",
+      "issue": "'Each cell gives the observations needed for the individual constants' says 'needed'; Pilot.Fixes.Constants.<name>_by_candidates proves the listed readings fix the constant (sufficiency); the numeric check shows each candidate row is needed for the full 27-vector, not per constant. The T506 cell says 'energy delivered to the circular wave'; the documents (T506, Q467) say the energy delivered to that wave on a calibrated circular reference of equal axes A.",
+      "rule": "Brief item a (no overclaim); faithfulness to the documents' wording",
+      "edits": [
+        {
+          "file": "minimum-scale/README.md",
+          "old": "Each cell gives the observations needed for the individual constants in order.",
+          "new": "Each cell gives, in order, readings that fix each constant on its forward map (`Pilot.Fixes.Constants.<name>_by_candidates`)."
+        },
+        {
+          "file": "minimum-scale/README.md",
+          "old": "Both with calibrated amplitude and energy delivered to the circular wave.",
+          "new": "Both, with the energy delivered to that wave on a calibrated circular reference of equal axes."
+        }
+      ],
+      "weakens": false
+    },
+    {
+      "id": "M8",
+      "severity": "minor",
+      "category": "lean doc comments",
+      "file": "minimum-scale/MinimumScale/Fundamental.lean",
+      "location": "doc comments of ratio_partner (line 250) and double_speed_partner (lines 552-553)",
+      "issue": "ratio_partner's comment 'A nonempty set of ratio readings permits every positive unit triple' misdescribes the hypothesis (an agreeing point; the family may be empty). double_speed_partner's 'The two physical speeds differ by exactly two' reads as an additive difference; the theorem proves a factor of two.",
+      "rule": "Brief item a",
+      "edits": [
+        {
+          "file": "minimum-scale/MinimumScale/Fundamental.lean",
+          "old": "/-- A nonempty set of ratio readings permits *every* positive unit triple. -/",
+          "new": "/-- From any point agreeing with the Forms and the ratio readings, *every* positive unit triple\nis reached. The family of readings may be empty, finite or infinite. -/"
+        },
+        {
+          "file": "minimum-scale/MinimumScale/Fundamental.lean",
+          "old": "The two physical\nspeeds differ by exactly two, even with the electric indexed rate and C held fixed.",
+          "new": "The partner's physical\nelectric speed is exactly twice C, with the electric indexed rate and C held fixed."
+        }
+      ],
+      "weakens": false
+    },
+    {
+      "id": "M9",
+      "severity": "minor",
+      "category": "msg_75 at its sharpest",
+      "file": "minimum-scale/MinimumScale/Fundamental.lean",
+      "location": "after no_underived_infinite_chain (line 54); README first FUND-1 table row 1 (line 216)",
+      "issue": "no_underived_infinite_chain assumes no leaf anywhere. The sharper form of msg_75 for one derivation, also immediate from reaches_underived and not_acc_iff_exists_descending_chain, is: if no underived quantity is reachable from x, an infinite descent starts at x. 'A descending path can consist of distinct quantities' is cryptic; the point is that an infinite descent is either a loop or an endless regress, both msg_75's 'infinite derivation loop'.",
+      "rule": "Rule 9 (state a result at its full strength); brief part 1",
+      "edits": [
+        {
+          "file": "minimum-scale/MinimumScale/Fundamental.lean",
+          "old": "  obtain ⟨a, _, ha⟩ := reaches_underived hx\n  exact h a ha\n",
+          "new": "  obtain ⟨a, _, ha⟩ := reaches_underived hx\n  exact h a ha\n\n/-- If no underived quantity is reachable from `x`, an infinite descent starts at `x`.\nThis is msg_75's alternative for one derivation. -/\ntheorem no_reachable_underived_infinite_chain {X : Type*} {R : X → X → Prop} {x : X}\n    (h : ∀ a, Relation.ReflTransGen R a x → ¬ Underived R a) :\n    ∃ f : ℕ → X, f 0 = x ∧ ∀ n, R (f (n + 1)) (f n) := by\n  apply not_acc_iff_exists_descending_chain.mp\n  intro hx\n  obtain ⟨a, ha, hleaf⟩ := reaches_underived hx\n  exact h a ha hleaf\n"
+        },
+        {
+          "file": "minimum-scale/README.md",
+          "old": "**PROVED**, DERIVED mathematics. The relation may branch infinitely. A descending path can consist of distinct quantities.",
+          "new": "**PROVED**, DERIVED mathematics. The relation may branch infinitely. For one quantity: if no underived quantity is reachable from it, an infinite descending path starts there (`no_reachable_underived_infinite_chain`). An infinite descending path either returns to a quantity, a loop, or passes through distinct quantities without end: msg_75's \"infinite derivation loop\" in either form."
+        }
+      ],
+      "lean_note": "Optional. If the theorem is not adopted, drop the sentence that names it from the README edit.",
+      "weakens": false
+    },
+    {
+      "id": "M10",
+      "severity": "minor",
+      "category": "labels",
+      "file": "minimum-scale/reports/FUND-1/register.json",
+      "location": "register.json premise SOUND (label DERIVED)",
+      "issue": "SOUND is a hypothesis of dimensional_derivation_has_anchor (the defining property of the derivations covered), labelled DERIVED. Its statement already says so; one clause makes plain it is not a derived physical statement.",
+      "rule": "Rule 7 (labels)",
+      "edits": [
+        {
+          "file": "minimum-scale/reports/FUND-1/register.json",
+          "old": "These are the explicit mathematical hypotheses defining the sound derivations covered here.",
+          "new": "These are the explicit mathematical hypotheses defining the sound derivations covered here: hypotheses of the theorem, not a derived physical statement."
+        }
+      ],
+      "weakens": false
+    },
+    {
+      "id": "M11",
+      "severity": "minor",
+      "category": "provenance",
+      "file": "minimum-scale/README.md",
+      "location": "FUND-1 section, 'GR comparison' paragraph (line 260)",
+      "issue": "The paragraph cites SPEED-2's results ([0, C) on IP3 and Hq = E); the brief says SPEED-2 is in review now. Say so where it is cited.",
+      "rule": "Iron Man 3 (exact status)",
+      "edits": [
+        {
+          "file": "minimum-scale/README.md",
+          "old": "SPEED-2 gives the signed coordinate $\\beta=V/C$.",
+          "new": "SPEED-2 (in review) gives the signed coordinate $\\beta=V/C$."
+        }
+      ],
+      "weakens": false
+    },
+    {
+      "id": "M12",
+      "severity": "minor",
+      "category": "premise-and-law-list / convention",
+      "file": "minimum-scale/README.md",
+      "location": "FUND-1 section, before the 'GR comparison' paragraph (line 260)",
+      "issue": "MIN-1's section carries a premise table and law list on the page; FUND-1 gives labels inline and links register.json and laws.json. A compact table naming, for each claim, the premises with labels and the unreviewed laws and imports it rests on (rule 7) matches the page's convention.",
+      "rule": "Rule 7; brief item j",
+      "edits": [
+        {
+          "file": "minimum-scale/README.md",
+          "old": "**GR comparison.** The point of contact",
+          "new": "### Premise table and law list (FUND-1)\n\n| Claim | Premises and labels | Unreviewed laws and imports it rests on |\n|---|---|---|\n| F1, F1-UNIT. Derivations end at inputs; MIN-1's inputs | WF, UNIT (DERIVED) | none |\n| F2-ROOT. A distinguishing input, and the step to an observation | WF, SOUND, UNIT, RATIO (DERIVED); KINDS (**HINT**, rule 7) for the step | none for the mathematics; L-FORMS for the physical scope |\n| F2, F2-FORMS. Ratio readings fix no unit | UNIT, RATIO (DERIVED); FORMS, AMPL (**UNTRACED**) | L-FORMS, L-ACTION; L-TURN only for a physical cycle |\n| F3, F3-REG. Needed, enough, independent | UNIT, RATIO (DERIVED); PLANCK (**OBSERVED, used as the anchor**); C-UNIT (**HINT**); VIB (**UNTRACED**) | L-FORMS, L-VIB; L-ACTION for the pure-mode energy |\n| F4-SPEED, F4-PILOT. Not forced on file | ROSTER, HIST-RAW (**OBSERVED**); HIST-RED, WINDOWS (**IMPORT**); HIST-STEP, MAPS (**UNTRACED**) | L-PRIMITIVE, L-MAPS; imports L-HISTORY, L-WINDOW |\n| F4-CAND. The T506–T512 readings force all 27 | CAND, HIST-STEP (**UNTRACED**); HIST-RED, IP3, ECAN (**IMPORT**) | L-CAND, L-PRIMITIVE; imports L-HISTORY, L-IP3 (T510), L-ECAN (T512) |\n\n**GR comparison.** The point of contact"
+        }
+      ],
+      "weakens": false
+    }
+  ],
+  "lean_statement_check": [
+    {"name": "Underived (def)", "verdict": "matches", "why": "∀ y, ¬ R y x: no prerequisite. The README's 'underived quantity'."},
+    {"name": "reaches_underived", "verdict": "matches", "why": "Acc R x gives a ReflTransGen path from a leaf to x; no finite-branching hypothesis, as the doc comment and the README say."},
+    {"name": "derivation_terminates", "verdict": "matches", "why": "WellFounded R: a reachable leaf and no infinite descending chain from x. README row 1 states both."},
+    {"name": "no_underived_infinite_chain", "verdict": "matches", "why": "No leaf anywhere gives an infinite descent from every x; README 'at each chosen quantity'. M9 proposes the per-quantity form."},
+    {"name": "Uses, units_wellFounded, units_underived, unit_derivation_ends_at_anchor", "verdict": "matches", "why": "Uses encodes MIN-1's evaluation order (L from the channel inverse, T = L/C, E = s/T), consistent with Reading.size; the underived quantities are exactly the three inputs; each quantity reaches some input. The graph is a model of the evaluation, tied to the equations by calibrated_units."},
+    {"name": "calibrated_units", "verdict": "matches", "why": "u.length = r.size s C f y, u.time = u.length / C, u.energy = s / u.time on Agrees s C, C > 0, f > 0."},
+    {"name": "Forced (def), partner_precludes_forcing", "verdict": "matches", "why": "Forced agree statement := ∀ x, agree x → statement x, exactly the brief's definition; one agreeing pair differing in value precludes forcing any value. README notes the vacuous case."},
+    {"name": "World, World.atUnits, World.forms", "verdict": "matches", "why": "Radius × l, speed × l/t, ω × 1/t, amplitude × √(et), as README line 224 says; forms requires positivity and Dispersion at every mode in its domain."},
+    {"name": "forms_at_units", "verdict": "matches", "why": "The Forms hold at p.atUnits u iff at p, for every positive triple; physical scope the seven registered Forms (UNTRACED), as stated."},
+    {"name": "forms_inhabited", "verdict": "matches", "why": "A World satisfying the Forms exists at every unit triple (radius 1, speed 1, ω = factor)."},
+    {"name": "phase_profile_at_units, modal_rescaling", "verdict": "matches", "why": "Fractional-position profile and clock phase unchanged; |b|^2 gains et and ω|b|^2 gains e."},
+    {"name": "turn_at_units", "verdict": "matches", "why": "TripPhase on the same routes with unit and reading both on the new action scale ⇔ the original; mathematical, the physical cycle separate (L-TURN)."},
+    {"name": "Ratio, Ratio.read, ratio_invariant, Ratio.number", "verdict": "matches", "why": "Numerator and denominator gain the same positive factor; the Option reading is invariant, zero denominators give none at both points; any pure number is a row."},
+    {"name": "AgreesRatios, ratios_at_any_units", "verdict": "matches", "why": "Forms plus membership of the reading vector in an arbitrary set; invariant under every rescaling."},
+    {"name": "ratio_partner", "verdict": "matches (doc comment misdescribes the hypothesis)", "why": "From an agreeing point, every unit triple u has an agreeing partner with the same readings. The Lean doc comment says 'A nonempty set of ratio readings'; the hypothesis is an agreeing point and the family may be empty (M8). README line 228 has the same ambiguity (S10)."},
+    {"name": "ratios_force_iff_constant", "verdict": "matches", "why": "With an agreeing point, Forced (value q.units = y) ⇔ value is y at every triple. README states it at this scope (nonemptiness wording in S10)."},
+    {"name": "no_ratio_forces_unit", "verdict": "matches", "why": "With an agreeing point, no value of length, time or energy unit is forced, in each channel."},
+    {"name": "fixing_requires_distinguishing_observation", "verdict": "matches", "why": "If the observations obs (arbitrary predicates holding at p) with the ratio data force a unit coordinate that differs at u, some row of obs holds at p and fails at p.atUnits u. 'A pure number cannot do this' is correct (Ratio.number is invariant)."},
+    {"name": "dimensional_derivation_has_anchor", "verdict": "matches the table's statement; the premises cell overclaims the step to 'observation'", "why": "Proves a reachable leaf that holds at p and fails at p.atUnits u, given well-foundedness, true leaves at p, local soundness at every agreeing point and a root that forces the changing coordinate. It does not say the leaf is an observation; that needs the scope premise KINDS (S1)."},
+    {"name": "small_action_partner", "verdict": "matches", "why": "At fixed L and T (energy unit scaled by k), radii, speeds and rates unchanged, the mode action becomes exactly bound/2; the action unit moves with it, so the relative action is unchanged. README says 'Scaling its action reference with it preserves every ratio'."},
+    {"name": "fixed_action_speed_orbit", "verdict": "matches", "why": "Every d > 0: (dL, dT, E/d), same s and C, radii × d, speeds and amplitudes unchanged, ω / d."},
+    {"name": "MinimumScale.Forms.observation_partner (MIN-1)", "verdict": "matches", "why": "Cited as MIN-1's; same C and sQ, larger sizes, floors kept; holds for any Data d (not re-reviewed)."},
+    {"name": "reading, reading_pos, vibration, Registered, vibration_rescaling, registered_at_units", "verdict": "matches", "why": "Three readings s = ET, C = L/T, y = f·U; positive for f > 0; the actual mode radius, period and energy scale with the corresponding unit; registration persists under every rescaling."},
+    {"name": "indexed_registration", "verdict": "matches", "why": "Period factor 2π/g and energy factor n·g on the explicit hypotheses radius = L, speed = C (the v = C branch), ω > 0, g > 0, |b|^2 = n s. README states the v = C hypothesis explicitly."},
+    {"name": "unique_units (with MinimumScale.Units.three_anchors)", "verdict": "matches", "why": "Exactly one positive triple for every positive (s, C, y), f > 0, in each channel."},
+    {"name": "replace_anchor, anchor_partner, without_action, without_speed, without_vibration", "verdict": "matches", "why": "Any positive replacement of one reading at fixed other two, inside any family closed under rescaling; each without_* gives DifferentAnchor on AgreesRatios with f > 0. README's Needed row attaches them to Needed and drops f > 0 (M5)."},
+    {"name": "Enough, Needed, Independent, IsFundamental", "verdict": "matches the brief", "why": "Enough: unique triple realized by a good point; Needed: dropping any one reading leaves the triple unforced; Independent: two good points share the other two readings and differ in the dropped one; IsFundamental is exactly their conjunction."},
+    {"name": "fundamental_of_rescaling, three_fundamental, registered_three_fundamental", "verdict": "matches", "why": "IsFundamental on any nonempty family closed under rescaling with f > 0; for AgreesRatios, and for AgreesRatios with the registered mode and channel retained."},
+    {"name": "moveLogs, move_logs_agrees", "verdict": "matches; the page understates its scope", "why": "Proved for every d : Data, given κQ, sQ, G unmoved and equal shifts of vF and LF. The README restricts to edition 1 (S2, S3)."},
+    {"name": "double_speed_partner", "verdict": "underclaimed by the page", "why": "For every Data d and every agreeing common-speed p: a partner agreeing with d, same C, same vQ - LQ, exp(vQ) = 2 exp(C). README says 'frozen edition 1' (S2). Doc comment's 'differ by exactly two' should say a factor of two (M8)."},
+    {"name": "InternalWaveSpeed.speed_not_forced (SPEED-1)", "verdict": "matches", "why": "For every Data d: the same partner with vQ ≠ C."},
+    {"name": "speed_allowed_not_forced", "verdict": "matches", "why": "At each C > 0: an edition-1 common-speed point with exp(c C) = C exists, and on {Agrees edition1 ∧ exp(c C) = C} CommonSpeed is not forced."},
+    {"name": "openKeys, open_keys_count, pilot_partner", "verdict": "matches", "why": "The 24 keys are all but κQ, sQ, G (decided by kernel); each partner is the named Pilot.Unfixed.Constants proof."},
+    {"name": "pilot_not_forced", "verdict": "underclaimed by the page", "why": "For every k in openKeys, every v, every b and every z. README says 'on the Pilot's data' without 'for every value and bound' (S3)."},
+    {"name": "frozenKey, frozen_replace_constant", "verdict": "underclaimed by the page", "why": "For every Data d and agreeing p, a partner with the selected log constant equal to any prescribed z (vF and LF moved together). README: 'changes that constant on the full frozen predicate' (S3)."},
+    {"name": "frozen_constant_not_forced, OnFileUnforced, onFile_unforced, NotForced.<name> (24)", "verdict": "matches", "why": "Each of the 24: not forced on Pilot.Fits.Constants v b for all v, b, z, and exp of the constant not forced on Agrees edition1 for every z. The 24 names in the README table match the 24 theorems."},
+    {"name": "candidates_force_constants (with Pilot.Split.P5.constants)", "verdict": "matches", "why": "On the three on-file rows plus the 24 candidate rows (log-linear forward rows), the whole 27-vector is forced. The candidate forward maps are UNTRACED (H_forms), IP3 and Ecan IMPORT (labels on the page: S6)."}
+  ],
+  "fundamental_check": {
+    "result": "matches, with two wording edits",
+    "detail": "Needed, Enough and Independent are defined exactly as the brief's part 3 asks and IsFundamental is exactly their conjunction. three_fundamental and registered_three_fundamental prove it on any nonempty agreeing family (closed under rescaling by forms_at_units and ratio_invariant) with a known positive factor, in each of the three channels. Independent implies Needed here (the dropped reading is a function of the units); both are kept as the brief asks. Nothing on the page or in the reports says 'the only possible anchors' or 'derived': the page says other equivalent readings serve, and M6 makes 'fundamental means exactly these three clauses' explicit. G is not among the three: unique_units fixes the triple from (s, C, y) alone (S9 records this as a difference from established physics). The README rows attach the theorems loosely to the clauses (M5)."
+  },
+  "label_check": {
+    "planck": "OBSERVED, used as the anchor on the page (Enough row, the historical calibration line), in the Lean header, in register anchors[PLANCK].status, in register premise PLANCK.statement and in laws L-CAL.statement. Incomplete in two label fields (register premise PLANCK.label and laws L-CAL.label read 'OBSERVED'): S7. The Millikan route's IMPORT reductions and UNTRACED primitive step are dropped on the page (S6 a).",
+    "C": "HINT everywhere (Lean header, README Enough row, register C-UNIT and anchors C-UNIT.status, laws L-C-UNIT). Correct per msg_872 and the brief. The value of C as a dimensional reading (NotForced.C, T510) is not said next to the label (S6 e).",
+    "forms": "UNTRACED everywhere (Lean header, README 'What survives' and ratio paragraphs, register FORMS, laws L-FORMS). Receipt F2 and F3 omit FORMS from their premises (S11).",
+    "ip3_rp2": "IMPORT everywhere: README GR paragraph and T510 row, register IP3 and RP2, laws L-IP3 and L-RP2, receipt gr. Hq = E UNTRACED (IP3-ENERGY, L-CARRIAGE), correct.",
+    "other": "ROSTER, HIST-RAW OBSERVED; HIST-RED, WINDOWS, ECAN, GR-LOCAL IMPORT; HIST-STEP, MAPS, CAND, AMPL, TURN, VIB UNTRACED; WF, UNIT, RATIO DERIVED (mathematics); SOUND DERIVED as a hypothesis (M10). On the page: CAND (S6 b), HIST-STEP (S6 c) and AMPL (S6 d) are unlabelled where they enter. Author's words labelled HINT; msg_874 recorded as a decision (attribution note M4). New premise KINDS proposed as HINT (the author's rule 7)."
+  },
+  "anchors_as_anchors_check": {
+    "result": "no anchor value presented as derived; the explicit statement asked for in msg_876 is missing (S5)",
+    "detail": "No sentence presents the value of ħ, C or a vibration as derived, and no anchor theorem is presented as deriving a numerical unit: unique_units and three_fundamental are stated for every positive (s, C, y), with 'An actual y needs its own calibrated reading' and D-VIB open. The receipt's stops say the numerical calibration of a vibration is STOPPED AT its identified reading. S5 adds the sentence 'An anchor is an observed value, not a proof' and S6 e adds that the value of C is itself a dimensional reading (not forced on file; T510 names one)."
+  },
+  "rule_of_physics_check": {
+    "result": "PASS",
+    "detail": "No sentence imposes, adopts or proposes a rule of physics, and none says a rule is the author's to make. The not-forced results are stated as what the observations do not decide; 'never a rule' is respected in the obligation test (laws.json). Where derivations stop, Appendix D states the open question; the law-list dispositions for UNTRACED laws say only 'Goes to Chris' without what is not yet understood (M2). The proposed premise KINDS is the author's own rule-7 statement of what may be load-bearing, a scope premise, not a rule of physics."
+  },
+  "not_forced_scope_check": {
+    "on_file_results": "speed_allowed_not_forced is on edition 1 at each prescribed C > 0; double_speed_partner, move_logs_agrees and frozen_replace_constant hold on every Data d of the ledger's row kinds; pilot_not_forced holds for every v, b, z; frozen_constant_not_forced is on edition 1 for every z. Nothing widens them to all observations: the page says 'edition-1 forward maps' and links the census with its missing maps. The page narrows three of them below the Lean (S2, S3). The author's words 'every observation on file' (msg_876) are wider than the forward-mapped rows; the census rows without forward maps are now logged (S8, D-CENSUS).",
+    "general_statement": "ratio_partner, ratios_force_iff_constant and no_ratio_forces_unit: for every index type ι, every family of Ratio rows (numerator and denominator any functions of the World that gain one common positive factor under World.atUnits), every allowed set of joint Option readings, on the state space World (unit triple plus radius, speed, ω and amplitude of every mode of the seven Forms), at every point satisfying the Forms and the readings. Nonemptiness: one agreeing point; the family may be empty. A ratio against an external standard (a laboratory metre) is a dimensional reading, as the page says. The page states it at this scope except the 'nonempty body' wording (S10).",
+    "what_can_force": "Stated: unique_units (the three anchors fix the triple) and candidates_force_constants with the per-constant Pilot.Fixes.Constants.<name>_by_candidates (T506-T512 on their forward maps, UNTRACED, with IP3 and Ecan IMPORT). S4's 'Shown' block says it in one place; S6 b labels the candidate maps; M7 replaces 'needed' with 'fix'."
+  },
+  "observed_step_check": {
+    "result": "carried by the math on a scope premise that the page does not name; S1",
+    "detail": "dimensional_derivation_has_anchor: a sound well-founded derivation whose root forces a unit coordinate that changes under rescaling has a reachable leaf true at p and false at p.atUnits u. fixing_requires_distinguishing_observation: if a set obs of predicates with the ratio data forces such a coordinate, one predicate of obs separates p from p.atUnits u. Neither theorem classifies the leaf. The step to 'an observation carrying dimensional information' uses forms_at_units and ratio_invariant (the Forms and ratio readings are invariant, proved), the invariance of statements that do not mention the units (trivial), and the scope premise KINDS (every underived input is mathematics, a Form or an observation; the author's rule 7). With KINDS the distinguishing leaf is an observation, and since it is not invariant it is not a ratio reading: a dimensional observation. A conventional assignment of a unit's number is excluded by KINDS, not by a theorem. S1 names KINDS on the page, in the receipt and the register, and proposes distinguishing_input_is_observation to carry the step in Lean."
+  },
+  "gr_premises_touched": [
+    {
+      "premise": "One universal locally invariant optical speed c in every local inertial frame (GR-LOCAL), and its identification with the clock-comparison C (RP premise 2).",
+      "status": "IMPORT, comparison only; not used by the ratio proof, the three-anchor theorems or the 24 partners. Not shown false; unproven here. NotForced.C shows the rows on file do not fix C at all.",
+      "deciding_observation": "An independently timed optical transit compared with C = |V|/sqrt(1 - q^2) from a measured speed V and clock ratio 0 < q < 1 (T510), in the same registered units. Named on the page."
+    },
+    {
+      "premise": "No speed exceeds c (the light-cone bound), and the IP3 moving clock q^2 = 1 - V^2/C^2.",
+      "status": "IP3 IMPORT, used only in the T510 candidate inverse and in SPEED-2's [0, C) for carried positive-rest-energy speeds (in review). For internal phase speeds the bound is neither used nor tested: no row reads v_Q, and the rows admit v_Q = 2C at the same C. Not shown false; unproven for internal waves by any row on file. Not derived from the objects (OP-G2). Added to the page by S9.",
+      "deciding_observation": "Electric timing with an indexed wavelength or ruler and an independent C, giving v_Q = ω r / g against C."
+    },
+    {
+      "premise": "One metric shared by every observer, with lengths and times as frame-independent invariants (the merge under attack).",
+      "status": "Not used and not supported: World carries one observer's units, each anchor fixes that observer's units, and no FUND-1 step carries one observer's anchored units to another. No horizon identification. Added to the page by S9.",
+      "deciding_observation": "Not applicable within FUND-1; the cross-frame comparison is the subject of the f dot dr work, not of this unit."
+    },
+    {
+      "premise": "G as a constant that, with ħ and c, sets the natural unit scale (Planck units; a convention of standard physics rather than a premise of GR's field equations).",
+      "status": "Comparison only. unique_units fixes all three units from ħ, C and one internal vibration without G; G is one of the 27 constants, read by the torsion row (Cavendish readings OBSERVED, torsion reduction IMPORT). FUND-1 neither uses nor excludes G as an alternative third reading (G is not in the World model). Recorded as a difference by S9.",
+      "deciding_observation": "None needed for FUND-1's claims; a measured internal vibration (D-VIB) would supply the third anchor named here."
+    },
+    {
+      "premise": "Agreement with standard dimensional analysis as confirmation.",
+      "status": "The ratio result agrees with standard dimensional analysis; agreement is never a result (rule 8) and the page does not present it as one."
+    }
+  ],
+  "obligations_not_required": [
+    {"obligation": "Every internal wave moves at C (common internal speed) or at the speed of light.", "source": "Standard relativistic expectation for massless excitations; the author's msg_860 states it as a guess (HINT).", "test": "No conservation derivation requires it; the rows on file do not force it (speed_allowed_not_forced, ledger partners on every data set of the row kinds).", "disposition": "For the list 'Obligations that we are not required to follow'. Tested as a branch, never imposed."},
+    {"obligation": "The internal C equals the optical c.", "source": "RP premise 2 (IMPORT).", "test": "No conservation derivation in FUND-1; separately testable by optical transit against the T510 clock inverse.", "disposition": "Not required; comparison and candidate interpretation only."},
+    {"obligation": "The IP3 moving clock as a law the objects must satisfy.", "source": "Local special relativity (IMPORT), OPL-0195.", "test": "Enters only the T510 candidate inverse; OP-G2 is the open derivation from the objects.", "disposition": "Not required by FUND-1's theorems."},
+    {"obligation": "No internal phase speed exceeds C.", "source": "The light-cone bound of special and general relativity.", "test": "Not from conservation; no row reads an internal phase speed.", "disposition": "Not required; not tested by the rows on file."},
+    {"obligation": "A fundamental theory must derive its unit scale from mathematics or dimensionless data, without an observed anchor.", "source": "A common expectation of standard physics; also the reading of a 'final theory' that predicts all numbers.", "test": "Proved impossible on the registered Forms: no set of ratio readings forces a unit (no_ratio_forces_unit); a scale-fixing derivation needs a distinguishing input (dimensional_derivation_has_anchor).", "disposition": "Not required: the math shows it cannot be met; the anchors are anchors (msg_75, msg_876)."},
+    {"obligation": "The smallest scale is the Planck length built from G.", "source": "Standard natural units (comparison).", "test": "Not used; the units are fixed without G (unique_units).", "disposition": "Not required."}
+  ],
+  "unfounded_objections_check": [
+    {"objection": "1. The result agrees with general relativity, so general relativity is confirmed.", "where_refuted": "README GR comparison paragraph: the optical speed is IMPORT, comparison only; FUND-1 presents no agreement as a result. S9 keeps the additions to premises neither used nor supported.", "status": "Not raised by the unit; refuted where relevant."},
+    {"objection": "2. A change must move at the speed of light.", "where_refuted": "FUND-1 uses no propagation speed for any change; the double-speed witness shows the rows do not even read an internal phase speed (README edition-1 paragraph; S2).", "status": "Not raised; not applicable."},
+    {"objection": "3. An event horizon is the same surface for every frame and is crossed one way only.", "where_refuted": "README: 'FUND-1 makes no cross-frame horizon comparison'; register GR-LOCAL.", "status": "Not raised; not applicable."},
+    {"objection": "4. No frame can be held at rest below L.", "where_refuted": "FUND-1 uses no frame at rest and no L.", "status": "Not applicable."},
+    {"objection": "5. The premises do not follow from the conservation laws alone.", "where_refuted": "register.json states every premise with its label; the law list sends each UNTRACED law to the author's review; S1 adds the one unstated scope premise (KINDS).", "status": "Answered by the premise table; after S1 no step uses an unlisted premise."},
+    {"objection": "6. The sum over point masses cannot be exact because Einstein's equations are not linear.", "where_refuted": "No sum over sources occurs in FUND-1.", "status": "Not applicable."}
+  ],
+  "known_false_check": {
+    "result": "none stated",
+    "detail": "U-1 (Einstein's field equations from conservation alone): not stated or implied; FUND-1 contains no field equation. U-2 (one source value fixed far away, the same for every frame): not stated; FUND-1 works in one observer's units and makes no cross-frame statement. G appears only as the torsion row's constant and in the S9 comparison sentence."
+  },
+  "terminology_check": {
+    "result": "clean except 'stage', 'weight' and the author's name (M1, M3)",
+    "detail": "No 'mass', 'field' as a thing, 'pull', 'flux', 'fit', 'tune', 'parameter(s)' or the author's quoted noun for an observation in the README section, the Lean or the reports. Lean uses the imported Pilot identifier Pilot.Fits.Constants (a name defined in the Pilot, not authored here; renaming it would change another unit's file, which this round may not do). 'rest energy' is used correctly. 'the Geometry' does not occur in FUND-1's own text. 'stage' occurs as a private Lean helper and in 'kernel stage' (README, receipt), and MIN-1's line 187 also has 'kernel stage' (outside this review). 'carry no experimental weight' (README line 240). The author's words are quoted exactly as archived in the brief, with misspellings kept ('anchanor', 'force', 'geomery', 'contruct'); two passages are missing from the page (M4). The FUND-1 headers name the author, unlike MIN-1 on the same page (M1). Paper 1 is used nowhere. No local user path in any FUND-1 file, including deps.json (searched)."
+  },
+  "numerics_check": {
+    "result": "tests what the receipt says; recomputed in memory byte-identical",
+    "detail": "check_numeric.py was imported with python -I -B and its five checks rerun without writing; the report reproduced numeric.json byte for byte. check_units: 243 exact rational inverses (27 triples × 3 channels × 3 factors), 2,187 two-anchor partners (each omitted reading scaled by 1/7, 2, 11; only the omitted reading changes, positive partner), 81 d-orbits preserving s and C: these test unique_units, replace_anchor and fixed_action_speed_orbit on samples. check_ratios: 405 comparisons including 135 zero-denominator cases, testing Ratio.read's invariance (arithmetic near-identity). check_modes: 216 Form cases across the seven Forms and the zero spin mode, 567 channel readings scaling with their unit, and 5 actions set to half a proposed bound: tests forms_at_units, modal_rescaling, vibration_rescaling and small_action_partner on samples. check_pilot: historical rank 3, full rank 27 and rank 26 after omitting each candidate (a numeric fact not in Lean, reported as numeric only), and the 24 shifts preserving the historical and constraint rows (the Pilot table's log rows, not the Lean predicate). check_frozen: the seed's beat rates 5.29 × (1, 2, 96, 3358) rad/ns lie inside the four windows read from observations.json in exact rationals, and the log arithmetic of the 2C partner at four values of C. Receipt numeric_cases keys differ in name from numeric.json keys (fixed_action_speed_orbits vs fixed_action_and_speed_orbits, ratio_comparisons vs exact_ratio_comparisons, included_absent_ratios vs absent_at_both_points, mode_rescalings vs form_cases, positive_registered_channels vs tagged_readings); the counts agree. Universal claims are left to Lean, as the script's scope line says."
+  },
+  "summary": "FUND-1's Lean is sound and says what the page says, at or beyond the page's strength. Part 1 (derivations end at underived inputs; without them an infinite descent) is proved in full generality and stated for MIN-1's quantities. Part 2 is proved for every family of ratio readings on the seven registered Forms: from every agreeing point every positive unit triple is reached, so no ratio reading, however many, fixes a unit; a sound scale-fixing derivation has a non-invariant underived input. The step from that input to 'an observation' rests on a scope premise the page leaves unnamed (S1; a Lean corollary is proposed). Part 3's IsFundamental is exactly needed, enough and independent and is proved for Planck's action (OBSERVED, used as the anchor), C (HINT) and one registered vibration, in all three channels. Part 4: common internal speed C is allowed by edition 1 at every C and not forced; the 24 Pilot constants are not forced, by name; the T506-T512 readings force all 27 on their forward maps. The page understates three on-file results (the partners hold on every data set of the ledger's row kinds; the Pilot result for every value and bound; any prescribed value) (S2, S3). The page lacks the brief's 'what is shown / not yet shown' part (S4) and the explicit 'anchors are anchors, not proofs' sentence (S5); some labels are incomplete (S6, S7); Appendix D lacks D-CLOCK on the page and two gaps (S8); two GR premises touched are unnamed (S9). No blocking finding, no rule of physics, no known-false entry, no paper-1 use, no local path. If the integrator adopts the proposed Lean additions (distinguishing_input_is_observation, ledger_cannot_force_speed, ledger_cannot_force_constant, no_reachable_underived_infinite_chain, and the private rename prereqDepth), the module needs a rebuild, four new #print axioms lines, a regenerated axioms.txt and updated theorem counts (69 to 73) in the README producer checks and the receipt; each README edit names the wording to use if a Lean addition is not adopted. After the edits, a FUND-1 'Integration and review' paragraph in MIN-1's form is the integrator's to add."
+}

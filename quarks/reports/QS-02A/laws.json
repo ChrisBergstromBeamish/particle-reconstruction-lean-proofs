@@ -1,0 +1,14 @@
+{"unit": "QS-02A",
+ "premise_table": [],
+ "premise_table_note": "QS-02A carries no physical premise: it writes no physics, no Lean statement about the spaces, and no hypothesis. The fixtures' stand-in premises (Quarks.Core.H.EL_1, CO_1 in quarks/tools/fixtures/base) are test data of the guard, labelled as fixtures, and are not premises of the theory.",
+ "law_list": [
+  {"law": "The scheduling, file layout, namespaces, role policy and prompt order of the contract (quarks/reports/contract.json)",
+   "label": "EXPLANATION", "rests_on_it": "execution only: where a hypothesis may enter and which", "criterion": "2 (not load bearing; it helps run the method)",
+   "to_author": false},
+  {"law": "The guard's hypothesis-head policy per role (QS-01_plan.md section 6, transcribed into contract.json roles)",
+   "label": "EXPLANATION", "rests_on_it": "which Lean declarations pass the guard; no physical result", "criterion": "2", "to_author": false}
+ ],
+ "unreviewed_laws_and_imports": "none",
+ "general_relativity_contact": "none. The guard rejects a new general-relativity derivation in the library and a statement of the known-false entries U-1 and U-2 (with their proofs named); it adds no premise of general relativity and no comparison.",
+ "obligations_not_required": "none applied. The guard places no obligation on a physical result: it limits where premises enter and names each rejection; it narrows no claim."
+}

@@ -1,0 +1,333 @@
+{
+  "unit": "SPEED-1",
+  "ledger_sha256": "07452bac0d9a9c22165f6f115790aae24e5dbfbb3f765f6b049edd6720f793ff",
+  "ledger_rows": 14826,
+  "observed_rows": 510,
+  "eligible_whole_rest_energy_rows": 0,
+  "evaluations_are_anchors": false,
+  "comparison_inputs": {
+    "S003M": {
+      "id": "PDG-S003M",
+      "source": "III-pat/properties_leptons.md line 26",
+      "label": "IMPORT",
+      "value": "0.51099895069+-0.00000000016 MeV",
+      "reduction": "the listing's value type AC"
+    },
+    "S004M": {
+      "id": "PDG-S004M",
+      "source": "III-pat/properties_leptons.md line 196",
+      "label": "IMPORT",
+      "value": "105.6583755+-0.0000023 MeV",
+      "reduction": "the listing's value type AC"
+    },
+    "S035M": {
+      "id": "PDG-S035M",
+      "source": "III-pat/properties_leptons.md line 504",
+      "label": "IMPORT",
+      "value": "1776.93+-0.09 MeV",
+      "reduction": "the listing's value type AC"
+    },
+    "S016M": {
+      "id": "PDG-S016M",
+      "source": "III-pat/properties_baryons.md line 30",
+      "label": "IMPORT",
+      "value": "938.27208943+-0.00000029 MeV",
+      "reduction": "the listing's value type V"
+    },
+    "S000M": {
+      "id": "PDG-S000M",
+      "source": "III-pat/properties_bosons.md line 8",
+      "label": "IMPORT",
+      "value": "<1 E-18 eV",
+      "reduction": "the listing's value type L"
+    },
+    "S066MAE": {
+      "id": "PDG-S066MAE",
+      "source": "III-pat/neutrinos.md line 7",
+      "label": "IMPORT",
+      "value": "<0.45 eV",
+      "reduction": "the listing's value type L"
+    },
+    "S066MNE": {
+      "id": "PDG-S066MNE",
+      "source": "III-pat/neutrinos.md line 92",
+      "label": "IMPORT",
+      "value": "<27 eV",
+      "reduction": "the listing's value type L"
+    },
+    "S066MNM": {
+      "id": "PDG-S066MNM",
+      "source": "III-pat/neutrinos.md line 101",
+      "label": "IMPORT",
+      "value": "<0.19 MeV",
+      "reduction": "the listing's value type V"
+    },
+    "S066MNT": {
+      "id": "PDG-S066MNT",
+      "source": "III-pat/neutrinos.md line 118",
+      "label": "IMPORT",
+      "value": "<18.2 MeV",
+      "reduction": "the listing's value type L"
+    },
+    "S067DM3": {
+      "id": "PDG-S067DM3",
+      "source": "III-pat/neutrinos.md line 1236",
+      "label": "IMPORT",
+      "value": "(7.60+-0.17)E-5 eV**2",
+      "reduction": "the listing's value type AC"
+    },
+    "S067DM1": {
+      "id": "PDG-S067DM1",
+      "source": "III-pat/neutrinos.md line 1525",
+      "label": "IMPORT",
+      "value": "-0.00252+-0.00004 eV**2",
+      "reduction": "the listing's value type FC"
+    },
+    "S126M": {
+      "id": "PDG-S126M",
+      "source": "III-pat/properties_bosons.md line 1748",
+      "label": "IMPORT",
+      "value": "125.13+-0.11 GeV",
+      "reduction": "the listing's value type AC"
+    },
+    "S067DM1-NO": {
+      "id": "PDG-S067DM1",
+      "source": "III-pat/neutrinos.md line 1528",
+      "label": "IMPORT",
+      "value": "0.002445+-0.000023 eV**2",
+      "reduction": "the listing's value type FC, assuming normal ordering"
+    }
+  },
+  "C_m_per_s_on_RP2": 299792458.0,
+  "h_SI": 6.62607015e-34,
+  "eV_J": 1.602176634e-19,
+  "hbar_c_MeV_fm": 197.3269804593025,
+  "line_at_one_MeV": {
+    "m": 6.199209921660014e-13,
+    "fm": 619.9209921660014
+  },
+  "periodic_at_one_MeV_per_action_ratio": {
+    "m": 1.973269804593025e-13,
+    "fm": 197.3269804593025
+  },
+  "twisted_common_phase_at_one_MeV_per_action_ratio": {
+    "m": 9.866349022965125e-14,
+    "fm": 98.66349022965125
+  },
+  "doublet_at_one_MeV_per_action_ratio": {
+    "m": 3.4178035585966293e-13,
+    "fm": 341.7803558596629
+  },
+  "scalar_inventory_S126M_conditional_per_unit_sI_over_hbar": {
+    "m": 1.576975788854012e-18,
+    "fm": 0.0015769757888540118
+  },
+  "historical_action_J_s": 1.0454926408892946e-34,
+  "historical_electron_CAP": {
+    "m": 1.2027106419718206e-12,
+    "fm": 1202.7106419718205
+  },
+  "historical_line_one_MeV": {
+    "m": 6.145838760312966e-13,
+    "fm": 614.5838760312965
+  },
+  "historical_fractional_uncertainties_oil_slope": [
+    0.0018852115626309173,
+    0.005
+  ],
+  "historical_with_exact_statvolt": {
+    "ratio_300_over_299_792458": 1.0006922855944562,
+    "historical_action_J_s": 1.0462164203836923e-34,
+    "historical_line_one_MeV": {
+      "m": 6.150093435952581e-13,
+      "fm": 615.0093435952581
+    },
+    "historical_electron_CAP": {
+      "m": 1.2035432612235571e-12,
+      "fm": 1203.543261223557
+    }
+  },
+  "rate_bounds_without_speed_c": {
+    "electric_vQ_over_LQ_max_per_s_at_sQ_hbar": 2.4711799309702034e+20,
+    "spin_sS_OmegaS_max_eV_on_S066MAE": 0.2598076211353316
+  },
+  "evaluated_tag_bounds": {
+    "S003M": {
+      "evaluated_MeV": 0.51099895069,
+      "standard_uncertainty_MeV": 1.6e-10,
+      "unit_charge_CAP_central": {
+        "m": 1.213155117694321e-12,
+        "fm": 1213.1551176943208
+      },
+      "linearized_uncertainty_fm_from_energy_only": 3.7985365443313006e-07,
+      "one_action_doublet_CAP_per_sS_over_hbar": {
+        "m": 6.68847471013704e-13,
+        "fm": 668.847471013704
+      }
+    },
+    "S004M": {
+      "evaluated_MeV": 105.6583755,
+      "standard_uncertainty_MeV": 2.3e-06,
+      "unit_charge_CAP_central": {
+        "m": 5.867220551446027e-15,
+        "fm": 5.867220551446026
+      },
+      "linearized_uncertainty_fm_from_energy_only": 1.27719238578733e-07,
+      "one_action_doublet_CAP_per_sS_over_hbar": {
+        "m": 3.2347682258247756e-15,
+        "fm": 3.234768225824775
+      }
+    },
+    "S035M": {
+      "evaluated_MeV": 1776.93,
+      "standard_uncertainty_MeV": 0.09,
+      "unit_charge_CAP_central": {
+        "m": 3.4887192639327463e-16,
+        "fm": 0.3488719263932746
+      },
+      "linearized_uncertainty_fm_from_energy_only": 1.7670067687187854e-05,
+      "one_action_doublet_CAP_per_sS_over_hbar": {
+        "m": 1.923431738220768e-16,
+        "fm": 0.19234317382207677
+      }
+    },
+    "S016M": {
+      "evaluated_MeV": 938.27208943,
+      "standard_uncertainty_MeV": 2.9e-07,
+      "unit_charge_CAP_central": {
+        "m": 6.607049268007143e-16,
+        "fm": 0.6607049268007142
+      },
+      "linearized_uncertainty_fm_from_energy_only": 2.04209877849619e-10,
+      "one_action_doublet_CAP_per_sS_over_hbar": {
+        "m": 3.642657174927737e-16,
+        "fm": 0.3642657174927737
+      }
+    }
+  },
+  "spin_endpoint_comparisons": {
+    "S066MAE": {
+      "upper_eV": 0.45,
+      "coverage_percent": 90,
+      "conditional_lower_per_sS_over_hbar": {
+        "m": 7.595119019103621e-07,
+        "fm": 759511901.910362
+      }
+    },
+    "S066MNE": {
+      "upper_eV": 27,
+      "coverage_percent": 90,
+      "conditional_lower_per_sS_over_hbar": {
+        "m": 1.2658531698506035e-08,
+        "fm": 12658531.698506033
+      }
+    },
+    "S066MNM": {
+      "upper_eV": 190000.0,
+      "coverage_percent": 90,
+      "conditional_lower_per_sS_over_hbar": {
+        "m": 1.7988439782087523e-12,
+        "fm": 1798.843978208752
+      }
+    },
+    "S066MNT": {
+      "upper_eV": 18200000.0,
+      "coverage_percent": 95,
+      "conditional_lower_per_sS_over_hbar": {
+        "m": 1.877914043184961e-14,
+        "fm": 18.77914043184961
+      }
+    }
+  },
+  "flavour_windows": {
+    "units": "rad/ns",
+    "maximum": 5.298958333333333,
+    "minimum_length": {
+      "m": 0.1777379108134951,
+      "fm": 177737910813495.1
+    },
+    "witness_gaps": [
+      1,
+      2,
+      96,
+      3358
+    ],
+    "witness_spacing": 5.29
+  },
+  "finite_joint_witness": {
+    "electric_length": {
+      "m": 4.852620470777284e-12,
+      "fm": 4852.620470777283
+    },
+    "spin_radius_per_sS_over_hbar": {
+      "m": 0.0001,
+      "fm": 100000000000.0
+    },
+    "tables": {
+      "particles_summary.md": {
+        "counts": {
+          "point": 78,
+          "blank": 9,
+          "scheme": 13,
+          "limit": 1,
+          "range": 8,
+          "pole": 1
+        },
+        "distinct_point_values": 39,
+        "minimum_point_MeV": 0.51099895069,
+        "greatest_unit_charge_weighted_floor_fm": 1213.1551176943208,
+        "central_locations_checked": 87,
+        "least_remaining": {
+          "entry": "S003",
+          "whole": "e-",
+          "remaining_MeV": 0.3832492095996965
+        }
+      },
+      "all_particles_2026.md": {
+        "counts": {
+          "limit": 2,
+          "blank": 153,
+          "point": 622,
+          "scheme": 12,
+          "range": 305,
+          "approx": 75,
+          "pole": 1
+        },
+        "distinct_point_values": 309,
+        "minimum_point_MeV": 0.51099895069,
+        "greatest_unit_charge_weighted_floor_fm": 1213.1551176943208,
+        "central_locations_checked": 1000,
+        "least_remaining": {
+          "entry": "S003",
+          "whole": "e-",
+          "remaining_MeV": 0.3832492095996965
+        }
+      }
+    },
+    "neutrinos_evaluated_orderings": {
+      "normal": {
+        "witness_eV": [
+          0.01,
+          0.0132664991614216,
+          0.051195702944680815
+        ],
+        "shared_doublet_floor_eV": 0.003417803558596629,
+        "upper_on_effective_eV_for_all_weights": 0.051195702944680815
+      },
+      "inverted": {
+        "witness_eV": [
+          0.050438080851673964,
+          0.05118593556827891,
+          0.009999999999999992
+        ],
+        "shared_doublet_floor_eV": 0.003417803558596629,
+        "upper_on_effective_eV_for_all_weights": 0.05118593556827891
+      }
+    },
+    "photon": {
+      "internal_spin_eV": 0,
+      "externally_carried_helicity": true
+    }
+  },
+  "result": "PASS"
+}

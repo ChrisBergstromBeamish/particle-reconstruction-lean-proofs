@@ -1,0 +1,5 @@
+# source: G. Homa, G. Goldhaber, L.M. Lederman, Phys. Rev. 93 (1954) 554, doi:10.1103/PhysRev.93.554; HEPData ins944934 (doi:10.17182/hepdata.26417.v1) Table 1 (reaction keyword PI+ P --> X; observable SIG). Description: 'Due to flux, scanning efficiency, doubtful and background events, and thesmall uncertainty in the density of hydrogen in the emulsion'. mb columns computed by this agent (1 mb = 1e-27 cm^2).
+T_pi_MeV,T_pi_low_MeV,T_pi_high_MeV,sigma_cm2,uncertainty_cm2,sigma_mb_computed,uncertainty_mb_computed
+151.0,75.0,227.0,1.52e-25,3.1e-26,152,31
+188.0,179.0,197.0,1.59e-25,3.4e-26,159,34
+168.0,168.0,168.0,1.55e-25,2.4e-26,155,24

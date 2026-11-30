@@ -1,0 +1,2 @@
+G13 the kernel replay did not run (give --kernel for a producing unit)
+guard_quarks audit QS-04: 1 problems (codes G13)

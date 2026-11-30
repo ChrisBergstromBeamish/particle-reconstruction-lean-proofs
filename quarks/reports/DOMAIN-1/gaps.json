@@ -1,0 +1,94 @@
+{
+  "unit": "DOMAIN-1",
+  "appendix": "Appendix D. Open Gaps and What Is Required to Close Each",
+  "gaps": [
+    {
+      "id": "DOMAIN-D1",
+      "parts": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "label": "UNTRACED",
+      "exact_gap": "Which objects in an independently specified physical preparation make their own repeats, and what does their trip sum leave? TRIP-1-D1–D3 and D8 are inherited.",
+      "why_it_matters": "The two tested domains admit different waves and different correlated endpoints.",
+      "current_status": "Both readings of msg_865 have Lean predicates. Lossless constant phase on open trips and the survival reading yield the single-wave whole-turn equivalence.",
+      "closes_it": "Construct the trip routes and their return multipliers on the actual preparations, derive their survival observable, then compare the surviving set with DSpace or DJoint on waves on which they differ.",
+      "targets": [
+        "SpaceDomain_goal",
+        "JointDomain_goal"
+      ]
+    },
+    {
+      "id": "DOMAIN-D2",
+      "parts": [
+        2,
+        3,
+        4
+      ],
+      "label": "UNTRACED",
+      "exact_gap": "The physically selected cycle and independently fixed local action unit on each relevant complete wave. QS-05-D1–D2, QS-03-D1–D2 and QS-04-D1 supply the respective upstream domains.",
+      "why_it_matters": "For the up flavour wave the common phase and time repeat read Q_F and 4Q_F/3. An electric value-plane circuit and a colour boundary circuit have different meanings from a full time repeat.",
+      "current_status": "Flavour time-repeat lattice, electric signed thirds and the marked colour sign are calculated in their own variables. Electric model units have s_Q=1. The flavour lattice is given for every s_F>0. Each local unit s_a is left free. The author's msg_864 (HINT) points to where the unit comes from: the minimum positive action from the wave's self-interference in the past and future, and an anchor for 'what small is', tied to Planck's constant; not yet used here (integration round, review R14).",
+      "closes_it": "Derive each compared cycle from the Geometry and the physical preparation, identify which clock repeats realize it, and measure the action or an equivalent step on independently tagged preparations, following msg_864's pointer for the local unit. No local unit is inferred by reuse of the same reading.",
+      "targets": [
+        "SpaceDomain_goal"
+      ]
+    },
+    {
+      "id": "DOMAIN-D3",
+      "parts": [
+        4
+      ],
+      "label": "UNTRACED",
+      "exact_gap": "The common traversal on which the complete return U is the product of seven physical returns, including the single colour circuit's sign as its entire contribution.",
+      "why_it_matters": "A product return admits the two-negative example. A single colour line's boundary condition does not determine a joint traversal or its phase.",
+      "current_status": "On PRODUCT-RETURN every extra profile is classified. With an electric half turn and five unit returns exactly the half-integer colour lines pass jointly.",
+      "closes_it": "Obtain U on a timed joint traversal and derive or separately test U=∏u_a. Relate the colour clock and the marked boundary circuit to this traversal and identify any dynamical phase in that circuit.",
+      "targets": [
+        "ProductReturn_goal"
+      ]
+    },
+    {
+      "id": "DOMAIN-D4",
+      "parts": [
+        5,
+        6
+      ],
+      "label": "UNTRACED",
+      "exact_gap": "Which photon-separated part owns a tested repeat, or when the complete particle–photon return is the GT return of jaction(joint b φ).",
+      "why_it_matters": "Part ownership gives k placements for one unit. The joint return passes at every incoming split.",
+      "current_status": "The occupied b_l construct the ORTH-TRIPS witnesses on PART-OWNS-TRIP and D-SPACE; with D-SPACE, PART-OWNS-TRIP is equivalent to ORTH-TRIPS (partOwns_dSpace_iff_orthTrips), so TRIP-1's TRIP-DOMAIN is carried as this one premise. With PHOTON-JOINT-RETURN, CE's concrete 3/4,1/4 shares survive and fail the three part conditions.",
+      "closes_it": "Derive the supported changed waves and their physical trip domain on the common-time component event maps of I-03, including the transfer to actual recipients. Compare a resolved one-unit split under distinguishable tags.",
+      "targets": [
+        "TaggedDomain_goal",
+        "JointDomain_goal"
+      ]
+    },
+    {
+      "id": "DOMAIN-D5",
+      "parts": [
+        6
+      ],
+      "label": "UNTRACED",
+      "exact_gap": "The physical bin-to-action readout and the actual constrained transfer from an incoming joint split p to terminal recipient actions q.",
+      "why_it_matters": "For an unchanged CE split, direct local-unit readout registers zero bins. A terminal whole-unit transfer gives exactly one. The arrival dots give only the detector-side observation.",
+      "current_status": "One-bin detection, one-bin placement and integral terminal actions are mathematically equivalent at fixed positive total s. DIRECT-DELIVERY, the identity transfer, meets the integrality exactly at one-place incoming vectors. A supported example realizes either occupied bin. Neither reading alone implies the localized-count constraint. The separate fringe odds are unspecified.",
+      "closes_it": "Derive the supported interaction (p,q) and establish the response per recipient, with independently fixed bin registration, gain, efficiency, coincidence window and uncertainty where measured. A spatial fringe prediction also requires an outcome distribution.",
+      "targets": [
+        "Readout_goal",
+        "DetectorTransfer_goal"
+      ]
+    },
+    {
+      "id": "DOMAIN-GUARD",
+      "kind": "tooling",
+      "parts": [],
+      "exact_gap": "The frozen quark guard contract has no DOMAIN-1 unit policy for this CollapseFromObservation side proof.",
+      "why_it_matters": "The requested quark audit stops at G5 before its kernel branch.",
+      "current_status": "Retain the actual G5 result. The separate freeze check, full dependency extraction, direct module kernel replay and axiom scan have their own outcomes in receipt.json.",
+      "closes_it": "A session-owned guard contract that covers the CollapseFromObservation side proof, or a side-proof-specific guard provided by the session. The current frozen QS contract and protected paths are preserved."
+    }
+  ]
+}

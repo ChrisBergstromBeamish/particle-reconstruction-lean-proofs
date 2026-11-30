@@ -1,0 +1,43 @@
+{
+ "unit": "QS-06",
+ "root": ".",
+ "srcDir": "quarks",
+ "freeze_sha256": "b3d66baaacef30befb984b0334710ea5d0db86aeb6adb26583c2e0776d902e6d",
+ "frozen_files_checked": 194,
+ "modules_on_disk": [
+  "Quarks",
+  "Quarks.Core.Evidence",
+  "Quarks.Core.Premises",
+  "Quarks.Core.Types",
+  "Quarks.Up.Colour",
+  "Quarks.Up.Electric",
+  "Quarks.Up.Flavour",
+  "Quarks.Up.Spin",
+  "Quarks.Up.Targets.Anti",
+  "Quarks.Up.Targets.ChargeCoupling",
+  "Quarks.Up.Targets.Colour",
+  "Quarks.Up.Targets.Constants",
+  "Quarks.Up.Targets.Electric",
+  "Quarks.Up.Targets.Export",
+  "Quarks.Up.Targets.Flavour",
+  "Quarks.Up.Targets.GravCoupling",
+  "Quarks.Up.Targets.Inertia",
+  "Quarks.Up.Targets.Spin",
+  "Quarks.Up.Targets.Wholes"
+ ],
+ "unit_modules": [
+  "Quarks.Up.Spin"
+ ],
+ "declarations_read": 1681,
+ "unit_declarations": 164,
+ "problems": [
+  {
+   "code": "G4",
+   "message": "the root imports Quarks.Up.Spin, which is not a certified module of a unit that has passed"
+  }
+ ],
+ "codes": [
+  "G4"
+ ],
+ "passed": false
+}

@@ -1,0 +1,635 @@
+{
+  "unit": "QS-06",
+  "status": "PASS",
+  "exact_subdivisions": {
+    "units": "spin action units for Q, Sx, Sy, Sz, in that order",
+    "coherent_thirds": [
+      {
+        "quadratures": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "whole": [
+          "1",
+          "0",
+          "0",
+          "1/2"
+        ],
+        "summed": [
+          "1/3",
+          "0",
+          "0",
+          "1/6"
+        ],
+        "cross": [
+          "2/3",
+          "0",
+          "0",
+          "1/3"
+        ]
+      },
+      {
+        "quadratures": [
+          1,
+          2,
+          3,
+          -1
+        ],
+        "whole": [
+          "15",
+          "1",
+          "-7",
+          "-5/2"
+        ],
+        "summed": [
+          "5",
+          "1/3",
+          "-7/3",
+          "-5/6"
+        ],
+        "cross": [
+          "10",
+          "2/3",
+          "-14/3",
+          "-5/3"
+        ]
+      }
+    ],
+    "first_axial_readings": [
+      "1/18",
+      "1/8"
+    ],
+    "first_reading_partitions": [
+      [
+        "1/3",
+        "1/3",
+        "1/3"
+      ],
+      [
+        "1/2",
+        "1/4",
+        "1/4"
+      ]
+    ]
+  },
+  "phase_checks": {
+    "angular_units": "radians",
+    "tolerance": 2e-14,
+    "turns": [
+      {
+        "full_turns": 0,
+        "sign": 1,
+        "amplitude_error": 0.0,
+        "equal_arm_share": 1.0,
+        "cosine_share": 1.0
+      },
+      {
+        "full_turns": 1,
+        "sign": -1,
+        "amplitude_error": 3.872673214540387e-16,
+        "equal_arm_share": 3.749399456654644e-33,
+        "cosine_share": 3.749399456654644e-33
+      },
+      {
+        "full_turns": 2,
+        "sign": 1,
+        "amplitude_error": 7.745346429080774e-16,
+        "equal_arm_share": 1.0,
+        "cosine_share": 1.0
+      }
+    ],
+    "unit_phase_sum_abs": 3.1401849173675503e-16,
+    "cancelled_action_exact": 0,
+    "complete_packet_tests": [
+      {
+        "action_over_unit": "0",
+        "distance_from_one": 0.0,
+        "phase_returns": true,
+        "positive_packet_test": false
+      },
+      {
+        "action_over_unit": "-1",
+        "distance_from_one": 2.4492935982947064e-16,
+        "phase_returns": true,
+        "positive_packet_test": false
+      },
+      {
+        "action_over_unit": "1/3",
+        "distance_from_one": 1.7320508075688772,
+        "phase_returns": false,
+        "positive_packet_test": false
+      },
+      {
+        "action_over_unit": "1/2",
+        "distance_from_one": 2.0,
+        "phase_returns": false,
+        "positive_packet_test": false
+      },
+      {
+        "action_over_unit": "1",
+        "distance_from_one": 2.4492935982947064e-16,
+        "phase_returns": true,
+        "positive_packet_test": true
+      },
+      {
+        "action_over_unit": "2",
+        "distance_from_one": 4.898587196589413e-16,
+        "phase_returns": true,
+        "positive_packet_test": true
+      }
+    ]
+  },
+  "wave_checks": {
+    "units": "Q and spin in spin action units, ω per spin-clock time, energy in action/time",
+    "inputs": {
+      "Omega_S": 2.0,
+      "s_S": 4,
+      "storage": 3.0
+    },
+    "profiles": [
+      {
+        "quadratures": [
+          [
+            2.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "modal_action": 4.0,
+        "modal_energy": 13.856406460551018,
+        "quadrature": [
+          {
+            "eta_cells": 32,
+            "measure": 1.0004017081549652,
+            "action": 4.001606832619862,
+            "energy": 13.861972692024736,
+            "recovered_pair": [
+              [
+                2.000803416309931,
+                9.456096411371987e-18
+              ],
+              [
+                7.772381317040995e-19,
+                -9.23269299263887e-19
+              ]
+            ],
+            "max_relative_error": 0.00040170815496543
+          },
+          {
+            "eta_cells": 64,
+            "measure": 1.0001004058641836,
+            "action": 4.000401623456735,
+            "energy": 13.857797725016171,
+            "recovered_pair": [
+              [
+                2.0002008117283676,
+                1.3532458231474164e-17
+              ],
+              [
+                1.000542545896798e-18,
+                4.6187387098481863e-20
+              ]
+            ],
+            "max_relative_error": 0.0001004058641838057
+          },
+          {
+            "eta_cells": 128,
+            "measure": 1.0000251001429512,
+            "action": 4.000100400571806,
+            "energy": 13.85675425833397,
+            "recovered_pair": [
+              [
+                2.000050200285903,
+                2.0996383513603288e-17
+              ],
+              [
+                1.1142695041796541e-18,
+                -3.263594378623455e-19
+              ]
+            ],
+            "max_relative_error": 2.5100142951428595e-05
+          },
+          {
+            "eta_cells": 256,
+            "measure": 1.0000062749530494,
+            "action": 4.000025099812198,
+            "energy": 13.856493408850993,
+            "recovered_pair": [
+              [
+                2.000012549906099,
+                1.4889128937957503e-17
+              ],
+              [
+                -4.553527054573788e-19,
+                -6.485570702694731e-19
+              ]
+            ],
+            "max_relative_error": 6.274953049612009e-06
+          }
+        ],
+        "error_ratios": [
+          4.000843558599845,
+          4.000210850515934,
+          4.00005271003272
+        ]
+      },
+      {
+        "quadratures": [
+          [
+            1.0,
+            2.0
+          ],
+          [
+            3.0,
+            -1.0
+          ]
+        ],
+        "modal_action": 15.0,
+        "modal_energy": 51.96152422706631,
+        "quadrature": [
+          {
+            "eta_cells": 32,
+            "measure": 1.0004017081549652,
+            "action": 15.006025622324483,
+            "energy": 51.98239759509276,
+            "recovered_pair": [
+              [
+                1.0004017081549654,
+                2.000803416309931
+              ],
+              [
+                3.0012051244648963,
+                -1.0004017081549654
+              ]
+            ],
+            "max_relative_error": 0.00040170815496543
+          },
+          {
+            "eta_cells": 64,
+            "measure": 1.0001004058641836,
+            "action": 15.001506087962758,
+            "energy": 51.96674146881064,
+            "recovered_pair": [
+              [
+                1.0001004058641838,
+                2.0002008117283676
+              ],
+              [
+                3.0003012175925514,
+                -1.0001004058641838
+              ]
+            ],
+            "max_relative_error": 0.0001004058641838057
+          },
+          {
+            "eta_cells": 128,
+            "measure": 1.0000251001429512,
+            "action": 15.000376502144272,
+            "energy": 51.96282846875239,
+            "recovered_pair": [
+              [
+                1.0000251001429512,
+                2.000050200285903
+              ],
+              [
+                3.000075300428854,
+                -1.0000251001429514
+              ]
+            ],
+            "max_relative_error": 2.5100142951428595e-05
+          },
+          {
+            "eta_cells": 256,
+            "measure": 1.0000062749530494,
+            "action": 15.000094124295742,
+            "energy": 51.96185028319122,
+            "recovered_pair": [
+              [
+                1.0000062749530494,
+                2.000012549906099
+              ],
+              [
+                3.0000188248591484,
+                -1.0000062749530494
+              ]
+            ],
+            "max_relative_error": 6.2749530494565765e-06
+          }
+        ],
+        "error_ratios": [
+          4.000843558599845,
+          4.000210850515934,
+          4.000052710131802
+        ]
+      }
+    ],
+    "method": "Endpoint-free midpoint Haar quadrature. Eight angles on each phase circle integrate the degree-one cross harmonics exactly. Halving the radial step gives second-order convergence.",
+    "error_measure": "Relative errors for measure, action and energy. Each complex coefficient error is divided by the largest magnitude in the input pair, including at an unoccupied coefficient.",
+    "relative_tolerance": 1e-05,
+    "omega_1": 3.4641016151377544,
+    "omega_3": 7.745966692414834,
+    "ratio": 2.23606797749979,
+    "beat_over_Omega": 2.14093253863854,
+    "deviation_from_frozen_decimal": 5.386385399930305e-07,
+    "normalized_gradient_exact": 3,
+    "affine_bound_witnesses": [
+      {
+        "slope": "-2/3",
+        "trial_bound": "100",
+        "time": "155",
+        "displacement": "-101"
+      },
+      {
+        "slope": "5/7",
+        "trial_bound": "100",
+        "time": "434/3",
+        "displacement": "317/3"
+      }
+    ]
+  },
+  "scalar_branch_against_controls": {
+    "units": "Q and S in spin action units, E in action per spin-clock time; Omega_S = 2, I = 3",
+    "method": "Finite differences of the wave itself (step 1e-5 for first derivatives, 1e-3 for the Laplacian and the time acceleration), Hopf-chart midpoint quadrature with 256 eta cells and 8 x 8 phases; the left-turn generators act on (z1, z2) by exp(i t sigma/2).",
+    "relative_tolerance": 1e-05,
+    "cases": [
+      {
+        "wave": "control_axial",
+        "Q": 4.000025099012111,
+        "E": 13.856493405789154,
+        "S": [
+          -3.352116345108606e-19,
+          -1.0694618149777639e-20,
+          2.0000125494972885
+        ],
+        "laplace_probes": [
+          {
+            "probe": [
+              0.4,
+              0.3,
+              1.1
+            ],
+            "laplacian": [
+              -2.316085328550934,
+              0.7164491492818426
+            ],
+            "ratio": [
+              -2.999996473121498,
+              -3.307160117613684e-11
+            ],
+            "wave_equation_residual": 1.7031282071411252e-06
+          },
+          {
+            "probe": [
+              1.0,
+              2.2,
+              -0.7
+            ],
+            "laplacian": [
+              0.8369399872901635,
+              1.1498074517125514
+            ],
+            "ratio": [
+              -2.999999281951518,
+              -5.157216214830279e-11
+            ],
+            "wave_equation_residual": 4.327003333388336e-06
+          },
+          {
+            "probe": [
+              0.9,
+              -1.4,
+              0.2
+            ],
+            "laplacian": [
+              -0.27809488326960635,
+              -1.61236179485415
+            ],
+            "ratio": [
+              -2.9999982348052385,
+              6.663403690958725e-11
+            ],
+            "wave_equation_residual": 2.6937571886958148e-06
+          }
+        ],
+        "left_turn_change": 0.276495447943741,
+        "target": {
+          "Q": 4.0,
+          "E": 13.856406460551018,
+          "S": [
+            0.0,
+            0.0,
+            2.0
+          ],
+          "laplacian_ratio": -3,
+          "invariant": false
+        }
+      },
+      {
+        "wave": "control_generic",
+        "Q": 15.000094121295803,
+        "E": 51.96185027167374,
+        "S": [
+          1.0000062747486245,
+          -7.000043923242644,
+          -2.500015686870926
+        ],
+        "laplace_probes": [
+          {
+            "probe": [
+              0.4,
+              0.3,
+              1.1
+            ],
+            "laplacian": [
+              -2.115153917792023,
+              -0.3551491827487294
+            ],
+            "ratio": [
+              -2.9999963861632746,
+              5.117007548588092e-06
+            ],
+            "wave_equation_residual": 1.4737950854572743e-05
+          },
+          {
+            "probe": [
+              1.0,
+              2.2,
+              -0.7
+            ],
+            "laplacian": [
+              -3.9858112845143556,
+              0.11856685663752486
+            ],
+            "ratio": [
+              -2.999997253470177,
+              8.769247644262202e-07
+            ],
+            "wave_equation_residual": 4.853189257909884e-06
+          },
+          {
+            "probe": [
+              0.9,
+              -1.4,
+              0.2
+            ],
+            "laplacian": [
+              -1.352970932021874,
+              0.5405234045984476
+            ],
+            "ratio": [
+              -2.9999955828399827,
+              -3.7927512271784934e-07
+            ],
+            "wave_equation_residual": 2.8498404753883318e-06
+          }
+        ],
+        "left_turn_change": 0.694683265841428,
+        "target": {
+          "Q": 15.000000000000004,
+          "E": 51.96152422706633,
+          "S": [
+            1.0,
+            -7.0,
+            -2.5000000000000004
+          ],
+          "laplacian_ratio": -3,
+          "invariant": false
+        }
+      },
+      {
+        "wave": "scalar_constant",
+        "Q": 0.0,
+        "E": 0.0,
+        "S": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "laplace_probes": [
+          {
+            "probe": [
+              0.4,
+              0.3,
+              1.1
+            ],
+            "laplacian": [
+              0.0,
+              0.0
+            ],
+            "ratio": [
+              0.0,
+              0.0
+            ],
+            "wave_equation_residual": 0.0
+          },
+          {
+            "probe": [
+              1.0,
+              2.2,
+              -0.7
+            ],
+            "laplacian": [
+              0.0,
+              0.0
+            ],
+            "ratio": [
+              0.0,
+              0.0
+            ],
+            "wave_equation_residual": 0.0
+          },
+          {
+            "probe": [
+              0.9,
+              -1.4,
+              0.2
+            ],
+            "laplacian": [
+              0.0,
+              0.0
+            ],
+            "ratio": [
+              0.0,
+              0.0
+            ],
+            "wave_equation_residual": 0.0
+          }
+        ],
+        "left_turn_change": 0.0,
+        "target": {
+          "Q": 0,
+          "E": 0,
+          "S": [
+            0,
+            0,
+            0
+          ],
+          "laplacian": 0,
+          "invariant": true
+        }
+      }
+    ]
+  },
+  "measured": {
+    "edition": 1,
+    "observed_as_reported": [
+      {
+        "row": "SPIN-H01a",
+        "classification": "ROSTER-H01a-CLS",
+        "B": 1,
+        "twice_j": 1,
+        "k": 1,
+        "h": 0,
+        "turn_sign": -1
+      },
+      {
+        "row": "SPIN-H01b",
+        "classification": "ROSTER-H01b-CLS",
+        "B": 1,
+        "twice_j": 1,
+        "k": 1,
+        "h": 0,
+        "turn_sign": -1
+      },
+      {
+        "row": "SPIN-H15a",
+        "classification": "ROSTER-H15a-CLS",
+        "B": 0,
+        "twice_j": 0,
+        "k": 0,
+        "h": 0,
+        "turn_sign": 1
+      },
+      {
+        "row": "SPIN-H15b",
+        "classification": "ROSTER-H15b-CLS",
+        "B": 0,
+        "twice_j": 0,
+        "k": 0,
+        "h": 0,
+        "turn_sign": 1
+      },
+      {
+        "row": "SPIN-H15c",
+        "classification": "ROSTER-H15c-CLS",
+        "B": 0,
+        "twice_j": 0,
+        "k": 0,
+        "h": 0,
+        "turn_sign": 1
+      }
+    ],
+    "degree_three_capacity": {
+      "whole": "H06a",
+      "B": 1,
+      "proposed_degree": 3,
+      "sign": -1,
+      "measured_twice_j": null
+    }
+  }
+}

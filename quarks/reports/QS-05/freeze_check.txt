@@ -1,0 +1,3 @@
+G1 CHANGED frozen file README.md (manifest freeze.json)
+G1 frozen files: 194 checked, 1 changed or missing
+exit 1

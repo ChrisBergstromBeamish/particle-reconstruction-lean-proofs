@@ -1,0 +1,17 @@
+{
+ "unit": "SPEED-1",
+ "root": ".",
+ "srcDir": "quarks",
+ "run_in": "the producer's writable copy of the project; the two paths are written relative to the project root in the review round (review finding R14)",
+ "problems": [
+  {
+   "code": "G5",
+   "message": "unknown unit SPEED-1"
+  }
+ ],
+ "codes": [
+  "G5"
+ ],
+ "passed": false,
+ "applies": "The Quarks guard registers QS units. SPEED-1 is a side proof, not a quark unit, so G5 is the expected return."
+}

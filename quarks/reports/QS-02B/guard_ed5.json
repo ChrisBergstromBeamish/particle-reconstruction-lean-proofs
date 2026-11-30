@@ -1,0 +1,96 @@
+{
+ "unit": "QS-02B",
+ "root": ".",
+ "srcDir": "quarks",
+ "freeze_sha256": "178507d6260e44c5cc1b1bd1436f780b9a438b495e5ab98403b615e3dc4f7a61",
+ "frozen_files_checked": 194,
+ "modules_on_disk": [
+  "Quarks",
+  "Quarks.Core.Evidence",
+  "Quarks.Core.Premises",
+  "Quarks.Core.Types",
+  "Quarks.Up.Colour",
+  "Quarks.Up.Electric",
+  "Quarks.Up.Flavour",
+  "Quarks.Up.Targets.Anti",
+  "Quarks.Up.Targets.ChargeCoupling",
+  "Quarks.Up.Targets.Colour",
+  "Quarks.Up.Targets.Constants",
+  "Quarks.Up.Targets.Electric",
+  "Quarks.Up.Targets.Export",
+  "Quarks.Up.Targets.Flavour",
+  "Quarks.Up.Targets.GravCoupling",
+  "Quarks.Up.Targets.Inertia",
+  "Quarks.Up.Targets.Spin",
+  "Quarks.Up.Targets.Wholes"
+ ],
+ "unit_modules": [
+  "Quarks.Core.Evidence",
+  "Quarks.Core.Premises",
+  "Quarks.Core.Types",
+  "Quarks.Up.Targets.Anti",
+  "Quarks.Up.Targets.ChargeCoupling",
+  "Quarks.Up.Targets.Colour",
+  "Quarks.Up.Targets.Constants",
+  "Quarks.Up.Targets.Electric",
+  "Quarks.Up.Targets.Export",
+  "Quarks.Up.Targets.Flavour",
+  "Quarks.Up.Targets.GravCoupling",
+  "Quarks.Up.Targets.Inertia",
+  "Quarks.Up.Targets.Spin",
+  "Quarks.Up.Targets.Wholes"
+ ],
+ "declarations_read": 1008,
+ "unit_declarations": 1008,
+ "problems": [
+  {
+   "code": "G4",
+   "message": "module Quarks.Up.Colour belongs to QS-04, which has not run before QS-02B"
+  },
+  {
+   "code": "G4",
+   "message": "module Quarks.Up.Electric belongs to QS-03, which has not run before QS-02B"
+  },
+  {
+   "code": "G4",
+   "message": "module Quarks.Up.Flavour belongs to QS-05, which has not run before QS-02B"
+  },
+  {
+   "code": "G4",
+   "message": "the root imports Quarks.Core.Types, which is not a certified module of a unit that has passed"
+  },
+  {
+   "code": "G4",
+   "message": "the root imports Quarks.Core.Premises, which is not a certified module of a unit that has passed"
+  },
+  {
+   "code": "G4",
+   "message": "the root imports Quarks.Core.Evidence, which is not a certified module of a unit that has passed"
+  },
+  {
+   "code": "G4",
+   "message": "the root imports Quarks.Up.Electric, which is not a certified module of a unit that has passed"
+  },
+  {
+   "code": "G4",
+   "message": "the root imports Quarks.Up.Colour, which is not a certified module of a unit that has passed"
+  },
+  {
+   "code": "G14",
+   "message": "module Quarks.Up.Colour is on disk but was not read (give the reader every module of the library)"
+  },
+  {
+   "code": "G14",
+   "message": "module Quarks.Up.Electric is on disk but was not read (give the reader every module of the library)"
+  },
+  {
+   "code": "G14",
+   "message": "module Quarks.Up.Flavour is on disk but was not read (give the reader every module of the library)"
+  }
+ ],
+ "codes": [
+  "G4",
+  "G14"
+ ],
+ "passed": false
+}

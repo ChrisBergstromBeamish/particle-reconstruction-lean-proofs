@@ -1,0 +1,68 @@
+{
+  "unit": "SPEED-2",
+  "status": "PASS",
+  "modes": {
+    "indices": [
+      "electric n=2",
+      "colour k=-2",
+      "flavour n=3",
+      "spin degree=0",
+      "spin degree=1",
+      "inertia n=4",
+      "gravity n=2 F=9/4",
+      "charge coupling n=2"
+    ],
+    "ruler_tick_changes": 32,
+    "internal_speed_in_C_units": 2
+  },
+  "frozen_observations": {
+    "edition": 1,
+    "frozen_beat_rates_rad_per_ns_exact": {
+      "K": "529/100",
+      "D": "529/50",
+      "Bd": "12696/25",
+      "Bs": "888191/50"
+    },
+    "window_comparisons": 48,
+    "synthetic_total_readbacks": 4
+  },
+  "finite_energy": {
+    "exact_signed_clock_energy_momentum_cases": 128,
+    "excluded_boundary_or_exterior": 4,
+    "approaches_exceeding_each_energy_ratio": {
+      "1": {
+        "abs_beta": "15/17",
+        "H_over_E": "17/8"
+      },
+      "10": {
+        "abs_beta": "483/485",
+        "H_over_E": "485/44"
+      },
+      "100": {
+        "abs_beta": "40803/40805",
+        "H_over_E": "40805/404"
+      },
+      "1000": {
+        "abs_beta": "4008003/4008005",
+        "H_over_E": "4008005/4004"
+      }
+    }
+  },
+  "photon": {
+    "exact_directed_secants": 64,
+    "fixed_nonzero_momentum_limits": 2,
+    "abs_beta_errors_at_E_over_C_abs_p_one_thousandth": [
+      4.999996250365513e-07,
+      4.999996250365513e-07
+    ]
+  },
+  "units": {
+    "exact_vibration_inverses": 216,
+    "channels": [
+      "size",
+      "time",
+      "energy"
+    ]
+  },
+  "interpretation": "Dimensionless examples and frozen evaluated windows. No new physical anchor or GR input."
+}

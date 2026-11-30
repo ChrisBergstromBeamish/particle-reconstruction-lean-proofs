@@ -1,0 +1,332 @@
+{
+  "unit": "DOMAIN-1",
+  "reviewer": "One independent Claude agent (Opus 5.5), the single independent review of the Iron Man protocol. The reviewer did not produce the unit.",
+  "protocol": "Iron Man protocol items 1 to 4, G.1, G.2 and reviewer orientation items 1, 5 and 6, under the message reports/quarks/dispatch/DOMAIN-1_codex_message.md (rules 7 to 10, the standing note on paper 1, the unfounded objections, the words and evidence rules, the obligation test, the author's premise on the Collapse). The author's audit text (PHYSICS_FINAL_REVIEW_PROMPT.md) is applied to all prose Codex wrote for DOMAIN-1.",
+  "date": "2026-11-30",
+  "verdict": {
+    "value": "READY",
+    "sentence": "Every one of the 45 theorems proves what the page states at the strength stated, the build, the axiom set and my own recomputations all pass, and no finding is blocking; five major findings (the D-SPACE branch's premise is equivalent to ORTH-TRIPS and the page does not say so, the asymmetric 'D-JOINT alone' sentence of Part 6, the missing speed-of-light comparison for the event parts, the I-03 end states not carried at full strength, and 'Physical selection goes to Chris' against msg_865's 'The science can tell us' and rule 10) and twelve minor ones are prose, label, docstring and numeric-check repairs for the one consolidated round of edits."
+  },
+  "integration_check": {
+    "sources_match_receipt": "All five Domain modules, DOMAIN.md, README.md and every report file match the receipt's sha256 values. Every input listed in inputs_sha256 matches, including TripsMath, TripsWholeTurn, TripsFibreData, Joint, Bridge, Admission, Placements and the three Quarks.Up modules, which are therefore unchanged. Only the root CollapseFromObservation.lean differs, as expected: the integrator kept the existing header and added the DOMAIN-1 import block (lines 23 to 30).",
+    "build_in_real_project": "The five Domain .olean files exist under .lake/build/lib/lean/CollapseFromObservation/ (built 30 Nov 08:28). My own Lean file review_work/ReviewChecks.lean, importing CollapseFromObservation.DomainObservation, compiled against them with lake env lean.",
+    "axioms": "I reran quarks/reports/DOMAIN-1/Axioms.lean in the real project: 70 #print axioms results, the set {propext, Classical.choice, Quot.sound} (11 helpers use propext alone); the output lines are identical to axioms.txt. No sorry, admit, axiom declaration or native_decide in the five Domain modules.",
+    "counts": "Theorems by module: DomainReadings 11, DomainWaves 15, DomainCollapse 13, DomainObservation 6 (45). Definitions: 4, 3, 5, 2 (14). DomainTargets: 6 definitions, no theorem. These match the page and the receipt.",
+    "numeric_rerun": "numeric_check.py rerun in the real project reproduces numeric.json exactly.",
+    "guard": "G5 unknown unit DOMAIN-1, expected for this side proof (brief); not a finding."
+  },
+  "premise_audit": {
+    "author_setup_in_his_words": {
+      "msg_865": "Quoted in full and word for word at the top of DOMAIN.md and in the DomainReadings docstring. Unchanged.",
+      "msg_855": "Quoted in full and word for word. Unchanged.",
+      "msg_714": "Quoted word for word in Part 5 and in the DomainCollapse and DomainObservation docstrings. Unchanged.",
+      "msg_856": "Only one sentence is quoted (Part 6). It is word for word, but the message's last sentence, which bears directly on what A08 and A09 can distinguish, is left out (finding R11).",
+      "msg_112": "The sentence quoted as HINT, 'Only afterwards do we look at it and ask whether it looks like three smaller patterns inside', is version 0.1's child's explanation, written by the session, which the author pasted back and called 'an important point'. His own sentences in the same message are not quoted (finding R10). Archive: PHYSICS_SPRINT_ONE_v0.1/wp10_gr/chris_words_2026-11-12/msg_112_2026-11-16_....txt; DECISIONS.md RL-952.",
+      "msg_864": "Not cited. It is the author's pointer, in the same dispatch, to what 'interfere with itself in the past and future' referred to before (a minimum positive action and a minimum distance in space and time) and to where the local unit comes from (finding R14)."
+    },
+    "readings_labels": "D-SPACE and D-JOINT are labelled HINT (msg_865), D-JOINT as the allowed reading, in the page's Part 1 table, the premise table and laws.json. The page says the Lean predicates are the session's mathematical readings (premise table, first row). Correct.",
+    "labels_checked": [
+      {"id": "ANCHOR-EXT (AP1 OQ1–OQ4)", "label_on_page": "OBSERVED", "verdict": "Correct at the quotation level, as TRIP-1 carries it."},
+      {"id": "PAP1-1 (AP1 law L1)", "label_on_page": "IMPORT", "verdict": "Correct. I checked that 'PAP1' names the AP1 (all-possible-paths) laws, not paper 1: AP1_RESULT_FOR_CHRIS_v0.1.md row 1 '(PAP1-1, with OQ1 to OQ4) ... import, observed' and line 23 'the sum itself is an import (law L1)'. AP1's own label is 'import, observed'; the page gives the IMPORT half for the physical interpretation and ANCHOR-EXT the observed half, consistent with WHOLE_TURN.md."},
+      {"id": "ROUTE-TURN, TRIP-PHASE, EXIST-READING", "label_on_page": "UNTRACED", "verdict": "Correct, as in TRIP-1. laws.json adds the reversal clause to TRIP-PHASE ('Reversal of that same phase uses its inverse'), which is what both_repeats_iff needs."},
+      {"id": "FLAVOUR-FORM (P1–P3), UP-N1, FLAVOUR-TIME", "label_on_page": "UNTRACED", "verdict": "Correct; FLAVOUR-TIME is the session's temporal reading of msg_865."},
+      {"id": "ELECTRIC-FORM (P1–P6), TURN-Q", "label_on_page": "UNTRACED", "verdict": "Correct (QS-03-D2; TRIP-1 TURN-Q)."},
+      {"id": "CC-P01, COLOUR-CIRCUIT, PRODUCT-RETURN", "label_on_page": "UNTRACED", "verdict": "Correct. PRODUCT-RETURN is named and labelled wherever the general classification uses it; one theorem instantiates it without the name (finding R8)."},
+      {"id": "GT-TURN, C-LIFT/C-DOMAIN, JOINT, TAGS, TAG-KEPT, PARTS, Q-KEPT", "label_on_page": "UNTRACED (with PARTS DERIVED for eigenchannels and tag orthogonality DERIVED for disjoint supports)", "verdict": "Correct, consistent with the README premise table of COLLAPSE-1. Q-KEPT is kept separate from the RP energy and momentum balances; no conversion is made."},
+      {"id": "PART-OWNS-TRIP, PHOTON-JOINT-RETURN", "label_on_page": "UNTRACED", "verdict": "Labels correct. The page does not say that PART-OWNS-TRIP with D-SPACE is equivalent to ORTH-TRIPS (finding R1), nor that the photon is not one of the internal spaces msg_865 names as carriers (finding R17)."},
+      {"id": "I03-TIME/SPACE, OPL-0005, OPL-0007, CE/DY premises", "label_on_page": "UNTRACED; RP balances IMPORT", "verdict": "Labels correct; the end states are carried short of the plan's full-strength text (finding R4)."},
+      {"id": "AP1 A08, A09", "label_on_page": "OBSERVED", "verdict": "Correct as observations; the page's wording of A08 goes beyond the quoted extract (finding R12)."},
+      {"id": "LOCAL-UNIT-READOUT, DETECTOR-TRANSFER", "label_on_page": "UNTRACED", "verdict": "Correct by origin. DETECTOR-TRANSFER has the content of the definite-outcome clause of the textbook measurement postulate at the recipients; the page does not state this comparison (finding R9)."},
+      {"id": "Textbook measurement postulate, composite quantization", "label_on_page": "IMPORT, comparison only, criterion 2, nothing rests on it", "verdict": "Correct: no proof, premise or Lean hypothesis is the textbook postulate or a composite quantization rule. See R9 for the two named premises whose content coincides with them."}
+    ],
+    "premises_used_but_missing": [
+      "DIRECT-DELIVERY (my name): the terminal action of bin l is the incoming part's own action. Used by dSpace_one_click (readout on fun l => action (b l)) and ce_direct_readout (ReadsLocalUnit 1 ceShares). The page says 'the parts as recipients' and 'the unchanged CE split delivered to those bins', but no ID or label appears in the premise table, the law list or laws.json (finding R6)."
+    ],
+    "claims_leaning_on_unreviewed_laws_or_imports": "Every physical statement is marked PROVED ON its premises and every premise is UNTRACED, HINT, IMPORT or OBSERVED with its name. The status lines of Parts 1, 2, 3 and 5 list fewer premises than the register (finding R7). No claim leans on an IMPORT without saying so.",
+    "rule_10": "No rule of physics is proposed. Two dispositions read as if the selection of a reading were the author's to make (finding R5).",
+    "measurement_postulate_and_composite_rules": "Neither enters a proof or a premise as the textbook rule. PRODUCT-RETURN (a rule that combines the returns of several spaces) is named and labelled UNTRACED wherever the general classification uses it; it is not taken as given. DETECTOR-TRANSFER is a named premise whose content at the terminal recipients coincides with the definite-outcome clause of the postulate (R9).",
+    "product_return_unnamed_use": "One place: two_negative_returns states DJoint (∏ a, u a) and proves it through electric_colour_joint_only _ rfl, so PRODUCT-RETURN is instantiated by rfl without its name; the theorem has no docstring (finding R8). The section heading of Part 4 on the page does name PRODUCT-RETURN.",
+    "paper_1_and_known_false": "No reference to paper 1, its Appendix A or the Photon Thought Experiment. No statement of PHYSICS_KNOWN_FALSE entries U-1 or U-2.",
+    "words": "No 'mass', 'field' holding energy, 'pull', 'flux', 'fit', 'tune', 'parameters', 'record' or 'shape' in DOMAIN.md, README Part 6, the Domain modules or the reports."
+  },
+  "claim_audit": [
+    {
+      "part": 1,
+      "statement_on_page": "PROVED as predicates and equivalences. D-SPACE: u_a = 1 for each of the seven spaces; D-JOINT: U = 1. For A_0 ≠ 0 and |u| = 1 the average of A_0 u^n has a nonzero limit exactly when u = 1; the reversed repeat has the inverse multiplier and both averages survive exactly when the forward multiplier is one. With u_a = exp(2πiJ_a/s_a), s_a > 0, D-SPACE tests J_a ∈ s_aℤ once per space; a joint multiplier of the same form has the same test on its own cycle. Physical trip survival PROVED ON the opened-route sum, ROUTE-TURN, TRIP-PHASE, EXIST-READING.",
+      "lean": "DSpace, DJoint, singleReturn, dSpace_single_iff, both_repeats_iff, dSpace_iff_trip_waves, dJoint_iff_trip_wave, dSpace_iff_lattices, dJoint_iff_lattice (DomainReadings.lean).",
+      "status_found": "PROVED (mathematics); physical survival PROVED ON PAP1-1 (IMPORT), ANCHOR-EXT (OBSERVED), ROUTE-TURN, TRIP-PHASE with its reversal clause, EXIST-READING (UNTRACED).",
+      "at_strength": "At strength. both_repeats_iff is exact but adds nothing beyond the forward test, since u⁻¹ = 1 iff u = 1; the page says exactly this ('Both averages survive exactly when the forward multiplier is one'). dSpace_iff_lattices keeps a separate unit s_a for each space. The register's phrase 'are distinct predicates' (claim 1) has no theorem in Part 1; their separation is proved in Part 4 under PRODUCT-RETURN (two_negative_returns). The status line names 'the opened-route sum' without its label (R7).",
+      "why": "The predicates are a faithful mathematical reading of msg_865 in TRIP-1's whole-unit form (turnFactor, WaveExists), as the task asked."
+    },
+    {
+      "part": 2,
+      "statement_on_page": "PROVED ON D-SPACE and FLAVOUR-TIME for the QS-05 fixed-end wave: one test E_F/ω₁ = Σ_{n∈S} nJ_n ∈ s_Fℤ; the whole passes while single-mode tests fail exactly when the weighted sum is on the lattice and some J_n is off it; the converse class is empty; the up preparation has modal actions 2Q_F/3, Q_F/3, time-repeat reading 4Q_F/3, lattice Q_F = 3ms_F/4; modes on their own periods pass every fourth step, on the shared period every second; at Q_F = 3s_F/4 the orbit actions are s_F/2, s_F/4 and contribute s_F/2 each.",
+      "lean": "FlavourTime, ModeByMode, flavour_time_iff, flavour_repeats, flavour_wave_lattice, modes_imply_weighted_turn, flavour_domain_difference, up_flavour_time, up_modal_lattice, up_modes_at_step, up_shared_period_modes, up_first_step (DomainWaves.lean), on QS-05's wave_return, wave_energy_modal, candidate_cycles, example_modes, example_wave.",
+      "status_found": "PROVED ON D-SPACE, FLAVOUR-TIME, FLAVOUR-FORM (P1–P3), UP-N1 for the label, and the TRIP-1 trip premises for the survival reading.",
+      "at_strength": "At strength. flavour_wave_lattice holds for every finite set of positive indices, every amplitude and phase and every clock reading; up_flavour_time for every δ and τ with Q_F ≥ 0. flavour_domain_difference proves both the exact whole-only class and the emptiness of the converse for every J : ℕ → ℝ (integer weights n). The fourth table row (the common-phase cycle, Q_F = zs_F) carries no Lean name of its own; it is wholeTurn_iff applied to QS-05's example_wave sum of actions Q_F, which is correct. The status line omits FLAVOUR-FORM and the trip premises (R7). Task item 2 delivered in full.",
+      "why": "The single condition is on the energy of the whole wave over T_F; no action or energy of two spaces is combined. The comparison with mode-by-mode tests is exact in both directions."
+    },
+    {
+      "part": 3,
+      "statement_on_page": "PROVED ON D-SPACE and TURN-Q for QS-03's preparation, s_Q = 1: at every clock reading J = 2/3, 2/3, −1/3, total J_Q = 1, return +1; the three modal values are off the lattice and all occur in this passing wave. 'It makes no measurement of separated quarks.'",
+      "lean": "proton_electric_dSpace (reusing Quarks.Up.Electric.Closed.thirds_proton_closed), proton_modal_thirds_fail (DomainWaves.lean).",
+      "status_found": "PROVED ON D-SPACE, TURN-Q, ELECTRIC-FORM (P1–P6) and the trip premises.",
+      "at_strength": "The mathematics is at strength (every τ; the six other entries are unit spectators, which the page says). Two prose points: the status line omits ELECTRIC-FORM (R7), and the sentence 'It makes no measurement of separated quarks' adds a caveat built on a textbook object while the derived consequence is left unsaid: on D-SPACE with TURN-Q and the trip premises, an electric wave whose whole circulation is 2/3 or −1/3 fails its own test, so a third survives only as a mode of a passing whole (R13). Task item 3 delivered.",
+      "why": "The thirds are QS-03's circles; J_n is the circle's built-in circulation, confirmed by recomputation of ε(X, V) at 203 clock readings."
+    },
+    {
+      "part": 4,
+      "statement_on_page": "PROVED ON PRODUCT-RETURN: every D-SPACE pass passes D-JOINT; the extra waves are exactly ∏u_a = 1 with some u_a ≠ 1, equivalently Σx_a ∈ ℤ with some x_a ∉ ℤ. Electric half unit u_Q = −1, colour line u_C = e^{2πim} = −1 exactly at m ∈ ℤ + 1/2, five unit returns: exactly the half-integer lines restore U = +1 while both local returns fail. COLOUR-CIRCUIT is a physical identification; QS-04 proves the sign on a spatial circuit; the common temporal traversal and its physical product return still require a derivation.",
+      "lean": "ProductReturn, dSpace_imp_dJoint, product_joint_only_iff, turnFactor_add, product_turnFactors, phase_joint_only_iff (DomainReadings.lean); colour_line_sign (reusing Quarks.Up.Colour.Closed.twisted_return_closed), electricColour, electric_colour_joint_only, two_negative_returns (DomainWaves.lean).",
+      "status_found": "PROVED ON PRODUCT-RETURN for the classification; the example also on COLOUR-CIRCUIT, CC-P01, ELECTRIC-FORM and TURN-Q.",
+      "at_strength": "At strength. The classification is exact for arbitrary specified returns; only dimensionless turns are added (product_turnFactors), never actions or energies of different spaces. The stop is stated as what is not yet understood (a common temporal traversal and its product return), which is the rule-10 form. two_negative_returns uses PRODUCT-RETURN by rfl without the name (R8). Task item 4 delivered, including the label of the combining premise.",
+      "why": "Recomputed by my own routes: the colour sign on m = b/8 and 5000 random reals; the electric–colour product; the classification on 6^7 = 279,936 profiles (46,655 joint-only, 0 space-only) and on an irregular grid."
+    },
+    {
+      "part": 5,
+      "statement_on_page": "D-SPACE · PROVED ON PART-OWNS-TRIP: the occupied parts are the ORTH-TRIPS witnesses; ORTH-TRIPS ⇔ FibreDataOrth ⇔ WHOLES-ARE-PARTS ⇒ FIBRE-DATA; one unit lands in one part; exactly k passing action vectors for k canonical tags, including 0 for k = 0. D-JOINT · PROVED ON PHOTON-JOINT-RETURN: every nonnegative one-unit split passes; at CE's (3/4, 1/4) the joint wave passes while ORTH-TRIPS, WHOLES-ARE-PARTS and FIBRE-DATA fail.",
+      "lean": "PartOwnsTrip, TaggedSpacePass, tagged_pass_of_dSpace, orthTrips_of_tagged_pass, dSpace_collapse_chain, dSpace_one_unit, tagged_pass_iff_orthTrips, spot, spot_mem, tagged_placements_iff, tagged_placement_count, PhotonJointReturn, dJoint_photon_iff, dJoint_all_shares, ceShares, ce_mem, ce_no_full_bin, ce_joint_split (DomainCollapse.lean).",
+      "status_found": "PROVED ON the stated premises in each branch. D-SPACE branch: PART-OWNS-TRIP, JOINT, TAGS, TAG-KEPT, PARTS, Q-KEPT, GT-TURN and I03 at its end state. D-JOINT branch: PHOTON-JOINT-RETURN with the same tag premises.",
+      "at_strength": "The theorems are at strength and nothing is narrower than its proof. The premise of the D-SPACE branch is, however, equivalent to the first link of its conclusion: for orthonormal tags and orthogonal parts, (there is a tested relation with PART-OWNS-TRIP and D-SPACE on it) ⇔ TaggedSpacePass ⇔ ORTH-TRIPS. The module proves the second equivalence (tagged_pass_iff_orthTrips, listed in the register but not on the page); I proved the first (review_work/ReviewChecks.lean, partOwns_dSpace_iff_taggedPass and partOwns_dSpace_iff_orthTrips, standard axioms). So the branch carries TRIP-1's stop as one named premise rather than deriving ORTH-TRIPS from D-SPACE, and the page should say so (R1). The D-JOINT branch is disclosed exactly: under PHOTON-JOINT-RETURN and Q-KEPT every split passes. tagged_placement_count is exact, including k = 0 (ShareSet 0 s is empty for s > 0). Task item 5 delivered.",
+      "why": "Recomputed: one-unit placements on a grid of sixths for k = 0..7 give 0..7; the 2×2 joint wave at CE's split has joint action 1, part actions 3/4 and 1/4, occupation trace 1 and determinant 3/16, so no one-term decomposition of action 1 exists and FIBRE-DATA fails."
+    },
+    {
+      "part": 6,
+      "statement_on_page": "A08 and A09 OBSERVED; LOCAL-UNIT-READOUT UNTRACED: bin i registers exactly when q_i = s. For s > 0, q ≥ 0, Σq = s: one registered bin ⇔ q = s e_j ⇔ every q_i on the lattice. D-SPACE with part ownership and the parts as recipients: exactly one registered place. D-JOINT with the unchanged CE split: the whole passes and zero bins register; 'Thus D-JOINT alone does not imply the localized-count constraint.' D-JOINT with DETECTOR-TRANSFER: exactly one bin, either occupied CE bin can receive the unit.",
+      "lean": "ReadsLocalUnit, one_click_iff_placement, dSpace_one_click, ce_direct_readout, DetectorTransfer, terminal_units_iff_one_click, dJoint_transfer_one_click, supported_transfer_example (DomainObservation.lean).",
+      "status_found": "PROVED ON LOCAL-UNIT-READOUT and, by row, PART-OWNS-TRIP with direct delivery (D-SPACE), PHOTON-JOINT-RETURN with direct delivery (D-JOINT, zero clicks), PHOTON-JOINT-RETURN with DETECTOR-TRANSFER (D-JOINT, one click).",
+      "at_strength": "Each theorem is at strength; the readout equivalence is exact and recomputed. Three points of exactness: (a) the sentence 'D-JOINT alone does not imply' has no counterpart for D-SPACE, although D-SPACE without part ownership leaves the same zero-click endpoint (my dSpace_without_ownership_no_click), and each branch's extra premise is, on the readout, equivalent to the constraint at the terminal recipients (R2); (b) direct delivery of the parts to the bins is a premise without an ID or label (R6); (c) the formal constraint 'exactly one' is the idealized form of the extracts, which give localized counts (A08, at the row's reading) and strong, not strict, anticorrelation (A09) (R12). Task item 6 delivered: the observations are OBSERVED, the readout premise is named, the reading that meets them is proved on named premises, and D-JOINT's extra premise is named.",
+      "why": "DETECTOR-TRANSFER assumes integral terminal actions, which terminal_units_iff_one_click shows to be equivalent to one click on the readout; what it assumes and what it derives are both visible in the Lean, and need one sentence on the page."
+    }
+  ],
+  "reuse_inspection": [
+    {"declaration": "Trips.geomAvg, geomAvg_limit_ne_zero_iff (TripsMath)", "use": "both_repeats_iff", "faithful": true, "why": "Applied to u and u⁻¹ with |u| = |u⁻¹| = 1; the hypothesis of the reused theorem is met."},
+    {"declaration": "Trips.turnFactor, turnFactor_eq_one_iff, turnFactor_div_eq_one_iff (TripsMath); wholeTurn_iff, wholeTurn_iff_nat, wholeTurn_pos_ge (Admission)", "use": "lattice tests throughout", "faithful": true, "why": "turnFactor x = e^{2πix}; turnFactor_div_eq_one_iff carries no s ≠ 0 hypothesis and is used only where s > 0 is in scope or the equivalence holds trivially; wholeTurn_iff is called with s ≠ 0 from 0 < s."},
+    {"declaration": "TripRoutes, EachTrip, WaveExists, waveExists_iff (TripsWholeTurn)", "use": "dSpace_iff_trip_waves, dJoint_iff_trip_wave", "faithful": true, "why": "One TripRoutes per space with its own multiplier; the reused equivalence is applied entry by entry with its hypotheses |u_a| = 1 and EachTrip."},
+    {"declaration": "SurvivesOwnTrips, survivesOwnTrips_iff (TripsFibreData)", "use": "orthTrips_of_tagged_pass", "faithful": true, "why": "Applied to the nonzero enumerated parts, which is the hypothesis survivesOwnTrips_iff needs."},
+    {"declaration": "OrthTrips, FibreDataOrth, orthTrips_iff_fibreDataOrth, fibreDataOrth_iff_wholesAreParts, fibreDataOrth_imp_fibreData, fibreData_of_wholesAreParts, orthTrips_one_unit_placement, observation_orthTrips_iff_placement, exists_nonzero_enum (TripsFibreData)", "use": "dSpace_collapse_chain, dSpace_one_unit, tagged_pass_iff_orthTrips, tagged_placements_iff, ce_joint_split", "faithful": true, "why": "Hypotheses TagsOrthonormal, PartsOrthogonal, 0 < s and the action total are passed as the reused theorems require. The page's chain 'ORTH-TRIPS ⇔ FibreDataOrth ⇔ WHOLES-ARE-PARTS ⇒ FIBRE-DATA' matches these declarations exactly."},
+    {"declaration": "SurvivesJointTrips (TripsFibreData)", "use": "dJoint_photon_iff", "faithful": true, "why": "PhotonJointReturn's whole is turnFactor(jaction/s), so DJoint whole ⇔ WholeTurn s (jaction) = SurvivesJointTrips."},
+    {"declaration": "jointTrips_not_fibreData (TripsFibreData)", "use": "not used", "faithful": true, "why": "DOMAIN-1 proves ce_joint_split instead, which names CE's actual split rather than an existential witness; this is stronger and consistent with TRIP-1."},
+    {"declaration": "TripsColour.lean", "use": "prose only (Part 4, σe^{iA/s_C} as TRIP-1's separate candidate)", "faithful": true, "why": "Matches TRIP-1's TRIP-SIGN fifth candidate; no Lean dependence."},
+    {"declaration": "action, ShareSet (Basic); joint, jaction, occ, TagsOrthonormal, PartsOrthogonal, occ_joint_orthonormal, jaction_joint_orthonormal (Joint)", "use": "Parts 5 and 6", "faithful": true, "why": "GT(1) action and the joint wave with zero-pairing tags, as COLLAPSE-1 defines them."},
+    {"declaration": "FibreData, WholesAreParts, partsOf, stdTags, commonTag, action_partsOf, action_sum_partsOf, partsOf_orthogonal, stdTags_orthonormal, observation_admissible_iff_placement (Bridge)", "use": "tagged_placements_iff, tagged_placement_count, dJoint_all_shares, ce_joint_split", "faithful": true, "why": "ce_joint_split uses observation_admissible_iff_placement's second component at s = 1 for stdTags 2, exactly the case it states."},
+    {"declaration": "WholeTurn (Admission); WholeUnitVectors, wholeUnitVectors_one (Placements)", "use": "terminal_units_iff_one_click", "faithful": true, "why": "Converts integral terminal actions (via wholeTurn_iff_nat and q ≥ 0) into membership of WholeUnitVectors k 1 s, then into a one-place vector."},
+    {"declaration": "Quarks.Up.Electric.Closed.thirds_proton_closed (QS-03)", "use": "proton_electric_dSpace", "faithful": true, "why": "The goal is destructured for J₁, J₂, J₃ and their sum at every τ; the energies are not used. The values are the circles' built-in circulations, which I recomputed from ε(X, V)."},
+    {"declaration": "Quarks.Up.Colour.Closed.twisted_return_closed (QS-04)", "use": "colour_line_sign", "faithful": true, "why": "The frozen goal is exp(2πi m) = −1 ⇔ m ∈ ℤ + 1/2; colour_line_sign only rewrites turnFactor into that form. QS-04 proves the sign on the marked spatial circuit, which the page states."},
+    {"declaration": "Quarks.Up.Flavour: wave, modeFreq, modeAction, waveEnergy, exampleAmp, Lemma.wave_return, Lemma.wave_energy_modal, Lemma.candidate_cycles, Lemma.example_modes, Lemma.example_wave, Lemma.modeFreq_pos (QS-05)", "use": "flavour_repeats, flavour_wave_lattice, up_flavour_time", "faithful": true, "why": "wave_energy_modal needs positive indices (hS), supplied; example_wave gives E = 4ω₁Q_F/3 for every δ and τ. These lemmas rest on Flavour.lean's own profile_orth and integral_sq_sum, not on the provisional pilot closures named in QS-05-D4 (deps.json shows no Pilot or Patterns use in the Domain modules; the transitive chain was checked by reading the proofs)."}
+  ],
+  "recomputations": [
+    {"item": "Flavour modal actions on the up preparation", "route": "J_n = I ω_n A_n²/2 with A_n = sqrt(2c_n/(I ω_n)), at non-unit constants I = 1.7, v = 2.3, L = 1.9, s_F = 1.3 and Q_F = 3ms_F/4 for m = 1, 2, 3, 4, 7", "value": "J₁ = 2Q_F/3, J₂ = Q_F/3; largest error 4.4e-16", "target": "2Q_F/3 at mode 1, Q_F/3 at mode 2", "pass": true},
+    {"item": "Flavour energy of the two-mode wave", "route": "my own 40-point Gauss–Legendre quadrature of I/2·(1/L)∫₀ᴸ(u_t² + v²u_ξ²)dξ from the wave itself (√2 sin profiles), random phases and clock readings, non-unit constants", "value": "|E/ω₁ − 4Q_F/3| ≤ 3.6e-15", "target": "E_F/ω₁ = 4Q_F/3", "pass": true},
+    {"item": "Flavour energy of a general wave", "route": "60-point Gauss–Legendre on modes {1, 3, 4} with arbitrary amplitudes", "value": "E/ω₁ = 2.4703020957801773", "target": "Σ nJ_n = 2.4703020957801787", "pass": true},
+    {"item": "Time repeat", "route": "u(τ ± 2π/ω₁, ξ) − u(τ, ξ) at three places, several clock readings", "value": "≤ 4.4e-15", "target": "0", "pass": true},
+    {"item": "Lattice under D-SPACE on the time repeat", "route": "exact scan of Q_F/s_F in steps of 1/12 for (4/3)Q_F ∈ ℤ", "value": "0, 3/4, 3/2, 9/4, 3, ...", "target": "Q_F = 3ms_F/4", "pass": true},
+    {"item": "First positive step", "route": "exact fractions", "value": "orbit actions 1/2, 1/4 (units s_F); time-repeat contributions 1/2, 1/2; total 1", "target": "s_F/2, s_F/4; s_F/2 each", "pass": true},
+    {"item": "Mode-by-mode lattices", "route": "exact, m = 0..80 on the time-repeat lattice", "value": "own periods pass exactly when 4 | m; shared period exactly when 2 | m", "target": "every fourth step; every second step", "pass": true},
+    {"item": "Converse class (modes pass, whole fails)", "route": "exhaustive grid of sixths in [0, 2] on modes 1..4 (13⁴ cases) and 20,000 random rationals on random index sets", "value": "converse 0 (grid), 0 (random); whole-only 4,712 on the grid", "target": "converse empty", "pass": true},
+    {"item": "Electric thirds", "route": "ε(X, V) = X₁V₂ − X₂V₁ of QS-03's circles circX/circV (μ = 1) at 203 clock readings; returns by cmath", "value": "J = 2/3, 2/3, −1/3 to 3.3e-16; total 1; e^{2πi·1} = 1; |e^{2πiJ_n} − 1| = √3 for each third", "target": "2/3, 2/3, −1/3 at every reading, total 1, whole passes, each third fails", "pass": true},
+    {"item": "Colour sign", "route": "cmath e^{2πim} on m = b/8, b = −80..80, against exact half-integer test; 5000 random reals", "value": "−1 exactly at m ∈ ℤ + 1/2", "target": "e^{2πim} = −1 ⇔ m ∈ ℤ + 1/2", "pass": true},
+    {"item": "Electric half unit with colour line", "route": "complex product of (e^{iπ}, e^{2πim}, 1, 1, 1, 1, 1) for m = b/4", "value": "product +1 and D-SPACE failing exactly at half-integer m; at m = 1/2 the tuple is (−1, −1, 1, 1, 1, 1, 1)", "target": "product +1, fails D-SPACE", "pass": true},
+    {"item": "D-JOINT-only profiles under PRODUCT-RETURN", "route": "6⁷ = 279,936 profiles in sixths, by complex product with tolerance and by exact residue sum; and 4⁷ profiles on the non-group set {0, 1/3, 1/2, 2/3}", "value": "joint-only 46,655 by both routes, space-only 0; irregular set: space-only 0, complex and exact tests agree on every profile", "target": "6⁶ − 1 = 46,655; space-only 0", "pass": true},
+    {"item": "k placements", "route": "all one-unit share vectors on a grid of sixths, k = 0..7, occupied parts tested whole", "value": "0, 1, 2, 3, 4, 5, 6, 7", "target": "k, including 0 at k = 0", "pass": true},
+    {"item": "3/4–1/4 split", "route": "explicit 2×2 joint wave with partsOf and stdTags; occupation matrix; all splits t/100 and all three-part splits in twelfths", "value": "joint action 1 at every split; parts 3/4, 1/4 not whole; occ trace 1, determinant 3/16", "target": "every split survives D-JOINT; ORTH-TRIPS, WHOLES-ARE-PARTS, FIBRE-DATA fail at (3/4, 1/4)", "pass": true},
+    {"item": "Readout equivalence (Part 6)", "route": "all one-unit terminal vectors on a grid of twelfths, k = 1..5 (2,380 vectors)", "value": "exactly one bin at s ⇔ one-place vector ⇔ every q_i whole, on every vector", "target": "the three conditions equivalent", "pass": true},
+    {"item": "Producer's colour_eighths check", "route": "the same assertion on m = b/97", "value": "true for every m", "target": "it is an identity and checks nothing about the sign (finding R15)", "pass": true}
+  ],
+  "reviewer_lean_checks": {
+    "file": "quarks/reports/DOMAIN-1/review_work/ReviewChecks.lean (scratch; compiled with lake env lean in the real project; every theorem on propext, Classical.choice, Quot.sound)",
+    "theorems": [
+      "partOwns_dSpace_iff_taggedPass: (∃ tested, PartOwnsTrip tested a s b ∧ ∀ x u, tested x u → DSpace u) ↔ TaggedSpacePass s b.",
+      "partOwns_dSpace_iff_orthTrips: for 0 < s, orthonormal tags and orthogonal parts, the same premise ↔ OrthTrips s (occ (joint b φ)).",
+      "dSpace_without_ownership_no_click: D-SPACE on every tested profile without part ownership leaves CE's split, and no direct readout of it has exactly one click.",
+      "identity_transfer_iff_placement: the identity transfer satisfies DETECTOR-TRANSFER's integrality at a one-unit vector p exactly when p is a one-place vector."
+    ],
+    "use": "These carry findings R1, R2 and R6. They may be added to DomainCollapse and DomainObservation in the edit round; they change no existing statement."
+  },
+  "observation_audit": {
+    "A08": "Labelled OBSERVED. The quoted extract (Tonomura et al. 1989, abstract) says an electron biprism and 'a position-sensitive electron-counting system' 'recorded the actual buildup process of the interference pattern with a series of incoming single electrons'. 'Electrons arrive one at a time as localized dots' is the review agent's column 'What it shows', which PATH_OBSERVATIONS_ON_FILE_2026-11-13.md says to take as UNTRACED. DOMAIN.md writes 'single electrons arrived as localized counts' (R12). The page correctly says the result is qualitative, gives no uncertainty or bin counts, and fixes no anchor.",
+    "A09": "Labelled OBSERVED and stated at the extract's strength: 'strong anticorrelation between the triggered detections on both sides of a beam splitter' and interference with the same source; the visibility value is withheld in the file, and the page infers no strict zero coincidence (register: 'No strict zero-coincidence inference').",
+    "detection_premise": "LOCAL-UNIT-READOUT is named, labelled UNTRACED and formalized as ReadsLocalUnit; it contains no single-click clause, which the page says. The direct delivery of parts to bins used by two rows has no ID (R6).",
+    "which_reading_meets_them": "Proved as stated on the named premises: dSpace_one_click (one click), ce_direct_readout (zero clicks), dJoint_transfer_one_click (one click). The formal constraint is 'exactly one registered place', the idealized form of A08 and A09 (R12). The conclusion is drawn asymmetrically (R2).",
+    "detector_transfer": "Named and labelled UNTRACED. What it assumes: every supported transfer from a one-unit incoming split keeps the total and leaves whole terminal actions. What it derives, with LOCAL-UNIT-READOUT: exactly one click (dJoint_transfer_one_click). On the readout its integrality clause is equivalent to the one-click constraint itself (terminal_units_iff_one_click), so it meets the observation by assuming its terminal form; laws.json says this ('necessary and sufficient for a direct single click'), DOMAIN.md does not say it in so many words (R2). Its content coincides with the definite-outcome clause of the textbook measurement postulate at the recipients, with no odds (R9)."
+  },
+  "audit_text_output": {
+    "scope": "Every line of prose Codex wrote for DOMAIN-1: DOMAIN.md, README.md Part 6, the module docstrings of DomainReadings, DomainWaves, DomainCollapse, DomainObservation and DomainTargets, and the reports receipt.json, register.json, laws.json, gaps.json.",
+    "overall_verdict": "PASS",
+    "violations_found": [],
+    "notes": [
+      "Hunt 1 (smuggled GR language): no phrase says that conservation requires, forbids or decides a GR-specific feature. 'Conservation excludes uncompensated staggered jumps' (DOMAIN.md Part 5, I03-TIME row) is I-03's derived statement about energy and momentum jumps, not a GR feature. 'Necessity from conservation stops where (S) ...' reports a stop, not a requirement.",
+      "Hunt 2 (added GR requirements): no GR equation, regularity criterion or propagation speed is introduced. The two detector-coupling rules, LOCAL-UNIT-READOUT and DETECTOR-TRANSFER, carry no light-cone or retarded response and are labelled UNTRACED model premises (Layer 2), not conservation consequences.",
+      "Hunt 3 (changelog): this is the producer's first edition; there is no changelog to check."
+    ],
+    "boundary_check": [
+      "(i) Layer 1: the only conservation-carried content is I-03's derived pairing of compensating jumps and OP-02's CE accounts, both used as event context; DOMAIN-1's own theorems are mathematics on named premises, and the action total Q-KEPT is kept as a separate UNTRACED hypothesis, not presented as a consequence of conservation. Confirmed.",
+      "(ii) Layer 2: every model rule (D-SPACE and D-JOINT as readings, FLAVOUR-TIME, TURN-Q, COLOUR-CIRCUIT, PRODUCT-RETURN, PART-OWNS-TRIP, PHOTON-JOINT-RETURN, LOCAL-UNIT-READOUT, DETECTOR-TRANSFER) is labelled as a premise (HINT or UNTRACED); one, the direct delivery of parts to bins, has no ID (R6). Confirmed with that exception.",
+      "(iii) Layer 3: no GR premise is used. The textbook measurement postulate and composite quantization are isolated as IMPORT, comparison only. The GR premise that the event parts sit against, that a change moves at the speed of light, is not named at all (Appendix C says none), which is a rule-8 omission rather than a smuggling (R3). Confirmed with that note."
+    ]
+  },
+  "gr_contact": [
+    {"part": 1, "premise_touched": "None of general relativity's premises. The predicates test dimensionless returns on internal cycles.", "page_correct": true},
+    {"part": 2, "premise_touched": "None directly. The flavour test is on actions, and QS-05's Lemma.clock_registration proves the action readings independent of the registration f of the flavour clock to an external clock (energies scale by f); so frames whose clocks run at different rates read the same lattice. That is the exact reason the part does not touch GR's clock premises, and the page could give it (R3).", "page_correct": true},
+    {"part": 3, "premise_touched": "None.", "page_correct": true},
+    {"part": 4, "premise_touched": "None. PRODUCT-RETURN is a composition of internal returns, not a GR premise.", "page_correct": true},
+    {"part": 5, "premise_touched": "General relativity's premise that a change moves at the speed of light (OPL-0658; A4, A9, A10, A19 at first order; unfounded objection 2). The endpoints are complete configurations at the common time of msg_714 and I03-TIME; no equation gives the update a speed. The plan's event-input binding requires this line in every event use, and the README of the same library names it with its deciding observation.", "page_correct": false, "finding": "R3"},
+    {"part": 6, "premise_touched": "The same premise, and the audit taxonomy's light-cone detector response: the detector transfer and readout here carry no propagation time. Deciding observation (I-03): branch-resolved onsets of the local physical changes at separated recipients, with instrument latencies and clock conversions removed; a finite time resolution bounds a lag on the tested preparation.", "page_correct": false, "finding": "R3"}
+  ],
+  "watering_down_check": [
+    {"where": "DOMAIN.md Part 6, row 2: 'Thus D-JOINT alone does not imply the localized-count constraint.'", "finding": "R2", "what": "A true sentence about the reading the author asked to allow, with no counterpart for D-SPACE, which alone does not imply it either. The weaker framing of D-JOINT assumes that the D-SPACE reading carries part ownership with it, a pairing the task made, not a result. Recommendation keeps every theorem at its strength."},
+    {"where": "DOMAIN.md Part 5, I03-TIME and I03-SPACE rows; DomainCollapse docstring; register event_inputs", "finding": "R4", "what": "I-03's full-strength derived result (a changing part with no other store at its place and no continuous exchange changes at the same T as a compensating store elsewhere) is left out, and the stops are stated without 'by rule 7 the stop decides nothing against the author's setup'. The plan requires both."},
+    {"where": "DOMAIN.md Part 3: 'It makes no measurement of separated quarks.'", "finding": "R13", "what": "A caveat built on the textbook object 'separated quarks', in place of the derived consequence that a third alone fails its own test."},
+    {"where": "Places checked and found clean", "finding": "none", "what": "No result the document derives is called 'not derived', 'not shown', 'not tested' or 'open'. The stops (product return, ownership, transfer, cycles and units) are stated as what is not yet understood, at the place where each derivation stops. No softening adjective; no 'very unlikely' in the page's own voice."}
+  ],
+  "overclaim_check": [
+    {"where": "DOMAIN.md Part 5, D-SPACE branch", "finding": "R1", "what": "Not an overclaim of any theorem, but the premise is equivalent to the conclusion's first link (ORTH-TRIPS) and the page does not say so; a critic could score that point. Disclosure, not weakening."},
+    {"where": "DOMAIN.md Part 6, D-SPACE row", "finding": "R2, R6", "what": "'Every supported one-unit endpoint has exactly one registered place' rests on PART-OWNS-TRIP and on direct delivery, which together are equivalent to the constraint; the page lists PART-OWNS-TRIP but not direct delivery as a labelled premise."},
+    {"where": "DOMAIN.md Verification: 'a direct flavour energy integral at three resolutions'", "finding": "R15", "what": "The midpoint rule is exact for these trigonometric polynomials and runs at unit constants, so the three resolutions show no convergence and cannot detect a misplaced I, v or L."},
+    {"where": "register.json claim 1: 'are distinct predicates'", "finding": "none (claim audit)", "what": "No Part 1 theorem; the separation is proved in Part 4 under PRODUCT-RETURN. Harmless."},
+    {"where": "All other statements", "finding": "none", "what": "Each PROVED and PROVED ON statement matches its Lean at the stated strength."}
+  ],
+  "rule_10_check": {
+    "rules_proposed": "None. No rule of physics is offered to be imposed, adopted or added. Every stop is stated as a missing derivation in the model's variables (Appendix D, gaps.json).",
+    "rule_is_the_authors_to_make": "Two places read so: DOMAIN.md law list, row 1, 'Physical selection goes to Chris', and laws.json dispositions 'Which physical preparations instantiate it goes to Chris' (D-SPACE, D-JOINT) and 'To Chris as physical selections' (FLAVOUR-FORM), against msg_865's 'The science can tell us' (finding R5)."
+  },
+  "obligations_reported": [
+    {"demand": "That D-SPACE (or D-JOINT) be derived from the three objects before the Part 2 and Part 3 results stand", "origin": "a reviewer's reflex to treat a hint as unproven input that blocks results", "applied": false, "why": "Not shown to follow from the conservation laws; the results are correctly written as PROVED ON the reading."},
+    {"demand": "That the flavour test use QS-05's common-phase cycle, or one fixed cycle, rather than the time repeat", "origin": "the choice of cycle (QS-05-D1)", "applied": false, "why": "No conservation proof; the page carries both readings."},
+    {"demand": "That a single mode must pass on its own (a per-mode quantization)", "origin": "textbook per-orbit (Bohr–Sommerfeld type) and composite quantization", "applied": false, "why": "Comparison only; DOMAIN-1 shows exactly where the mode-by-mode test and the whole test part."},
+    {"demand": "That the thirds be measured on separated parts before they count", "origin": "the textbook picture of separable quarks", "applied": false, "why": "Not a conservation consequence; see R13."},
+    {"demand": "That the joint return of several spaces be the product of their returns", "origin": "the textbook composition of phases for independent parts", "applied": false, "why": "Carried by the page as the named premise PRODUCT-RETURN, not as an obligation."},
+    {"demand": "That a detection reproduce Born odds or the fringe histogram", "origin": "the textbook measurement postulate", "applied": false, "why": "Not a conservation consequence; the page infers no odds."},
+    {"demand": "That the update or the detector transfer propagate at or below the speed of light (light-cone detector response)", "origin": "general relativity (OPL-0658; A4, A9, A10, A19)", "applied": false, "why": "The author's premise is the common-time update (msg_714); I-03 stops necessity without giving any speed."},
+    {"demand": "That the internal time repeat be one clock shared by every frame", "origin": "general relativity's single shared metric and clock", "applied": false, "why": "The action readings are registration-independent (QS-05 clock_registration); no frame-shared clock is needed."},
+    {"demand": "That the electric unit s_Q be calibrated to a laboratory charge before Part 3 holds", "origin": "laboratory unit conventions", "applied": false, "why": "Not required; Part 3 is in model units, as QS-03-D6 states."},
+    {"demand": "That D-JOINT be shown impossible because the author doubts it", "origin": "a reading of the author's 'but it doubt it' as a verdict", "applied": false, "why": "His words are a hint and he asks to allow the idea; no math excludes it."}
+  ],
+  "findings": [
+    {
+      "id": "R1",
+      "severity": "major",
+      "where": "collapse/collapse-from-observation/DOMAIN.md line 74 (Part 5, 'D-SPACE · PROVED ON PART-OWNS-TRIP'); DomainCollapse.lean, PartOwnsTrip (lines 29–34) and tagged_pass_iff_orthTrips (lines 76–83, in the register but not on the page); README.md line 177.",
+      "finding": "For orthonormal tags and orthogonal parts, the premise of the D-SPACE branch is equivalent to the first link of its conclusion: (∃ tested, PartOwnsTrip tested a s b ∧ ∀ x u, tested x u → DSpace u) ↔ TaggedSpacePass s b ↔ OrthTrips s (occ (joint b φ)) ↔ WholesAreParts s b. The second and third links are the module's tagged_pass_iff_orthTrips and TRIP-1's fibreDataOrth_iff_wholesAreParts; the first is my partOwns_dSpace_iff_taggedPass (review_work/ReviewChecks.lean, standard axioms). So the branch does not derive ORTH-TRIPS from D-SPACE: it carries TRIP-1's stop (ORTH-TRIPS, which TRIP-1 says is WHOLES-ARE-PARTS restated) as the one named premise PART-OWNS-TRIP. The page says the parts 'are the witnesses for ORTH-TRIPS' and does not state the equivalence.",
+      "recommendation": "Add after the chain in Part 5: 'With D-SPACE on the tested profiles, PART-OWNS-TRIP is equivalent to ORTH-TRIPS for orthonormal tags and orthogonal parts (`tagged_pass_iff_orthTrips`). The branch therefore states TRIP-1's open question as one premise: which photon-separated waves own their trips is not yet understood (DOMAIN-D4).' Optionally add the reviewer's partOwns_dSpace_iff_orthTrips to DomainCollapse. Keep dSpace_collapse_chain, dSpace_one_unit and tagged_placement_count at PROVED ON their premises; nothing is weakened."
+    },
+    {
+      "id": "R2",
+      "severity": "major",
+      "where": "DOMAIN.md lines 93–99 (Part 6 table and the paragraph after it), in particular line 96, 'Thus D-JOINT alone does not imply the localized-count constraint.'; README.md line 177, last sentence; register.json claim 6.",
+      "finding": "On LOCAL-UNIT-READOUT with a nonnegative one-unit terminal vector, one click ⇔ every terminal action whole (terminal_units_iff_one_click). Each row that meets the constraint does so through one extra premise that, at the terminal recipients, is equivalent to the constraint: the D-SPACE row through PART-OWNS-TRIP (equivalent to WHOLES-ARE-PARTS, R1) with the parts delivered unchanged to the bins; the D-JOINT row through DETECTOR-TRANSFER's integrality. D-SPACE without part ownership leaves CE's split and gives zero clicks, exactly as D-JOINT does (reviewer's dSpace_without_ownership_no_click). The page states 'D-JOINT alone does not imply' and gives no counterpart for D-SPACE, which tilts against the reading the author asked to allow ('But, we need to allow for this idea'); the page's own introduction correctly puts the difference in trip ownership, not in the readings.",
+      "recommendation": "Replace line 96's last sentence and the first two sentences of line 99 with: 'Neither reading alone implies the localized-count constraint: D-SPACE without part ownership leaves the same zero-click endpoint as `ce_direct_readout`. Each meets it on one further premise, and on LOCAL-UNIT-READOUT that premise is equivalent to the constraint at the terminal recipients (`terminal_units_iff_one_click`): PART-OWNS-TRIP with direct delivery for D-SPACE, DETECTOR-TRANSFER for D-JOINT. Which object owns the trip at the photon interaction, and the transfer to the recipients, are not yet understood (DOMAIN-D4, D5); the extracts on file supply neither.' In the README, replace 'The two readings make different demands' with 'The two ownership premises make different demands'. dSpace_one_click and dJoint_transfer_one_click stay PROVED ON their premises."
+    },
+    {
+      "id": "R3",
+      "severity": "major",
+      "where": "DOMAIN.md line 140 (Appendix C, 'No result in Parts 1–6 touches a GR premise.'); register.json gr_premise_by_part for parts 5 and 6; receipt.json 'gr_premise': 'none for every part'.",
+      "finding": "Parts 5 and 6 test endpoints in the author's common-time setup (msg_714; I03-TIME). The plan's binding for event inputs (reports/quarks/QS-01_plan.md, the bullet after I03-SPACE) says: 'The premise of general relativity touched is that a change moves at the speed of light (OPL-0658, comparison only: A4, A9, A10, and A19 at first order). The common-time update stands in its place, and no equation here gives the update a speed.' The README of the same library names this premise and its deciding observation for COLLAPSE-1. Rule 8 requires the premise each result touches. Appendix C names none and speaks only of 'transport delay'.",
+      "recommendation": "Appendix C: 'Parts 1–4 touch no premise of general relativity; their tests are on actions of internal cycles, and for flavour QS-05's Lemma.clock_registration shows the action readings independent of the clock registration. Parts 5–6 sit against general relativity's premise that a change moves at the speed of light (OPL-0658; A4, A9, A10, A19 at first order). The endpoints here are complete configurations at the common time of msg_714 (HINT), carried at I03-TIME's end state, and no equation gives the update or the detector transfer a speed. The deciding observation is I-03's: branch-resolved onsets of the local changes at separated recipients, with instrument latencies and clock conversions removed.' Update register gr_premise_by_part (5, 6) and receipt gr_premise to match. Do not write that conservation requires the common time: I-03 stops that necessity."
+    },
+    {
+      "id": "R4",
+      "severity": "major",
+      "where": "DOMAIN.md lines 67–70 (Part 5, I03-TIME and I03-SPACE rows); DomainCollapse.lean module docstring lines 10–15; register.json event_inputs.",
+      "finding": "The plan (QS-01_plan.md, event inputs) requires the I-03 end states 'at full strength': for I03-TIME, 'So a changing part of the correlated configuration with no other store at its own place and no continuous exchange changes at the same T as a compensating store elsewhere', and 'The stop rests on (T), from RP's laws (IMPORT), and on CE's stores and branch update (C-APP, C-END, UNTRACED); by rule 7 it decides nothing against the author's setup'; for I03-SPACE, 'by rule 7 the stop decides nothing against the author's setup'. The page keeps only 'Conservation excludes uncompensated staggered jumps' and the stops. Under rule 9, leaving out a derived result and stating a stop without saying it decides nothing against the author's setup is watering down.",
+      "recommendation": "Replace the two table cells with the plan's two bullet texts for I03-TIME and I03-SPACE, word for word, or add them as one paragraph under the table; make the DomainCollapse docstring and register.json event_inputs say the same."
+    },
+    {
+      "id": "R5",
+      "severity": "major",
+      "where": "DOMAIN.md line 123 (law list, row 1: 'HINT for msg_865. Physical selection goes to Chris.'); laws.json D-SPACE and D-JOINT dispositions ('Which physical preparations instantiate it goes to Chris'), FLAVOUR-FORM ('To Chris as physical selections'), ELECTRIC-FORM ('To Chris for the physical form'), CC-P01 ('To Chris for the physical marked loop').",
+      "finding": "These read as if the choice of reading, or of the physical form, were the author's to make. The author's own answer in msg_865 begins 'The science can tell us', and rule 10 says never to write that a rule is the author's to make, but to say what is not yet understood. Rule 7 places laws on the list for the author's review; it does not hand him the selection.",
+      "recommendation": "Row 1 of the law list: 'HINT (msg_865). Which reading the physics selects is not yet understood; DOMAIN-D1 names the derivation (the return of each prepared wave under its repeats, from the three objects) and the comparison that would decide. Listed for the author's review (rule 7).' In laws.json, write the dispositions as 'UNTRACED; listed for the author's review. Not yet understood: <the derivation from DOMAIN-D1 to D5 that would settle it>.'"
+    },
+    {
+      "id": "R6",
+      "severity": "minor",
+      "where": "DomainObservation.lean dSpace_one_click (readout on fun l => action (b l)) and ce_direct_readout (ReadsLocalUnit 1 ceShares); DOMAIN.md lines 95–96 ('the parts as recipients', 'the unchanged CE split delivered to those bins'); premise table lines 105–117; laws.json.",
+      "finding": "The identification of each bin's terminal action with the incoming part's own action is a premise of both rows and has no ID, label or law-list entry. It is the identity case of a transfer relation; it meets DETECTOR-TRANSFER's integrality at p exactly when p is a one-place vector (reviewer's identity_transfer_iff_placement).",
+      "recommendation": "Name it (for example DIRECT-DELIVERY), label it UNTRACED, add it to the premise table, the law list, laws.json and register claim 6 (for the D-SPACE row and for ce_direct_readout), and state in Part 6 that it is the identity transfer."
+    },
+    {
+      "id": "R7",
+      "severity": "minor",
+      "where": "DOMAIN.md line 24 (Part 1, 'the opened-route sum' without its label), line 28 (Part 2 status: 'D-SPACE and FLAVOUR-TIME'), line 47 (Part 3 status: 'D-SPACE and TURN-Q'), line 74 (Part 5 D-SPACE status: 'PART-OWNS-TRIP').",
+      "finding": "The status lines list fewer premises than register.json does for the same parts: Part 1 omits the labels PAP1-1 (IMPORT) and ANCHOR-EXT (OBSERVED); Part 2 omits FLAVOUR-FORM (P1–P3) and the trip premises; Part 3 omits ELECTRIC-FORM (P1–P6); Part 5 omits JOINT, TAGS, TAG-KEPT, PARTS, Q-KEPT, GT-TURN and I03. The body text or the premise table names most of them. TRIP-1's review made the same point (its F6).",
+      "recommendation": "Make each status line list the premises the register lists for that part, with labels, for example Part 3: 'PROVED ON D-SPACE (HINT reading), TURN-Q and ELECTRIC-FORM P1–P6 (UNTRACED), with TRIP-1's ROUTE-TURN, TRIP-PHASE, EXIST-READING (UNTRACED) and PAP1-1 (IMPORT) for the survival reading.'"
+    },
+    {
+      "id": "R8",
+      "severity": "minor",
+      "where": "DomainWaves.lean lines 200–205, two_negative_returns.",
+      "finding": "The statement DJoint (∏ a, u a) takes the product of the seven returns as the whole's return; the proof supplies PRODUCT-RETURN by rfl (electric_colour_joint_only _ rfl). The theorem has no docstring, so the premise is used without its name at the Lean level.",
+      "recommendation": "Add a docstring: 'On PRODUCT-RETURN (UNTRACED), with the product of the seven returns taken as the joint return.' Or restate with {whole : ℂ} (hp : ProductReturn u whole) and DJoint whole."
+    },
+    {
+      "id": "R9",
+      "severity": "minor",
+      "where": "DOMAIN.md law list lines 126, 130, 132 and Appendix C line 140; laws.json DETECTOR-TRANSFER and PRODUCT-RETURN.",
+      "finding": "Two named UNTRACED premises coincide in content with textbook rules that the brief requires to be IMPORT where they appear: DETECTOR-TRANSFER (a fractional incoming split leaves whole units at the terminal recipients) has the content of the definite-outcome clause of the measurement postulate, without its odds; PRODUCT-RETURN has the form of the textbook composition of phases for independent parts. Neither enters as the textbook rule, but the page does not say that they coincide, so a critic could claim the postulate re-enters at the detector unnamed.",
+      "recommendation": "Add to the law list: 'DETECTOR-TRANSFER coincides in content with the definite-outcome clause of the textbook measurement postulate at the recipients (IMPORT, comparison only); here it is a named UNTRACED premise, not derived from the three objects, with no odds. PRODUCT-RETURN has the form of the textbook composition of phases for independent parts (IMPORT, comparison only); here it is a named UNTRACED premise.'"
+    },
+    {
+      "id": "R10",
+      "severity": "minor",
+      "where": "DOMAIN.md line 11 (HINT · msg_112); DomainWaves.lean docstring line 10.",
+      "finding": "'Only afterwards do we look at it and ask whether it looks like three smaller patterns inside' is the session's version-0.1 sentence, which the author pasted back and called 'an important point' (archive msg_112; DECISIONS.md RL-952). His own sentences in that message are not quoted: 'I don't think it has the three patterns, just what is observed. That said, you might see the patterns if you take the fourier transform (or the equivalent for the internal space). The stability comes from the small amount of admissable possibilities that are passed from granularity to collapse.' They bear directly on Part 3 (the thirds as modal content of one whole wave).",
+      "recommendation": "Write: 'HINT · msg_112: the author quoted the session's sentence \"Only afterwards ...\" as \"an important point\" and added: \"I don't think it has the three patterns, just what is observed. That said, you might see the patterns if you take the fourier transform (or the equivalent for the internal space). The stability comes from the small amount of admissable possibilities that are passed from granularity to collapse.\"' Make the DomainWaves docstring match."
+    },
+    {
+      "id": "R11",
+      "severity": "minor",
+      "where": "DOMAIN.md line 86 (Part 6, HINT · msg_856).",
+      "finding": "Only 'So, our observations are limited by the particles that we can bounce off internal waves.' is quoted. The message continues: 'Particles are standing waves in all the internal spaces, and I don't think we've often be able to observe just one interal wave or space.' That sentence bears on what A08 and A09 can distinguish between the two readings.",
+      "recommendation": "Quote msg_856 in full (from 'It's not a requirement' to 'interal wave or space.') in Part 6."
+    },
+    {
+      "id": "R12",
+      "severity": "minor",
+      "where": "DOMAIN.md line 88 (A08) and lines 91–97; register.json evidence OBS-LOCAL.",
+      "finding": "The quoted extract of A08 says 'a position-sensitive electron-counting system' 'recorded the actual buildup process of the interference pattern with a series of incoming single electrons'. 'Localized dots' is the review agent's column 'What it shows', which PATH_OBSERVATIONS_ON_FILE_2026-11-13.md says to label UNTRACED. The page writes 'single electrons arrived as localized counts'. The formal constraint is 'exactly one registered place' (∃!), which idealizes A08 (a count per electron, at the row's reading) and A09 ('strong', not strict, anticorrelation).",
+      "recommendation": "Quote the extract's words for A08 and label 'one localized count per electron' as the row's reading (UNTRACED) of 'position-sensitive electron-counting'. Add one sentence: 'The theorems use the idealized form, exactly one registered place per single-particle preparation; A08 and A09 support it qualitatively, A09 as strong, not strict, anticorrelation.' This changes no theorem."
+    },
+    {
+      "id": "R13",
+      "severity": "minor",
+      "where": "DOMAIN.md line 47 (Part 3): 'It makes no measurement of separated quarks.'",
+      "finding": "A caveat that introduces the textbook object 'separated quarks' and leaves out the derived consequence. proton_modal_thirds_fail with dSpace_single_iff gives: an electric wave whose whole circulation is 2/3 or −1/3 fails D-SPACE in its electric coordinate.",
+      "recommendation": "Replace the sentence with: 'On D-SPACE with TURN-Q and TRIP-1's trip premises, an electric wave whose whole circulation is 2/3 or −1/3 fails its own test (`proton_modal_thirds_fail`): a third survives only as a mode of a passing whole wave.' This is stronger than the present text and is carried by the proofs."
+    },
+    {
+      "id": "R14",
+      "severity": "minor",
+      "where": "DOMAIN.md line 24 (Part 1, reversed repeat) and line 147 (Appendix D, 'Physical cycles and units'); gaps.json DOMAIN-D2.",
+      "finding": "msg_864, in the same dispatch, says the earlier minimum positive action 'was derived from the wave function interferring with itself in thre past and future' and that 'we need an anchor to say \"what small is\"', tied to Planck's constant. DOMAIN-1 reads 'past and future' as the forward and reversed repeat (session's reading, inside TRIP-PHASE's reversal clause and FLAVOUR-TIME) and leaves each local unit s_a free, without citing msg_864.",
+      "recommendation": "In Part 1, say that reading 'in the past and future' as the forward and reversed repeat is the session's (FLAVOUR-TIME and TRIP-PHASE's reversal clause, UNTRACED). In Appendix D row 2 and DOMAIN-D2, cite msg_864 (HINT) as the author's pointer to where the local unit comes from, not yet used here."
+    },
+    {
+      "id": "R15",
+      "severity": "minor",
+      "where": "quarks/reports/DOMAIN-1/numeric_check.py lines 52–84 and 97–99; numeric.json groups flavour_quadrature, electric, seven_returns.colour_eighths; DOMAIN.md line 158.",
+      "finding": "(a) The colour_eighths assertion integral(1/2 + m) == integral(m − 1/2) is an identity for every m and checks nothing about e^{2πim} = −1. (b) The quadrature runs only at I = 1, v = 1, L = π, ω₁ = 1 with a midpoint rule that is exact for these trigonometric polynomials, so the three resolutions show identical zero errors and cannot detect a misplaced I, v or L. (c) The electric group checks the given fractions only and does not compute J from QS-03's circles. The page calls (b) 'a direct flavour energy integral at three resolutions'.",
+      "recommendation": "Replace (a) with a complex-exponential check on a grid; run (b) at non-unit constants with an independent rule (the reviewer's route: Gauss–Legendre at I = 1.7, v = 2.3, L = 1.9, s_F = 1.3, error ≤ 3.6e-15); compute (c) from circX and circV. Reword the Verification sentence. My routes all pass (recomputations above)."
+    },
+    {
+      "id": "R16",
+      "severity": "minor",
+      "where": "collapse/collapse-from-observation/README.md line 177 (Part 6), lines 238–244 (Counts) and 252–264 (Files).",
+      "finding": "Part 5 states TRIP-1's counts and certification; Part 6 states none, and the Files list names neither the Trips nor the Domain modules, so a reader of the README does not see DOMAIN-1's five modules or its certification.",
+      "recommendation": "Add to Part 6: '45 further theorems and 14 definitions in four certified modules (`CollapseFromObservation/Domain*.lean`), certified on propext, Classical.choice and Quot.sound only; 6 goals in `DomainTargets.lean` (not certified).' Add the five Domain modules to Files."
+    },
+    {
+      "id": "R17",
+      "severity": "minor",
+      "where": "DOMAIN.md line 82 (Part 5, D-JOINT · PROVED ON PHOTON-JOINT-RETURN); README.md line 177.",
+      "finding": "msg_865 allows a pattern that fails in one space when 'frequency components cancel in that one wave but are carried by other internal spaces'. PHOTON-JOINT-RETURN applies the allowed reading to the particle–photon correlated whole, whose carrier is the photon's tagged outcomes, not another internal space of the particle. The page calls it a 'further identification' but does not say it goes beyond the hint's words.",
+      "recommendation": "Add: 'msg_865 names the other internal spaces of the particle as the carriers; the photon is not one of them. Applying the allowed reading to the particle–photon whole is the further identification PHOTON-JOINT-RETURN (UNTRACED), which the task asked to test.'"
+    }
+  ],
+  "finding_counts": {"blocking": 0, "major": 5, "minor": 12},
+  "files_written_by_reviewer": [
+    "quarks/reports/DOMAIN-1/review.json",
+    "quarks/reports/DOMAIN-1/review_work/ReviewChecks.lean",
+    "quarks/reports/DOMAIN-1/review_work/review_recompute.py"
+  ]
+}

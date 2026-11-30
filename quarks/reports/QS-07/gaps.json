@@ -1,0 +1,122 @@
+{
+  "unit": "QS-07",
+  "title": "Appendix D. Open Gaps and What Is Required to Close Each",
+  "edition": "2, after the one independent review and the one consolidated edit round (review.json R2-R5, R7, R8; review_disposition.json), 30 November 2026",
+  "domain": "The inertia wave of the prepared whole on its centre's own clock, the centre response of its identified carried stores on the timelike branch of a flat local laboratory, and the allocation that one centre sum leaves.",
+  "gaps": [
+    {
+      "id": "QS-07-D1",
+      "kind": "R",
+      "stop": true,
+      "claim": "III-09-IN-SUM (the physical allocation)",
+      "source_gap": "III-up D6",
+      "exact_gap": "Ownership of the stores carried on the centre clock (III-up III-09, 'The single energy count and the identity exported', and its end state 'stopped at [no ownership map for the stores carried on the centre clock]'; III-22; III-10 end state; Appendix D, D6: 'An independent change or readout of the stores, for example the fixed-momentum mixed response, and measured internal scales L, v, alpha, Omega'). In Lean: the open leaf Quarks.Up.Inertia.Leaf.ownership_map (kind R), in D6's two parts, for the stores i of one tagged whole with indicators chi_i in {0, 1} and energies e_i in the centre's units: (a) an independent change d_eps_i != 0 of store i alone, in its own units, and the change dE0_i of the carried total it produces as read at the centre, dE0_i = chi_i c_i d_eps_i; (b) each store's own energy eps_i in its own declared units, from its own wave's readings with the measured internal scales, and its conversion c_i != 0 into the centre's units, e_i = c_i eps_i.",
+      "why_it_matters": "It fixes how much of a whole's rest energy any store, and so any share, carries, and enters s_G through E_0 (III-up D6, III-10).",
+      "current_status": "PROVED: one centre reading fixes the carried total E_0 (Lemma.one_reading_fixes_the_sum: from P at one nonzero velocity, from dP/dV at rest, and from H at one velocity when every store whose energy enters H runs on the centre clock, WM ownership; Lemma.impulse_reading: from a work and an impulse); with a store off the centre clock, P at a nonzero speed, the rest coefficient and the work-impulse pair still read the carried total, while kH reads E_1 + kE_2 and H(0) reads E_1 + E_2 (Lemma.off_clock_store_readings); the redistributions that keep the total are a subspace of dimension exactly n - 1 (Lemma.redistributions_rank); every allocation of n >= 2 stores has a different one with the same centre momentum and energy at every velocity (Lemma.allocation_freedom); the store energies are any real numbers, an interaction or binding entry counted once at its sign, so even 0 <= e_i <= E_0 does not follow from the total (manuscript §2.5, 'The complete count'); one sum does not fix even which stores are carried (Lemma.indicator_freedom); with the two ownership data the allocation is fixed (Lemma.ownership_data_fixes), and a reading of each store by itself is one instance (Lemma.ownership_readout_fixes). Two moving responses are proved as forward relations: the fixed-momentum mixed response of I-in (at fixed P, a change of one carried store read on a spectator store's laboratory phase rate, d(q omega_s)/dE_I = omega_s C^2 P^2/H^3, nonzero exactly when P != 0; Lemma.fixed_momentum_mixed_response), and the comparison of the two trial centre expressions (one store on the clock and one off it against both on it; at 0.9C for 3 + 2, 6.3663088257 against 5; Lemma.mixed_response, mixed_response_separates). What is not yet understood: which physical operation changes one store of a tagged whole alone, which stores a tagged whole carries on its centre clock, and how each store's own units convert into the centre's.",
+      "where_to_look": [
+        {"label": "HINT", "source": "Chris, 30 November 2026, msg_856 (archived word for word; no ruling ID was supplied)", "quote": "It's not a requirement to be able to read one internal space directly all the time. Check my logic, but we can only observe things by bouncing particles off them, and look at how the particle changed. So, our observations are limited by the particles that we can bounce off internal waves. Particles are standing waves in all the internal spaces, and I don't think we've often be able to observe just one interal wave or space."}
+      ],
+      "required_to_close": "(a) A physical operation, in the model's variables, that changes one store of a tagged whole alone by a registered amount, read at the whole's centre: by the momentum at a nonzero speed, the rest coefficient or the work-impulse pair (Lemma.off_clock_store_readings), or at fixed momentum on a spectator store's laboratory phase rate (Lemma.fixed_momentum_mixed_response); (b) the measured internal scales L, v, alpha, Omega (and a_I, v_I, kappa_I for the inertia wave) and the registration of each store's clock that convert its own energy into the centre's units (III-up D6). The observation: the impulse-velocity response of one tagged whole at two speeds after an independently calibrated change of one store (I-in Appendix C), or its moving invariant at two speeds."
+    },
+    {
+      "id": "QS-07-D2",
+      "kind": "H",
+      "stop": false,
+      "claim": "all QS-07 claims (physical reading)",
+      "source_gap": "III-up §3; I-in §3 and Appendix D",
+      "exact_gap": "The physical selections IP1, IP2, IP4 and IP3's coupling are UNTRACED; IP3's clock is IMPORT from local special relativity; RP premise 2 for a moving whole is held by the author (OP-G2 not written).",
+      "why_it_matters": "They make the circle mode the inertia wave of a whole (IP1, IP2, IP4) and make its energy enter the centre response (IP3's coupling). Lemma.lab_clock_control shows the alternative with no centre dependence has the same resting wave and zero centre momentum, so the coupling is what supplies inertia.",
+      "current_status": "Every closure is proved as mathematics with no hypothesis; its physical reading is conditional on its claim's atoms (laws.json per_claim). The derivation of the local clock from the three objects is OP-G2, outside QS-07.",
+      "required_to_close": "A derivation, from the inertia Geometry, Granularity and Collapse, of why a complete inertia wave runs uniformly on its centre's own clock with all centre dependence in k (IP3's coupling), and the agreed OP-G2 for the clock. Observation: the impulse-velocity response of a store whose energy is changed independently, at two speeds (I-in Appendix C)."
+    },
+    {
+      "id": "QS-07-D3",
+      "kind": "R",
+      "stop": false,
+      "claim": "pointer: the complete-packet admission on the inertia space (not a QS-07 claim)",
+      "source_gap": "III-up D15; I-in N2; manuscript §2.5 'Admission stops at a precise place'",
+      "exact_gap": "Which complete inertia packets pass Granularity: the cycle and action phase of a complete packet, its domain and unit.",
+      "why_it_matters": "It decides which separated products can carry an inertia store as a complete packet and whether MS A1 holds on this space.",
+      "current_status": "Lemma.standing_wave_on_wave proves the reason the free equations supply none: at every degree every positive energy is a solved wave, so no least positive energy or action is fixed by the Form; the manuscript's two cycle actions (3s/4 and s for one wave) are I-in N2's. Not a QS-07 stop.",
+      "where_to_look": [
+        {"label": "HINT", "source": "Chris, 30 November 2026, msg_864, first paragraph (archived word for word; no ruling ID was supplied)", "quote": "We chose a minimum positive action before, and this twas derived from the wave function interferring with itself in thre past and future. We needed a minimum distance in space and time so that the internal spaces of the particle didn't interfere with themselves. Codex can find the derivation and we can convert it into lean."},
+        {"label": "HINT", "source": "Chris, 30 November 2026, msg_865 (archived word for word; no ruling ID was supplied)", "quote": "The science can tell us, but we need a standing wave in all internal dimensions, and it can't interfere with itself in the past and future. There's a (very unlikely) chance that a pattern in a single dimension or space (a subset of the full standing wave)  can exist if and only iff it's part of a larger standing wave (frequency components cancel in that one wave but are carried by other internal spaces), but it doubt it. But, we need to allow for this idea."},
+        {"label": "EXPLANATION", "source": "the session's side proof MIN-1 (library MinimumScale)", "quote": "Where the minimum-action route of msg_864 is being worked; QS-07 takes no result from it."}
+      ],
+      "required_to_close": "The physical comparison cycle of a complete inertia packet with its domain and action unit (III-up D15), keeping open msg_865's possibility that a pattern on one space is complete only as part of a larger standing wave."
+    },
+    {
+      "id": "QS-07-D4",
+      "kind": "O",
+      "stop": false,
+      "claim": "constants",
+      "source_gap": "manuscript §2.5 'Constants'; I-in 'Constants, observations and independent fixing'",
+      "exact_gap": "a_I, v_I, kappa_I and C are not fixed by any observation on file (evidence digest: none).",
+      "why_it_matters": "Every reading here is in the declared model units or in the explicit constants kappa, nu, A, C.",
+      "current_status": "No observation enters QS-07. The forward relations are proved: E = kappa A^2 n^2 nu^2/2 (Lemma.wave_energy), the clock k(V) and its inverses in E_0 (Lemma.one_reading_fixes_the_sum, impulse_reading), and every centre reading depends on the speed only through V/C (Lemma.speed_in_units_of_C; the author's HINT msg_872). The side proof SPEED-2 (InternalWaveSpeed.SpeedUnit, read only, not imported) proves C = |V|/sqrt(1 - q^2) from an independent speed and clock comparison (clock_speed_inverse) and that C is the least upper bound of the speeds admitted at finite positive energy (finite_speed_supremum).",
+      "where_to_look": [
+        {"label": "HINT", "source": "Chris, 30 November 2026, msg_860 (archived word for word; no ruling ID was supplied)", "quote": "Yeah, what sets the length and frequency of an internal wave? My intuition is that the wave is vibrating at a speed of C, but this is just a guess."}
+      ],
+      "required_to_close": "QS-10B's constants procedure with the manuscript's candidate readings: an internal circumference or indexed wavelength (a_I = n lambda_I/(2 pi)), the identified mode's timing (v_I = a_I omega_n/n), its owned energy and amplitude (kappa_I = 2E_I/(A^2 omega_n^2)), and an external baseline, speed and clock ratio for C (IP3 clock, IMPORT; the Galileo clock comparisons integrate general relativity's coordinate-to-proper-time relation and are not used)."
+    },
+    {
+      "id": "QS-07-D5",
+      "kind": "M",
+      "stop": false,
+      "claim": "reuse status",
+      "source_gap": "pilot audit status",
+      "exact_gap": "Pilot.R.Cent.centre_deriv and grad_V (Pilot.R.Centre) and Pilot.Closed.inertia_centre_vector_goal_closed and inertia_modal_identification_goal_closed (Pilot.MA.Closures) are kernel-checked with standard axioms only; the pilot's own closures are provisional until their independent audit (PILOT_BRIEF.md). Patterns.Analysis.Inertia is certified upstream (LEAN-2B, read by LEAN-3).",
+      "why_it_matters": "Lemma.own_clock_deriv (and with it own_clock_deriv_scalar, Closed.own_clock_closed, carried_stores_deriv and carried_centre_momentum), Lemma.vector_momentum, Lemma.vector_centre_three and Lemma.coefficient_mode_sum rest on them.",
+      "current_status": "Each is used at a statement written in this module (the two Pilot.MA statements are written out in full; centre_deriv and grad_V at their stated types), so Lean checks that the closure proves the statement used. The independent review inspected each and found each faithful to its source (review.json pilot_inspection). Closed.centre_closed rests on Lemma.centre_identities and Lemma.rest_coefficient, which use only the certified CoupledAction clock lemmas.",
+      "required_to_close": "The next independent audit of Pilot.R.Centre and Pilot.MA (their statements against I-in (G3), (V1) and (G1))."
+    },
+    {
+      "id": "QS-07-D6",
+      "kind": "M",
+      "stop": false,
+      "claim": "IN-STANDING, III-09-IN-OWN, III-09-IN-CENTRE, III-09-IN-SUM (frozen statements narrower than the derivation)",
+      "source_gap": "rule 9: a frozen statement narrower than its source is named",
+      "exact_gap": "standing_wave_goal states the existence of an amplitude, not the wave; own_clock_goal states one quadratic rest Lagrangian of one velocity component; centre_goal is an identity on the Core formulas centreMomentum = E_0 V/(C^2 k) and centreEnergy = E_0/k, on one line, with the coefficient at rest only, and contains no derivation of P as the velocity derivative of the action or of H through its Legendre term; one_sum_goal states one nonzero redistribution.",
+      "why_it_matters": "The sources derive more: the wave on the circle with its energy at every own-clock reading (I-in (G2)); (V1) for every store, over the store's coordinates (III-09 'own-clock action kL0(y, ydot/k)'); (G3) as a derivation and the finite-speed tensor in three dimensions (I-in, 'How the wave contributes inertia'); n - 1 redistributions (III-09).",
+      "current_status": "The stronger forms are proved as lemmas: Lemma.standing_wave_on_wave, wave_equation, wave_mean_zero, wave_energy, wave_action; Lemma.own_clock_deriv for a velocity in any real normed space (the certified Pilot.R.Cent.centre_deriv at its full domain), and carried_stores_deriv and carried_centre_momentum for a finite family of stores each with its own velocity space; the derivation of P and H by Lemma.own_clock_term_momentum, carried_centre_momentum, pilot_on_circle_mode and centre_identities (H - PV = k E_0); Lemma.momentum_deriv (E_0/(C^2 k^3) at every timelike V), vector_momentum (gradient in any complete real inner product space), vector_centre_three, finite_speed_tensor, longitudinal_transverse (E_0/(C^2 k^3) along, E_0/(C^2 k) across), two_speeds; Lemma.redistributions_rank, allocation_freedom, indicator_freedom.",
+      "required_to_close": "A later edition of the targets that freezes these forms; the lemmas above close them."
+    },
+    {
+      "id": "QS-07-D7",
+      "kind": "H",
+      "stop": false,
+      "claim": "all QS-07 claims",
+      "source_gap": "QS-02B D6",
+      "exact_gap": "No closure assumes the atoms its claim allows (IP1, IP2, IP4; IP3_coupling; IP3_clock, IP3_coupling, RP_P2; WM_ownership); the guard accepts a closure that assumes none.",
+      "why_it_matters": "The physical status 'conditionally constructed on [...]' lives in claims.json h_heads, the closure docstrings and laws.json per_claim, not in the Lean statements.",
+      "current_status": "Stated in each closure's docstring and in the receipt.",
+      "required_to_close": "Nothing further for QS-07; QS-11's verdicts restate the conditions."
+    },
+    {
+      "id": "QS-07-D8",
+      "kind": "R",
+      "stop": false,
+      "claim": "III-09-IN-SUM (units of the carried total)",
+      "source_gap": "III-up III-09 ('The electric interval energy 3 omega_1 s_* of the thirds preparation and the colour energy 1/2 are in separately declared units; they are never added to each other as a rest energy')",
+      "exact_gap": "The carried total E_0 = sum chi_i e_i is a sum in the centre's energy units; each store's own energy is computed in its own space's declared units on its own clock. The conversion of a store's own energy into the centre's units is not supplied by any space document.",
+      "why_it_matters": "Without it a carried total cannot be assembled from the stores' own readings, only read whole at the centre.",
+      "current_status": "Part (b) of the stop's leaf (QS-07-D1): e_i = c_i eps_i. QS-07's one-sum results take the stores' energies in the centre's units; no QS-07 statement adds energies of two spaces.",
+      "required_to_close": "Part of QS-07-D1: the measured internal scales L, v, alpha, Omega of each carried store and its registration on the centre clock (III-up D6)."
+    },
+    {
+      "id": "QS-07-D9",
+      "kind": "R",
+      "stop": false,
+      "claim": "pointer: the centre velocity V (every centre result takes it as a datum)",
+      "source_gap": "the author's HINT msg_871",
+      "exact_gap": "QS-07 takes the centre velocity V as III-09's preparation datum ('constant velocity V') and constructs no Collapse. How a Collapse at all times encodes the centre's velocity, the author's proposed further premise, is not yet understood here.",
+      "why_it_matters": "Every centre reading of QS-07 is a function of V (through V/C, Lemma.speed_in_units_of_C); its origin in the Geometry is outside this step.",
+      "current_status": "Not a QS-07 claim; no QS-07 result depends on how V arises.",
+      "where_to_look": [
+        {"label": "HINT", "source": "Chris, 30 November 2026, msg_871, item 2 and its last two paragraphs (archived word for word; no ruling ID was supplied)", "quote": "Finally, remember that it happens in all times as well. This is how motion is carried to the next frame (t+1). When we collapse at t, we also collapse at t+1, t-1, etc. This allows collapse to know where to use as a center of mass for t+1. Otherwise, there's no way to encode motion in the geometry.  So, collapse is a massive event. \n\nI think we might need to include this other premsise (how collapse encoded velicity vectors) via collasing at all points in time. This also shapens the idea that the wave function cannot interfere with the past and future versions of itself."}
+      ],
+      "required_to_close": "A construction, with the agreed I-03 at its edition, of how the Collapse at every time carries the centre's velocity from one time to the next; a unit that constructs or uses that Collapse states the author's Collapse setup (OPL-0006) before it."
+    }
+  ],
+  "GR_premise_touched": "Per claim in laws.json per_claim[*].general_relativity_contact: none for IN-STANDING; none directly for III-09-IN-OWN and III-09-IN-SUM (comparison with A2 and A6 through III-10); for III-09-IN-CENTRE, general relativity's universal coupling of every store of a body to one clock, with the burden on that premise and the deciding observation named. Unit-wide: no event horizon, metric, curvature or field equation enters; no change is given a speed."
+}

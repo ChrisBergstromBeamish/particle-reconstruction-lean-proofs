@@ -1,0 +1,93 @@
+DOMAIN-1 build and kernel transcript. Command results and diagnostic counts.
+
+.\lakec.cmd build Quarks
+Exit code 0
+Build completed successfully (18357 jobs).
+13831 warning lines, including replayed dependency diagnostics.
+
+.\lakec.cmd build CollapseFromObservation
+Exit code 0
+Build completed successfully (18398 jobs).
+39415 warning lines, including replayed dependency diagnostics.
+
+.\lakec.cmd env lean --run quarks/tools/ReadDeps.lean quarks/reports/DOMAIN-1/deps.json CollapseFromObservation.DomainReadings CollapseFromObservation.DomainWaves CollapseFromObservation.DomainCollapse CollapseFromObservation.DomainObservation CollapseFromObservation.DomainTargets -- CollapseFromObservation.DomainReadings CollapseFromObservation.DomainWaves CollapseFromObservation.DomainCollapse CollapseFromObservation.DomainObservation CollapseFromObservation.DomainTargets
+Exit code 0
+90 declarations of 5 modules written to quarks/reports/DOMAIN-1/deps.json
+
+.\lakec.cmd env leanchecker -v CollapseFromObservation.DomainReadings
+Exit code 0
+replaying CollapseFromObservation.DomainReadings
+
+.\lakec.cmd env leanchecker -v CollapseFromObservation.DomainWaves
+Exit code 0
+replaying CollapseFromObservation.DomainWaves
+
+.\lakec.cmd env leanchecker -v CollapseFromObservation.DomainCollapse
+Exit code 0
+replaying CollapseFromObservation.DomainCollapse
+
+.\lakec.cmd env leanchecker -v CollapseFromObservation.DomainObservation
+Exit code 0
+replaying CollapseFromObservation.DomainObservation
+
+.\lakec.cmd env leanchecker -v CollapseFromObservation.DomainTargets
+Exit code 0
+replaying CollapseFromObservation.DomainTargets
+
+Producer checks after module replay
+
+.\lakec.cmd env lean quarks/reports/DOMAIN-1/Axioms.lean
+Exit code 0
+70 #print axioms results. Classical.choice / Quot.sound / propext
+
+python -I -B quarks/tools/guard_quarks.py audit --unit DOMAIN-1 --deps quarks/reports/DOMAIN-1/deps.json --register quarks/reports/DOMAIN-1/register.json --claims quarks/reports/claims.json --observations quarks/reports/observations.json --axioms quarks/reports/DOMAIN-1/axioms.txt --kernel --json quarks/reports/DOMAIN-1/guard.json
+Exit code 1
+G5 unknown unit DOMAIN-1
+guard_quarks audit DOMAIN-1: 1 problems (codes G5)
+
+python -I -B quarks/tools/guard_quarks.py check quarks/reports/freeze.json
+Exit code 0
+G1 frozen files: 194 checked, 0 changed or missing
+freeze.json SHA-256 matches freeze.json.sha256.
+
+python -I -B quarks/reports/DOMAIN-1/numeric_check.py
+Exit code 0
+7 numeric groups passed. The rerun reproduces numeric.json.
+
+
+Integration in the real project (Claude integrator, 30 November 2026). Lake is the toolchain's
+lake.exe (leanprover--lean4---v4.37.0-rc1), run from the project root.
+
+Before the review (files as carried, root merged):
+lake build CollapseFromObservation
+Exit code 0
+Build completed successfully (18398 jobs). Style warnings only (line length, docstring form,
+one unused simp argument); no error.
+lake env lean quarks/reports/DOMAIN-1/Axioms.lean
+Exit code 0
+70 #print axioms results, identical to the producer's axioms.txt: propext, Classical.choice,
+Quot.sound only.
+python -I -B quarks/reports/DOMAIN-1/numeric_check.py
+Exit code 0
+Output identical to the producer's numeric.json.
+
+After the one consolidated round of edits (see review_disposition.json):
+lake build CollapseFromObservation
+Exit code 0
+Build completed successfully (18398 jobs). Style warnings only; no error.
+lake env leanchecker -v CollapseFromObservation.<module>, for DomainReadings, DomainWaves,
+DomainCollapse, DomainObservation and DomainTargets
+Exit code 0 for each module.
+lake env lean --run quarks/tools/ReadDeps.lean quarks/reports/DOMAIN-1/deps.json <5 modules> -- <5 modules>
+Exit code 0
+94 declarations of 5 modules written to quarks/reports/DOMAIN-1/deps.json (90 before: the four
+added theorems, no added generated helper).
+lake env lean quarks/reports/DOMAIN-1/Axioms.lean
+Exit code 0
+74 #print axioms results (49 theorems and 25 generated helpers): propext, Classical.choice,
+Quot.sound only. Written to axioms.txt.
+python -I -B quarks/reports/DOMAIN-1/numeric_check.py
+Exit code 0
+8 numeric groups passed. Written to numeric.json; a rerun reproduces it.
+Forbidden-token scan of the five Domain modules (sorry, admit, axiom declaration, native_decide):
+none.

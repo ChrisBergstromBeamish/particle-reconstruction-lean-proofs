@@ -1,0 +1,304 @@
+> lake build DeltaSpin   (real project, after the edit round)
+⚠ [18290/18304] Replayed DeltaSpin.Histories
+warning: delta-spin/DeltaSpin/Histories.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+⚠ [18294/18304] Replayed Patterns.Analysis.Spin
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns/Analysis/Spin.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: Patterns/Analysis/Spin.lean:19:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Patterns/Analysis/Spin.lean:38:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Patterns/Analysis/Spin.lean:63:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+info: Patterns/Analysis/Spin.lean:366:0: 'Patterns.Analysis.Spin.hopfIntegral_radial' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Analysis/Spin.lean:367:0: 'Patterns.Analysis.Spin.hopf_normalization' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Analysis/Spin.lean:368:0: 'Patterns.Analysis.Spin.beta_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Analysis/Spin.lean:369:0: 'Patterns.Analysis.Spin.spin_highest_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Analysis/Spin.lean:370:0: 'Patterns.Analysis.Spin.doublet_fringe' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Analysis/Spin.lean:371:0: 'Patterns.Analysis.Spin.doublet_fringe_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Analysis/Spin.lean:372:0: 'Patterns.Analysis.Spin.invariant_is_constant' depends on axioms: [propext]
+info: Patterns/Analysis/Spin.lean:373:0: 'Patterns.Analysis.Spin.bounded_scalar_velocity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Analysis/Spin.lean:374:0: 'Patterns.Analysis.Spin.bounded_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Analysis/Spin.lean:375:0: 'Patterns.Analysis.Spin.chart_connection_forms' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Analysis/Spin.lean:376:0: 'Patterns.Analysis.Spin.chart_curvature_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Analysis/Spin.lean:377:0: 'Patterns.Analysis.Spin.complete_action_return' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Analysis/Spin.lean:378:0: 'Patterns.Analysis.Spin.three_halves_orbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Analysis/Spin.lean:379:0: 'Patterns.Analysis.Spin.three_halves_weaker' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Analysis/Spin.lean:380:0: 'Patterns.Analysis.Spin.spin_witness_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Analysis/Spin.lean:381:0: 'Patterns.Analysis.Spin.spin_clock_energy_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [18295/18304] Ran Patterns.Analysis.Spin:irArts
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18296/18304] Replayed DeltaSpin.Harmonics
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: delta-spin/DeltaSpin/Harmonics.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: delta-spin/DeltaSpin/Harmonics.lean:49:20: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: delta-spin/DeltaSpin/Harmonics.lean:49:20: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [18297/18304] Ran DeltaSpin.Harmonics:irArts
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18298/18304] Replayed DeltaSpin.Response
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: delta-spin/DeltaSpin/Response.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: delta-spin/DeltaSpin/Response.lean:21:40: missing space in the source
+
+This part of the code
+  'u^2 + v^2'
+should be written as
+  'u ^ 2'
+
+
+Note: This linter can be disabled with `set_option linter.style.whitespace false`
+warning: delta-spin/DeltaSpin/Response.lean:21:46: missing space in the source
+
+This part of the code
+  'v^2 = 1)'
+should be written as
+  'v ^ 2'
+
+
+Note: This linter can be disabled with `set_option linter.style.whitespace false`
+warning: delta-spin/DeltaSpin/Response.lean:68:48: missing space in the source
+
+This part of the code
+  'H+L)
+ '
+should be written as
+  'H + L)'
+
+
+Note: This linter can be disabled with `set_option linter.style.whitespace false`
+warning: delta-spin/DeltaSpin/Response.lean:69:12: missing space in the source
+
+This part of the code
+  '(1-ε)*H'
+should be written as
+  '(1 - ε)'
+
+
+Note: This linter can be disabled with `set_option linter.style.whitespace false`
+warning: delta-spin/DeltaSpin/Response.lean:69:15: missing space in the source
+
+This part of the code
+  '(1-ε)*H ≤ K)'
+should be written as
+  'ε) * H'
+
+
+Note: This linter can be disabled with `set_option linter.style.whitespace false`
+warning: delta-spin/DeltaSpin/Response.lean:69:35: missing space in the source
+
+This part of the code
+  '(1+ε)*L)'
+should be written as
+  '(1 + ε)'
+
+
+Note: This linter can be disabled with `set_option linter.style.whitespace false`
+warning: delta-spin/DeltaSpin/Response.lean:69:38: missing space in the source
+
+This part of the code
+  '(1+ε)*L) :'
+should be written as
+  'ε) * L)'
+
+
+Note: This linter can be disabled with `set_option linter.style.whitespace false`
+warning: delta-spin/DeltaSpin/Response.lean:80:45: missing space in the source
+
+This part of the code
+  'u^2 + v^2'
+should be written as
+  'u ^ 2'
+
+
+Note: This linter can be disabled with `set_option linter.style.whitespace false`
+warning: delta-spin/DeltaSpin/Response.lean:80:51: missing space in the source
+
+This part of the code
+  'v^2 = 1)'
+should be written as
+  'v ^ 2'
+
+
+Note: This linter can be disabled with `set_option linter.style.whitespace false`
+warning: delta-spin/DeltaSpin/Response.lean:96:44: missing space in the source
+
+This part of the code
+  'u^2 + v^2'
+should be written as
+  'u ^ 2'
+
+
+Note: This linter can be disabled with `set_option linter.style.whitespace false`
+warning: delta-spin/DeltaSpin/Response.lean:96:50: missing space in the source
+
+This part of the code
+  'v^2 = 1)'
+should be written as
+  'v ^ 2'
+
+
+Note: This linter can be disabled with `set_option linter.style.whitespace false`
+⚠ [18299/18304] Ran DeltaSpin.Response:irArts
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18300/18304] Replayed DeltaSpin.Quintic
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: delta-spin/DeltaSpin/Quintic.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+⚠ [18301/18304] Ran DeltaSpin.Quintic:irArts
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18302/18304] Replayed DeltaSpin
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18303/18304] Ran DeltaSpin:irArts
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+Build completed successfully (18304 jobs).
+exit 0
+> lake env lean delta-spin/DeltaSpin/Targets.lean
+exit 0
+> lake env lean delta-spin/reports/Axioms.lean
+'DeltaSpin.top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DeltaSpin.plus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DeltaSpin.minus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DeltaSpin.bottom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DeltaSpin.diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DeltaSpin.offDiagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DeltaSpin.highest_norms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DeltaSpin.middle_radial_norms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DeltaSpin.full_turn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DeltaSpin.winding_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DeltaSpin.axial_characters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DeltaSpin.linear_turn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DeltaSpin.cubic_turn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DeltaSpin.block_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DeltaSpin.cubic_weights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DeltaSpin.projected_turn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DeltaSpin.centre' does not depend on any axioms
+'DeltaSpin.next_centre' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DeltaSpin.past_centre' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DeltaSpin.atEvent' does not depend on any axioms
+'DeltaSpin.opposite_momenta' depends on axioms: [propext]
+'DeltaSpin.ray' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DeltaSpin.ray_geometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DeltaSpin.labelled_history' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DeltaSpin.flatDensity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DeltaSpin.curvedDensity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DeltaSpin.density_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DeltaSpin.angular_bins' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DeltaSpin.distinct_bin_shares' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DeltaSpin.twoWaveReading' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DeltaSpin.mixed_quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DeltaSpin.coefficient_constraints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DeltaSpin.coherent_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DeltaSpin.remainder_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DeltaSpin.degree_one_no_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DeltaSpin.reflected_quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DeltaSpin.scalar_coherent_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DeltaSpin.top5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DeltaSpin.upper5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DeltaSpin.plus5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DeltaSpin.minus5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DeltaSpin.lower5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DeltaSpin.bottom5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DeltaSpin.diagonal5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DeltaSpin.offDiagonal5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DeltaSpin.quintic_radial_norms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DeltaSpin.quintic_full_turn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DeltaSpin.quintic_winding_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DeltaSpin.quintic_axial_characters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DeltaSpin.quintic_turn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DeltaSpin.quintic_weights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DeltaSpin.projected_quintic' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+> lake env leanchecker DeltaSpin.Harmonics
+exit 0
+> lake env leanchecker DeltaSpin.Histories
+exit 0
+> lake env leanchecker DeltaSpin.Response
+exit 0
+> lake env leanchecker DeltaSpin.Quintic
+exit 0
+> lake env leanchecker DeltaSpin
+exit 0

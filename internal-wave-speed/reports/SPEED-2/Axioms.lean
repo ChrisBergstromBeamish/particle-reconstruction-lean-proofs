@@ -1,0 +1,25 @@
+import InternalWaveSpeed
+
+#print axioms InternalWaveSpeed.SpeedUnit.speed_coordinate
+#print axioms InternalWaveSpeed.SpeedUnit.zero_in_frame
+#print axioms InternalWaveSpeed.SpeedUnit.rescale_reading
+#print axioms InternalWaveSpeed.SpeedUnit.form_in_units
+#print axioms InternalWaveSpeed.SpeedUnit.dispersion_rescale
+#print axioms InternalWaveSpeed.SpeedUnit.unit_orbit
+#print axioms InternalWaveSpeed.SpeedUnit.sizes_in_units
+#print axioms InternalWaveSpeed.SpeedUnit.spacing_in_units
+#print axioms InternalWaveSpeed.SpeedUnit.archive_readbacks
+#print axioms InternalWaveSpeed.SpeedUnit.frozen_row_in_units
+#print axioms InternalWaveSpeed.SpeedUnit.frozen_agrees_in_units
+#print axioms InternalWaveSpeed.SpeedUnit.frozen_allows_C
+#print axioms InternalWaveSpeed.SpeedUnit.finite_energy_domain
+#print axioms InternalWaveSpeed.SpeedUnit.finite_speed_supremum
+#print axioms InternalWaveSpeed.SpeedUnit.energy_tendsto_at_edge
+#print axioms InternalWaveSpeed.SpeedUnit.clock_speed_inverse
+#print axioms InternalWaveSpeed.SpeedUnit.centre_from_momentum
+#print axioms InternalWaveSpeed.SpeedUnit.inertia_null_limit
+#print axioms InternalWaveSpeed.SpeedUnit.zero_store_iff_endpoint
+#print axioms InternalWaveSpeed.SpeedUnit.photon_group_speed
+#print axioms InternalWaveSpeed.SpeedUnit.photon_endpoint
+#print axioms InternalWaveSpeed.SpeedUnit.units_from_vibration
+#print axioms InternalWaveSpeed.SpeedUnit.whole_speed_in_units

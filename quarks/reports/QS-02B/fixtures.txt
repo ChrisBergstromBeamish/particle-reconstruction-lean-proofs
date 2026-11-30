@@ -1,0 +1,99 @@
+accept                     PASS  expect accept       got -                        
+frozen_byte                PASS  expect G1           got G1,G13                   CHANGED frozen file quarks/Quarks/Core/Premises.lean (manifest freeze_fixture.json)
+foreign_head               PASS  expect G6           got G6,G13                   Quarks.Up.Electric.Closed.readout_closed_foreign (Closed) assumes the foreign head Quarks.Up.Electric.Assumpti
+unregistered_namespace     PASS  expect G5           got G5,G13                   module Quarks.Up.Gadgets: an unregistered namespace segment (Gadgets)
+unregistered_role          PASS  expect G5           got G5,G13                   Quarks.Up.Electric.Extra.stray: the sub-namespace Extra is neither a role nor a declaration (an unregistered n
+goal_as_evidence           PASS  expect G7           got G6,G7,G13                Quarks.Up.Electric.Closed.readout_from_goal uses the goal Quarks.Up.Targets.Electric.positive_goal as evidence
+second_space_action        PASS  expect G8           got G8,G13                   module Quarks.Up.Electric.SecondSpace: a new internal space (SecondSpace)
+second_space_upstream      PASS  expect G8,G4        got G4,G8,G13                Quarks.Up.Electric.Upstream imports Patterns.Analysis.Colour, which is not in the reuse list of QS-03
+comparison_in_agrees       PASS  expect G9           got G1,G9,G13                Quarks.Core.Evidence.Agrees: a comparison assignment promoted to an observation (it uses Quarks.Core.Evidence.
+comparison_in_observable   PASS  expect G9           got G1,G9,G13                Quarks.Core.Evidence.Obs.charge: a comparison assignment promoted to an observation (it uses Quarks.Core.Evide
+comparison_row_observed    PASS  expect G9           got G9,G13                   observation FX-R2: a comparison row labelled OBSERVED (a comparison assignment promoted to an observation)
+new_space_types            PASS  expect G8           got G1,G8,G13                Quarks.Core.Types.Isospin.Wave: a new internal space (Isospin)
+new_space_step             PASS  expect G8           got G8,G13                   module Quarks.Up.Isospin: a new internal space (Isospin)
+merged_space_types         PASS  expect G8           got G1,G8,G13                Quarks.Core.Types.ElectricColour.Wave: a space merged from two (ElectricColour: Colour and Electric)
+merged_space_step          PASS  expect G8           got G8,G13                   module Quarks.Up.ElectricColour: a space merged from two (ElectricColour: Colour and Electric)
+common_types_merge         PASS  expect G8           got G1,G8,G13                Quarks.Core.Types.Common.Pair (common types) uses the spaces Colour, Electric: a space merged into the common 
+lepton_track               PASS  expect G12          got G12,G13                  module Quarks.Electron.Electric: a lepton construction opened as its own track (Electron)
+boson_track                PASS  expect G12          got G12,G13                  module Quarks.Gluon.Colour: a boson construction opened as its own track (Gluon)
+hadron_track               PASS  expect G12          got G12,G13                  module Quarks.Proton.Wholes: a hadron construction opened as its own track (Proton)
+hadron_step                PASS  expect G12          got G12,G13                  module Quarks.Up.Proton: a hadron construction opened as its own track (Proton)
+sorry                      PASS  expect G2,G3        got G2,G3,G13                forbidden sorry in quarks/Quarks/Up/Electric/Sorry.lean line 10
+admit                      PASS  expect G2,G3        got G2,G3,G13                forbidden admit in quarks/Quarks/Up/Electric/Admit.lean line 11
+axiom_declaration          PASS  expect G2,G3        got G2,G3,G5,G13             forbidden axiom declaration in quarks/Quarks/Up/Electric/Axiom.lean line 6
+native_decide              PASS  expect G2,G3        got G2,G3,G5,G13             forbidden native_decide in quarks/Quarks/Up/Electric/Native.lean line 10
+native_alias               PASS  expect G2,G3        got G2,G3,G5,G13             forbidden decide +native in quarks/Quarks/Up/Electric/NativeAlias.lean line 10
+unsafe                     PASS  expect G2           got G2,G13                   forbidden unsafe in quarks/Quarks/Up/Electric/Unsafe.lean line 8
+extern                     PASS  expect G2,G3        got G2,G3,G13                forbidden opaque declaration in quarks/Quarks/Up/Electric/Extern.lean line 6
+implemented_by             PASS  expect G2           got G2,G13                   forbidden implemented_by in quarks/Quarks/Up/Electric/ImplementedBy.lean line 11
+kernel_skip                PASS  expect G2           got G2,G13                   forbidden kernel-skipping option in quarks/Quarks/Up/Electric/SkipKernel.lean line 9
+eval_command               PASS  expect G2           got G2,G13                   forbidden #eval in quarks/Quarks/Up/Electric/Eval.lean line 7
+axioms_log_missing         PASS  expect G3           got G3,G13                   theorem Quarks.Up.Constants.Fixes.sQ_fixed does not occur in the #print axioms log axioms_axioms_log_missing.t
+assumes_conclusion         PASS  expect G11          got G11,G13                  Quarks.Up.Electric.Lemma.circular: a theorem assuming its conclusion (hypothesis h, Eq)
+leaf_renames_goal          PASS  expect G11          got G7,G11,G13               Quarks.Up.Electric.Split.renamed_goal: a leaf that renames its goal (hypothesis h, Quarks.Up.Electric.Leaf.res
+eq_unrelated               PASS  expect G6           got G6,G13                   Quarks.Up.Constants.Fixes.sQ_fixed_unrelated (Fixes): the equality hypothesis e is not between registered obse
+packed_premise             PASS  expect G6,G10       got G6,G10,G13               Quarks.Up.Electric.Assumptions packs the premise-class Quarks.Core.H.EL_1 in field h
+subtype_premise            PASS  expect G6           got G6,G11,G13               Quarks.Up.Electric.Lemma.sub (Lemma) assumes the premise-class Quarks.Core.H.EL_1 (a proposition inside the ty
+definition_premise         PASS  expect G6           got G6,G13                   Quarks.Up.Electric.conditioned (definition) assumes the premise-class Quarks.Core.H.EL_1 (hypothesis _h); only
+unregistered_instance      PASS  expect G10          got G10,G13                  Quarks.Up.Electric.instInhabitedWave: typeclass instance not registered (instances)
+unregistered_leaf          PASS  expect G10          got G10,G13                  Quarks.Up.Electric.Leaf.stray: leaf not registered
+target_holds_theorem       PASS  expect G7           got G1,G7,G13                Quarks.Up.Targets.Electric.readout_true: a target module holds only proposition definitions (kind theorem)
+target_changed             PASS  expect G7,G1        got G1,G7,G13                CHANGED frozen file quarks/Quarks/Up/Targets/Electric.lean (manifest freeze_fixture.json)
+wrong_target               PASS  expect G7           got G7,G13                   Quarks.Up.Electric.Closed.positive_closed concludes Quarks.Up.Targets.Electric.positive_goal, not the frozen t
+atom_wrong_code            PASS  expect G6,G8        got G6,G8,G13                Quarks.Up.Electric.Closed.readout_on_colour assumes Quarks.Core.H.CO_1 of code CO, outside the codes ['EL', 'H
+later_unit                 PASS  expect G4           got G4,G13                   module Quarks.Up.ChargeCoupling belongs to QS-09, which has not run before QS-03
+imports_later_unit         PASS  expect G4           got G4,G8,G13                Quarks.Up.Electric.Later imports Quarks.Up.Constants, a module of the later unit QS-10B
+space_imports_space        PASS  expect G8           got G8,G13                   Quarks.Up.ChargeCoupling (the ChargeCoupling block) imports Quarks.Up.Electric, another block; a space block b
+core_unknown_module        PASS  expect G4           got G4,G13                   an undeclared Core module (Quarks.Core.Extra); the Core modules are Quarks.Core.Types, Quarks.Core.Premises, Q
+ext_by_hand                PASS  expect G5           got G5,G13                   Quarks.Up.Electric.Probe.ext: a theorem outside a role namespace
+module_not_read            PASS  expect G14          got G13,G14                  the build is not current for the modules on disk (lake build --no-build: ✖ [23/24] Building Quarks.Up.Electric
+root_imports_target        PASS  expect G4           got G4,G13                   the root imports Quarks.Up.Targets.Electric, which is not a certified module of a unit that has passed
+zero_declarations          PASS  expect G14          got G13,G14                  unit QS-09 read zero declarations in its modules Quarks.Up.ChargeCoupling (a successful build of zero declarat
+r1_plift_false             PASS  expect G6           got G6,G13                   Quarks.Up.Electric.Closed.readout_closed_vacuous (Closed) assumes the foreign head False (a proposition inside
+r1_subtype_foreign         PASS  expect G6           got G6,G13                   Quarks.Up.Electric.Closed.readout_closed_sub (Closed) assumes the foreign head Quarks.Up.Electric.Assumption (
+r1_psigma_false            PASS  expect G6           got G6,G13                   Quarks.Up.Electric.Closed.readout_closed_psigma (Closed) assumes the foreign head False (a proposition inside 
+r1_unfixed_subtype         PASS  expect G6           got G6,G13                   Quarks.Up.Constants.Unfixed.kQ_unfixed_sub (Unfixed) assumes the foreign head Eq (a proposition inside the typ
+r2_proof_empty             PASS  expect G6,G10       got G6,G10,G13               Quarks.Up.Electric.Proof.all_zero (Proof) binds e; a Proof states its registered leaf with no binder (the leaf
+r2_proof_inhabited_empty   PASS  expect G6,G10       got G6,G10,G13               Quarks.Up.Electric.Proof.all_one (Proof) binds inst._@.Quarks.Up.Electric.R2b.2715820947._hygCtx._hyg.2; a Pro
+r2_closed_inhabited_empty  PASS  expect G6           got G6,G13                   Quarks.Up.Electric.Closed.readout_vacuous_inst (Closed) takes the instance argument inst._@.Quarks.Up.Electric
+r3_circular_plift          PASS  expect G11          got G6,G7,G11,G13            Quarks.Up.Electric.Closed.readout_circular: a theorem assuming its conclusion (a proposition inside the type o
+r4_struct_plift_premise    PASS  expect G6           got G6,G8,G10,G13            Quarks.Up.Electric.Assumptions packs the premise-class Quarks.Core.H.CO_1 in field h
+r4_struct_second_space_field PASS  expect G8           got G8,G13                   Quarks.Up.Electric.Mixed: a second space's action or types smuggled into the Electric block (Colour: Quarks.Co
+r4_nested_inductive        PASS  expect G6,G8        got G6,G8,G10,G13            Quarks.Up.Electric.Tree packs the premise-class Quarks.Core.H.CO_1 in field a._@._internal._hyg.0
+r5_underscore_name         PASS  expect G5           got G5,G6,G13                Quarks.Up.Electric.Closed._readout_hidden is written by hand under a name Lean reserves for generated declarat
+r5_ctor_suffix             PASS  expect G5           got G5,G13                   Quarks.Up.Electric.Probe.mk.elim is written by hand under a name Lean reserves for generated declarations
+r5_rec_suffix              PASS  expect G5           got G5,G13                   Quarks.Up.Electric.Probe2.binductionOn is written by hand under a name Lean reserves for generated declaration
+r5_proof_suffix            PASS  expect G5           got G5,G13                   Quarks.Up.Electric.upWave.proof_9 is written by hand under a name Lean reserves for generated declarations
+r5_induct_suffix           PASS  expect G5           got G5,G13                   Quarks.Up.Electric.upWave.induct is written by hand under a name Lean reserves for generated declarations
+r6_leaf_body_goal          PASS  expect G7           got G7,G13                   Quarks.Up.Electric.Leaf.goal_and_more: a leaf whose statement reaches a frozen goal (a goal used as evidence)
+r7_multistep_alias         PASS  expect G8           got G8,G13                   Quarks.Down.Electric (the Electric block) imports Quarks.Down.Wholes, another block; a space block builds on i
+r7_nested_proof            PASS  expect G8           got G8,G13                   Quarks.Up.Electric.leak: a second space's action or types smuggled into the Electric block (Colour: Quarks.Cor
+r7_evidence_observable     PASS  expect G8           got G1,G8,G13                Quarks.Up.Electric.viaEvidence: a second space's action or types smuggled into the Electric block (Colour: Qua
+r8_lepton_submodule        PASS  expect G12          got G12,G13                  module Quarks.Up.Electric.Electron: a lepton construction opened as its own track (Electron)
+r8_space_subnamespace      PASS  expect G8           got G8,G13                   Quarks.Up.Electric.IsospinSpace.Wave: a new internal space (IsospinSpace)
+r9_comparison_alias        PASS  expect G9           got G9,G13                   Quarks.Up.Constants.Unfixed.charge_two (Unfixed) uses a comparison value as evidence: Quarks.Up.Constants.obse
+r10_other_preparation      PASS  expect G7           got G7,G13                   Quarks.Up.Electric.Closed.readout_elsewhere concludes its target at (A (C Quarks.Core.Types.Electric.Wave.mk [
+r11_lemma_alias            PASS  expect G6           got G6,G13                   Quarks.Up.Electric.Lemma.from_wrapped (Lemma) assumes the premise-class Quarks.Up.Electric.Wrapped (hypothesis
+r11_lemma_let              PASS  expect G6           got G6,G11,G13               Quarks.Up.Electric.Lemma.let_hidden (Lemma) assumes the premise-class Quarks.Core.H.EL_1 (hypothesis a._@._int
+r12_quoted_option          PASS  expect G2           got G2,G13                   forbidden kernel-skipping option in quarks/Quarks/Up/Electric/R12.lean line 9
+r13_stale_build            PASS  expect G14          got G13,G14                  the build is not current for the modules on disk (lake build --no-build: ✖ [21/22] Building Quarks.Up.Electric
+orphan_build               PASS  expect G14          got G13,G14                  the build holds the module Quarks.Up.Electric.Orphan, whose source is not on disk (remove its .olean, .ilean a
+r15_ledger_other_key       PASS  expect G9           got G9,G13                   the evidence ledger is neither a list of rows nor an object with a list "rows"
+r16_wholes_space_atom      PASS  expect G6           got G6,G13                   Quarks.Up.Wholes.Closed.readout_in_whole assumes the space atom Quarks.Core.H.EL_1 directly; unit QS-10A takes
+r18_fixes_circular         PASS  expect G6,G11       got G6,G11,G13               Quarks.Up.Constants.Fixes.step_fixed_circular: a theorem assuming its conclusion (hypothesis e, Eq)
+r19_gr_docstring           PASS  expect G12          got G12,G13                  Quarks.Up.Electric.clockRate: its docstring names general relativity outside a comparison; General relativity 
+r20_private_lemma          PASS  expect accept       got -                        
+r21_matcher_control        PASS  expect G6           got G6,G13                   Quarks.Up.Electric.Closed.readout_ex (Closed) assumes the foreign head Exists (hypothesis h); claim FX-C1 allo
+split_foreign_head         PASS  expect G6           got G6,G13                   Quarks.Up.Electric.Split.positive_split_atom (Split) assumes Quarks.Core.H.EL_1 (hypothesis _a), not a registe
+split_missing_leaf         PASS  expect G10          got G10,G13                  Quarks.Up.Electric.Split.positive_split_one (Split) does not assume its registered leaves Quarks.Up.Electric.L
+unfixed_foreign_head       PASS  expect G6           got G6,G13                   Quarks.Up.Constants.Unfixed.kQ_unfixed_adm (Unfixed) assumes the foreign head Quarks.Core.Evidence.Admissible 
+needed_foreign_head        PASS  expect G6           got G6,G13                   Quarks.Up.Constants.Needed.step_needed_agrees (Needed) assumes the foreign head Quarks.Core.Evidence.Agrees (h
+nonempty_foreign_head      PASS  expect G6           got G6,G13                   Quarks.Up.Constants.Nonempty.agrees_nonempty_given (Nonempty) assumes the foreign head Quarks.Core.Evidence.Ag
+omission_in_needed         PASS  expect G6           got G6,G13                   Quarks.Up.Constants.Needed.needed_by_witness (Needed) assumes the foreign head Quarks.Core.Evidence.OmissionWi
+paper1                     PASS  expect G12          got G12,G13                  Quarks.Up.Electric.tableAD: paper 1 as a source or premise. Paper 1 ("Why Is It Impossible to Escape from a Bl
+known_false                PASS  expect G12          got G12,G13                  Quarks.Up.Electric.Lemma.einstein_field_equations_from_conservation: a general-relativity derivation in the li
+known_false_register       PASS  expect G12          got G12,G13                  register QS-03 states the known-false entry U-2 ("the hidden static constant keeps the count in every frame");
+gr_derivation              PASS  expect G12          got G12,G13                  Quarks.Up.Electric.schwarzschildClock: a general-relativity derivation in the library (segment schwarzschildCl
+collapse_dependency        PASS  expect G12          got G12,G13                  Quarks.Up.Electric.Collapse imports CollapseFromObservation.Basic (CollapseFromObservation is not a dependency
+97 of 97 cases give their expected result (336 s)
+exit 0

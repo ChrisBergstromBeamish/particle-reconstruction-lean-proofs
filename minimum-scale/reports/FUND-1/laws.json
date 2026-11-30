@@ -1,0 +1,226 @@
+{
+  "unit": "FUND-1",
+  "edition": 1,
+  "laws": [
+    {
+      "id": "L-WF",
+      "label": "DERIVED",
+      "premises": [
+        "WF",
+        "SOUND"
+      ],
+      "statement": "An accessible prerequisite relation has a reachable leaf. No-leaf descent exists from each given start. A locally sound derivation of a changed unit reaches a distinguishing input.",
+      "what_rests_on_it": "F1,F2-ROOT",
+      "disposition": "Mathematics. Proofs combine accessibility induction, finite paths and the infinite-chain characterization. No physical law enters."
+    },
+    {
+      "id": "L-UNITS",
+      "label": "DERIVED",
+      "premises": [
+        "UNIT"
+      ],
+      "statement": "s=E T and C=L/T are the two unit coordinates. A registered reading y=fU with f>0 gives the explicit three-channel inverse.",
+      "what_rests_on_it": "F1-UNIT,F3",
+      "disposition": "Criterion 1 as algebra on the stated coordinates. Units.classify, reading_inverse, three_anchors and calibrated_units exhibit the inverse and its domain. The physical choice of readings is registered separately."
+    },
+    {
+      "id": "L-FORMS",
+      "label": "UNTRACED",
+      "premises": [
+        "FORMS"
+      ],
+      "statement": "Each of the seven physical spaces carries the selected free separated Form, spectrum, seam and ruler, with positive gravity factor on the gravity domain.",
+      "what_rests_on_it": "Physical interpretation of F2 and F3, and the T506–T512 candidate interpretations",
+      "disposition": "On the law list for the author's review, as a physical selection; what selects these Forms physically is not yet understood. The equivalence under rescaling is derived in Forms.dispersion_iff and forms_at_units for every registered index. The argument retains the same dimensionless shape. It uses SIZE-S for a physical spin ruler."
+    },
+    {
+      "id": "L-ACTION",
+      "label": "UNTRACED",
+      "premises": [
+        "AMPL"
+      ],
+      "statement": "Action-normalized modal amplitudes of the named preparation give J=|b|² and its wave energy is ωJ.",
+      "what_rests_on_it": "Physical interpretation of the action rescaling and of the energy channel",
+      "disposition": "On the law list for the author's review, for the physical registration; what identifies an actual mode with this b is not yet understood. Modal_rescaling derives the two scale factors from these functions. A free positive mode reaches any prescribed positive magnitude at fixed frequencies."
+    },
+    {
+      "id": "L-TURN",
+      "label": "UNTRACED",
+      "premises": [
+        "TURN"
+      ],
+      "statement": "A registered physical cycle has the phase in TRIP-1. MIN-1's positive packet identification requires J=Q and s=ℏ (OBSERVED, used as the anchor).",
+      "what_rests_on_it": "Physical interpretation of the ancillary turn-phase result only",
+      "disposition": "On the law list for the author's review, for the physical cycle and admissible domain; which physical cycle carries this phase is not yet understood. Action.trip_scale and turn_at_units prove a mathematical equivalence of two TripPhase predicates before any identification. A fixed calibrated action lattice retains its own MIN-1 premises."
+    },
+    {
+      "id": "L-RATIO",
+      "label": "DERIVED",
+      "premises": [
+        "UNIT",
+        "RATIO"
+      ],
+      "statement": "For like-dimensional readings the raw numerator and denominator have a shared positive multiplier. Every allowed joint ratio vector and its pattern of absent readings survive.",
+      "what_rests_on_it": "F2,F2-ROOT,F3",
+      "disposition": "Criterion 1 for the mathematical implication. Raw covariance is the definition of like dimension in this comparison. The ratio's invariance is proved by cancellation. The radius, mode action, registered period and mode energy transformations have separate proofs."
+    },
+    {
+      "id": "L-FORCE",
+      "label": "DERIVED",
+      "premises": [
+        "RATIO"
+      ],
+      "statement": "A claim holds throughout the agreement set exactly in the sense of Forced. One agreeing pair with different coordinate values precludes forcing any one value.",
+      "what_rests_on_it": "F2,F3,F4-SPEED,F4-PILOT,F4-CAND",
+      "disposition": "Mathematics. Logical definition and partner_precludes_forcing. Nonemptiness comes from an agreeing point, seed_agrees, frozen_allows_C or Pilot.P.Constants.nonempty as appropriate."
+    },
+    {
+      "id": "L-CAL",
+      "label": "OBSERVED, used as the anchor (msg_874)",
+      "premises": [
+        "PLANCK"
+      ],
+      "statement": "Planck's action is OBSERVED, used as the anchor, per msg_874.",
+      "what_rests_on_it": "Physical action calibration in F3",
+      "disposition": "Measured anchor, not a dynamical law. Its numeric value is an input. Algebra gives the inverse and all residual freedom in register.json."
+    },
+    {
+      "id": "L-C-UNIT",
+      "label": "HINT",
+      "premises": [
+        "C-UNIT"
+      ],
+      "statement": "C can be the units that all speed is expressed as.",
+      "what_rests_on_it": "Choice of speed unit",
+      "disposition": "Criterion 2 for the quotation, msg_872. The theorems quantify over every positive speed unit."
+    },
+    {
+      "id": "L-SPEED-C",
+      "label": "HINT",
+      "premises": [
+        "SPEED-HINT"
+      ],
+      "statement": "My intuition is that the wave is vibrating at a speed of C, but this is just a guess.",
+      "what_rests_on_it": "Branch tested in F4-SPEED and conditional period/energy factors in F3",
+      "disposition": "Criterion 2 for the quotation, msg_860. No result infers equality from the hint. Units.indexed_vibration takes the speed equality as an explicit branch hypothesis. Edition 1 allows it at each C and allows a different electric speed at the same C."
+    },
+    {
+      "id": "L-VIB",
+      "label": "UNTRACED",
+      "premises": [
+        "VIB",
+        "FORMS"
+      ],
+      "statement": "An instrument identifies its reading with the indexed radius, period or energy of the specified pure mode, at a known positive factor.",
+      "what_rests_on_it": "Empirical use of F3",
+      "disposition": "On the law list for the author's review, as a physical identification; which instrument reading identifies the indexed mode is not yet understood. On the actual registration, registered_at_units proves preservation and registered_three_fundamental proves all three clauses. The equal-speed assumption and action count are exposed in indexed_registration."
+    },
+    {
+      "id": "L-HISTORY",
+      "label": "IMPORT",
+      "premises": [
+        "HIST-RED"
+      ],
+      "statement": "Apparatus reductions use drag with slip, stopping work and the torsion inverse. The electric primitive is separately listed.",
+      "what_rests_on_it": "Physical interpretation of the historical rows in F4-SPEED and F4-PILOT. Conditional electric calibration in F3.",
+      "disposition": "On the law list for the author's review, for the historical interpretations. The partners preserve the three actual forward values exactly. No torsion force expression enters the scale argument."
+    },
+    {
+      "id": "L-PRIMITIVE",
+      "label": "UNTRACED",
+      "premises": [
+        "HIST-STEP"
+      ],
+      "statement": "Δ=κQ sQ identifies the primitive charge step with the reduced spacing.",
+      "what_rests_on_it": "Historical electric calibration, interpretation of the oil row",
+      "disposition": "On the law list for the author's review, as a physical identification; what identifies the measured spacing with κQ sQ is not yet understood. This is separate from the decision on Planck's action."
+    },
+    {
+      "id": "L-WINDOW",
+      "label": "IMPORT",
+      "premises": [
+        "WINDOWS"
+      ],
+      "statement": "The evaluated meson rate windows and MX-P05 use each observed rate as a gap times a spacing.",
+      "what_rests_on_it": "Physical interpretation of F4-SPEED and F4-PILOT",
+      "disposition": "On the law list for the author's review, at the source label. Evaluated values are used only on the stated admitted-window branch. The partner keeps the individual products exactly, including both sides of each window."
+    },
+    {
+      "id": "L-MAPS",
+      "label": "UNTRACED",
+      "premises": [
+        "MAPS",
+        "ROSTER"
+      ],
+      "statement": "MX-P06 and the ledger readouts connect flavour rates, electric mode sums and spin degrees to the named observations. Owned wave energies and binding define the total where a total is supplied.",
+      "what_rests_on_it": "Physical interpretation of F4-SPEED and F4-PILOT",
+      "disposition": "On the law list for the author's review, as physical forward maps; the laboratory-to-mode registration behind them is not yet understood. move_logs_agrees checks every row key, including rest-energy rows on a general dataset."
+    },
+    {
+      "id": "L-CAND",
+      "label": "UNTRACED",
+      "premises": [
+        "CAND"
+      ],
+      "statement": "The registered individual instruments give the 24 proposed positive observables at T506–T512, including the G tide subtraction.",
+      "what_rests_on_it": "Physical interpretation of F4-CAND",
+      "disposition": "On the law list for the author's review, at the label of each Form and readout; the registrations behind the 24 forward maps are not yet understood. Full vector uniqueness is DERIVED from the log rows. IP3 and Ecan retain their separate IMPORT labels."
+    },
+    {
+      "id": "L-IP3",
+      "label": "IMPORT",
+      "premises": [
+        "IP3"
+      ],
+      "statement": "q²=1−(V/C)² on the registered moving-clock branch, 0<q<1 in the speed inverse.",
+      "what_rests_on_it": "Interpretation of T510's C candidate and the optional speed-domain comparison",
+      "disposition": "Comparison or explicit condition. OPL-0195 / local special relativity. OP-G2 is the outstanding derivation from the objects. Algebraic scale and non-forcing results have no IP3 premise."
+    },
+    {
+      "id": "L-CARRIAGE",
+      "label": "UNTRACED",
+      "premises": [
+        "IP3-ENERGY"
+      ],
+      "statement": "The finite energy H of the carried preparation obeys Hq=E on its centre clock.",
+      "what_rests_on_it": "Only the imported SPEED-2 comparison about finite positive-rest-energy speeds",
+      "disposition": "On the law list for the author's review, for carrying a specified wave's energy; how a carried wave's energy couples to its clock is not yet understood. With IP3, SpeedUnit.finite_energy_domain gives the exact branch."
+    },
+    {
+      "id": "L-RP2",
+      "label": "IMPORT",
+      "premises": [
+        "RP2"
+      ],
+      "statement": "The locally timed optical speed c equals the clock-comparison speed C.",
+      "what_rests_on_it": "Optical interpretation only",
+      "disposition": "Criterion 2 here. OPL-0010 is an external identification, separately testable by measuring light and the clock inverse."
+    },
+    {
+      "id": "L-ECAN",
+      "label": "IMPORT",
+      "premises": [
+        "ECAN"
+      ],
+      "statement": "The signed conjugate-force measurement at zero drive offset uses classical stationary-action evolution to read g on EQP4.",
+      "what_rests_on_it": "Physical interpretation of T512's force row in F4-CAND",
+      "disposition": "On the law list for the author's review, for this candidate. It does not enter the algebraic rank or the on-file partners."
+    },
+    {
+      "id": "L-GR",
+      "label": "IMPORT",
+      "premises": [
+        "GR-LOCAL"
+      ],
+      "statement": "One universal local invariant optical speed in every local inertial frame.",
+      "what_rests_on_it": "GR comparison only",
+      "disposition": "Criterion 2 here. No result identifies a horizon across frames. GR's local optical premise alone gives no row measuring an internal mode speed."
+    }
+  ],
+  "obligation_test": {
+    "identification_examined": "Equality of an internal mode speed with C, and its possible comparison with locally timed light.",
+    "origin": "SPEED-C is the author's explicit branch to test. RP premise 2 is the external optical match. GR-LOCAL concerns local optical speed.",
+    "test": "The same-C counterpair keeps the entire edition-1 predicate and the electric indexed rate. No conservation derivation requiring the additional identification is supplied.",
+    "disposition": "For Obligations that we are not required to follow, no conservation obligation to impose the speed identification was established in this unit. The agreement set tests both branches."
+  }
+}

@@ -1,0 +1,79 @@
+{"unit": "QS-03",
+ "title": "The up quark's electric wave: the up electric shares recovered from the whole wave, and complete electric admission tested, in Lean, against the frozen targets Quarks.Up.Targets.Electric",
+ "runner": "a Claude agent (Opus 5.5), 30 November 2026",
+ "prompt": {"path": "reports\\quarks\\dispatch\\QS-03.md", "sha256": "fd50135f39a8ddb88013f76d07ad021c992b28fd60e6609ee0ea0232d956eb1e"},
+ "inputs_read": "QS-02B receipt and gaps (D1-D10); the Contract bindings at their listed hashes (contract.json edition 3, freeze.json edition 4, guard_quarks.py, ReadDeps.lean, claims.json, observations.json, the three Core modules), all unchanged; Quarks/Up/Targets/Electric.lean (frozen, sha256 ff63c71f...); III-up.md (sha256 2167c656...) sections III-09, III-12, III-14, III-18 with program blocks 1-6, III-22, Appendix C, Appendix D, sections 1 and 3; the reused upstream Patterns.Analysis.Spectra, Patterns.Analysis.Electric, Patterns.Analysis.Targets and Pilot.MA.Assembled; reports/pilot/MA/REPORT.md; LEAN-3_audit.md rows Q.MOM.FE, Q.SHARE.budget, Q.SHARE.range, Q.TURN.integral and the L1 entry; PILOT_BRIEF.md section 2. The evidence digest is 'none': no observation enters this step (every statement is in model units).",
+ "status": "COMPLETE. Every QS-03 claim is closed in Lean, concluding its frozen target by name. The independent identification of the up share is stopped where the card and the source stop it.",
+ "stop": "Independent identification of the up share, at the missing laboratory-to-mode registration of the modal probe (III-up D2): the open leaf Quarks.Up.Electric.Leaf.lab_registration (kind R), in the wave's variables P_a(T) = g f0 int_0^L sin(n pi xi/L) u_dot_a(f_Q T + tau_off, xi) d xi. The probe's work on the wave and its two-axis, two-epoch inverse are proved. Also pointed to: III-up D3 (I-orth (4)), carried by QS-11. No other stop.",
+ "results": {
+  "proved_as_mathematics_physical_reading_conditional_on_electric_P1_P6": {
+   "UP-E1": "Closed.signed_cosine_readout_closed: <J[w_k]> = -J_k/2 for every finite superposition (by name from the certified Patterns.Analysis.Spectra.signed_cosine_readout)",
+   "UP-E1-FE": "Closed.signed_cosine_readout_finite_energy_closed: the same on the finite-energy modal domain (by name from Pilot.Closed.signed_cosine_readout_finite_energy_goal_closed, provisional at the pilot's audit status)",
+   "UP-E1-RS": "Closed.averaged_density_closed: <rho_J(xi)> = (1/L) sum_n J_n (1 - cos(2 n pi xi/L))",
+   "UP-O1-PERSIST": "Closed.modal_persistence_closed: J_n and E_n constant in free evolution",
+   "UP-O1-CIRCLE": "Closed.circle_readings_closed: a circle in mode n reads J_n = J, E_n = n|J|",
+   "UP-O1-ADD": "Closed.modal_additivity_closed: alpha int eps(u, u_dot) = sum_n J_n at every clock reading",
+   "III-09-THIRDS": "Closed.thirds_proton_closed: J_n = (2/3, 2/3, -1/3), E_n = (2/3, 4/3, 1), J_Q = 1, I = 5/3, E_Q = 3",
+   "Q-09": "Closed.mode_energy_bound_closed: omega|J| <= E (by name from the certified mode_bound)",
+   "UP-O7-LEAST": "Closed.least_energies_closed: least placement energies 3, 3/2, 1, 7/3, 4/3, 4, 9 over every injective placement into the modes",
+   "UP-V1-LEAST": "Closed.least_energy_whole_closed: a nonzero integer total gives sum n|J_n| >= 1, equality only for one unit circle in mode 1 (the integer total is the statement's hypothesis, physically CU-P11's closing)",
+   "III-09-FAMILY": "Closed.share_family_closed: the family (2/3 + delta, 2/3, -1/3 - delta) returns for every delta, dJ_1/d delta = 1, and a continuous family of returning preparations has constant total: 2/3 is a preparation datum",
+   "III-14-RANGE": "Closed.share_range_closed: the share range (necessity, as frozen)",
+   "UP-T02-RETURN": "Closed.separated_return_closed: e^{4 pi i/3} = -1/2 - (sqrt 3/2) i != 1, e^{-4 pi i/3} = -1/2 + (sqrt 3/2) i != 1, the whole returns",
+   "III-09-PROBE": "Closed.probe_inverse_closed: the two-axis, two-epoch probe inverse recovers X_n, Xdot_n and J_n without the tag",
+   "UP-T03": "Closed.proton_spectra_closed: thirds (2/3, 2/3, -1/3, 0), halves (1/2, 1/2, 0, 0), single circle (1, 0, 0, 0)",
+   "UP-O2-WHOLES": "Closed.wholes_spectra_closed: thirds neutron (2/3, -1/3, -1/3, 0), Delta++ (2/3, 2/3, 2/3, 0), antiproton (-2/3, -2/3, 1/3, 0)",
+   "UP-O3-EL": "Closed.reflection_closed: D reverses every circulation, preserves norms and mode energies, D^2 = 1, and reverses a circle's sense at the same radius",
+   "III-29-EL": "Closed.same_mode_closed: two same-sense ups J = E = (2/3)(2 + 2 cos phi); up + reversed up J = 0, E = 4/3; u + (-u) J = E = 0; linear wave J = 0, E = 4/3"
+  },
+  "proved_on_a_named_premise": {
+   "UP-T02": "Closed.fractional_product_excluded_closed, on Quarks.Core.H.CU_P11 (UNTRACED): a third-integer, non-integer circulation is not a complete product (its frozen statement); the proof uses only J not in sZ, so on CU-P11 the derivation excludes every complete product with a non-integer total (gap D7)"
+  },
+  "lemmas_added_beyond_the_frozen_targets": "31 Lemma theorems, among them, on the energy of the wave on the interval: Lemma.wave_energy_modal and wave_energy_eq_modes (E_Q = sum of mode energies, via the provisional pilot closure electric_modal_identification), Lemma.proton_wave_energies (E_Q = 3, 3/2, 1 for the thirds, halves and single circle at every clock reading), Lemma.mode_floor_le_energy (E_Q >= sum omega_n |J_n|), Lemma.least_energies_wave (the seven least values hold for every wave carrying the shares), Lemma.least_energy_whole_wave (E_Q >= 1 for every returning wave of nonzero charge, equality only for the single circle with every other mode empty: 'The least-energy proton electric wave has no fractional share' on the energy of the wave); on the share range: Lemma.share_range_iff, share_range_realized, share_budget, share_range_wave (the equivalence, its realization by two circles and a linear mode, and the budget on the wave, which closes LEAN-3's L10 on finite sets of modes); on the probe: Lemma.probe_work_rate (the probe's work on the wave, f0 L Xdot_{n,a}/2).",
+  "stopped": "the independent identification of the up share (the R leaf above); the labels 'up' rest on UP-N1 (UNTRACED) and are exported unresolved (III-09 end state), pointing also to III-up D3 (QS-11)"
+ },
+ "outputs": {
+  "quarks/Quarks/Up/Electric.lean": "f6a108976d9f094f268dd4a0d5a2f460701b286c52296815a8ea420011a266e9",
+  "quarks/Quarks.lean (root; imports Quarks.Up.Electric after the audit passed)": "7ad18301249946f4e6d916f21bafb86e9923b4f92d3f9b73d5f25a6410d0e4de",
+  "quarks/reports/QS-03/register.json": "5cd98f510797c8fc03bfd697e394174ee860327c85e54959ca71a9fc03e38d4d",
+  "quarks/reports/QS-03/laws.json": "afc19754f5840bc528e18b489b62bf55cbb68787aa6960c4e5650aed28bd3d9c",
+  "quarks/reports/QS-03/gaps.json": "586f8ab03157343422f18b8a350f0ce61c2b68910edb67d03ff5a15f67efaed9",
+  "quarks/reports/QS-03/deps.json": "fb7770ed97fa4f5ea86c14545ffd7152402cceb1146e316d94ab7739384d24d0",
+  "quarks/reports/QS-03/numeric.json": "9e17e3868a3fcf34c1586c8272a88fc3facfa8dd6d9cd9fbcd758e4c9e6ecfc5",
+  "quarks/reports/QS-03/numeric_check.py": "47cc9974cb04d94e50fa95ac10cfba0029d64f515d4187d312f5bd1113e4df32",
+  "quarks/reports/QS-03/Axioms.lean": "2a026fbe11f1f0beec8627e50c07ff79525fc39967d4d7f1b14956a0f818d29c",
+  "quarks/reports/QS-03/axioms.txt": "daeb18b2b245b7f1fe7e5cf3f3b92d1d2709080292be7de98c814b9cf6cfdbd3",
+  "quarks/reports/QS-03/build.log": "1f488ebe6098556e17aadad48a01b01dbdf65c94fcc0b938c9e9dd7f23478995",
+  "quarks/reports/QS-03/guard.json": "a1d2c5d6e5ed1438a0399fd950aef65afb9950120f0316559cab7be9a6b2a666",
+  "quarks/reports/QS-03/review.json": "e06458acfb9d83fb8adea713149f68dd2bd8d8c547744c1729df85c7e0874672",
+  "quarks/reports/QS-03/review_disposition.json": "cd13ac2f02765882861499d1eb9fc02ece85b3d71b76ea670f143a37fa9e08d8",
+  "quarks/reports/QS-03/guard_first.json": "775ef5e72be0bec99224cde8dded8192ebc82e8d8fb4d0e5e0d153dcd62b13ce (the first audit, before the review: G4 on two upstream auxiliary proofs, fixed by stating the pilot closure's type in the module; G13 not requested)"
+ },
+ "counts": {
+  "module": "Quarks.Up.Electric: 54 hand-written declarations (19 closures, 31 Lemma theorems, 3 definitions, 1 R leaf); 155 declarations read in the module with the generated ones; 1163 declarations read in the 16 modules of the library",
+  "claims": "19 of 19 QS-03 claims closed, each concluding its frozen target by name; 18 assume no atom, 1 (UP-T02) assumes CU_P11 at its frozen closure statement",
+  "theorems_audited": "50 (#print axioms): every one depends on propext, Classical.choice and Quot.sound only",
+  "numeric": "103 of 103 independent checks pass (numeric.json): exact rational arithmetic and placement enumeration, Simpson quadrature of the readout for six wholes, of the energy of the wave, and of the probe's work on multi-mode waves, the probe inverse on random data, the return multipliers, the same-mode sums",
+  "frozen_files_unchanged": "194 (guard G1)"
+ },
+ "review": {
+  "reviewer": "one independent Claude agent (general-purpose), Iron Man protocol, given the dispatch file, the produced files, the frozen inputs, the reused upstream and the sources",
+  "verdict_before_edits": "READY: 10 findings (0 blocking, 2 major, 8 minor); every closure found to conclude its frozen target by name with no vacuous or self-assuming hypothesis; 209 of 209 recomputations by independent routes pass; every reused declaration inspected individually and found faithful; general-relativity contact none",
+  "edit_round": "one consolidated round; all 10 fixed, none declined (review_disposition.json). The majors: R1, the least-energy results added on the energy of the wave (III-09's own statement); R2, the two frozen statements narrower than their derivation named (gaps D7, D8) and the stronger forms proved as lemmas where a Lemma may state them",
+  "rerun": "build (build.log), dependency reading (deps.json), #print axioms (axioms.txt), numeric routes (numeric.json), guard audit with the kernel replay (guard.json), separate kernel replay of Quarks.Up.Electric (leanchecker: 1 module, 0 rejected), freeze check (194 files, 0 changed)"
+ },
+ "guard": {
+  "command": "python -I -B quarks/tools/guard_quarks.py audit --unit QS-03 --deps quarks/reports/QS-03/deps.json --register quarks/reports/QS-02B/register.json --register quarks/reports/QS-03/register.json --claims quarks/reports/claims.json --observations quarks/reports/observations.json --axioms quarks/reports/QS-03/axioms.txt --kernel --json quarks/reports/QS-03/guard.json",
+  "result": "0 problems (exit 0); 1163 declarations read, 155 in the unit's module Quarks.Up.Electric; 194 frozen files checked; kernel replay passed",
+  "freeze_sha256": "00b53cb9e35e6615c71e55def36339f4dc3a50198b165a42a7c0914f0f49f2af",
+  "freeze_edition": "4 (unchanged: QS-03 changes no frozen file and issues no freeze edition)",
+  "kernel_replay_of_the_module": "python -I -B quarks/tools/guard_quarks.py kernel Quarks.Up.Electric: 1 module, 0 rejected (the audit's replay reads the root, which imports the unit's module only after the audit)",
+  "root": "Quarks.lean imports Quarks.Up.Electric after the audit passed, as the root's rule asks; lake build Quarks completes"
+ },
+ "premises_and_laws": "laws.json. Unreviewed laws and imports the results rest on: electric P1-P6 (UNTRACED) for every closure's physical reading, with claims.json conditions_all (the Part II handover SW-II-H, U-II; the held OP-G premises) by name; CU-P11 (UNTRACED), assumed by UP-T02 and the physical force of the integer totals and returns; the provisional pilot closures for UP-E1-FE and the energy of the wave; the probe's laboratory form from II-geometry and I-orth for the stop. Imports used as load-bearing: none (CU-P02/CU-P13, HIST, BN-E15 not used). Obligations we are not required to follow: none applied, no new one met.",
+ "general_relativity_contact": "none: no QS-03 equation contains an external coordinate, a metric, a clock rate of a frame or a horizon; the common event horizon is not touched. The comparison premises touched are of particle physics (IMPORT, comparison only): constituent quarks, a fixed fractional charge per species, confinement as a dynamical premise (III-up Appendix C rows 1-3); the burden is on those premises, which these equations do not require; the deciding observation is the modal spectrum of an independently tagged proton (thirds, halves and single circle differ in each of the first three harmonics), which needs the laboratory registration of the stop, and for confinement an outgoing distribution computed in both (its data not supplied).",
+ "watering_down": "none by this unit. Two frozen statements (QS-02B) are narrower than their derivation and are named, with the stronger form: UP-T02's third-integer hypothesis (gap D7; the general exclusion follows on CU-P11 from Lemma.return_one_iff, and cannot be a QS-03 Lemma since a Lemma may not assume CU_P11) and III-14-RANGE's necessity half (gap D8; the equivalence, its realization and the budget proved as lemmas). UP-E1-FE's frozen domain (the modal double series) is named exactly in gap D4, not as a weakening.",
+ "known_false_and_paper_1": "none stated or used",
+ "gaps": "quarks/reports/QS-03/gaps.json, D1-D9; D1 is the stop",
+ "token_cost": "not measured by this agent; the reviewer reported about 371 thousand tokens"
+}

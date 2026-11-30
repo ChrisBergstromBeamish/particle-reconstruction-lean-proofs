@@ -1,0 +1,114 @@
+$ .\lakec.cmd build InternalWaveSpeed
+⚠ [18301/18343] Replayed InternalWaveSpeed.Dispersion
+warning: internal-wave-speed/InternalWaveSpeed/Dispersion.lean:9:100: This line exceeds the 100 character limit, please shorten it!
+⚠ [18319/18343] Replayed InternalWaveSpeed.WholeEnergy
+warning: internal-wave-speed/InternalWaveSpeed/WholeEnergy.lean:8:100: This line exceeds the 100 character limit, please shorten it!
+warning: internal-wave-speed/InternalWaveSpeed/WholeEnergy.lean:104:20: `div_left_inj'` has been deprecated: Use `div_left_inj₀` instead
+⚠ [18333/18343] Built InternalWaveSpeed.Branches (8.9s)
+warning: internal-wave-speed/InternalWaveSpeed/Branches.lean:1:1: * `-/`:
+warning: internal-wave-speed/InternalWaveSpeed/Branches.lean:7:100: This line exceeds the 100 character limit, please shorten it!
+⚠ [18335/18343] Built InternalWaveSpeed.RestEnergy (9.1s)
+warning: internal-wave-speed/InternalWaveSpeed/RestEnergy.lean:7:100: This line exceeds the 100 character limit, please shorten it!
+warning: internal-wave-speed/InternalWaveSpeed/RestEnergy.lean:108:2: Try this: 
+⚠ [18337/18343] Built InternalWaveSpeed.Identification (7.7s)
+warning: internal-wave-speed/InternalWaveSpeed/Identification.lean:7:100: This line exceeds the 100 character limit, please shorten it!
+warning: internal-wave-speed/InternalWaveSpeed/Identification.lean:95:42: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+warning: internal-wave-speed/InternalWaveSpeed/Identification.lean:95:42: Unused tactic linter: `<;>` can be replaced with `;`.
+⚠ [18339/18343] Built InternalWaveSpeed.OnFile (8.8s)
+warning: internal-wave-speed/InternalWaveSpeed/OnFile.lean:1:1: * `-/`:
+warning: internal-wave-speed/InternalWaveSpeed/OnFile.lean:6:100: This line exceeds the 100 character limit, please shorten it!
+⚠ [18341/18343] Built InternalWaveSpeed (6.0s)
+Build completed successfully (18343 jobs).
+exit 0
+
+$ .\lakec.cmd build InternalWaveSpeed.Targets
+⚠ [18301/18340] Replayed InternalWaveSpeed.Dispersion
+warning: internal-wave-speed/InternalWaveSpeed/Dispersion.lean:9:100: This line exceeds the 100 character limit, please shorten it!
+⚠ [18319/18340] Replayed InternalWaveSpeed.WholeEnergy
+warning: internal-wave-speed/InternalWaveSpeed/WholeEnergy.lean:8:100: This line exceeds the 100 character limit, please shorten it!
+warning: internal-wave-speed/InternalWaveSpeed/WholeEnergy.lean:104:20: `div_left_inj'` has been deprecated: Use `div_left_inj₀` instead
+⚠ [18325/18340] Replayed InternalWaveSpeed.RestEnergy
+warning: internal-wave-speed/InternalWaveSpeed/RestEnergy.lean:7:100: This line exceeds the 100 character limit, please shorten it!
+warning: internal-wave-speed/InternalWaveSpeed/RestEnergy.lean:108:2: Try this: 
+⚠ [18335/18340] Built InternalWaveSpeed.Identification (8.6s)
+warning: internal-wave-speed/InternalWaveSpeed/Identification.lean:7:100: This line exceeds the 100 character limit, please shorten it!
+⚠ [18337/18340] Built InternalWaveSpeed.OnFile (9.7s)
+warning: internal-wave-speed/InternalWaveSpeed/OnFile.lean:1:1: * `-/`:
+warning: internal-wave-speed/InternalWaveSpeed/OnFile.lean:6:100: This line exceeds the 100 character limit, please shorten it!
+⚠ [18339/18340] Built InternalWaveSpeed.Targets (6.6s)
+warning: internal-wave-speed/InternalWaveSpeed/Targets.lean:6:100: This line exceeds the 100 character limit, please shorten it!
+Build completed successfully (18340 jobs).
+exit 0
+
+$ .\lakec.cmd build Quarks
+Build completed successfully (18341 jobs).
+exit 0
+
+$ .\lakec.cmd build InternalWaveSpeed
+⚠ [18301/18343] Replayed InternalWaveSpeed.Dispersion
+warning: internal-wave-speed/InternalWaveSpeed/Dispersion.lean:9:100: This line exceeds the 100 character limit, please shorten it!
+⚠ [18319/18343] Replayed InternalWaveSpeed.WholeEnergy
+warning: internal-wave-speed/InternalWaveSpeed/WholeEnergy.lean:8:100: This line exceeds the 100 character limit, please shorten it!
+warning: internal-wave-speed/InternalWaveSpeed/WholeEnergy.lean:104:20: `div_left_inj'` has been deprecated: Use `div_left_inj₀` instead
+⚠ [18327/18343] Replayed InternalWaveSpeed.Branches
+warning: internal-wave-speed/InternalWaveSpeed/Branches.lean:1:1: * `-/`:
+warning: internal-wave-speed/InternalWaveSpeed/Branches.lean:7:100: This line exceeds the 100 character limit, please shorten it!
+⚠ [18333/18343] Replayed InternalWaveSpeed.RestEnergy
+warning: internal-wave-speed/InternalWaveSpeed/RestEnergy.lean:7:100: This line exceeds the 100 character limit, please shorten it!
+warning: internal-wave-speed/InternalWaveSpeed/RestEnergy.lean:108:2: Try this: 
+⚠ [18337/18343] Replayed InternalWaveSpeed.Identification
+warning: internal-wave-speed/InternalWaveSpeed/Identification.lean:7:100: This line exceeds the 100 character limit, please shorten it!
+⚠ [18339/18343] Replayed InternalWaveSpeed.OnFile
+warning: internal-wave-speed/InternalWaveSpeed/OnFile.lean:1:1: * `-/`:
+warning: internal-wave-speed/InternalWaveSpeed/OnFile.lean:6:100: This line exceeds the 100 character limit, please shorten it!
+⚠ [18341/18343] Built InternalWaveSpeed (8.6s)
+Build completed successfully (18343 jobs).
+exit 0
+
+$ .\lakec.cmd env lean --run quarks/tools/ReadDeps.lean internal-wave-speed/reports/deps.json InternalWaveSpeed -- InternalWaveSpeed InternalWaveSpeed.Targets
+323 declarations of 7 modules written to internal-wave-speed/reports/deps.json
+exit 0
+
+$ .\lakec.cmd env lean internal-wave-speed/reports/Axioms.lean
+exit 0
+
+$ .\lakec.cmd build InternalWaveSpeed.Targets
+⚠ [18301/18340] Replayed InternalWaveSpeed.Dispersion
+warning: internal-wave-speed/InternalWaveSpeed/Dispersion.lean:9:100: This line exceeds the 100 character limit, please shorten it!
+⚠ [18331/18340] Replayed InternalWaveSpeed.WholeEnergy
+warning: internal-wave-speed/InternalWaveSpeed/WholeEnergy.lean:8:100: This line exceeds the 100 character limit, please shorten it!
+warning: internal-wave-speed/InternalWaveSpeed/WholeEnergy.lean:104:20: `div_left_inj'` has been deprecated: Use `div_left_inj₀` instead
+⚠ [18333/18340] Replayed InternalWaveSpeed.RestEnergy
+warning: internal-wave-speed/InternalWaveSpeed/RestEnergy.lean:7:100: This line exceeds the 100 character limit, please shorten it!
+warning: internal-wave-speed/InternalWaveSpeed/RestEnergy.lean:108:2: Try this: 
+⚠ [18335/18340] Replayed InternalWaveSpeed.Identification
+warning: internal-wave-speed/InternalWaveSpeed/Identification.lean:7:100: This line exceeds the 100 character limit, please shorten it!
+⚠ [18337/18340] Replayed InternalWaveSpeed.OnFile
+warning: internal-wave-speed/InternalWaveSpeed/OnFile.lean:1:1: * `-/`:
+warning: internal-wave-speed/InternalWaveSpeed/OnFile.lean:6:100: This line exceeds the 100 character limit, please shorten it!
+⚠ [18339/18340] Replayed InternalWaveSpeed.Targets
+warning: internal-wave-speed/InternalWaveSpeed/Targets.lean:6:100: This line exceeds the 100 character limit, please shorten it!
+Build completed successfully (18340 jobs).
+exit 0
+
+$ .\lakec.cmd env leanchecker --verbose InternalWaveSpeed
+replaying InternalWaveSpeed
+replaying InternalWaveSpeed.WholeEnergy
+replaying InternalWaveSpeed.Targets
+replaying InternalWaveSpeed.RestEnergy
+replaying InternalWaveSpeed.OnFile
+replaying InternalWaveSpeed.Identification
+replaying InternalWaveSpeed.Dispersion
+replaying InternalWaveSpeed.Branches
+exit 0
+$ python -I -B quarks/tools/guard_quarks.py audit --unit SPEED-1 --deps internal-wave-speed\reports\deps.json --register internal-wave-speed\reports\register.json --claims quarks/reports/claims.json --observations quarks/reports/observations.json --axioms internal-wave-speed\reports\axioms.txt --kernel --json internal-wave-speed\reports\guard.json
+G5 unknown unit SPEED-1
+guard_quarks audit SPEED-1: 1 problems (codes G5)
+exit 1
+
+$ python -I -B quarks/tools/guard_quarks.py check quarks/reports/freeze.json
+G1 frozen files: 194 checked, 0 changed or missing
+exit 0
+
+Numeric check: python -I -B internal-wave-speed/reports/check_numeric.py <frozen-III-pat-directory>
+PASS: 14,826 ledger rows; 78 frozen and 622 wider whole rest-energy point entries.

@@ -1,0 +1,18 @@
+# source: Selected by this agent from the III-delta CSV files (hash-checked; ..\III-delta\MANIFEST.txt). For each energy: the most forward angle measured and the measured backward angle closest to its mirror (180 - forward). Values copied unchanged; the ratio column is arithmetic by this agent (no model). Point uncertainties only; normalization uncertainties cancel in the ratio within one set.
+source_file,T_pi_MeV,p_beam_MeV_per_c,forward_angle_cm_deg,forward_dsdo_mb_per_sr,forward_unc,backward_angle_cm_deg,backward_dsdo_mb_per_sr,backward_unc,ratio_forward_over_backward_computed
+"Pavan 2001 (LH2), pavan2001_TRIUMF_piplus_p_dsdo.csv",141.15,,25.3,15.17,0.45,152.7,21.63,0.29,0.701
+"Pavan 2001 (LH2), pavan2001_TRIUMF_piplus_p_dsdo.csv",154.6,,73.4,8.97,0.12,109.6,10.74,0.14,0.835
+"Pavan 2001 (LH2), pavan2001_TRIUMF_piplus_p_dsdo.csv",168.8,,25.8,25.50,0.51,153.2,26.71,0.33,0.955
+"Pavan 2001 (LH2), pavan2001_TRIUMF_piplus_p_dsdo.csv",193.15,,74.8,10.03,0.12,110.9,9.29,0.11,1.080
+"Pavan 2001 (LH2), pavan2001_TRIUMF_piplus_p_dsdo.csv",218.1,,26.5,26.16,0.46,154.0,16.98,0.20,1.541
+"Pavan 2001 (LH2), pavan2001_TRIUMF_piplus_p_dsdo.csv",240.9,,76.3,6.35,0.08,112.5,4.68,0.06,1.357
+"Pavan 2001 (LH2), pavan2001_TRIUMF_piplus_p_dsdo.csv",267.3,,71.4,5.779,0.075,113.3,3.025,0.041,1.910
+"Homa 1954 (emulsion), homa1954_Nevis_emulsion_piplus_p_dsdo.csv",151.0,,8-30 (bin),10.3,4.2,150-180 (bin),39,8,0.264
+"Homa 1954 (emulsion), homa1954_Nevis_emulsion_piplus_p_dsdo.csv",168.0,,8-30 (bin),15.2,3.5,150-180 (bin),32,5.1,0.475
+"Homa 1954 (emulsion), homa1954_Nevis_emulsion_piplus_p_dsdo.csv",188.0,,8-30 (bin),21.5,6.5,150-180 (bin),24,7,0.896
+"Mukhin 1957, mukhin1957_Dubna_piplus_p_dsdo.csv",176.0 (computed from p),283.0,38.50,20.0,2.0,145.30,21.8,2.3,0.917
+"Mukhin 1957, mukhin1957_Dubna_piplus_p_dsdo.csv",200.0 (computed from p),309.6,26.30,22.1,1.9,157.40,22.8,1.7,0.969
+"Mukhin 1957, mukhin1957_Dubna_piplus_p_dsdo.csv",240.0 (computed from p),353.0,26.80,22.0,2.1,158.09,14.5,0.84,1.517
+"Mukhin 1957, mukhin1957_Dubna_piplus_p_dsdo.csv",270.0 (computed from p),385.1,27.50,16.4,1.3,157.70,7.22,0.54,2.271
+"Mukhin 1957, mukhin1957_Dubna_piplus_p_dsdo.csv",307.0 (computed from p),424.2,27.90,14.5,1.2,158.20,4.77,0.52,3.040
+"Rogers 1962, rogers1962_Bevatron_piplus_p_dsdo_310MeV.csv",310.0 (computed from p),427.4,14.00,18.71,0.6,165.49,4.85,0.17,3.858

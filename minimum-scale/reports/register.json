@@ -1,0 +1,550 @@
+{
+  "unit": "MIN-1",
+  "edition": 1,
+  "author_setup": {
+    "date": "2026-11-30",
+    "message": "msg_864",
+    "label": "HINT",
+    "ruling_id": null,
+    "words": "We chose a minimum positive action before, and this twas derived from the wave function interferring with itself in thre past and future. We needed a minimum distance in space and time so that the internal spaces of the particle didn't interfere with themselves. Codex can find the derivation and we can convert it into lean."
+  },
+  "premises": [
+    {
+      "id": "P1",
+      "label": "UNTRACED",
+      "reference": "Geometric §3 P1, §5.1",
+      "statement": "Physical old and proposed configurations use one affine four-coordinate chart and the same translation-invariant measure.",
+      "applies_to": "geometric"
+    },
+    {
+      "id": "P2",
+      "label": "UNTRACED",
+      "reference": "Geometric §3 P2, (2)–(6)",
+      "statement": "Actual event gives a nonnegative f in H¹(ℝ⁴) with ‖f‖₂=1. G24 alone has constant positive norm through time.",
+      "applies_to": "geometric"
+    },
+    {
+      "id": "P3",
+      "label": "UNTRACED",
+      "reference": "Geometric §3 P3, (8)–(9)",
+      "statement": "The candidate has exactly f(X−a), including its internal pattern.",
+      "applies_to": "geometric"
+    },
+    {
+      "id": "P4",
+      "label": "UNTRACED",
+      "reference": "Geometric §3 P4, (11), (21)",
+      "statement": "Physical admissibility requires occupied overlap B=0 for this pair. HINT behind it: msg_864, msg_865; the integral is the manuscript's formulation.",
+      "applies_to": "literal separation"
+    },
+    {
+      "id": "P4b",
+      "label": "UNTRACED",
+      "reference": "Geometric §3 P4b, (22)",
+      "statement": "Optional physical comparison B≤η with 0≤η<1. HINT behind it: msg_864, msg_865.",
+      "applies_to": "threshold separation"
+    },
+    {
+      "id": "P5",
+      "label": "UNTRACED",
+      "reference": "Geometric §3 P5, (28)",
+      "statement": "The positive comparison ruler d_h is registered to this observer. A specified positive quadratic norm is mathematical data.",
+      "applies_to": "ruler distance, attainment"
+    },
+    {
+      "id": "P6",
+      "label": "UNTRACED",
+      "reference": "Geometric §3 P6, (33)–(35)",
+      "statement": "One finite positive Λ and ηmax<1 bound every K_f relative to the same ruler and every η in the declared class.",
+      "applies_to": "common ruler distance"
+    },
+    {
+      "id": "P7",
+      "label": "UNTRACED",
+      "reference": "Geometric §3 P7, §5.8",
+      "statement": "An actual successor satisfies all conditions. The mathematical attainment argument requires a nonempty closed set.",
+      "applies_to": "physical existence"
+    },
+    {
+      "id": "LIFT",
+      "label": "UNTRACED",
+      "reference": "GT G17–G21, II-granularity §Which spin packets pass the phase comparison",
+      "statement": "C-LIFT and C-DOMAIN select the complete spin comparison and its projective lines. FC-SECTOR extends it to the named travelling band. The optical selection uses PH-P09.",
+      "applies_to": "spin A1"
+    },
+    {
+      "id": "CAL",
+      "label": "OBSERVED, used as the anchor (the author's 7 November 2026 standing ruling: the floor is anchored by Planck's constant; an anchor, not a derivation). Value: OBSERVED (Millikan 1913, 1916, with RED-M reductions IMPORT) and IMPORT (SI definition of h). The agreed appendices file CAL as IMPORT (II-collapse M-register) and the identification s*=ℏ as UNTRACED (II-granularity OPL-0381).",
+      "reference": "7 November 2026 standing ruling, MS §3.1, II-collapse M-register, II-granularity OPL-0381",
+      "statement": "Planck's constant anchors the smallest transition. It is an anchor, not a derivation. In angular units the action scale s* equals h/(2π). The ruling supplies the calibration.",
+      "applies_to": "calibrated A1 and units"
+    },
+    {
+      "id": "A1",
+      "label": "Conditional (DERIVED on UNTRACED C-LIFT and C-DOMAIN, with the CAL anchor)",
+      "reference": "MS §3.2 A1, GT G19–G21, II-granularity MS table",
+      "statement": "Conditional on the physical spin lift, its domain and CAL, Q=Σ‖bⱼ‖²=nℏ for a nonzero complete packet, n≥1. Each coherent share can be fractional.",
+      "applies_to": "MS 26"
+    },
+    {
+      "id": "A2",
+      "label": "DERIVED",
+      "reference": "OPL-0054, MS (7)–(10), II-granularity (1), (4)–(6), (10)–(13)",
+      "statement": "Energy of the free positive-frequency wave is E=Σωⱼ‖bⱼ‖², with ωⱼ≥0 and finite first moment. Each family uses its own Form. The optical Maxwell instance carries an IMPORT.",
+      "applies_to": "MS 18–26"
+    },
+    {
+      "id": "A2-interaction",
+      "label": "UNTRACED",
+      "reference": "II-collapse M-register, MS §6.4",
+      "statement": "Identification of the same phase-governing positive energy during an actual interaction.",
+      "applies_to": "general physical MS application"
+    },
+    {
+      "id": "A3",
+      "label": "UNTRACED",
+      "reference": "OPL-0055, MS (12)–(16)",
+      "statement": "Same orthonormal comparison basis, b'ⱼ=bⱼexp(i(kⱼ·Δx−ωⱼΔt)). Free time phases and the registered FX and optical translations have their restricted derivations.",
+      "applies_to": "MS 13–26"
+    },
+    {
+      "id": "A4",
+      "label": "UNTRACED",
+      "reference": "OPL-0056, MS (15)–(16), (23)",
+      "statement": "Each accepted transition has |A|≤η<1 in the same canonical pairing. Occupied support is a separate identification. HINT behind it: msg_864, msg_865.",
+      "applies_to": "MS 23–26"
+    },
+    {
+      "id": "A5",
+      "label": "UNTRACED",
+      "reference": "OPL-0057, MS (19)–(22)",
+      "statement": "External wavenumbers satisfy c‖kⱼ‖≤ωⱼ for that comparison. Restricted FX and PH cases are identified in II-granularity.",
+      "applies_to": "mixed and pure-space MS bounds"
+    },
+    {
+      "id": "A6",
+      "label": "UNTRACED",
+      "reference": "OPL-0058, MS (26), (35)–(40)",
+      "statement": "One finite positive cap bounds the same E>0 throughout the observer's class, including driving contributions when needed.",
+      "applies_to": "MS 26"
+    },
+    {
+      "id": "A7",
+      "label": "UNTRACED",
+      "reference": "OPL-0059, MS (26)–(27)",
+      "statement": "Every η≤ηmax<1 in this class. Literal disjoint canonical support gives ηmax=0.",
+      "applies_to": "MS 26"
+    },
+    {
+      "id": "A8",
+      "label": "UNTRACED",
+      "reference": "OPL-0060, II-collapse M-exists, MS §6.4",
+      "statement": "A supported physical transition meets admission, the displacement comparison, energy and momentum balances together.",
+      "applies_to": "physical existence"
+    },
+    {
+      "id": "FORM",
+      "label": "UNTRACED",
+      "reference": "II-granularity free-mode table, SPEED-1 Dispersion",
+      "statement": "Electric P1–P4, CC-P01/02, flavour P1–P3, spin A1–A3, IP1/2/4, GP2–4 and EQP2 select the seven free Forms. Gravitational input is frozen and positive, charge receiver is free. Spin has the specified admissible degrees.",
+      "applies_to": "Form dilation and physical indexed inverses"
+    },
+    {
+      "id": "SIZE-S",
+      "label": "UNTRACED",
+      "reference": "SPEED-1 A, II-granularity spin (1)",
+      "statement": "Physical spin metric radius requires the registration Ω=v/a. Its effective radius follows once v and Ω are specified.",
+      "applies_to": "physical spin radius"
+    },
+    {
+      "id": "SPEED-C",
+      "label": "HINT",
+      "reference": "30 November 2026, msg_860",
+      "statement": "The author's speed suggestion directs the test. The physical equality used by the test has its own entry SPEED-REG.",
+      "applies_to": "orientation only"
+    },
+    {
+      "id": "SPEED-REG",
+      "label": "UNTRACED",
+      "reference": "SPEED-1 A and E, registered clock and ruler, msg_860 as HINT",
+      "statement": "The independently registered internal characteristic speed v equals the supplied positive C on the named mode and clock. The algebra of the two-anchor unit system takes positive C as given.",
+      "applies_to": "indexed vibration as a physical third anchor"
+    },
+    {
+      "id": "LIGHT-SI",
+      "label": "IMPORT",
+      "reference": "MS §3.1, NIST SP 330 §2, SPEED-1 Appendix C",
+      "statement": "SI h and c are defining constants. RP premise 2 is a further registered-clock comparison if the internal C is identified with external light speed.",
+      "applies_to": "numerical SI conversion only"
+    },
+    {
+      "id": "OBS-M",
+      "label": "OBSERVED",
+      "reference": "Millikan 1913, Phys. Rev. 2, 109, transit/apparatus readings. Millikan 1916, Phys. Rev. 7, 355, spectral lines and stopping-potential series. Primary calibration transcription, 29 November 2026.",
+      "statement": "Oil-drop timing and voltage/frequency readings. Table XX reduced columns and published slopes carry their reductions separately.",
+      "applies_to": "historical calibration"
+    },
+    {
+      "id": "RED-M",
+      "label": "IMPORT",
+      "reference": "Patterns.Finite.Historical, T439–496, primary calibration transcription §§1–2",
+      "statement": "Stokes drag with slip, the 1824/1825 correction, stopping work and historical volt/statvolt conversion give h=ΔS/300 and sQ=h/(2π).",
+      "applies_to": "historical calibration"
+    },
+    {
+      "id": "PRIMITIVE-Q",
+      "label": "UNTRACED",
+      "reference": "UQ, CU-P01/P12, CU-P02/P13, P5",
+      "statement": "Identification of the primitive measured charge spacing and q=κJ on the chosen electric turn.",
+      "applies_to": "physical electric calibration"
+    },
+    {
+      "id": "VIB",
+      "label": "UNTRACED",
+      "reference": "SPEED-1 §E, II-granularity (4)–(6), MIN-1 units inverse",
+      "statement": "The measured vibration is a registered indexed length, period, or pure-mode energy with known positive factor. Energy fixing needs known action count and ownership.",
+      "applies_to": "physical third anchor"
+    },
+    {
+      "id": "ANCHOR-EXT",
+      "label": "OBSERVED",
+      "reference": "TRIP-1 Part B, AP1 OQ1–OQ4",
+      "statement": "External interference is provisionally observed at the level of the supplied quotations. AP1's sum over routes is an imported reading.",
+      "applies_to": "physical TRIP-1 link"
+    },
+    {
+      "id": "PAP1-1",
+      "label": "IMPORT",
+      "reference": "TRIP-1 Part B, AP1",
+      "statement": "External route amplitude summation as read by AP1.",
+      "applies_to": "physical TRIP-1 link"
+    },
+    {
+      "id": "ROUTE-TURN",
+      "label": "UNTRACED",
+      "reference": "TRIP-1 Part B",
+      "statement": "All internal turn counts supply open routes in the stated domain.",
+      "applies_to": "physical TRIP-1 link"
+    },
+    {
+      "id": "TRIP-PHASE",
+      "label": "UNTRACED",
+      "reference": "TRIP-1 Part B, PAP1-8",
+      "statement": "One lossless repeat multiplies amplitude by a constant phase exp(i2πJ/s).",
+      "applies_to": "physical TRIP-1 link"
+    },
+    {
+      "id": "EXIST-READING",
+      "label": "UNTRACED",
+      "reference": "TRIP-1 Part B, PAP1-10",
+      "statement": "The mean over turn contributions has a nonzero limit for an existing wave.",
+      "applies_to": "physical TRIP-1 link"
+    },
+    {
+      "id": "CYCLE-Q",
+      "label": "UNTRACED",
+      "reference": "TRIP-1 Parts B and D, II-granularity (6)–(9)",
+      "statement": "The tested complete cycle has J=Q and calibrates the primitive positive spectrum on this same family. TURN-Q selects signed Jq in electric space. TRIP-DOMAIN decides which waves make their own trips.",
+      "applies_to": "TRIP route to A1"
+    },
+    {
+      "id": "GEO-MATH",
+      "label": "DERIVED",
+      "reference": "Geometric §5.1–5.8, MinimumScale.Geometric",
+      "statement": "Translation isometricity, FTC, mean-square inequality, Fubini, four derivative limits, Gram contraction, threshold bound and positive-ruler attainment.",
+      "applies_to": "geometric mathematics"
+    },
+    {
+      "id": "MS-MATH",
+      "label": "DERIVED",
+      "reference": "MS §5.1–5.7, MinimumScale.MS.Packet",
+      "statement": "Canonical normalization, chord and inner-product inequalities and first-moment integration imply MS (25), then (26) and (29) under the named bounds.",
+      "applies_to": "MS mathematics"
+    },
+    {
+      "id": "UNIT-MATH",
+      "label": "DERIVED",
+      "reference": "SPEED-1, Pilot.R.Algebra2, MIN-1 Units/Forms/Action",
+      "statement": "Positive-unit classification, full scale orbit, inverse and uniqueness, oscillator dilution, lattice least element and equality of calibrated primitive readings.",
+      "applies_to": "scale and lattice mathematics"
+    },
+    {
+      "id": "I03-TIME",
+      "label": "UNTRACED",
+      "reference": "Agreed I-03, 28 November 2026, OPL-0005",
+      "statement": "CE one-time event conditional on COL-P08–P16, GT C-LIFT/C-DOMAIN and the worked point preparation. Conservation requires simultaneous compensation for uncompensated jumps. Balanced intermediates and invisible changes remain possible.",
+      "applies_to": "inherited event setup only"
+    },
+    {
+      "id": "I03-SPACE",
+      "label": "UNTRACED",
+      "reference": "Agreed I-03, 28 November 2026, OPL-0006 (HINT), OPL-0007",
+      "statement": "Separate typed interfaces and shared supported outcomes conditional on GEO-E06, LT-P04–P09, FC57 and COL-P17. The initiating sector also uses COL-P14 and DY §9. Equal-total endpoints do not select the support or the maps.",
+      "applies_to": "inherited event setup only"
+    },
+    {
+      "id": "LEDGER",
+      "label": "IMPORT",
+      "reference": "SPEED-1 E, Quarks.Core.Evidence edition 1",
+      "statement": "The stronger fixed-C partner retains the edition-1 historical reductions, reported tag readings and evaluated windows or totals on their original labels. The OPL/OP02-E3 ownership identification and supplied nonnegative floor numerators are conditional.",
+      "applies_to": "partner for the frozen ledger"
+    },
+    {
+      "id": "SETUP",
+      "label": "HINT",
+      "reference": "msg_714, msg_855, msg_856, msg_860, msg_864, msg_865 and msg_867",
+      "statement": "The author's words specify the search, the common-time separate-space setup, the standing-wave question, the scale proposal and its possible whole-wave domain.",
+      "applies_to": "orientation only"
+    }
+  ],
+  "claims": [
+    {
+      "id": "GEO",
+      "status": "PROVED ON",
+      "statement": "For a normalized H¹ profile and its translate, 2(1−B)≤aᵀKa. Literal disjointness gives aᵀKa≥2, including pure time in either direction.",
+      "premises": [
+        "P1",
+        "P2",
+        "P3",
+        "P4 or P4b"
+      ],
+      "theorems": [
+        "MinimumScale.Geometric.nonoverlap_iff",
+        "MinimumScale.Geometric.of_component_limits",
+        "MinimumScale.Geometric.geometric_bound",
+        "MinimumScale.Geometric.literal_separation",
+        "MinimumScale.Geometric.axis_separation",
+        "MinimumScale.Geometric.overlap_neg"
+      ],
+      "gr_premise": "none used; touches a body's history as a continuous curve (README Appendix C, item 3)"
+    },
+    {
+      "id": "RULER",
+      "status": "PROVED ON",
+      "statement": "Common ruler bound √(2(1−ηmax))/Λ. A nonempty closed comparison set attains its positive least ruler distance.",
+      "premises": [
+        "P1",
+        "P2",
+        "P3",
+        "P4 or P4b",
+        "P5",
+        "P6 for a uniform bound",
+        "nonempty closed admission set for attainment"
+      ],
+      "theorems": [
+        "MinimumScale.Geometric.excluded_near_zero",
+        "MinimumScale.Geometric.ruler_floor",
+        "MinimumScale.Geometric.attained_on_closed_set"
+      ],
+      "gr_premise": "none used; touches a body's history as a continuous curve (README Appendix C, item 3)"
+    },
+    {
+      "id": "MS25",
+      "status": "PROVED ON",
+      "statement": "One packet's canonical pairing and its positive first frequency moment imply d+≥(1−η)Qc/E. Pure time needs no spatial phase premise.",
+      "premises": [
+        "A2",
+        "A3",
+        "A4",
+        "A5 for the spatial term"
+      ],
+      "theorems": [
+        "MinimumScale.MS.Packet.canonical_pairing",
+        "MinimumScale.MS.Packet.counting_pairing",
+        "MinimumScale.MS.Packet.phase_estimate",
+        "MinimumScale.MS.Packet.packet_step",
+        "MinimumScale.MS.Packet.pure_time"
+      ],
+      "gr_premise": "none used; touches the light-cone spectral condition through A5, spatial term only (item 2), and a body's history as a continuous curve (item 3), README Appendix C"
+    },
+    {
+      "id": "MS26",
+      "status": "PROVED ON",
+      "statement": "A common action floor, finite positive energy cap and uniform separation margin give the positive bound (26) on every accepted member of the observer's class, and (29) on its Euclidean four-length.",
+      "premises": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5",
+        "A6",
+        "A7"
+      ],
+      "theorems": [
+        "MinimumScale.MS.Packet.uniform_floor",
+        "MinimumScale.MS.Packet.ms26",
+        "MinimumScale.observer_class",
+        "MinimumScale.MS.Packet.euclidean_step"
+      ],
+      "gr_premise": "none used; touches one metric shared by every observer (item 1), the light-cone spectral condition through A5 (item 2) and a body's history as a continuous curve (item 3), README Appendix C"
+    },
+    {
+      "id": "FREE-ACTION",
+      "status": "PROVED",
+      "statement": "For every ε>0 a positive-Q free canonical wave has an amplitude-scaled partner with 0<Q′<ε and identical normalized pairings at every displacement.",
+      "premises": [],
+      "theorems": [
+        "MinimumScale.MS.Packet.rescaled_comparison",
+        "MinimumScale.MS.Packet.smaller_action_same_pairing"
+      ],
+      "gr_premise": "none"
+    },
+    {
+      "id": "GT",
+      "status": "PROVED ON",
+      "statement": "The positive closing spectrum has a least element s, and every nonzero difference of independently closing endpoints has magnitude at least s. For the complete calibrated spin branch s=ℏ is the retained anchor.",
+      "premises": [
+        "LIFT",
+        "CAL"
+      ],
+      "theorems": [
+        "MinimumScale.Action.least_sector",
+        "MinimumScale.Action.action_difference"
+      ],
+      "gr_premise": "none"
+    },
+    {
+      "id": "TRIP",
+      "status": "PROVED ON",
+      "statement": "TRIP-1's positive turn readings have least value s. Equality of the positive spectrum with the calibrated one forces s=ℏ. On a complete cycle with J=Q the calibrated trip supplies A1 directly to MS.",
+      "premises": [
+        "ANCHOR-EXT",
+        "PAP1-1",
+        "ROUTE-TURN",
+        "TRIP-PHASE",
+        "EXIST-READING",
+        "CYCLE-Q",
+        "CAL",
+        "A2–A7 only for displacement"
+      ],
+      "theorems": [
+        "MinimumScale.Action.trip_least",
+        "MinimumScale.Action.unit_from_common_floor",
+        "MinimumScale.Action.calibrated_packet",
+        "MinimumScale.Action.trip_scale",
+        "MinimumScale.step_from_trips"
+      ],
+      "gr_premise": "none"
+    },
+    {
+      "id": "SIGNED-MEAN",
+      "status": "PROVED",
+      "statement": "Opposite mathematical trip orientations have limit one at integer J/s and zero elsewhere.",
+      "premises": [],
+      "theorems": [
+        "MinimumScale.Action.signed_trip_limit"
+      ],
+      "gr_premise": "none"
+    },
+    {
+      "id": "FORMS",
+      "status": "PROVED ON",
+      "statement": "All seven separated free Forms admit the exact joint length/speed scaling. Amplitude and storage have an independent symmetry. The electric specialization preserves both Cauchy shapes, signed and positive actions, and energy at every mode/time.",
+      "premises": [
+        "FORM",
+        "SIZE-S for a physical spin radius"
+      ],
+      "theorems": [
+        "MinimumScale.Forms.dispersion_iff",
+        "MinimumScale.Forms.form_symmetry",
+        "MinimumScale.Forms.shape_symmetry",
+        "MinimumScale.Forms.amplitude_symmetry",
+        "MinimumScale.Forms.electric_symmetry"
+      ],
+      "gr_premise": "none"
+    },
+    {
+      "id": "MILLIKAN",
+      "status": "PROVED ON",
+      "statement": "From the two historical inverse equations sQ=(ΔS/300)/(2π). The published and training reductions yield the stated exact numerical brackets.",
+      "premises": [
+        "OBS-M",
+        "RED-M",
+        "PRIMITIVE-Q for physical electric identification"
+      ],
+      "theorems": [
+        "MinimumScale.Units.millikan_inverse",
+        "MinimumScale.Units.millikan_action",
+        "MinimumScale.Units.millikan_training"
+      ],
+      "gr_premise": "none"
+    },
+    {
+      "id": "UNITS",
+      "status": "PROVED",
+      "statement": "Every positive unit triple at specified s,C has the form (L,L/C,sC/L). All positive scale factors give partners. A specified positive indexed length, period or energy reading has one and only one inverse.",
+      "premises": [],
+      "theorems": [
+        "MinimumScale.Units.classify",
+        "MinimumScale.Units.scale_orbit",
+        "MinimumScale.Units.unfixed_length",
+        "MinimumScale.Units.reading_inverse",
+        "MinimumScale.Units.three_anchors"
+      ],
+      "gr_premise": "none"
+    },
+    {
+      "id": "VIBRATION",
+      "status": "PROVED ON",
+      "statement": "One registered vibration selects the length, time and energy units on its known mode factor, count and common speed. The stronger frozen-ledger partner retains every row, C, sQ and the supplied nonnegative floors with a different size on each space.",
+      "premises": [
+        "CAL",
+        "FORM",
+        "SPEED-REG",
+        "VIB for fixing",
+        "LEDGER for the stronger partner"
+      ],
+      "theorems": [
+        "MinimumScale.Units.indexed_vibration",
+        "MinimumScale.Units.three_anchors",
+        "MinimumScale.Forms.observation_partner"
+      ],
+      "gr_premise": "none"
+    },
+    {
+      "id": "ACTUAL",
+      "status": "STOPPED AT",
+      "statement": "One supported history pair supplying the physical comparison, separation criterion and all balances, together with a uniform cap/ruler bound on its class.",
+      "premises": [
+        "G1",
+        "G2",
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "theorems": [],
+      "gr_premise": "none"
+    },
+    {
+      "id": "ACTION-FROM-HISTORY",
+      "status": "STOPPED AT",
+      "statement": "The inference identifying a history comparison with the complete primitive positive-action cycle. The standing Planck calibration already fixes the action scale.",
+      "premises": [
+        "G6",
+        "G8"
+      ],
+      "theorems": [],
+      "gr_premise": "none"
+    },
+    {
+      "id": "NUMERIC-LENGTH",
+      "status": "STOPPED AT",
+      "statement": "An independently registered vibration with a known scale factor or a validated energy cap for the particular displacement calculation.",
+      "premises": [
+        "G4",
+        "G7"
+      ],
+      "theorems": [],
+      "gr_premise": "none"
+    }
+  ],
+  "observational_anchor": {
+    "observable": "Δ=κ sQ, S=600π/κ in the historical statC–volt convention",
+    "inverse": "κ=600π/S, sQ=ΔS/(600π)",
+    "reduction": "IMPORT; T.OIL/T.VOLT, primary_calibrations §§1–2. Millikan 1913 DOI 10.1103/PhysRev.2.109 and Millikan 1916 DOI 10.1103/PhysRev.7.355.",
+    "uncertainty": "Training 0.00568 × 10⁻²⁷ erg s under 0.2% apparatus, 0.5% slope and training intercept uncertainties as specified in Historical.propagated_uncertainties.",
+    "remaining": "No length or frequency is fixed by these two rows. Cross-space action equality requires separate calibration.",
+    "holdout": "Drop 58 and the two lithium slope determinations, disjoint from oil training and sodium calibration."
+  },
+  "independent_review": "Reserved for the receiving Claude agent."
+}

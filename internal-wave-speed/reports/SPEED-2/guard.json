@@ -1,0 +1,17 @@
+{
+ "unit": "SPEED-2",
+ "root": ".",
+ "srcDir": "quarks",
+ "run_in": "the producer's writable copy and again in the real project by the integrator, 30 November 2026; both returned the same result. Paths are written relative to the project root, as in SPEED-1's guard.json.",
+ "problems": [
+  {
+   "code": "G5",
+   "message": "unknown unit SPEED-2"
+  }
+ ],
+ "codes": [
+  "G5"
+ ],
+ "passed": false,
+ "applies": "The Quarks guard registers QS units. SPEED-2 is a side proof, not a quark unit, so G5 is the expected return. The kernel replay is run separately (build.log)."
+}

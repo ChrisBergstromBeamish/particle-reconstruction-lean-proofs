@@ -1,0 +1,458 @@
+{
+  "unit": "MIN-1",
+  "edition": 1,
+  "date": "2026-11-30",
+  "producer": "Codex",
+  "library": "MinimumScale",
+  "toolchain": "leanprover/lean4:v4.37.0-rc1",
+  "mathlib": "v4.37.0-rc1",
+  "certified_root": "MinimumScale.lean",
+  "uncertified_targets": "MinimumScale/Targets.lean",
+  "agreed_event_input": {
+    "source": "OP/work/agreed/I-03/I-03.md (identical to OP/work/I-03.md and appendices/I-03.md)",
+    "date": "2026-11-28",
+    "sha256": "3af32c82a3fabfbd2e627d3d6b971c0fb629a8dfd2b2590232c636605185e3f7",
+    "claims": [
+      "I03-TIME",
+      "I03-SPACE"
+    ],
+    "end_states": "README, The author's setup"
+  },
+  "source_finding": "Geometric §5 derives the occupied-support tensor bound from translation of a finite regular profile. The accessible-domain v1.0 working proof supplies the published v2.8.0 text with only the four §4 references changed. Its numerator uses the standing Planck action calibration. The same pairings allow arbitrarily small positive action before complete-packet admission.",
+  "calibration_status": "The 7 November ruling anchors the floor by Planck's constant; it is an anchor, not a derivation. CAL is recorded as an OBSERVED value used as the anchor (value OBSERVED from Millikan with IMPORT reductions, and IMPORT as the SI definition); the agreed appendices file it as IMPORT (II-collapse) and the identification as UNTRACED (II-granularity OPL-0381). Kernel results derive the lattice and propagate its scale to the displacement bound.",
+  "results": [
+    {
+      "id": "GEO",
+      "status": "PROVED ON",
+      "statement": "For a normalized H¹ profile and its translate, 2(1−B)≤aᵀKa. Literal disjointness gives aᵀKa≥2, including pure time in either direction.",
+      "premises": [
+        "P1",
+        "P2",
+        "P3",
+        "P4 or P4b"
+      ],
+      "theorems": [
+        "MinimumScale.Geometric.nonoverlap_iff",
+        "MinimumScale.Geometric.of_component_limits",
+        "MinimumScale.Geometric.geometric_bound",
+        "MinimumScale.Geometric.literal_separation",
+        "MinimumScale.Geometric.axis_separation",
+        "MinimumScale.Geometric.overlap_neg"
+      ],
+      "gr_premise": "none used; touches a body's history as a continuous curve (README Appendix C, item 3)"
+    },
+    {
+      "id": "RULER",
+      "status": "PROVED ON",
+      "statement": "Common ruler bound √(2(1−ηmax))/Λ. A nonempty closed comparison set attains its positive least ruler distance.",
+      "premises": [
+        "P1",
+        "P2",
+        "P3",
+        "P4 or P4b",
+        "P5",
+        "P6 for a uniform bound",
+        "nonempty closed admission set for attainment"
+      ],
+      "theorems": [
+        "MinimumScale.Geometric.excluded_near_zero",
+        "MinimumScale.Geometric.ruler_floor",
+        "MinimumScale.Geometric.attained_on_closed_set"
+      ],
+      "gr_premise": "none used; touches a body's history as a continuous curve (README Appendix C, item 3)"
+    },
+    {
+      "id": "MS25",
+      "status": "PROVED ON",
+      "statement": "One packet's canonical pairing and its positive first frequency moment imply d+≥(1−η)Qc/E. Pure time needs no spatial phase premise.",
+      "premises": [
+        "A2",
+        "A3",
+        "A4",
+        "A5 for the spatial term"
+      ],
+      "theorems": [
+        "MinimumScale.MS.Packet.canonical_pairing",
+        "MinimumScale.MS.Packet.counting_pairing",
+        "MinimumScale.MS.Packet.phase_estimate",
+        "MinimumScale.MS.Packet.packet_step",
+        "MinimumScale.MS.Packet.pure_time"
+      ],
+      "gr_premise": "none used; touches the light-cone spectral condition through A5, spatial term only (item 2), and a body's history as a continuous curve (item 3), README Appendix C"
+    },
+    {
+      "id": "MS26",
+      "status": "PROVED ON",
+      "statement": "A common action floor, finite positive energy cap and uniform separation margin give the positive bound (26) on every accepted member of the observer's class, and (29) on its Euclidean four-length.",
+      "premises": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5",
+        "A6",
+        "A7"
+      ],
+      "theorems": [
+        "MinimumScale.MS.Packet.uniform_floor",
+        "MinimumScale.MS.Packet.ms26",
+        "MinimumScale.observer_class",
+        "MinimumScale.MS.Packet.euclidean_step"
+      ],
+      "gr_premise": "none used; touches one metric shared by every observer (item 1), the light-cone spectral condition through A5 (item 2) and a body's history as a continuous curve (item 3), README Appendix C"
+    },
+    {
+      "id": "FREE-ACTION",
+      "status": "PROVED",
+      "statement": "For every ε>0 a positive-Q free canonical wave has an amplitude-scaled partner with 0<Q′<ε and identical normalized pairings at every displacement.",
+      "premises": [],
+      "theorems": [
+        "MinimumScale.MS.Packet.rescaled_comparison",
+        "MinimumScale.MS.Packet.smaller_action_same_pairing"
+      ],
+      "gr_premise": "none"
+    },
+    {
+      "id": "GT",
+      "status": "PROVED ON",
+      "statement": "The positive closing spectrum has a least element s, and every nonzero difference of independently closing endpoints has magnitude at least s. For the complete calibrated spin branch s=ℏ is the retained anchor.",
+      "premises": [
+        "LIFT",
+        "CAL"
+      ],
+      "theorems": [
+        "MinimumScale.Action.least_sector",
+        "MinimumScale.Action.action_difference"
+      ],
+      "gr_premise": "none"
+    },
+    {
+      "id": "TRIP",
+      "status": "PROVED ON",
+      "statement": "TRIP-1's positive turn readings have least value s. Equality of the positive spectrum with the calibrated one forces s=ℏ. On a complete cycle with J=Q the calibrated trip supplies A1 directly to MS.",
+      "premises": [
+        "ANCHOR-EXT",
+        "PAP1-1",
+        "ROUTE-TURN",
+        "TRIP-PHASE",
+        "EXIST-READING",
+        "CYCLE-Q",
+        "CAL",
+        "A2–A7 only for displacement"
+      ],
+      "theorems": [
+        "MinimumScale.Action.trip_least",
+        "MinimumScale.Action.unit_from_common_floor",
+        "MinimumScale.Action.calibrated_packet",
+        "MinimumScale.Action.trip_scale",
+        "MinimumScale.step_from_trips"
+      ],
+      "gr_premise": "none"
+    },
+    {
+      "id": "SIGNED-MEAN",
+      "status": "PROVED",
+      "statement": "Opposite mathematical trip orientations have limit one at integer J/s and zero elsewhere.",
+      "premises": [],
+      "theorems": [
+        "MinimumScale.Action.signed_trip_limit"
+      ],
+      "gr_premise": "none"
+    },
+    {
+      "id": "FORMS",
+      "status": "PROVED ON",
+      "statement": "All seven separated free Forms admit the exact joint length/speed scaling. Amplitude and storage have an independent symmetry. The electric specialization preserves both Cauchy shapes, signed and positive actions, and energy at every mode/time.",
+      "premises": [
+        "FORM",
+        "SIZE-S for a physical spin radius"
+      ],
+      "theorems": [
+        "MinimumScale.Forms.dispersion_iff",
+        "MinimumScale.Forms.form_symmetry",
+        "MinimumScale.Forms.shape_symmetry",
+        "MinimumScale.Forms.amplitude_symmetry",
+        "MinimumScale.Forms.electric_symmetry"
+      ],
+      "gr_premise": "none"
+    },
+    {
+      "id": "MILLIKAN",
+      "status": "PROVED ON",
+      "statement": "From the two historical inverse equations sQ=(ΔS/300)/(2π). The published and training reductions yield the stated exact numerical brackets.",
+      "premises": [
+        "OBS-M",
+        "RED-M",
+        "PRIMITIVE-Q for physical electric identification"
+      ],
+      "theorems": [
+        "MinimumScale.Units.millikan_inverse",
+        "MinimumScale.Units.millikan_action",
+        "MinimumScale.Units.millikan_training"
+      ],
+      "gr_premise": "none"
+    },
+    {
+      "id": "UNITS",
+      "status": "PROVED",
+      "statement": "Every positive unit triple at specified s,C has the form (L,L/C,sC/L). All positive scale factors give partners. A specified positive indexed length, period or energy reading has one and only one inverse.",
+      "premises": [],
+      "theorems": [
+        "MinimumScale.Units.classify",
+        "MinimumScale.Units.scale_orbit",
+        "MinimumScale.Units.unfixed_length",
+        "MinimumScale.Units.reading_inverse",
+        "MinimumScale.Units.three_anchors"
+      ],
+      "gr_premise": "none"
+    },
+    {
+      "id": "VIBRATION",
+      "status": "PROVED ON",
+      "statement": "One registered vibration selects the length, time and energy units on its known mode factor, count and common speed. The stronger frozen-ledger partner retains every row, C, sQ and the supplied nonnegative floors with a different size on each space.",
+      "premises": [
+        "CAL",
+        "FORM",
+        "SPEED-REG",
+        "VIB for fixing",
+        "LEDGER for the stronger partner"
+      ],
+      "theorems": [
+        "MinimumScale.Units.indexed_vibration",
+        "MinimumScale.Units.three_anchors",
+        "MinimumScale.Forms.observation_partner"
+      ],
+      "gr_premise": "none"
+    },
+    {
+      "id": "ACTUAL",
+      "status": "STOPPED AT",
+      "statement": "One supported history pair supplying the physical comparison, separation criterion and all balances, together with a uniform cap/ruler bound on its class.",
+      "premises": [
+        "G1",
+        "G2",
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "theorems": [],
+      "gr_premise": "none"
+    },
+    {
+      "id": "ACTION-FROM-HISTORY",
+      "status": "STOPPED AT",
+      "statement": "The inference identifying a history comparison with the complete primitive positive-action cycle. The standing Planck calibration already fixes the action scale.",
+      "premises": [
+        "G6",
+        "G8"
+      ],
+      "theorems": [],
+      "gr_premise": "none"
+    },
+    {
+      "id": "NUMERIC-LENGTH",
+      "status": "STOPPED AT",
+      "statement": "An independently registered vibration with a known scale factor or a validated energy cap for the particular displacement calculation.",
+      "premises": [
+        "G4",
+        "G7"
+      ],
+      "theorems": [],
+      "gr_premise": "none"
+    }
+  ],
+  "counts": {
+    "certified_piece_modules": 6,
+    "certified_root_modules": 1,
+    "separate_target_modules": 1,
+    "stated_physical_targets": 6,
+    "authored_theorems": 68,
+    "theorems_by_module": {
+      "Action": 7,
+      "Bridge": 2,
+      "Forms": 6,
+      "Geometric": 22,
+      "Pairing": 21,
+      "Units": 10,
+      "Targets": 0
+    },
+    "additional_printed_generated_extensionality_lemmas": 2,
+    "individual_axiom_printouts": 70,
+    "result_rows": 15,
+    "premise_rows": 41,
+    "law_rows": 41,
+    "physics_gaps": 9,
+    "handoff_files": 21
+  },
+  "stops": [
+    {
+      "id": "G1",
+      "exact_gap": "Geometric §§4, 6.3–6.6. Which event supplies finite f, f_a and the admission pairing on the prior and candidate histories?",
+      "required_to_close": "Derive a finite event profile, its common measure and weak gradient, the actual shift of its Cauchy data and the implication accepted ⇒ ∫ff_a=0 (or the measured threshold)."
+    },
+    {
+      "id": "G2",
+      "exact_gap": "Geometric (33)–(36). Physical K_f≼Λ²h uniformly and a common ηmax<1.",
+      "required_to_close": "Relate the same complete profiles' gradients to a registered positive ruler and derive a finite supremum of aᵀK_f a/d_h(a)² across the stated class."
+    },
+    {
+      "id": "G3",
+      "exact_gap": "MS (13), (16), (19)–(24). General A2 for an interaction, A3, A4 and A5.",
+      "required_to_close": "Register old and new canonical bases on this space. Derive the candidate's actual phase and positive energy and bound the same external wavenumbers. Establish the separation observable in that pairing."
+    },
+    {
+      "id": "G4",
+      "exact_gap": "MS (26), (35)–(40). A6 and A7 for the accepted accessible class.",
+      "required_to_close": "Bound the positive wave and driving energy that governs the measured phases over the same region, interval and preparation class. Derive or measure the uniform separation threshold."
+    },
+    {
+      "id": "G5",
+      "exact_gap": "MS §6.4 and geometric §5.8. Physical nonemptiness and any claimed physical attainment.",
+      "required_to_close": "Exhibit one registered complete branch satisfying the comparison, admission and all balances. For attained least physical distance also establish closedness of that admission set or give an explicit minimizer."
+    },
+    {
+      "id": "G6",
+      "exact_gap": "Geometric (12)–(22), MS §3 and TRIP-1 Part B. Identity between the spacetime or signed-turn comparison and the complete positive packet action.",
+      "required_to_close": "Derive the comparison cycle, its action phase and whole-wave domain from the event's Geometry, Granularity and Collapse. Identify its reading with positive Q and its primitive spectrum with the anchored spectrum. Test an independently identified one-action preparation."
+    },
+    {
+      "id": "G7",
+      "exact_gap": "Scale inverse, MIN-1 Units and SPEED-1 §E. An eligible, independently indexed vibration in the same clock and ruler system.",
+      "required_to_close": "Measure one tagged length or period with its dimensionless factor, or one mode's owned energy with known action count. Register C on that clock and ruler; test a second mode independently. For a physical spin radius also register SIZE-S."
+    },
+    {
+      "id": "G8",
+      "exact_gap": "msg_865, TRIP-1 Parts B–D, II-granularity electric and five-space verdicts.",
+      "required_to_close": "Identify the complete cycling wave and its return, measuring an isolated and a correlated preparation; derive the physical turn and unit in each additional family. Carry shared outcome support without adding actions across spaces."
+    },
+    {
+      "id": "G9",
+      "exact_gap": "II-collapse Interface 2 and M-change verdict, geometric §6.5. The agreed CE reset changes modal magnitudes at ΔT=ΔX=0, so A3 stops there; the CE wave passes A4 only for η≥1/2 or η≥√3/2 by branch and fails literal disjoint internal support.",
+      "required_to_close": "Derive the physical comparison between the CE event's incoming and outgoing complete pattern, and the displacement bound or replacement bound it obeys (geometric (64)–(65) gives the form)."
+    }
+  ],
+  "gr_premise": "No GR premise is used by the two separation proofs, the turn lattice or the positive-unit classification (per-claim 'none used'). Three results touch GR premises (README Appendix C): one metric shared by every observer (MS (26) is observer-scoped; MS §6.3); the light-cone spectral condition (A5, UNTRACED, spatial term only); a body's history as a continuous curve (positive least displacement between successive collapse configurations on P1–P6 or A1–A7). Identifying an internal C with the external SI light speed is separate.",
+  "independent_review": {
+    "stage": "Done: one independent Claude review R(u), PASS WITH EDITS (0 blocking, 7 should-fix, 9 minor); one consolidated round of edits applied by the receiving Claude agent",
+    "review_files": [
+      "reports/review.json",
+      "reports/review_disposition.json"
+    ],
+    "protocol": "Iron Man including G.1 and G.2, standing rules 7–10 and the six supplied objections and source loci in the unit brief."
+  },
+  "checks": {
+    "build": {
+      "command": ".\\lakec.cmd build",
+      "targets": {
+        "MinimumScale": {
+          "exit": 0,
+          "jobs": 18366,
+          "unit_lint_headers": 12
+        },
+        "MinimumScale.Targets": {
+          "exit": 0,
+          "jobs": 18323,
+          "unit_lint_headers": 10
+        },
+        "Quarks": {
+          "exit": 0,
+          "jobs": 18357,
+          "unit_lint_headers": 0
+        }
+      },
+      "log": "reports/build.log"
+    },
+    "axioms": {
+      "command": ".\\lakec.cmd env lean minimum-scale/reports/Axioms.lean",
+      "exit": 0,
+      "individual_printouts": 70,
+      "authored_theorems": 68,
+      "generated_extensionality_lemmas": 2,
+      "union": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "output": "reports/axioms.txt"
+    },
+    "kernel": {
+      "command": ".\\lakec.cmd env leanchecker --verbose MinimumScale",
+      "exit": 0,
+      "status": "PASS",
+      "scope": "Replayed all eight built MinimumScale modules, including the separately compiled target definitions. MinimumScale.lean imports only the certified pieces."
+    },
+    "dependencies": {
+      "reader": "quarks/tools/ReadDeps.lean",
+      "exit": 0,
+      "piece_and_target_modules": 7,
+      "declarations": 274,
+      "output": "reports/deps.json"
+    },
+    "guard": {
+      "passed": false,
+      "exit": 1,
+      "codes": [
+        "G5"
+      ],
+      "problems": [
+        {
+          "code": "G5",
+          "message": "unknown unit MIN-1"
+        }
+      ],
+      "kernel_stage": "Registry lookup returned before the guard's kernel stage.",
+      "contract": "quarks/reports/contract.json",
+      "resolution": "Guard certification requires a MIN-1 contract entry in the receiving project's unit registry.",
+      "output": "reports/guard.json"
+    },
+    "freeze": {
+      "status": "PASS",
+      "manifest": "quarks/reports/freeze.json",
+      "checked": 194,
+      "changed_or_missing": 0
+    },
+    "numeric": {
+      "exit": 0,
+      "status": "PASS",
+      "seed": 20261128,
+      "mode_families": 10000,
+      "displacements": 1000,
+      "covariance_tests": 1000,
+      "overlap_integrals": 121,
+      "scale_cases": 256,
+      "trip_sums": 2,
+      "minimum": 0.8,
+      "guaranteed_bound": 0.3601265264628425,
+      "maximum_excesses": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "output": "reports/numeric.json"
+    }
+  },
+  "files": [
+    "README.md",
+    "MinimumScale.lean",
+    "MinimumScale/Action.lean",
+    "MinimumScale/Bridge.lean",
+    "MinimumScale/Forms.lean",
+    "MinimumScale/Geometric.lean",
+    "MinimumScale/Pairing.lean",
+    "MinimumScale/Targets.lean",
+    "MinimumScale/Units.lean",
+    "reports/Axioms.lean",
+    "reports/axioms.txt",
+    "reports/build.log",
+    "reports/check_numeric.py",
+    "reports/deps.json",
+    "reports/gaps.json",
+    "reports/guard.json",
+    "reports/laws.json",
+    "reports/numeric.json",
+    "reports/receipt.json",
+    "reports/register.json",
+    "reports/sources_found.md"
+  ]
+}

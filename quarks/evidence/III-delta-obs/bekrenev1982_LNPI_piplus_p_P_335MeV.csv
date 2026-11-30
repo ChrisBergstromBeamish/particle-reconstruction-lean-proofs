@@ -1,0 +1,12 @@
+# source: V.S. Bekrenev et al., JETP Lett. 35 (1982) 148; HEPData ins1408359 (doi:10.17182/hepdata.70446.v1) Table 1 (335 MeV). Tables 2-7 (370, 410, 510, 530, 560, 580 MeV) are outside the 100-350 MeV scope and not transcribed. Angle column printed as COS(THETA) (frame not printed). angle_deg_computed = arccos, this agent.
+T_pi_MeV,cos_theta_as_printed,angle_deg_computed,P_A,uncertainty,sys_as_printed
+335.0,0.0,90.00,0.33,0.04,0.05%
+335.0,-0.09,95.16,0.38,0.05,0.05%
+335.0,-0.17,99.79,0.37,0.06,0.05%
+335.0,-0.25,104.48,0.34,0.05,0.05%
+335.0,-0.34,109.88,0.16,0.04,0.05%
+335.0,-0.42,114.83,0.12,0.05,0.05%
+335.0,-0.55,123.37,-0.28,0.07,0.05%
+335.0,-0.63,129.05,-0.19,0.06,0.05%
+335.0,-0.7,134.43,-0.07,0.06,0.05%
+335.0,-0.8,143.13,-0.03,0.08,0.05%

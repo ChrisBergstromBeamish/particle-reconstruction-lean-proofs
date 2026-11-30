@@ -1,0 +1,2 @@
+G13 kernel replay: 1 modules, 0 rejected
+kernel_exit 0

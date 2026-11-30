@@ -1,0 +1,370 @@
+{
+  "unit": "SPEED-3",
+  "role": "independent Claude reviewer, Iron Man protocol",
+  "date": "2026-11-30",
+  "verdict": "PASS WITH FINDINGS",
+  "summary": "All 22 SPEED-3 theorems hold in the real project. Each prints propext, Classical.choice and Quot.sound only, and the source has no placeholders. The reviewer re-derived (a) to (d) by separate routes (exact rationals in Python, and five reviewer Lean theorems R1 to R5 with standard axioms), and every number in the README and numeric.json agrees. The counter-models in (c) and (d) are real: every premise of each candidate as formalized holds, and the speed is 2C. Reviewer R1/R2 show the reason in general: any premise that reads only own-clock frequencies, phases, the centre, energies, amplitudes and C still holds after the speed and size are both doubled. So C rather than 2C can be fixed only by what registers an internal ruler against the external one: a same-tag metric reading (a), or one isotropic operator on the product (b). No line makes general relativity speak about internal spaces. There are two major findings, neither blocking. (1) PRODUCT bundles an external block, the light cone at C of M^{3,1} for the whole wave, with the internal isotropy. The external block has the content of the IP3 clock (IMPORT, general relativity's local premise; reviewer R4 shows that on a product mode it gives the IP3 clock and the centre equations of inertia §M (2) at any internal coefficient), but it is labelled UNTRACED and B1 says 'gr_premise: none'. The author's audit text fails on this one Rule 2 item until the block is labelled; the fix is a label and leaves B1 at full strength. (2) msg_872's second sentence ('the fastest possible speed') is the author's own pointer to 'C and not 2C', and it is neither quoted in the section nor tested. Read on internal coefficients, it excludes 2C on every space but does not fix C: the ledger admits C/2 at the same C (reviewer R5). There are 13 minor findings: non-forcing statuses that are written weaker than the math, label details (Planck anchor label text, C speed anchor row, the all-times HINT, METRIC for claim C), Lean-to-text precision for B1, the untested non-self-interference clause of msg_871, the I-03 law unlabelled in the README, missing hints msg_856 and msg_865, and the producer-copy check paragraph. None weakens a result. Reviewer files: internal-wave-speed/reports/SPEED-3/review_work/ReviewChecks.lean and recompute.py.",
+  "candidates": {
+    "a": {
+      "question": "A measurement: one internal mode's angular frequency and its space's size, read on the same tagged whole.",
+      "status_found": "A1 PROVED ON FORM (UNTRACED) and METRIC (UNTRACED): for positive data there is exactly one positive speed v = r*omega/f, which is L*omega/(n*pi) on a line and a*omega/h on a circle, with the C and 2C tests and the certified enclosure. A2 PROVED, a theorem about the frozen edition-1 predicate: at every C > 0 two ledger points have identical frequencies on every tag and index, with every size and speed doubled; at a fixed spectrum the tagged size takes every positive value; no pair is forced. A3 STOPPED AT a calibrated same-tag size and own-clock rate pair, with identified index and with the internal ruler registered against the external one.",
+      "status_in_document": "A1 PROVED ON; A2 PROVED; A3 STOPPED AT. Agrees.",
+      "premises": [
+        {"id": "FORM", "label": "UNTRACED"},
+        {"id": "METRIC", "label": "UNTRACED"},
+        {"id": "HIST", "label": "IMPORT", "scope": "physical reading of the three anchor rows (A2)"},
+        {"id": "WINDOW", "label": "IMPORT", "scope": "four evaluated beat windows (A2)"},
+        {"id": "READOUT", "label": "UNTRACED", "scope": "A2"},
+        {"id": "ROSTER", "label": "OBSERVED", "scope": "41 charges, 5 spins (A2)"},
+        {"id": "SPEED-UNIT (missing row, finding F5)", "label": "HINT", "scope": "msg_872: C as the unit of speed, the reference of C versus 2C"}
+      ],
+      "kind": "Measurement: an anchor of rule 10's second kind. Once supplied, the pair would be OBSERVED."
+    },
+    "b": {
+      "question": "One second-order wave equation for the whole particle on M^{3,1} x (internal spaces), one speed for every direction.",
+      "status_found": "B1 PROVED ON PRODUCT and METRIC. The Lean content is an equivalence: the isotropic symbol with external coefficient C^2 holds exactly when v_s = C on all seven spaces (one_speed_product_iff). whole_equation_forces uses only that symbol conjunct (finding F4). B2: the non-forcing on separate Forms is PROVED, with an explicit whole at electric coefficient 2C (finding F3). B3 STOPPED AT the derivation from the objects of the isotropic product operator in registered metric rulers, which means the registration of each internal ruler against the external one.",
+      "status_in_document": "B1 PROVED ON; B2 PROVED ON; B3 STOPPED AT. B1 agrees, but its premise PRODUCT must be split (finding F1). B2 is written weaker than the math (finding F3).",
+      "premises": [
+        {"id": "PRODUCT-EXT (inside PRODUCT now)", "label": "IMPORT (now labelled UNTRACED; finding F1)", "scope": "external block tau^2 - C^2|k|^2: the local light cone of M^{3,1}, with the content of the IP3 clock (reviewer R4)"},
+        {"id": "PRODUCT-ISO (inside PRODUCT now)", "label": "UNTRACED", "scope": "one coefficient for every internal direction, equal to the external one; this unit's Geometry premise, not general relativity's"},
+        {"id": "METRIC", "label": "UNTRACED"},
+        {"id": "SEPARATE", "label": "UNTRACED", "scope": "B2"},
+        {"id": "FORM", "label": "UNTRACED", "scope": "B2"}
+      ],
+      "kind": "Premise of the Geometry: a constraint of rule 10's first kind, UNTRACED. The forcing is a consequence of that premise. It is not a result of the observations, and it is not a premise of general relativity. The README and register say so, and the external block needs its label (F1)."
+    },
+    "c": {
+      "question": "The inertia link: whether the consistency of the whole moving wave's internal frequency, momentum and energy ties v_I to C.",
+      "status_found": "The answer, 'it does not tie v_I to C', is PROVED: moving_two_speeds gives one tuple (A, omega, q*omega, E, E/C^2, q, H, P) that satisfies every premise of the candidate at v_I = C (a_I = C/omega) and at v_I = 2C (a_I = 2C/omega). The non-forcing holds at every E > 0, so it does not use TURN-I, and it also holds when the moving wave is read as one product mode with external coefficient C^2 (reviewer R4). The identities H - PV = s*q*omega and H = sqrt(E^2 + (CP)^2), and the B extension, are PROVED ON FORM, TURN-I, CLOCK, COUPLING and INVENTORY.",
+      "status_in_document": "PROVED ON (all premises). The identities agree. The non-forcing is written weaker than the math (finding F3).",
+      "premises": [
+        {"id": "FORM (inertia IP1/IP2/IP4)", "label": "UNTRACED"},
+        {"id": "TURN-I", "label": "UNTRACED", "scope": "identities only; its domain extends TRIP-1's TRIP-DOMAIN for B != 0 (finding F9)"},
+        {"id": "CLOCK (IP3)", "label": "IMPORT", "scope": "local special relativity on M^{3,1}, OPL-0010"},
+        {"id": "COUPLING", "label": "UNTRACED"},
+        {"id": "INVENTORY", "label": "DERIVED", "scope": "OP02-E3 single-count identity for identified stores"},
+        {"id": "METRIC (missing for claim C, finding F5)", "label": "UNTRACED", "scope": "gives v_I/C a meaning; without it the non-forcing holds a fortiori"},
+        {"id": "CAL", "label": "OBSERVED, used as the anchor", "scope": "only for the optional numerical identification of s"}
+      ],
+      "kind": "Premise of the Geometry (rule 10's first kind): the consistency requirement on the inertia wave, built on premises with the labels above. The IP3 clock is an IMPORT, not a Geometry premise (finding F8)."
+    },
+    "d": {
+      "question": "The all-times collapse: whether the internal waves keeping step with the centre's clock fixes their characteristic speed.",
+      "status_found": "The answer, 'keeping step does not fix any internal speed', is PROVED for the candidate as formalized: all_times_countermodels holds on every permitted joint outcome, for indices taken per space or per dimension. The before-and-after histories are identical at v_Q = C and 2C, with V carried over T-1, T and T+1. By reviewer R2 the same holds for every premise that reads only time data. The non-self-interference clause of msg_871 (with msg_864) is not formalized, and it is the one part of the author's collapse premise that carries a length per time. Status there: STOPPED AT the relation, if any, between an internal length and the frame step (finding F10).",
+      "status_in_document": "PROVED ON. The non-forcing is written weaker than the math (F3). The HINT is not in the premise list (F7). The spatial clause is not stated (F10).",
+      "premises": [
+        {"id": "COLLAPSE-HINT (missing row, finding F7)", "label": "HINT", "scope": "msg_714 and msg_871, word for word; the premise under test"},
+        {"id": "ALL-TIMES", "label": "UNTRACED", "scope": "formal reading: one selection at T recentres every past and future time"},
+        {"id": "KEEP-STEP", "label": "UNTRACED", "scope": "formal reading: phase increments omega*q*dt on the centre clock"},
+        {"id": "FORM", "label": "UNTRACED"},
+        {"id": "METRIC", "label": "UNTRACED"},
+        {"id": "I03-TIME", "label": "UNTRACED", "scope": "agreed I-03 edition, sha256 3af32c82…, pinned in freeze.json"},
+        {"id": "I03-SPACE", "label": "UNTRACED", "scope": "same edition; OPL-0006 is the author's HINT"}
+      ],
+      "kind": "Premise of the Geometry (rule 10's first kind), temporal. The candidate is the author's HINT, and its mathematical reading here is UNTRACED."
+    }
+  },
+  "checks": [
+    {"id": "K1", "name": "Premise table audited before recomputing", "result": "PASS WITH FINDINGS", "notes": "The labels of FORM, METRIC, SEPARATE, TURN-I, COUPLING, ALL-TIMES, KEEP-STEP, I03-TIME and I03-SPACE (UNTRACED), HIST, WINDOW, CLOCK and OP02-BALANCE (IMPORT), ROSTER (OBSERVED) and INVENTORY (DERIVED, OP02-E3 'Constructed' in OP-02 line 558) are right. Findings: PRODUCT's external block carries IMPORT content (F1); there is no row for C as the speed anchor, HINT msg_872 (F5); the label field of CAL needs 'OBSERVED, used as the anchor' (F6); claim D lacks the HINT row (F7); claim C lacks METRIC (F5)."},
+    {"id": "K2", "name": "Law list audited", "result": "PASS WITH FINDINGS", "notes": "There are 28 rows and every law met is listed except the external light-cone block (F1). The I-03 compensation law is listed as I03-TIME and OP02-BALANCE but is unlabelled in the README (F13). The OP02-BALANCE label IMPORT matches OP-02 lines 509-510 (OPL-0003/0004 IMPORT in unrestricted form). The criterion-2 disposition for the SPEED-3 counter-model is right: the histories carry no energy account."},
+    {"id": "K3", "name": "Lean statements against README sentences and register claims", "result": "PASS WITH FINDINGS", "notes": "tagged_pair_iff, line_and_circle_inverses, pair_tests, pair_bounds, dilate_onFile, dilate_readings, onFile_any_tagged_size, onFile_no_tagged_pair, ledger_forms, ledger_two_speeds, separate_forms_any_speed, separate_forms_not_forced, moving_consistency, moving_family, moving_two_speeds, whole_centre_account, coefficient_norm, update_keeps_step, same_frequency_any_speed and all_times_countermodels each say what the text says. B1 is an equivalence and the PDE conjunct of WholeWaveEquation is idle (F4). Both targets can be satisfied by the choice of their function arguments (F12)."},
+    {"id": "K4", "name": "Build, axioms and source in the real project", "result": "PASS", "notes": "The library was built at 10:29 in .lake (SpeedFix.olean, Targets.olean). The reviewer ran lake env lean on review_work/ReviewChecks.lean: all 22 SPEED-3 theorems and the 5 reviewer theorems print propext, Classical.choice and Quot.sound only. Source scan of SpeedFix.lean and Targets.lean: no sorry, admit, axiom or native_decide. No certified module imports InternalWaveSpeed.Targets. build.log and guard.json record the producer's copy (F15)."},
+    {"id": "K5", "name": "(b)'s forcing stated as a consequence of an UNTRACED Geometry premise, not of the observations, not as a premise of GR", "result": "PASS WITH FINDING F1", "notes": "README line 268 says 'PROVED ON a first-kind Geometry constraint, UNTRACED'. The register PRODUCT row says 'No attribution to GR', and laws.json gr_comparison says 'Isotropy across internal directions is this unit's proposed Geometry premise.' Nothing derives it from the observations. Its external block is general relativity's local premise on M^{3,1}, and it is unlabelled (F1)."},
+    {"id": "K6", "name": "(c) counter-model is real", "result": "PASS", "notes": "All eleven fields of MovingInertia hold at v = C and v = 2C with one InertiaReadings tuple (moving_two_speeds). The Form is Patterns.md §M (1)-(2): nu_I = v_I/a, E_* = kappa*A^2*n^2*nu_I^2/2, J = E_*/(n*nu_I), P = E_*V/(C^2 q), H = E_*/q, and inertia E_*/C^2. v_I and a enter only through nu_I, as Patterns.md N1 says ('nu_I = v_I/a is derived and counts once through a, v_I'), and the global freedom of N3 equation (6) with alpha = beta is this counter-model. The reviewer's worked example matches (recomputation)."},
+    {"id": "K7", "name": "(d) counter-model is real", "result": "PASS (for the candidate as formalized)", "notes": "SupportedUpdate holds on any o in allowed, KeepsStep holds before and after, and SameFrequency holds for the all-C speeds and for electricDouble, with r'.electric = 2 r.electric. The I-03 constraints enter through 'allowed', and no I-03 end state restricts internal radii (I-03 lines 357 and 450: support and maps undetermined). The spatial clause of msg_871 is not formalized (F10)."},
+    {"id": "K8", "name": "README checked for watering down (rule 9)", "result": "PASS WITH FINDING F3", "notes": "No result is called not derived, not shown or open where the document derives it. No caveat or softer word is added, and no burden is placed on the document. The non-forcing results in B2, (c) and (d) are labelled PROVED ON where the math gives PROVED (F3). The fix strengthens them."},
+    {"id": "K9", "name": "README checked for overclaim", "result": "PASS WITH FINDING F4", "notes": "'A single isotropic product wave operator would fix all seven at C' is accurate, and the iff should be stated in the summary and in B1 (F4). The (a) measurement is stated as a candidate and STOPPED AT the pair. 'Clock synchronization therefore leaves the electric characteristic speed free' is accurate and general (R2)."},
+    {"id": "K10", "name": "Any line that makes general relativity speak about internal spaces", "result": "PASS", "notes": "None. README line 304, laws.json gr_comparison and receipt 'gr' all place general relativity on M^{3,1}, following msg_878. The README never says or implies that general relativity requires, forces or prefers C for an internal wave. The external-block label of F1 must keep this: the isotropy that carries C inside is not general relativity's."},
+    {"id": "K11", "name": "Candidates classified as measurement (second kind) or Geometry premise (first kind), with labels", "result": "PASS WITH FINDINGS F7 and F8", "notes": "(a) is second kind; (b), (c) and (d) are first kind. (c) counts the IMPORT clock as a first-kind constraint (F8), and (d)'s HINT is not listed (F7)."},
+    {"id": "K12", "name": "Author's anchors", "result": "PASS WITH FINDINGS F5 and F6", "notes": "The README (c) carries the Planck anchor as 'OBSERVED, used as the anchor', following msg_874. The register and laws.json label fields read 'OBSERVED' (F6). C as the speed anchor (HINT msg_872) has no premise row (F5)."},
+    {"id": "K13", "name": "Collapse input pinned", "result": "PASS", "notes": "The sha256 of I-03.md and OP-02.md on the <local folder> match register event_input (3af32c82…, bc6abdd3…). I-03 is listed in quarks/reports/freeze.json. The end states of I03-TIME and I03-SPACE in the register match I-03 lines 357 and 450."},
+    {"id": "K14", "name": "Exact recomputation of every number", "result": "PASS", "notes": "See recomputation. There were no differences."},
+    {"id": "K15", "name": "Rule 10 (no rule offered)", "result": "PASS", "notes": "No rule of physics is offered and nothing says a rule is the author's to make. Each STOPPED AT names the missing piece. 'Required' appears only as the gap-appendix heading and as mathematical consequences."},
+    {"id": "K16", "name": "Paper 1 and statements known to be false", "result": "PASS", "notes": "There is no reference to paper 1, its Appendix A or the Photon Thought Experiment document. Neither U-1 nor U-2 is stated."},
+    {"id": "K17", "name": "Author's setup stated in his words", "result": "PASS WITH FINDINGS F2, F10 and F14", "notes": "msg_878 is quoted in full. msg_872 is quoted only in part in the section (F2), msg_871's '(a) every space, or (b) every dimension' line and its last sentences are missing (F10), and msg_856 and msg_865 are absent (F14)."}
+  ],
+  "findings": [
+    {
+      "id": "F1",
+      "severity": "major",
+      "kind": "provenance / label of a premise; GR premise touched (rule 8); audit Rule 2",
+      "where": [
+        {"file": "internal-wave-speed/README.md", "line": 268},
+        {"file": "internal-wave-speed/README.md", "line": 304},
+        {"file": "internal-wave-speed/reports/SPEED-3/register.json", "line": 87},
+        {"file": "internal-wave-speed/reports/SPEED-3/register.json", "line": 235},
+        {"file": "internal-wave-speed/reports/SPEED-3/laws.json", "line": 95},
+        {"file": "internal-wave-speed/reports/SPEED-3/laws.json", "line": 229},
+        {"file": "internal-wave-speed/InternalWaveSpeed/SpeedFix.lean", "line": 17},
+        {"file": "internal-wave-speed/InternalWaveSpeed/SpeedFix.lean", "line": 178}
+      ],
+      "quote": "README: 'The external coefficient is $C^2$, and the internal coefficients are expressed on the same registered clock.' Register PRODUCT (UNTRACED): 'The external principal coefficient is C². ... No attribution to GR.' B1: 'gr_premise': 'none for internal speeds.' SpeedFix: 'The comparison with its external clock appears only as the named IP3 input to part C.'",
+      "problem": "PRODUCT bundles two different premises. (i) The external block tau^2 - C^2|k|^2 gives the whole particle's wave the light cone of M^{3,1} at the invariant speed C. (ii) Isotropy across the internal blocks. Part (i) is local special relativity, general relativity's local premise on M^{3,1}, and it has the same content the document labels IMPORT for the IP3 clock (OPL-0010). Reviewer R4 (Lean, standard axioms, review_work/ReviewChecks.lean, external_block_gives_clock): for a product mode with Omega^2 = C^2 k^2 + w^2, the group velocity V = C^2 k/Omega and q = w/Omega satisfy q^2 = 1 - (V/C)^2. The phase rate along the centre is q*w, and with H = s*Omega, P = s*k and E = s*w we get H q = E, P = E V/(C^2 q) and H - P V = s q w. Those are the IP3 clock and the centre equations of inertia §M (2) used in (c), and they hold at any internal coefficient. In the example of (c), Omega = 15/4 and k = 9/20 give H = 15/2, P = 9/10 and q*omega = 12/5 exactly. So the external block carries an IMPORT under an UNTRACED label, and B1's 'gr_premise: none' leaves it out. The C in v_s = C is the external block's coefficient: on isotropy alone v_s equals whatever that coefficient is. Rule 8 requires the touched premise to be named. Under the audit text's Rule 2, a light-cone (speed-c) feature has entered the model without derivation from conservation and without the GR fence. This does not mean general relativity requires C internally: only the isotropy carries C into the internal spaces, and it is this unit's premise, not general relativity's (msg_878).",
+      "fix": "Split PRODUCT in register.json and laws.json. PRODUCT-EXT, IMPORT: 'the external block tau^2 - C^2|k|^2 of the whole wave's operator is the local light cone of M^{3,1}, local special relativity (OPL-0010), general relativity's local premise; it has the content of the IP3 clock (reviewer R4)'. PRODUCT-ISO, UNTRACED, rule 10 first kind: 'one coefficient for every internal direction, equal to the external one; not a premise of general relativity'. B1 and B3 premises: PRODUCT-EXT (IMPORT), PRODUCT-ISO (UNTRACED), METRIC (UNTRACED). B1 gr_premise: 'Uses general relativity's local premise on M^{3,1} (one invariant speed C; the IP3 clock) in the external block. The isotropy that carries C into the internal spaces is this unit's premise; general relativity makes no statement about internal spaces (msg_878). The burden is on the local premise as in SPEED-2 (OP-G2). The observation that decides: an independent tracking speed and clock ratio of a whole with E > 0 (clock_speed_inverse), compared with the optical c.' README line 268, after 'The external coefficient is $C^2$': 'This external block is the local light cone of $M^{3,1}$, IMPORT from local special relativity (OPL-0010), general relativity's local premise. On a product mode it gives the IP3 clock $q^2=1-(V/C)^2$ and the centre equations of inertia §M (2) at any internal coefficient. It is a premise of the candidate and is not derived from the conservation laws. The isotropy across the internal blocks is this unit's UNTRACED Geometry premise. General relativity makes no statement about it, and it alone carries $C$ into the internal spaces. Between Collapses the external block gives the whole wave propagation at speed $C$ in $M^{3,1}$; the Collapse update of (d) is at one $T$ on all times. These are different objects, and the divergence stays explicit.' README line 304: 'No result here tests a premise of general relativity about internal spaces; general relativity concerns $M^{3,1}$ (msg_878). Two results use its local premise on $M^{3,1}$: (c) imports the IP3 clock, and the external block of (b) has the same content. Granting that premise leaves every internal speed free ((c), (d)). Only the internal isotropy of (b), this unit's UNTRACED premise, fixes them at $C$.' SpeedFix.lean lines 17-18: 'The comparison with its external clock appears as the named IP3 input to part C and as the external coefficient C² of part B's product symbol.' Also update laws.json gr_comparison and receipt 'gr' to match. Optional: add R4 to SpeedFix as a theorem; it strengthens (c), because the inertia link leaves v_I free also when the moving wave is read as one product mode.",
+      "weakens": false,
+      "weakens_reason": "B1 stays PROVED ON. The external coefficient C^2 is already an input of the proof (SpeedFix.symbol, line 178); the fix gives it its label. No claim is narrowed."
+    },
+    {
+      "id": "F2",
+      "severity": "major",
+      "kind": "candidate in the author's own words, untested; setup quoted in part",
+      "where": [
+        {"file": "internal-wave-speed/README.md", "line": 254},
+        {"file": "internal-wave-speed/reports/SPEED-3/register.json", "line": 24},
+        {"file": "internal-wave-speed/reports/SPEED-3/register.json", "line": 322},
+        {"file": "internal-wave-speed/InternalWaveSpeed/SpeedFix.lean", "line": 14}
+      ],
+      "quote": "README: 'In msg_872 he wrote “C can be the units that all speed is expressed as.”' Register: 'No internal speed ceiling ... is required by any calculation.'",
+      "problem": "The second sentence of msg_872, 'It defines speed as a measure between \"stopped\" and \"the fastest possible speed\"', is the author's own pointer to 'C and not 2C'. The section neither quotes it nor tests it. Read on the internal characteristic speeds, it is a first-kind Geometry premise (HINT) v_s <= C. Reviewer R5 (Lean, ceiling_excludes_two_not_forces) shows that it excludes 2C on every space and does not fix C. At the same C, dilating the base point of ledger_two_speeds by 1/2 is OnFile and gives v_s = C/2 on all seven spaces. SPEED-2 proved that C is the least upper bound of the centre speeds of wholes with E > 0 on the IP3 clock (IMPORT). An internal coefficient is not a centre speed, and no derivation on file links the two. The register is right that no calculation requires an internal ceiling. The candidate is the author's HINT under test, not an inherited obligation.",
+      "fix": "Quote msg_872 in full at README line 254. Add a short candidate after (d): '(e) The fastest possible speed, read on the internal coefficients. HINT, msg_872, quoted in full. Read as a first-kind Geometry premise on every internal coefficient, $v_s\\le C$. On it, $2C$ is excluded on every space. It does not fix $C$: at the same $C$ the frozen ledger admits $v_s=C/2$ on all seven spaces. What is not yet understood is whether an internal coefficient is a speed in the sense of msg_872. SPEED-2's ceiling concerns centre speeds on the IP3 clock (IMPORT), and no derivation on file relates a centre speed to an internal coefficient. Together with any premise giving $v_s\\ge C$, this reading would fix $C$.' Add a register premise CEILING (HINT msg_872, rule 10 first kind) and a claim E: the exclusion of 2C is PROVED ON CEILING, and the non-forcing of C is PROVED with the C/2 witness. Add R5 to SpeedFix.",
+      "weakens": false,
+      "weakens_reason": "Adds a tested candidate; changes no existing result."
+    },
+    {
+      "id": "F3",
+      "severity": "minor",
+      "kind": "status written weaker than the math (rule 9)",
+      "where": [
+        {"file": "internal-wave-speed/README.md", "line": 274},
+        {"file": "internal-wave-speed/README.md", "line": 278},
+        {"file": "internal-wave-speed/README.md", "line": 298},
+        {"file": "internal-wave-speed/reports/SPEED-3/register.json", "line": 239},
+        {"file": "internal-wave-speed/reports/SPEED-3/register.json", "line": 267},
+        {"file": "internal-wave-speed/reports/SPEED-3/register.json", "line": 287}
+      ],
+      "quote": "'**PROVED ON the inertia Form IP1/IP2/IP4, its lowest one-unit comparison, the IP3 clock (IMPORT from local special relativity), and the uniform IP3 coupling (UNTRACED).**' and '**PROVED ON the stated first-kind temporal constraints and the seven Forms.**'",
+      "problem": "For B2, (c) and (d) the answer to the brief is a non-implication: there is a model in which every premise of the candidate holds and the speed is 2C. That is a mathematical fact about the candidate. It does not depend on the premises being physically true, and it holds a fortiori with any premise removed. Reviewer R1/R2: any premise that reads only own-clock frequencies, phases, the centre, energies, amplitudes and C still holds after the speed and size are both doubled. 'PROVED ON [premises]' reads as conditional, which is weaker than the math shows. The identities of (c), H - PV = s q omega and H = sqrt(E^2 + (CP)^2), are rightly PROVED ON their premises.",
+      "fix": "(c): 'Answer: the inertia link does not tie $v_I$ to $C$. PROVED: every premise of the candidate holds at $v_I=C$ and at $v_I=2C$ (moving_two_speeds). The candidate consists of the inertia Form IP1/IP2/IP4 (UNTRACED), the one-unit comparison (UNTRACED), the uniform coupling (UNTRACED) and the IP3 clock (IMPORT). The identities $H-PV=sq\\omega$ and $H=\\sqrt{E^2+(CP)^2}$ are PROVED ON these.' (d): 'Answer: keeping step with the centre clock does not fix any internal speed. PROVED for the candidate as formalized (all_times_countermodels).' B2: 'non-forcing PROVED'. In the register, set claims B2, C and D to status PROVED for the non-forcing, and add a separate PROVED ON entry for the identities of (c).",
+      "weakens": false,
+      "weakens_reason": "Strengthens: the non-forcing is stated unconditionally, as the counter-model proves it."
+    },
+    {
+      "id": "F4",
+      "severity": "minor",
+      "kind": "Lean statement against text: an equivalence written as 'forces'",
+      "where": [
+        {"file": "internal-wave-speed/InternalWaveSpeed/SpeedFix.lean", "line": 204},
+        {"file": "internal-wave-speed/InternalWaveSpeed/SpeedFix.lean", "line": 216},
+        {"file": "internal-wave-speed/reports/SPEED-3/register.json", "line": 225},
+        {"file": "internal-wave-speed/README.md", "line": 256}
+      ],
+      "quote": "B1: 'A single isotropic principal part normalized in external and internal metric units forces v_s=C for all seven spaces.' Lean: 'whole_equation_forces ... := (one_speed_product_iff hC v hv).mp h.1'",
+      "problem": "whole_equation_forces uses only the first conjunct of WholeWaveEquation (OneSpeedProduct). The PDE conjunct is idle, and its lap is any function rather than the unit-metric Laplacian. Reviewer R3 (pde_conjunct_idle): the zero wave satisfies the PDE conjunct at electric coefficient 2C, where OneSpeedProduct fails. OneSpeedProduct is a polynomial identity in C and v, and one_speed_product_iff proves it equivalent to v_s = C on all seven spaces. So B1 is an equivalence: SPEED-C on every space, restated as one Geometry premise. Unless the equivalence is said plainly, a hostile critic can call 'forces' circular. README line 272 states the converse, but the summary (line 256), B1 and the receipt say only 'forces' or 'fix'.",
+      "fix": "In B1 and the README summary: 'is equivalent to $v_s=C$ on all seven spaces (one_speed_product_iff). The implication whole_equation_forces uses only the symbol premise; one solution of the equation alone forces nothing (the zero wave solves it at any coefficients).' Add to the WholeWaveEquation docstring: 'lap is an input; whole_equation_forces uses only the symbol conjunct.' No theorem changes.",
+      "weakens": false,
+      "weakens_reason": "An equivalence is stronger than the implication now stated."
+    },
+    {
+      "id": "F5",
+      "severity": "minor",
+      "kind": "premise table: missing rows and premise; meaning of C versus 2C",
+      "where": [
+        {"file": "internal-wave-speed/reports/SPEED-3/register.json", "line": 41},
+        {"file": "internal-wave-speed/reports/SPEED-3/register.json", "line": 269},
+        {"file": "internal-wave-speed/README.md", "line": 262}
+      ],
+      "quote": "Claim C premises: [\"FORM\", \"TURN-I\", \"CLOCK\", \"COUPLING\", \"INVENTORY\"]",
+      "problem": "(i) C as the unit of speed, the author's anchor (HINT, msg_872), is the reference of every 'C versus 2C' statement, but it has no premise row; SPEED-2's table has one. (ii) Claim C compares v_I with C, which needs commensurable internal and external rulers (METRIC). The inertia Form lists a in L_I and C in L_x/T (Patterns.md N1), and METRIC is missing from claim C. (iii) The section never says that v_s/C is defined only on METRIC, or that A2's dilation at fixed rulers is the same change as rescaling the internal ruler against the external one. It follows that what fixes C rather than 2C is whatever registers the internal ruler: an independent metric reading (a), or one metric on the product (b).",
+      "fix": "Add a premise row SPEED-UNIT: 'C as the unit of speed, HINT (msg_872). The proofs hold for every C > 0. It is the reference of C versus 2C.' Add METRIC to claim C, with the note 'without METRIC, v_I/C carries the unregistered ratio of internal to external length units (Patterns.md N1), so the non-forcing holds a fortiori'. Add to README (a): 'A comparison of $v_s$ with $C$ is defined when the internal ruler is registered against the external one (METRIC). At fixed rulers the dilation of A2 is the same change as a rescaling of the internal ruler, so what would fix $C$ rather than $2C$ is what registers that ruler: an independent metric reading (a) or one metric on the product (b).'",
+      "weakens": false,
+      "weakens_reason": "Names premises already in use. The non-forcing holds with or without METRIC."
+    },
+    {
+      "id": "F6",
+      "severity": "minor",
+      "kind": "label text (msg_874)",
+      "where": [
+        {"file": "internal-wave-speed/reports/SPEED-3/register.json", "line": 107},
+        {"file": "internal-wave-speed/reports/SPEED-3/laws.json", "line": 118}
+      ],
+      "quote": "\"id\": \"CAL\", \"label\": \"OBSERVED\"",
+      "problem": "The author's decision msg_874 is to label the Planck anchor 'OBSERVED, used as the anchor' wherever it appears. The statement fields carry that wording, but both label fields read only 'OBSERVED'.",
+      "fix": "Set the label to \"OBSERVED, used as the anchor\" in both files.",
+      "weakens": false,
+      "weakens_reason": "Label text only."
+    },
+    {
+      "id": "F7",
+      "severity": "minor",
+      "kind": "the author's collapse premise not listed with its HINT label",
+      "where": [
+        {"file": "internal-wave-speed/reports/SPEED-3/register.json", "line": 289},
+        {"file": "internal-wave-speed/reports/SPEED-3/register.json", "line": 303},
+        {"file": "internal-wave-speed/README.md", "line": 298}
+      ],
+      "quote": "Claim D kind: 'First-kind temporal and Geometry constraints, UNTRACED physical realization of the HINT.'",
+      "problem": "Candidate (d) tests the author's collapse premise (HINT msg_714 and msg_871). Claim D's premise list names only its formal readings, ALL-TIMES and KEEP-STEP (UNTRACED). The HINT itself is not listed, so the table reads as if the all-times collapse were untraced. The integration brief asks for HINT on the all-times collapse.",
+      "fix": "Add to claim D's premises 'COLLAPSE-HINT: HINT, msg_714 and msg_871 (quoted), the premise under test', and keep ALL-TIMES and KEEP-STEP as its UNTRACED formal readings. In README (d): 'The premise under test is the author's (HINT, msg_714, msg_871). Its formal reading here, the all-times recentring and the common clock, is UNTRACED.'",
+      "weakens": false,
+      "weakens_reason": "Adds the author's label; no result changes."
+    },
+    {
+      "id": "F8",
+      "severity": "minor",
+      "kind": "candidate kind (rule 10) wording",
+      "where": [
+        {"file": "internal-wave-speed/README.md", "line": 278},
+        {"file": "internal-wave-speed/reports/SPEED-3/register.json", "line": 282}
+      ],
+      "quote": "'These are first-kind constraints.'",
+      "problem": "The sentence counts the IP3 clock (IMPORT) among the first-kind Geometry constraints. An import is not a premise of the Geometry. Rule 10's two kinds classify the candidate: (c) is a first-kind candidate, the consistency requirement on the Geometry's inertia wave, and its premises carry their own labels.",
+      "fix": "'The candidate is a first-kind Geometry constraint: the consistency of the moving inertia wave. It is built on the inertia Form IP1/IP2/IP4 (UNTRACED), the one-unit comparison (UNTRACED), the uniform coupling (UNTRACED) and the IP3 clock (IMPORT from local special relativity, not a Geometry premise).'",
+      "weakens": false,
+      "weakens_reason": "Wording of the classification only."
+    },
+    {
+      "id": "F9",
+      "severity": "minor",
+      "kind": "domain and provenance of TURN-I",
+      "where": [
+        {"file": "internal-wave-speed/reports/SPEED-3/register.json", "line": 101},
+        {"file": "internal-wave-speed/README.md", "line": 282},
+        {"file": "internal-wave-speed/InternalWaveSpeed/SpeedFix.lean", "line": 357}
+      ],
+      "quote": "TURN-I: 'The action is entirely on the inertia space. The choice of physical cycle and its application to a tagged wave retain the TRIP-1 premises.'",
+      "problem": "TRIP-1's closing applies on TRIP-DOMAIN for an isolated wave, 'a wave that makes its own trips', and TRIP-1 says 'a mode inside a whole is not one'. Its correlated domain is a missing relationship (WHOLE_TURN.md, premise table). Using E/omega = s for the inertia store of a whole that also carries B (whole_centre_account, README line 282) extends TRIP-1 beyond that domain, and msg_878's correction says every internal wave is part of the whole's standing wave. TRIP-DOMAIN is not named. Separately, the non-forcing of (c) does not use E/omega = s: the counter-model holds at every E > 0.",
+      "fix": "Add to TURN-I: 'On a whole with B != 0 this extends TRIP-1's TRIP-DOMAIN (isolated wave, UNTRACED; its correlated domain is a missing relationship in TRIP-1) to the inertia store inside the whole.' Add to claim C: 'The non-forcing does not rest on TURN-I; only the identity H - PV = s q omega does.'",
+      "weakens": false,
+      "weakens_reason": "Names TURN-I's provenance precisely and removes TURN-I from the non-forcing's premises, which strengthens the non-forcing."
+    },
+    {
+      "id": "F10",
+      "severity": "minor",
+      "kind": "clause of the author's premise not stated or tested; Appendix D",
+      "where": [
+        {"file": "internal-wave-speed/README.md", "line": 294},
+        {"file": "internal-wave-speed/README.md", "line": 302},
+        {"file": "internal-wave-speed/reports/SPEED-3/gaps.json", "line": 35}
+      ],
+      "quote": "README: 'The construction covers both readings of msg_871.' and 'Clock synchronization therefore leaves the electric characteristic speed free.'",
+      "problem": "(d) formalizes only the time clause of msg_871 (KeepsStep). The non-forcing is right for what it formalizes and, by R2, for every premise that reads only time data. But msg_871 also says the all-times collapse 'shapens the idea that the wave function cannot interfere with the past and future versions of itself', and msg_864 says 'We needed a minimum distance in space and time so that the internal spaces of the particle didn't interfere with themselves'. That is the one place in the author's collapse premise that carries a length per time. The README neither quotes nor tests it. The README also does not quote msg_871's line 'The collapse happens on either (a) every space, or (b) every dimension', to which 'both readings of msg_871' refers.",
+      "fix": "Quote msg_871 in full in README (d), including the (a)/(b) line and its last two sentences, and quote msg_864's sentence. State in (d): 'The counter-model covers the time clause.' Add to gaps D-COLLAPSE: 'What is not yet understood: whether the non-self-interference of the all-times collapse (msg_871, msg_864, HINT) gives each internal space a minimum length per minimum time step, and what that ratio is. If it does, it is the spatial coupling the counter-model lacks; (d) as formalized reads no length.'",
+      "weakens": false,
+      "weakens_reason": "Adds the author's words and a gap; the (d) result is unchanged."
+    },
+    {
+      "id": "F11",
+      "severity": "minor",
+      "kind": "consequence of PRODUCT not stated (mode class)",
+      "where": [
+        {"file": "internal-wave-speed/README.md", "line": 268},
+        {"file": "internal-wave-speed/reports/SPEED-3/register.json", "line": 87}
+      ],
+      "quote": "'the candidate equation acts on one whole wave $\\Psi(t,x,u)$'",
+      "problem": "Take one whole wave that is a standing wave in all internal spaces at once (msg_865). If it is a product of modes, the operator gives one rest frequency Omega_0 with Omega_0^2 = sum_s omega_s^2 (omega_s = v_s f_s/r_s). The separate own-clock frequencies of (a), (c) and (d) are then not each a frequency of that wave. A sum of single-space modes keeps them separate. Which class (b) uses decides whether (a)'s one-mode reading applies to the whole wave under PRODUCT. It also decides whether the common-block instruction 'Apply MS space by space. Never put modes from several internal spaces into one action or one energy' is kept. The forcing v_s = C is the same in both classes.",
+      "fix": "Add to README (b): 'On a product of modes, one in each space, the operator gives one rest frequency $\\Omega_0$ with $\\Omega_0^2=\\sum_s\\omega_s^2$. On a sum of single-space modes each mode keeps its own $\\omega_s$. The forcing $v_s=C$ holds on both; the single-mode reading of (a) applies to the second.'",
+      "weakens": false,
+      "weakens_reason": "States a consequence; B1 is unchanged."
+    },
+    {
+      "id": "F12",
+      "severity": "minor",
+      "kind": "target statement strength",
+      "where": [
+        {"file": "internal-wave-speed/InternalWaveSpeed/Targets.lean", "line": 68},
+        {"file": "internal-wave-speed/InternalWaveSpeed/Targets.lean", "line": 76}
+      ],
+      "quote": "'principal w τ k l = τ ^ 2 - (C w) ^ 2 * ((∑ j, k j ^ 2) + ∑ s, l s ^ 2)'",
+      "problem": "Both SPEED-3 targets can be satisfied by choosing their function arguments: any principal equal to the polynomial, or any reading predicates true of one w. They record the form of the missing step. They do not record that it comes 'from the objects' or from 'independently calibrated instrument channels', and the docstrings say so only in part.",
+      "fix": "Add to each docstring: 'The predicate records the output form only. Its content lies in what supplies principal (resp. metricReading, ownRateReading), which must be the construction from the objects (resp. the calibrated channels).' Optionally, parametrize product_symbol_from_objects by a named construction from the Geometry.",
+      "weakens": false,
+      "weakens_reason": "Uncertified targets; documentation only."
+    },
+    {
+      "id": "F13",
+      "severity": "minor",
+      "kind": "law stated without its label in place (rule 7)",
+      "where": [
+        {"file": "internal-wave-speed/README.md", "line": 296}
+      ],
+      "quote": "'A jump changing the energy or momentum balance has compensation at its own time unless continuous exchange carries it.'",
+      "problem": "This law is stated without a label. I-03 derives it on RP's two balance laws (OPL-0003/0004, IMPORT in unrestricted form at OP-02's agreed status), on its closed-account domain (I-03 lines 357 and 468). The register's OP02-BALANCE row carries the label; the README sentence does not. No SPEED-3 result rests on it (criterion 2).",
+      "fix": "'On RP's two balance laws (OPL-0003/0004, IMPORT in unrestricted form at OP-02's agreed status), I-03 derives that a jump changing the energy or momentum balance has compensation at its own time unless continuous exchange carries it. No SPEED-3 result rests on it.'",
+      "weakens": false,
+      "weakens_reason": "Adds the existing label in place."
+    },
+    {
+      "id": "F14",
+      "severity": "minor",
+      "kind": "author's setup incomplete",
+      "where": [
+        {"file": "internal-wave-speed/reports/SPEED-3/register.json", "line": 4},
+        {"file": "internal-wave-speed/README.md", "line": 262}
+      ],
+      "quote": "README (a): 'The probe can act on the whole.'",
+      "problem": "Two hints supplied in the dispatch bear directly on the candidates. msg_856 bears on (a)'s measurement: 'we can only observe things by bouncing particles off them ... I don't think we've often be able to observe just one interal wave or space'. msg_865 bears on (b) and on msg_878's 'an internal wave never travels on its own': 'we need a standing wave in all internal dimensions ... a pattern in a single dimension or space ... can exist if and only iff it's part of a larger standing wave'. (a)'s eligibility text follows msg_856 without citing it.",
+      "fix": "Add msg_856 and msg_865, word for word and labelled HINT, to author_setup, and quote them in the README where (a) and (b) use them.",
+      "weakens": false,
+      "weakens_reason": "Adds the author's words."
+    },
+    {
+      "id": "F15",
+      "severity": "minor",
+      "kind": "report of checks",
+      "where": [
+        {"file": "internal-wave-speed/README.md", "line": 307},
+        {"file": "internal-wave-speed/reports/SPEED-3/build.log", "line": 1}
+      ],
+      "quote": "'Lean checked all 22 SPEED-3 theorems. The kernel replay passed for the proof module and the separate target statements.'",
+      "problem": "The build, kernel and guard results in build.log are the producer's, from the writable copy <producer copy root>, and the paragraph does not say so. It also records no check in the project. In the project, the reviewer's run printed propext, Classical.choice and Quot.sound for all 22 theorems; the source has no sorry, admit, axiom or native_decide; and no certified module imports Targets.",
+      "fix": "Write 'In the producer's copy, ...'. After the edit round, add the project's own build, axiom, kernel and guard results, as the SPEED-2 paragraph 'Checks in the project itself' does.",
+      "weakens": false,
+      "weakens_reason": "Reporting only."
+    }
+  ],
+  "recomputation": [
+    {"quantity": "(a) inverse v = r*omega/f, circle f = 1, r = 5/3, omega = 3", "your_value": "5", "document_value": "5 (C) in the C = 5 example units", "agrees": true, "premises": "FORM, METRIC"},
+    {"quantity": "(a) 30 line/circle cases, v recovered exactly (pi carried as a rational coefficient)", "your_value": "all exact", "document_value": "81 tagged-mode cases at tolerance 2e-14", "agrees": true, "premises": "FORM, METRIC"},
+    {"quantity": "(a) enclosure at size ±1%, rate ±2%, f = 1, r = 5/3, omega = 3", "your_value": "[4851/1000, 5151/1000]; contains C = 5, excludes 2C = 10", "document_value": "the same widths; C and 2C never both enclosed", "agrees": true, "premises": "pair_bounds hypotheses"},
+    {"quantity": "edition-1 census", "your_value": "14826 rows; 3 anchors; 4 windows; 41 charges; 5 spins (H01a, H01b, H15a, H15b, H15c); 0 rest energies entered", "document_value": "14826; 3; 4; 41; 5; 0", "agrees": true, "premises": "frozen observations.json (sha256 in receipt)"},
+    {"quantity": "four beat windows at gaps (1, 2, 96, 3358), spacing 5.29 rad/ns, under dilations 1/2, 1, 2, 7", "your_value": "all inside [5.284,5.302], [8.81,11.13], [504.9,508.7], [17760,17772] at every dilation (5.29, 10.58, 507.84, 17763.82)", "document_value": "8 checks at two geometries pass", "agrees": true, "premises": "WINDOW (IMPORT), READOUT (UNTRACED)"},
+    {"quantity": "(b) symbol coefficients at C = 5", "your_value": "external 25; internal 25 x 7 (all-C), isotropic; electric 100 (electric 2C), not isotropic", "document_value": "external 25; mixed electric 100", "agrees": true, "premises": "PRODUCT"},
+    {"quantity": "(c) example C=5, V=3, q=4/5, s=2, kappa=3, omega=3", "your_value": "E = 6, A = 2/3, inertia 6/25, q*omega = 12/5, H = 15/2, P = 9/10, H - PV = 24/5, H^2 = E^2 + (CP)^2 = 225/4, radii 5/3 and 10/3 at v_I = 5 and 10", "document_value": "identical", "agrees": true, "premises": "FORM, TURN-I, CLOCK (IMPORT), COUPLING"},
+    {"quantity": "(c) cross-check by the external block of PRODUCT (reviewer route R4)", "your_value": "Omega = omega/q = 15/4, k = V*Omega/C^2 = 9/20, Omega^2 = C^2 k^2 + omega^2; s*Omega = 15/2 = H, s*k = 9/10 = P, Omega - kV = 12/5 = q*omega, at any v_I", "document_value": "not in the document (new)", "agrees": true, "premises": "PRODUCT external block (IMPORT content), E = s*omega, P = s*k; Lean external_block_gives_clock"},
+    {"quantity": "(d) histories at v_Q = C and 2C, V = ±3, q = 4/5, omega = 3, T = 2/3, five times including T-1, T, T+1", "your_value": "identical tuples; electric radius ratio 2; x(T+1) - x(T) = x(T) - x(T-1) = V", "document_value": "280 samples, identical post-event histories", "agrees": true, "premises": "ALL-TIMES, KEEP-STEP (UNTRACED), FORM"},
+    {"quantity": "msg_872 ceiling reading (reviewer R5)", "your_value": "v_s <= C excludes 2C; dilate by 1/2 of the ledger base point is OnFile with v_s = C/2 on all seven", "document_value": "not in the document (new)", "agrees": true, "premises": "HINT msg_872 read on internal coefficients; frozen edition 1; Lean ceiling_excludes_two_not_forces"},
+    {"quantity": "Lean axioms in the real project", "your_value": "22 SPEED-3 theorems and 5 reviewer theorems: propext, Classical.choice, Quot.sound", "document_value": "axioms.txt: the same 22 lines", "agrees": true, "premises": "built library at ."},
+    {"quantity": "joint dilation invariance of every Form (reviewer R1)", "your_value": "Dispersion i (d v) (d r) omega <-> Dispersion i v r omega for d > 0, every Mode", "document_value": "dilate_readings, moving_family, same_frequency_any_speed (instances)", "agrees": true, "premises": "FORM"}
+  ],
+  "gr_premises_touched": [
+    {"where": "(b) B1, external block of PRODUCT (README line 268; SpeedFix.symbol line 178)", "premise": "General relativity's local premise on M^{3,1}: one invariant speed C in every local inertial frame, here as the light cone tau^2 - C^2|k|^2 of the whole particle's wave.", "label": "IMPORT content under an UNTRACED label (finding F1)", "burden_and_test": "Unproven from the conservation laws; OP-G2 is open (SPEED-2). Reviewer R4 shows that on a product mode this block gives exactly the IP3 clock and the centre equations of §M (2). Deriving the external block of the whole wave's operator from the objects would therefore derive the IP3 clock, and the burden stays on the local premise until then. Deciding observation: the independent tracking speed and clock ratio of a whole with E > 0 (clock_speed_inverse), compared with the optical c. The Galileo clock comparisons are ineligible as an anchor of C because general relativity's coordinate-to-proper-time relation enters their reduction (Patterns.md N2). This premise does not reach the internal spaces: the internal isotropy is this unit's premise, not general relativity's (msg_878)."},
+    {"where": "(c) CLOCK (README line 278; MovingInertia.clockEnergy)", "premise": "The same local premise as the IP3 clock q^2 = 1 - (V/C)^2 (OPL-0010).", "label": "IMPORT", "burden_and_test": "Used, not tested. The math shows that even granting it, v_I is free (moving_two_speeds, also on the product-mode reading R4). General relativity's local premise therefore decides nothing about internal speeds, in agreement with msg_878. The burden and the deciding observation are as above."},
+    {"where": "(d) all-times update (README lines 298-302)", "premise": "General relativity's premise that a change moves at speed c (unfounded objection 2; audit item 'retarded wave propagation at speed c').", "label": "not used", "burden_and_test": "The update is at one T on every time (same-T). The register's obligation_test says no Collapse transmission speed is required. If PRODUCT is adopted, its external block gives the whole wave speed-C propagation between Collapses, and that divergence from the same-T update is to be kept explicit (F1 fix). (d) tests no GR premise."},
+    {"where": "(a) measurement; B2; the ledger theorems", "premise": "none", "label": "n/a", "burden_and_test": "Reading: the inverse v = r omega/f and the ledger dilation concern internal coefficients in internal metric units. General relativity concerns M^{3,1} (msg_878). The comparison with C uses METRIC (UNTRACED), not a premise of general relativity."},
+    {"where": "the part under attack: one event horizon merged across frames", "premise": "none touched", "label": "n/a", "burden_and_test": "SPEED-3 concerns local and internal speeds and has no horizon premise."}
+  ],
+  "obligations_not_required": [
+    {"obligation": "An internal characteristic speed must equal or not exceed the invariant speed of M^{3,1}.", "source": "Inherited from local special relativity and general relativity, which concern M^{3,1} only (msg_878).", "follows_from_conservation": false, "status_in_document": "Not placed. The register's obligation_test says so explicitly. F2 tests the author's own msg_872 reading as a HINT candidate, which is not this obligation."},
+    {"obligation": "The whole particle's wave must have a light-cone (speed-C, retarded) principal part on M^{3,1}.", "source": "Local special relativity / general relativity (audit taxonomy: retarded wave propagation at speed c).", "follows_from_conservation": false, "status_in_document": "Appears only as part of candidate (b)'s premise and is never required; it needs its label (F1)."},
+    {"obligation": "A Collapse update must spread at a finite speed.", "source": "General relativity's premise that a change moves at c (unfounded objection 2).", "follows_from_conservation": false, "status_in_document": "Not placed; (d) is same-T on all times."},
+    {"obligation": "A frame or body held at rest is needed to define 'stopped' or a speed.", "source": "Inherited (the author's HINT of 28 November: 'There's no requirement to have frames of rest for the math to work').", "follows_from_conservation": false, "status_in_document": "Not placed."},
+    {"obligation": "One internal wave or space must be observable on its own.", "source": "Inherited measurement habit (contrast msg_856).", "follows_from_conservation": false, "status_in_document": "Not placed: (a) allows a probe of the whole through a derived response map (register eligibility)."}
+  ],
+  "audit_text_output": {
+    "overall_verdict": "FAIL (one Rule 2 violation; the clean fix below is a label, leaves every result at its strength, and the audit passes once it is applied)",
+    "violations": [
+      {
+        "quote": "The external coefficient is $C^2$, and the internal coefficients are expressed on the same registered clock.",
+        "heading": "What would fix the internal speeds at C > (b) One wave equation on the product (README line 268); same content in register.json PRODUCT ('The external principal coefficient is C². ... No attribution to GR.') and SpeedFix.lean lines 17-18 ('appears only as the named IP3 input to part C')",
+        "rule": "Rule 2",
+        "reason": "A light-cone principal part at the invariant speed C for the whole particle's wave on M^{3,1}, the local premise of general relativity with retarded speed-c propagation, has entered the model inside an UNTRACED Geometry premise. It is neither derived from conservation nor fenced off as general relativity's or special relativity's premise.",
+        "clean_fix": "Split PRODUCT into PRODUCT-EXT, IMPORT (local special relativity on M^{3,1}, OPL-0010, general relativity's local premise, the content of the IP3 clock), and PRODUCT-ISO, UNTRACED (this unit's internal isotropy, not general relativity's). Add the README sentence given in finding F1."
+      }
+    ],
+    "rule_1": "No phrasing treats a GR-specific requirement as coming from conservation alone. The I-03 compensation statement is a conservation consequence on I-03's domain, not a GR feature; it needs its label in place (F13).",
+    "boundary_check": [
+      "(i) Layer 1: SPEED-3 makes no claim from conservation alone. Its only conservation inputs are I-03's (T) and (S), at their agreed end states, on RP's balance laws (OPL-0003/0004, IMPORT in unrestricted form per OP-02), and OP02-E3's single-count identity. Neither enters a non-forcing proof.",
+      "(ii) Layer 2: the model premises FORM, METRIC, SEPARATE, the internal isotropy, TURN-I, COUPLING, ALL-TIMES and KEEP-STEP are labelled UNTRACED model premises (rule 10 first kind). The external block of PRODUCT is the exception (F1).",
+      "(iii) Layer 3: the IP3 clock is isolated as IMPORT from local special relativity, general relativity's local premise, in (c). The external block of (b) is not yet isolated (F1). No field equation of general relativity, single shared metric across frames, or horizon continuation enters."
+    ]
+  },
+  "paper1_used": "none. SpeedFix.lean, Targets.lean, the README section and the SPEED-3 reports have no source, premise, formula, table or judge from paper 1, its Appendix A or the Photon Thought Experiment document (searched).",
+  "known_false_entries_stated": "none. Neither U-1 (Einstein's field equations from the conservation laws alone) nor U-2 (the hidden static constant) is stated or used.",
+  "rule_of_physics_offered": "none in the document. This review offers none: each suggested addition is a candidate premise with its label (F2), a label (F1, F5-F8) or a statement of what is not yet understood (F2, F10).",
+  "review_work": {
+    "lean": "internal-wave-speed/reports/SPEED-3/review_work/ReviewChecks.lean (R1 dispersion_dilate, R2 frequency_premise_not_forcing, R3 pde_conjunct_idle, R4 external_block_gives_clock, R5 ceiling_excludes_two_not_forces; all propext, Classical.choice, Quot.sound; also reprints the 22 SPEED-3 axiom lines)",
+    "python": "internal-wave-speed/reports/SPEED-3/review_work/recompute.py (exact rationals; reads observations.json read-only; writes nothing)",
+    "commands": "lake env lean <abs path>/ReviewChecks.lean from .; python -I -B recompute.py ."
+  },
+  "counts": {"blocking": 0, "major": 2, "minor": 13}
+}

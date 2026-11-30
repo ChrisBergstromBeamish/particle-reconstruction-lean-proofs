@@ -1,0 +1,15 @@
+{
+  "unit": "DOMAIN-1",
+  "root": ".",
+  "srcDir": "quarks",
+  "problems": [
+    {
+      "code": "G5",
+      "message": "unknown unit DOMAIN-1"
+    }
+  ],
+  "codes": [
+    "G5"
+  ],
+  "passed": false
+}

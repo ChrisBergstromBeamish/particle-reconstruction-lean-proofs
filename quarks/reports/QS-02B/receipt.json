@@ -1,0 +1,66 @@
+{"unit": "QS-02B",
+ "title": "The up claims in Lean: the Core modules, the up targets, claims.json and observations.json (statement phase)",
+ "runner": "a Claude agent (Opus 5.5), 30 November 2026",
+ "prompt": {"path": "reports\\quarks\\dispatch\\QS-02B.md"},
+ "inputs_read": "the QS-02A receipt and gaps (D5 closed here); contract edition 2, freeze edition 3 (3a1552ec08b88311d90b21ea858f8ae279b376fa2e874aed78b2ae5296b84ee2), the guard and ReadDeps; III-up.md in full (sha256 2167c656...); section 3 of III-down, III-strange, III-charm, III-bottom, III-top and the III-21 sections of all six (the III-21 census by a helper Claude agent of this unit, census_appendices.json); the measured-whole roster of III-hadrons; III-antimatter section III-AM (operations); the cited Base passages (manuscript sections 2.1-2.7 and 3.5-3.6, P_REPORT sections 1a, 5, 7); the space documents' section 3 premise rows; OP-02 sections 3 and 6; I-03's two claims as III-up section III-15 states them; the frozen evidence bundle III-pat (MANIFEST checked file by file)",
+ "status": "COMPLETE. No stop: no mistranslation or untraceable premise was left standing after the one review and the one edit round.",
+ "stop": "none",
+ "outputs": {
+  "quarks/Quarks/Core/Types.lean": "c0330ccfaf3e27c4945c881387dfedd6485774a969c9a8a59e29b85e532e5e61",
+  "quarks/Quarks/Core/Premises.lean": "f3edf7dba968665332a116fa52a276ccde51a01548cf5ac2ef9b2d55f94dc198",
+  "quarks/Quarks/Core/Evidence.lean": "3110fb1c8781c64a1f11a8c4937988776742425ba49cada33ac67abc52815e4f",
+  "quarks/Quarks/Up/Targets/Electric.lean": "ff63c71fab105299e12a388ab21b6428b35d0a553e5cbbc8c003ad62994afcdb",
+  "quarks/Quarks/Up/Targets/Colour.lean": "b33e9972d49d2f0c13565daea1a5e77c7b237491a1e9edb2b708e91294bcfa54",
+  "quarks/Quarks/Up/Targets/Flavour.lean": "05ab2a4ba0018fa7a8eb27f7fe1d9a603592fe3cb42e781af38edf530aec0d5b",
+  "quarks/Quarks/Up/Targets/Spin.lean": "400bcd326818af96891de622e43f0d1c0eb68703fb64ecc39cf97f8ae9f195af",
+  "quarks/Quarks/Up/Targets/Inertia.lean": "254d14994089a6cfa7cbd84ddcb800d4804ab988134e68f28ad98e31ca37c767",
+  "quarks/Quarks/Up/Targets/GravCoupling.lean": "0642cf06040c480051f7ae88719b6f7aa8bbe8ce9d97f5f82505864204e6de91",
+  "quarks/Quarks/Up/Targets/ChargeCoupling.lean": "1904afc8d2614e23b7b3e92d7f9cf9b6e3a2710cd286dd3053b41d6a2e112e74",
+  "quarks/Quarks/Up/Targets/Wholes.lean": "8775265d30f12ff53bbe88de9a40eaedf1383fa455c6605b721ce7a6217ce10a",
+  "quarks/Quarks/Up/Targets/Constants.lean": "42825a1cd1dcf391d10f32264af42c45861ba7eb60fd618f46c9022ded3b0224",
+  "quarks/Quarks/Up/Targets/Anti.lean": "548ba5fa1fa10705d9d3e0324770fb5ebf260a8860765822846ddef7057e8dd6",
+  "quarks/Quarks/Up/Targets/Export.lean": "286b9b4473357444d8cb261a467e72b797f2c8dedb5e621d159b2dd0f385541d",
+  "quarks/reports/claims.json": "1a0ee935f31ca5e5227b0a835ed792c1b05c1a80afbca90371e6c53688be01d3",
+  "quarks/reports/observations.json": "07452bac0d9a9c22165f6f115790aae24e5dbfbb3f765f6b049edd6720f793ff",
+  "quarks/reports/contract.json (edition 3)": "cde0fb391e2a13ea9aece4e3d6762be97b1c0007f26f1ef0d5347247a7762bef",
+  "quarks/reports/freeze_spec.json (edition 4)": "ce912368130b82f3aa9c84196704eb0108a5bf7793f15b03f1467496928e25b5",
+  "quarks/reports/freeze.json (edition 4)": "00b53cb9e35e6615c71e55def36339f4dc3a50198b165a42a7c0914f0f49f2af",
+  "quarks/Quarks.lean (root; imports the three Core modules after the audit passed)": "48bb3d185a00802e50af2d0c4a2050fab339ec0b8c2c6693c9489cae3b545b87",
+  "quarks/reports/QS-02B/": "register.json, laws.json, gaps.json, deps.json, numeric.json, coverage.json, Axioms.lean, axioms.txt (empty: no theorem), build.log, guard.json and guard.txt, fixtures.json and fixtures.txt, review.json, review_disposition.json, closure_canons.json, census_appendices.json, iii_up_prototype.py and iii_up_output.txt, make_claims.py, make_observations.py, validate_census.py, guard_first.json (the audit before the review), freeze_edition3_before.json"
+ },
+ "counts": {
+  "lean_modules": "14 (3 Core, 11 up target modules) plus the root; 1008 declarations read, all in the unit's modules",
+  "premise_atoms": "93 in Quarks.Core.H: 71 UNTRACED, 20 IMPORT, 2 OBSERVED; codes EL 8, CO 5, FL 8, SP 7, IN 9, GC 9, EC 7, TAB 10, UP 2, REV 10, EV 8, HIST 4, ROW 6 (Down 4, Strange 1, Charm 1); COND carried by name (conditions_all and per-claim conditions), not as atoms; 5 groups of ROW atoms reserved for their flavour units (gap D1)",
+  "targets": "101 frozen proposition definitions (type and body sha256): Electric 20, Colour 6, Flavour 8, Spin 7, Inertia 4, GravCoupling 11, ChargeCoupling 7, Wholes 23, Constants 6, Anti 7, Export 2; 96 are claims' targets, 5 are statement schemas",
+  "claims": "96, each with its allowed h_heads: QS-03 19, QS-04 6, QS-05 8, QS-06 7, QS-07 4, QS-08 11, QS-09 7, QS-10A 23, QS-10B 2, QS-11 9 (ids as in claims.json); two freeze their whole closure statement (UP-T02, UP-T10)",
+  "map": "125 source-ID entries covering the 108 required IDs: UP-T01-T14, UP-O1-O8, UP-E1, UP-E2, UP-V1, UP-V2, the sections III-21 to III-33, III-up's gaps D1-D15, its premises and its laws, and the 14 register codes",
+  "domains": "7 distinct, each with its Types namespace; each space step's targets use only their own space's types, the two registered ports and the common names (coverage C5 and the guard's G8)",
+  "evidence_edition_1": "14,826 census rows: the six appendices' evidence 106, roster charges and classifications 82, measured spins 5, meson windows 4, historical anchors 3, PDG listing entries 2,036, searches 122, neutrino entries 64, decay modes 9,229, particle rows 110 (frozen list) and 1,170 (wider list), primary calibration readings 434, gravity-test blocks 61, R-ratio points 1,400. Labels: IMPORT 14,270, OBSERVED 510, UNTRACED 44, DERIVED 2. No evaluated, comparison, assignment, dictionary, template or estimate row is labelled OBSERVED or used as an anchor (G9). The predicate's rows: 3 anchors, 4 windows, 41 charges, 5 spins; rest energies none in edition 1 (gap D2)"
+ },
+ "verdicts_frozen": {
+  "UP-V1": "Quarks.Up.Targets.Export.up_verdict_goal: the constructed part (17 conjuncts); its conditions and its stop in claims.json in III-33's words: conditionally constructed on [electric P1-P6, CU-P11, CC-P01-P05, flavour P1-P4, spin A1-A3 with M1, C-LIFT and C-DOMAIN, IP1-IP4, GP2-GP6, EQP1-EQP6, UP-N1], through the CE event also on [I03-TIME, I03-SPACE, the CE worked preparation, UP-N2]; the exclusion of a separated up on [CU-P11] (UP-T02); independent identification stopped at [the missing laboratory-to-mode registration of the modal probe on independently tagged wholes, and the missing joint preparation map I-orth (4)]",
+  "UP-V2": "Quarks.Up.Targets.Export.anti_up_verdict_goal: the reversed share C(up share), C^2 = 1, equal gravitational and inertial responses, reversed electric response; with UP-V1's premises, AS-P03-P09, WM ownership and RP premise 2; C selected over C' conditional on the colour trial count as the baryon reading; the physical antiparticle as C UNTRACED (AS-P11); independent identification stopped where UP-V1's stops"
+ },
+ "numeric": "III-up's program (section III-18) rerun from its own source: 414 assertions pass, output identical to the printed output; the frozen numbers not asserted there checked directly (numeric.json)",
+ "review": {
+  "reviewer": "one independent Claude agent (general-purpose), Iron Man protocol, given the dispatch file, the produced files and the sources",
+  "verdict_before_edits": "NOT READY: 16 findings (2 blocking, 6 major, 8 minor); every frozen target recomputed and found true as stated, apart from the structure of the two CU-P11 targets (R1)",
+  "edit_round": "one consolidated round; all 16 fixed, none declined (review_disposition.json)",
+  "rerun": "build, dependency reading, coverage checks C1-C5, guard audit with the kernel replay, fixture suite"
+ },
+ "guard": {
+  "command": "python -I -B quarks/tools/guard_quarks.py audit --unit QS-02B --deps quarks/reports/QS-02B/deps.json --register quarks/reports/QS-02B/register.json --claims quarks/reports/claims.json --observations quarks/reports/observations.json --kernel",
+  "result": "0 problems (exit 0); 1008 declarations read; 194 frozen files checked; kernel replay passed",
+  "freeze_sha256": "00b53cb9e35e6615c71e55def36339f4dc3a50198b165a42a7c0914f0f49f2af",
+  "freeze_edition": "4, issued by this unit: edition 3 plus contract.json at edition 3 and the new section qs02b_outputs (16 files); the only changed hashes are contract.json and freeze_spec.json",
+  "qs02a_recheck": "guard_quarks.py check freeze.json: 194 checked, 0 changed or missing (a full QS-02A audit cannot run now: its G4 refuses the later unit's modules on disk; gap D10)",
+  "note": "the audit ran before the root gained the three Core imports, as the root's own rule asks (a unit adds its modules after its audit passes); from QS-03 on the Core modules count as certified for the root"
+ },
+ "fixtures": "python -I -B quarks/tools/test_guard.py: 97 of 97 cases give their expected result (QS-02A-D5's rerun); the guard was not changed",
+ "contract_edition_3": "QS-08's IN atoms named: 'IP3 (coupling)', 'WM-ownership', 'RP-P2' (gap QS-02A-D5 closed; it had said 'edition 2', a number QS-02A's own edit round had already taken)",
+ "premises_and_laws": "laws.json; the premise table is claims.json atoms. Unreviewed laws and imports that the frozen results rest on, by claim, are each claim's h_heads and conditions: CU-P11; the Forms of the seven spaces (UNTRACED); UP-N1, UP-N2; AS-P11; OPL-0102; OPL-0240 as a test; OPL-0003/0004 at unrestricted scope (IMPORT); DY T3; WM ownership; RP premises 2, 3, 5 (IMPORT, held); the BN-E15 dictionary (IMPORT, comparison only); the HIST reductions (IMPORT; the primitive-step identification UNTRACED); the flavour beat interpretation (IMPORT) and carried clock (UNTRACED); the CE worked preparation and I03-TIME, I03-SPACE with OPL-0007's identity (UNTRACED)",
+ "general_relativity_contact": "III-10-MOTION, III-10-RELEASE, III-10-DELTA (general relativity's A2 and A6, the universality of free fall, comparison only): the monopole motion is derived for every store on the own-clock coupling at every velocity with no body at rest, the composition-dependent term is set by lambda_G, and general relativity's premise corresponds to lambda_G = 0, which no conservation argument supplies; the burden is on that premise; the deciding observation is the differential release of two bodies with different s_G in a measured varying tide. III-15-CE, III-15-SPECTATOR, III-16b-LABEL (a change moving at the speed of light, comparison only): the common-time update stands in its place. The common event horizon: none. Known-false entries U-1, U-2 and paper 1: none stated or used",
+ "watering_down": "none: no result is written weaker than its source. Two frozen statements are narrower than their source and are named: own_clock_motion_goal in one coordinate (gap D9) and the edition-1 predicate without rest-energy values (gap D2, which changes no constant's freedom)",
+ "gaps": "quarks/reports/QS-02B/gaps.json, D1-D10, none a stop",
+ "token_cost": "not measured by this agent; the census helper reported about 130 thousand tokens, the reviewer about 280 thousand"
+}

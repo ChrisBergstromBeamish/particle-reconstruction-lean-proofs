@@ -1,0 +1,6 @@
+# source: J.H. Foote, thesis UCRL-9191 (1960); Phys. Rev. 122 (1961) 948; HEPData ins44312 (doi:10.17182/hepdata.18619.v1) Table 1 (Kelly compilation: 'PI+ P POL AT 4 ANGLES AT 427 MEV/C. DONE AT THE BEVATRON USING SCINTILLATION COUNTER TELESCOPES IN COINCIDENCE TO DETECT SCATTERED PIONS AND RECOIL PROTONS RESCATTERED IN A CARBON ANALYZING TARGET.'). Beam momentum as printed: '427.4 +- 3.2 (HW= 9.5)'.
+p_beam_as_printed,cos_theta_as_printed,angle_deg_computed,P,stat_uncertainty,sys_as_printed
+427.4 +- 3.2 (HW= 9.5),-0.4099,114.20,0.044,0.062,11.0%
+427.4 +- 3.2 (HW= 9.5),-0.5664,124.50,-0.164,0.057,11.0%
+427.4 +- 3.2 (HW= 9.5),-0.6921,133.80,-0.155,0.044,11.0%
+427.4 +- 3.2 (HW= 9.5),-0.8211,145.20,-0.162,0.037,11.0%

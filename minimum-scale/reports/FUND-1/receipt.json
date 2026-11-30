@@ -1,0 +1,650 @@
+{
+  "unit": "FUND-1",
+  "edition": 1,
+  "date": "2026-11-30",
+  "role": "Codex, producer",
+  "library": "MinimumScale",
+  "toolchain": "leanprover/lean4:v4.37.0-rc1",
+  "setup_source": "Author's exact words are first in the new README section and in register.json with the supplied dates and locators. No individual ruling ID was supplied for these passages. Msg_874 is the author's decision.",
+  "setup": "One observer, fixed external reference units and the seven free Forms at their registered indices. Each amplitude, action and energy refers to its own wave. For data claims the Pilot predicate and the full frozen edition-1 predicate have distinct named theorems.",
+  "claims": [
+    {
+      "id": "F1",
+      "status": "PROVED",
+      "claim": "At every starting node of a well-founded derivation there is a finite path to a leaf and there is no infinite descending path. If the relation has no leaf, an infinite descent starts at each specified node.",
+      "theorems": [
+        "reaches_underived",
+        "derivation_terminates",
+        "no_underived_infinite_chain",
+        "no_reachable_underived_infinite_chain"
+      ],
+      "premises": [
+        "WF"
+      ],
+      "unreviewed_laws": [],
+      "imports": [],
+      "gr_premise": "none"
+    },
+    {
+      "id": "F1-UNIT",
+      "status": "PROVED",
+      "claim": "For each MIN-1 reading channel the dimensional leaves of the explicit L, T, E evaluation are exactly the action, speed and vibration inputs.",
+      "theorems": [
+        "units_wellFounded",
+        "units_underived",
+        "unit_derivation_ends_at_anchor",
+        "calibrated_units"
+      ],
+      "premises": [
+        "UNIT"
+      ],
+      "unreviewed_laws": [],
+      "imports": [],
+      "gr_premise": "none"
+    },
+    {
+      "id": "F2-ROOT",
+      "status": "PROVED; the step to an observation PROVED ON KINDS",
+      "claim": "A sound well-founded derivation that fixes a scale-changing coordinate has a reachable underived input whose truth differs between the original and rescaled point. Mathematics, the Forms and every ratio reading keep their truth under the rescaling. On the scope premise KINDS (every underived input is mathematics, a Form or an observation) that input is an observation whose reading changes under the rescaling: a dimensional observation.",
+      "theorems": [
+        "dimensional_derivation_has_anchor",
+        "distinguishing_input_is_observation",
+        "fixing_requires_distinguishing_observation"
+      ],
+      "premises": [
+        "WF",
+        "SOUND",
+        "UNIT",
+        "RATIO",
+        "FORMS (physical scope)",
+        "KINDS (the step to an observation)"
+      ],
+      "unreviewed_laws": [],
+      "imports": [],
+      "gr_premise": "none",
+      "domain": "The tested change preserves the specified Forms and all genuine ratio data. Each local inference is valid throughout that family, the original leaf claims are true, and the root entails the coordinate. The logical conclusion is a distinguishing input. Its physical provenance comes from the permitted observation inputs."
+    },
+    {
+      "id": "F2",
+      "status": "PROVED",
+      "claim": "For every possible family of ratios, every agreeing point has a partner at each positive unit triple. A function of the units is forced to equal a value exactly when it is constant at that value across all positive triples.",
+      "theorems": [
+        "ratio_invariant",
+        "ratios_at_any_units",
+        "ratio_partner",
+        "ratios_force_iff_constant",
+        "no_ratio_forces_unit"
+      ],
+      "premises": [
+        "UNIT",
+        "RATIO",
+        "FORMS (physical scope)"
+      ],
+      "unreviewed_laws": [
+        "L-FORMS (physical scope only)"
+      ],
+      "imports": [],
+      "gr_premise": "none",
+      "domain": "A nonempty agreement set. Includes infinite families, arbitrary joint acceptance, mathematical constants and unavailable ratios with zero denominators. The empty-body and inconsistent-body cases are distinguished in the README."
+    },
+    {
+      "id": "F2-FORMS",
+      "status": "PROVED ON",
+      "claim": "The registered free Forms admit the joint changes of radius, speed, frequency and amplitude. A positive mode can be rescaled to half any positive action bound. At fixed action and speed all positive joint ruler/tick dilations preserve the ratio data.",
+      "theorems": [
+        "forms_at_units",
+        "forms_inhabited",
+        "phase_profile_at_units",
+        "modal_rescaling",
+        "small_action_partner",
+        "fixed_action_speed_orbit",
+        "turn_at_units"
+      ],
+      "premises": [
+        "FORMS",
+        "AMPL",
+        "UNIT",
+        "RATIO"
+      ],
+      "unreviewed_laws": [
+        "L-FORMS",
+        "L-ACTION"
+      ],
+      "imports": [],
+      "gr_premise": "none",
+      "domain": "One free mode at a time. The auxiliary TripPhase equivalence is mathematical on the same routes. L-TURN enters only if those routes are identified with a complete physical packet. The action unit changes in the amplitude comparison. The d-orbit holds it fixed."
+    },
+    {
+      "id": "F3",
+      "status": "PROVED",
+      "claim": "All three anchors give a unique positive unit triple in each channel. Dropping any one permits any positive replacement value for it at the same other two. Needed, enough and independent are exactly the three clauses of IsFundamental.",
+      "theorems": [
+        "unique_units",
+        "replace_anchor",
+        "without_action",
+        "without_speed",
+        "without_vibration",
+        "three_fundamental"
+      ],
+      "premises": [
+        "UNIT",
+        "RATIO",
+        "FORMS (physical scope)",
+        "PLANCK (OBSERVED, used as the anchor)",
+        "C-UNIT (HINT)"
+      ],
+      "unreviewed_laws": [
+        "L-FORMS (physical scope only)"
+      ],
+      "imports": [],
+      "gr_premise": "none",
+      "anchor_use": "Planck's action is OBSERVED, used as the anchor. C as speed unit is HINT. The theorem quantifies over all positive input values and all three possible tagged channels."
+    },
+    {
+      "id": "F3-REG",
+      "status": "PROVED ON",
+      "claim": "Necessity, sufficiency and independence persist with the specified vibration, channel and factor registered at every partner. Its period and pure-mode energy factors follow from the indexed dispersion on the indicated common-speed branch.",
+      "theorems": [
+        "vibration_rescaling",
+        "registered_at_units",
+        "indexed_registration",
+        "registered_three_fundamental"
+      ],
+      "premises": [
+        "PLANCK",
+        "C-UNIT",
+        "FORMS",
+        "VIB",
+        "AMPL"
+      ],
+      "unreviewed_laws": [
+        "L-FORMS",
+        "L-VIB",
+        "L-ACTION for the pure-mode energy"
+      ],
+      "imports": [],
+      "gr_premise": "none",
+      "domain": "For the period and energy factors derived by indexed_registration, radius=L, speed=C, ω>0 and g>0. Energy uses J=n s. Other known direct registrations can enter the fundamental theorem without assuming a universal speed. A physical y and its apparatus are a separate empirical input."
+    },
+    {
+      "id": "F4-SPEED",
+      "status": "PROVED ON",
+      "claim": "At every chosen C>0 a common-speed point satisfies the entire edition-1 predicate, and a partner with physical electric speed exactly 2C satisfies the same rows, retains C itself and preserves the electric indexed rate. The partner exists at every agreeing common-speed point of every data set of the ledger's row kinds; no row of these kinds reads the electric speed.",
+      "theorems": [
+        "speed_allowed_not_forced",
+        "double_speed_partner",
+        "ledger_cannot_force_speed",
+        "move_logs_agrees"
+      ],
+      "premises": [
+        "ROSTER",
+        "HIST-RAW",
+        "HIST-RED",
+        "HIST-STEP",
+        "WINDOWS",
+        "MAPS"
+      ],
+      "unreviewed_laws": [
+        "L-PRIMITIVE",
+        "L-MAPS"
+      ],
+      "imports": [
+        "HIST-RED",
+        "WINDOWS including MX-P05"
+      ],
+      "gr_premise": "The comparison premise GR-LOCAL concerns local optical speed. Internal equality is separately tested. No GR premise enters either witness."
+    },
+    {
+      "id": "F4-PILOT",
+      "status": "PROVED ON",
+      "claim": "All 24 named Pilot coordinates have agreeing partners for every observed value and bound in the Pilot. Each also has a partner at any prescribed value on the full ledger predicate, on every data set of its row kinds (edition 1 included), preserving individual flavour beats and the other row types. Any target log value is accessible on the full ledger.",
+      "theorems": [
+        "open_keys_count",
+        "pilot_partner",
+        "pilot_not_forced",
+        "frozen_replace_constant",
+        "frozen_constant_not_forced",
+        "ledger_cannot_force_constant",
+        "onFile_unforced",
+        "NotForced.<key> for each of the 24 entries in constants"
+      ],
+      "premises": [
+        "ROSTER",
+        "HIST-RAW",
+        "HIST-RED",
+        "HIST-STEP",
+        "WINDOWS",
+        "MAPS"
+      ],
+      "unreviewed_laws": [
+        "L-PRIMITIVE",
+        "L-MAPS"
+      ],
+      "imports": [
+        "HIST-RED",
+        "WINDOWS including MX-P05"
+      ],
+      "gr_premise": "none"
+    },
+    {
+      "id": "F4-CAND",
+      "status": "PROVED ON",
+      "claim": "If the historical values and the 24 candidate observations are supplied on their identified forward maps, they force the full 27-vector. Each constant's smaller sufficient set is named in constants.",
+      "theorems": [
+        "candidates_force_constants",
+        "Pilot.Split.P5.constants",
+        "Pilot.Fixes.Constants.<key>_by_candidates"
+      ],
+      "premises": [
+        "HIST-RED",
+        "HIST-STEP",
+        "CAND",
+        "IP3",
+        "ECAN"
+      ],
+      "unreviewed_laws": [
+        "L-PRIMITIVE",
+        "L-CAND including the T511 external-moment subtraction"
+      ],
+      "imports": [
+        "HIST-RED for the historical reductions",
+        "IP3 for cI_clock",
+        "ECAN for cE_force"
+      ],
+      "gr_premise": "IP3 is the local special-relativistic moving-clock premise. RP2 is needed only to identify the inferred C with optical c. The logarithmic injectivity proof has neither premise as an inference rule."
+    }
+  ],
+  "constants": [
+    {
+      "key": "LQ",
+      "source": "T506",
+      "theorem": "MinimumScale.Fundamental.NotForced.LQ",
+      "pilot_partner": "Pilot.Unfixed.Constants.LQ",
+      "candidate_rows": [
+        "cQ_len"
+      ],
+      "candidate_theorem": "Pilot.Fixes.Constants.LQ_by_candidates"
+    },
+    {
+      "key": "vQ",
+      "source": "T506",
+      "theorem": "MinimumScale.Fundamental.NotForced.vQ",
+      "pilot_partner": "Pilot.Unfixed.Constants.vQ",
+      "candidate_rows": [
+        "cQ_len",
+        "cQ_mode"
+      ],
+      "candidate_theorem": "Pilot.Fixes.Constants.vQ_by_candidates"
+    },
+    {
+      "key": "αQ",
+      "source": "T506",
+      "theorem": "MinimumScale.Fundamental.NotForced.αQ",
+      "pilot_partner": "Pilot.Unfixed.Constants.αQ",
+      "candidate_rows": [
+        "cQ_len",
+        "cQ_mode",
+        "cQ_energy"
+      ],
+      "candidate_theorem": "Pilot.Fixes.Constants.αQ_by_candidates"
+    },
+    {
+      "key": "aC",
+      "source": "T507",
+      "theorem": "MinimumScale.Fundamental.NotForced.aC",
+      "pilot_partner": "Pilot.Unfixed.Constants.aC",
+      "candidate_rows": [
+        "cC_len"
+      ],
+      "candidate_theorem": "Pilot.Fixes.Constants.aC_by_candidates"
+    },
+    {
+      "key": "νC",
+      "source": "T507",
+      "theorem": "MinimumScale.Fundamental.NotForced.νC",
+      "pilot_partner": "Pilot.Unfixed.Constants.νC",
+      "candidate_rows": [
+        "cC_mode"
+      ],
+      "candidate_theorem": "Pilot.Fixes.Constants.νC_by_candidates"
+    },
+    {
+      "key": "MC",
+      "source": "T507",
+      "theorem": "MinimumScale.Fundamental.NotForced.MC",
+      "pilot_partner": "Pilot.Unfixed.Constants.MC",
+      "candidate_rows": [
+        "cC_mode",
+        "cC_energy"
+      ],
+      "candidate_theorem": "Pilot.Fixes.Constants.MC_by_candidates"
+    },
+    {
+      "key": "LF",
+      "source": "T508",
+      "theorem": "MinimumScale.Fundamental.NotForced.LF",
+      "pilot_partner": "Pilot.Unfixed.Constants.LF",
+      "candidate_rows": [
+        "cF_len"
+      ],
+      "candidate_theorem": "Pilot.Fixes.Constants.LF_by_candidates"
+    },
+    {
+      "key": "vF",
+      "source": "T508",
+      "theorem": "MinimumScale.Fundamental.NotForced.vF",
+      "pilot_partner": "Pilot.Unfixed.Constants.vF",
+      "candidate_rows": [
+        "cF_len",
+        "cF_mode"
+      ],
+      "candidate_theorem": "Pilot.Fixes.Constants.vF_by_candidates"
+    },
+    {
+      "key": "IF",
+      "source": "T508",
+      "theorem": "MinimumScale.Fundamental.NotForced.IF",
+      "pilot_partner": "Pilot.Unfixed.Constants.IF",
+      "candidate_rows": [
+        "cF_mode",
+        "cF_energy"
+      ],
+      "candidate_theorem": "Pilot.Fixes.Constants.IF_by_candidates"
+    },
+    {
+      "key": "ΩS",
+      "source": "T509",
+      "theorem": "MinimumScale.Fundamental.NotForced.ΩS",
+      "pilot_partner": "Pilot.Unfixed.Constants.ΩS",
+      "candidate_rows": [
+        "cS_beat"
+      ],
+      "candidate_theorem": "Pilot.Fixes.Constants.ΩS_by_candidates"
+    },
+    {
+      "key": "sS",
+      "source": "T509",
+      "theorem": "MinimumScale.Fundamental.NotForced.sS",
+      "pilot_partner": "Pilot.Unfixed.Constants.sS",
+      "candidate_rows": [
+        "cS_flip"
+      ],
+      "candidate_theorem": "Pilot.Fixes.Constants.sS_by_candidates"
+    },
+    {
+      "key": "aI",
+      "source": "T510",
+      "theorem": "MinimumScale.Fundamental.NotForced.aI",
+      "pilot_partner": "Pilot.Unfixed.Constants.aI",
+      "candidate_rows": [
+        "cI_len"
+      ],
+      "candidate_theorem": "Pilot.Fixes.Constants.aI_by_candidates"
+    },
+    {
+      "key": "vI",
+      "source": "T510",
+      "theorem": "MinimumScale.Fundamental.NotForced.vI",
+      "pilot_partner": "Pilot.Unfixed.Constants.vI",
+      "candidate_rows": [
+        "cI_len",
+        "cI_mode"
+      ],
+      "candidate_theorem": "Pilot.Fixes.Constants.vI_by_candidates"
+    },
+    {
+      "key": "κI",
+      "source": "T510",
+      "theorem": "MinimumScale.Fundamental.NotForced.κI",
+      "pilot_partner": "Pilot.Unfixed.Constants.κI",
+      "candidate_rows": [
+        "cI_mode",
+        "cI_energy"
+      ],
+      "candidate_theorem": "Pilot.Fixes.Constants.κI_by_candidates"
+    },
+    {
+      "key": "C",
+      "source": "T510",
+      "theorem": "MinimumScale.Fundamental.NotForced.C",
+      "pilot_partner": "Pilot.Unfixed.Constants.C",
+      "candidate_rows": [
+        "cI_clock"
+      ],
+      "candidate_theorem": "Pilot.Fixes.Constants.C_by_candidates"
+    },
+    {
+      "key": "aG",
+      "source": "T511",
+      "theorem": "MinimumScale.Fundamental.NotForced.aG",
+      "pilot_partner": "Pilot.Unfixed.Constants.aG",
+      "candidate_rows": [
+        "cG_len"
+      ],
+      "candidate_theorem": "Pilot.Fixes.Constants.aG_by_candidates"
+    },
+    {
+      "key": "vG",
+      "source": "T511",
+      "theorem": "MinimumScale.Fundamental.NotForced.vG",
+      "pilot_partner": "Pilot.Unfixed.Constants.vG",
+      "candidate_rows": [
+        "cG_len",
+        "cG_mode"
+      ],
+      "candidate_theorem": "Pilot.Fixes.Constants.vG_by_candidates"
+    },
+    {
+      "key": "κG",
+      "source": "T511",
+      "theorem": "MinimumScale.Fundamental.NotForced.κG",
+      "pilot_partner": "Pilot.Unfixed.Constants.κG",
+      "candidate_rows": [
+        "cG_mode",
+        "cG_energy"
+      ],
+      "candidate_theorem": "Pilot.Fixes.Constants.κG_by_candidates"
+    },
+    {
+      "key": "lamG",
+      "source": "T511",
+      "theorem": "MinimumScale.Fundamental.NotForced.lamG",
+      "pilot_partner": "Pilot.Unfixed.Constants.lamG",
+      "candidate_rows": [
+        "cG_tide"
+      ],
+      "candidate_theorem": "Pilot.Fixes.Constants.lamG_by_candidates"
+    },
+    {
+      "key": "RE",
+      "source": "T512",
+      "theorem": "MinimumScale.Fundamental.NotForced.RE",
+      "pilot_partner": "Pilot.Unfixed.Constants.RE",
+      "candidate_rows": [
+        "cE_len"
+      ],
+      "candidate_theorem": "Pilot.Fixes.Constants.RE_by_candidates"
+    },
+    {
+      "key": "cE",
+      "source": "T512",
+      "theorem": "MinimumScale.Fundamental.NotForced.cE",
+      "pilot_partner": "Pilot.Unfixed.Constants.cE",
+      "candidate_rows": [
+        "cE_len",
+        "cE_mode"
+      ],
+      "candidate_theorem": "Pilot.Fixes.Constants.cE_by_candidates"
+    },
+    {
+      "key": "κE",
+      "source": "T512",
+      "theorem": "MinimumScale.Fundamental.NotForced.κE",
+      "pilot_partner": "Pilot.Unfixed.Constants.κE",
+      "candidate_rows": [
+        "cE_mode",
+        "cE_energy"
+      ],
+      "candidate_theorem": "Pilot.Fixes.Constants.κE_by_candidates"
+    },
+    {
+      "key": "g",
+      "source": "T512",
+      "theorem": "MinimumScale.Fundamental.NotForced.g",
+      "pilot_partner": "Pilot.Unfixed.Constants.g",
+      "candidate_rows": [
+        "cE_cycle",
+        "cE_force"
+      ],
+      "candidate_theorem": "Pilot.Fixes.Constants.g_by_candidates"
+    },
+    {
+      "key": "η",
+      "source": "T512",
+      "theorem": "MinimumScale.Fundamental.NotForced.η",
+      "pilot_partner": "Pilot.Unfixed.Constants.η",
+      "candidate_rows": [
+        "cE_cycle"
+      ],
+      "candidate_theorem": "Pilot.Fixes.Constants.η_by_candidates"
+    }
+  ],
+  "counts": {
+    "authored_theorems": 73,
+    "authored_theorems_note": "69 from the producer; 4 added in the review edit round (no_reachable_underived_infinite_chain, distinguishing_input_is_observation, ledger_cannot_force_speed, ledger_cannot_force_constant).",
+    "named_constant_corollaries": 24,
+    "elaborated_declarations_in_module": 407,
+    "forms": 7,
+    "base_units": 3,
+    "vibration_channels": 3,
+    "omissions_per_channel": 3,
+    "historical_anchor_rows": 3,
+    "pilot_constants": 27,
+    "candidate_rows": 24,
+    "frozen_predicate": {
+      "historical": 3,
+      "individual_meson_windows": 4,
+      "charge": 41,
+      "reported_spin": 5,
+      "tagged_rest_energy": 0
+    }
+  },
+  "checks": {
+    "builds": {
+      "MinimumScale": "PASS",
+      "Quarks": "PASS"
+    },
+    "axiom_printouts": 73,
+    "axiom_union": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "compiled_kernel_replay": "PASS, MinimumScale root and eight piece/target modules including MinimumScale.Fundamental (producer; rerun PASS in the receiving project after the edit round)",
+    "frozen_manifest": "194 checked, 0 changed or missing",
+    "guard": {
+      "status": "STOPPED AT",
+      "code": "G5",
+      "message": "unknown unit FUND-1",
+      "exit": 1,
+      "reason": "The frozen Quarks contract has no side-unit entry. The guard returns before its kernel step. The direct leanchecker replay is reported separately."
+    },
+    "numeric": "PASS. See numeric.json and check_numeric.py.",
+    "numeric_cases": {
+      "exact_inverses": 243,
+      "two_anchor_partners": 2187,
+      "fixed_action_speed_orbits": 81,
+      "ratio_comparisons": 405,
+      "included_absent_ratios": 135,
+      "mode_rescalings": 216,
+      "positive_registered_channels": 567,
+      "constant_partners": 24,
+      "candidate_omissions": 24,
+      "historical_rank": 3,
+      "rank_with_candidates": 27,
+      "rank_after_each_omission": 26
+    }
+  },
+  "gr": {
+    "premise": "One universal local invariant optical speed in every local inertial frame, GR-LOCAL, IMPORT, comparison only.",
+    "use": "The T510 clock inverse is conditional on IP3, IMPORT. Matching its inferred C to optical c uses RP premise 2, IMPORT. An independent baseline, transit time and clock comparison can test that match. No horizon identification enters."
+  },
+  "stops": [
+    {
+      "claim": "Numerical calibration of a particular internal vibration",
+      "status": "STOPPED AT",
+      "missing": "An independently identified mode, positive factor, calibrated dimensional reading y and uncertainty."
+    },
+    {
+      "claim": "Selecting C as the actual speed of all internal waves from this edition",
+      "status": "PROVED ON",
+      "result": "Non-forcing is proved on the frozen observations. A registered speed-sensitive reading or a derived relation over the full mode domain would distinguish further hypotheses."
+    },
+    {
+      "claim": "Numerical values of the 24 remaining constants from candidate measurements",
+      "status": "STOPPED AT",
+      "missing": "The T506–T512 readings and calibrated preparations on the indicated forward maps."
+    },
+    {
+      "claim": "Quarks guard contract coverage",
+      "status": "STOPPED AT",
+      "missing": "A FUND-1 entry in the frozen dispatch contract. The producer ran the required guard unchanged."
+    }
+  ],
+  "independent_review": "One independent Claude review under the Iron Man protocol and the author's audit text: PASS WITH EDITS (0 blocking, 11 should-fix, 12 minor), reports/FUND-1/review.json. One consolidated round of edits applied: reports/FUND-1/review_disposition.json. The counts and checks above are those after the edit round, rerun in the receiving project.",
+  "artifact_sha256_note": "artifact_sha256_except_self and input_sha256 are the producer's hashes in the writable copy at hand-off. The receiving agent's edit round changed Fundamental.lean, README.md, Axioms.lean, axioms.txt, deps.json, gaps.json, guard.json (path redaction), laws.json, register.json, build.log and this receipt; numeric.json and check_numeric.py are byte-identical. In the receiving project internal-wave-speed/InternalWaveSpeed/SpeedUnit.lean differs from the copy's input by SPEED-2's added theorem zero_store_iff_endpoint; frozen_allows_C, which FUND-1 uses, is unchanged.",
+  "files_relative_to_copy": [
+    "minimum-scale/MinimumScale/Fundamental.lean",
+    "minimum-scale/MinimumScale.lean",
+    "minimum-scale/README.md",
+    "minimum-scale/reports/FUND-1/Axioms.lean",
+    "minimum-scale/reports/FUND-1/axioms.txt",
+    "minimum-scale/reports/FUND-1/build.log",
+    "minimum-scale/reports/FUND-1/check_numeric.py",
+    "minimum-scale/reports/FUND-1/deps.json",
+    "minimum-scale/reports/FUND-1/gaps.json",
+    "minimum-scale/reports/FUND-1/guard.json",
+    "minimum-scale/reports/FUND-1/laws.json",
+    "minimum-scale/reports/FUND-1/numeric.json",
+    "minimum-scale/reports/FUND-1/receipt.json",
+    "minimum-scale/reports/FUND-1/register.json"
+  ],
+  "input_sha256": {
+    "minimum-scale/MinimumScale/Units.lean": "db19f2ef5f6a90a4b14aae42c45f37447d40c56f53b10aedb1b10c3e20512370",
+    "minimum-scale/MinimumScale/Forms.lean": "5d632f8568d96b4fd1d5c669e7e24711500993a76cc3a7c30d28ee5d10b6eb8c",
+    "minimum-scale/MinimumScale/Action.lean": "8c9c6f92bb000e50ae39239076cc8bf43b1d5acf06bc4e5a01930a17fceac894",
+    "minimum-scale/MinimumScale/Pairing.lean": "374185bf6d02bbd487680505e2af9cff598af7fb974d32c068198c46ca8dee24",
+    "internal-wave-speed/InternalWaveSpeed/Dispersion.lean": "a526a175501ea3c4db3c41140b38e235a6c0c9af84f76e92cb2c8835a464ffab",
+    "internal-wave-speed/InternalWaveSpeed/Identification.lean": "7e6a767fcb19affca7ca69684a17d958c6b45bf7136fbfa5932da6a6cdb7cddf",
+    "internal-wave-speed/InternalWaveSpeed/OnFile.lean": "b79e6ec2f67b9f8bf8dfb0531cb365e8b190ae6f92f64bfcdda5409ca12f9b4d",
+    "internal-wave-speed/InternalWaveSpeed/SpeedUnit.lean": "ce9aa8d170c589c93320a0be440db9f5067171b22505076d2302c9f1a15f1f94",
+    "Pilot/P/Constants.lean": "a580908cd2c0f99edb4648f423a01dccc610beefd071a8856b0b1bbdef8d34fe",
+    "Pilot/P/ManualLeaves.lean": "bc641061803ffb97f8d96852830a6f0d5c2597828d3a6c6d30fe0a16c7d59070",
+    "quarks/Quarks/Core/Evidence.lean": "3110fb1c8781c64a1f11a8c4937988776742425ba49cada33ac67abc52815e4f",
+    "quarks/reports/observations.json": "07452bac0d9a9c22165f6f115790aae24e5dbfbb3f765f6b049edd6720f793ff",
+    "quarks/reports/contract.json": "cde0fb391e2a13ea9aece4e3d6762be97b1c0007f26f1ef0d5347247a7762bef",
+    "quarks/reports/freeze.json": "a36ff9c87fc47604c8be45c97dc8bd7a7211dc67455ab988bd21382753ab38a7",
+    "reports/pilot/P/tables/Constants.json": "6d0b87a9a55d59c3313cb096fa36595deb40db912dd84c449efa277e5c80c051",
+    "reports/pilot/P/REPORT.md": "5ccb3f05c4481597bc6d03c89ac1353623bf9b3017f2124e425b27da4e1936a4",
+    "minimum-scale/reports/sources_found.md": "f4ef7319c43a30af7f38070df8b3069c06de8e9217bbc3f5aa00dd3eb5dfbdb9",
+    "reports/quarks/RUN_FUND-1.md": "e788f5638f59fd56eecab7b2ed734237d065e725e24e52f6d37c91372e568929",
+    "PREMISE_RULE.md": "44bd85d5016f7a7ae77d033dfc7eb8f1867c8943ecd6a674ac69dfe367188c8a",
+    "PAT/work/III-patterns.md": "fdf42ae20693335af01a47084390a25864c832cc4c7928d0fa4b86a24c0e2512",
+    "PAT/evidence/III-pat/primary_calibrations.md": "556527f29ebe2ce25cc4747879d42434c6146874ad424653a6962d3b84f78b0e"
+  },
+  "artifact_sha256_except_self": {
+    "minimum-scale/MinimumScale.lean": "0c61af04c2e89d97d0c9a376d736a8595fc92d89c856bd9f4ce35abf8b8757bd",
+    "minimum-scale/MinimumScale/Fundamental.lean": "bbdef5b695d65f91ded70e5791feb628ddb8e2f85c5bc1afe43a4d4f15f195b0",
+    "minimum-scale/README.md": "9fe7197ce3aa7a0eb644505aa0f560bbef3a9d258035da8efde897d6db923950",
+    "minimum-scale/reports/FUND-1/Axioms.lean": "a28d136bc477baf4fafd8e7b21150b832e742958a72bcc7efc18f3ca60615097",
+    "minimum-scale/reports/FUND-1/axioms.txt": "f2ce1bb2d2827bcd33adaa5adf17b8996b13d05ca77f182b280258f6cbd1c090",
+    "minimum-scale/reports/FUND-1/build.log": "0ddb0c91eb6c82ef7bbe9161b76d32290b9c454e1a6c8a50b6f09a864e6743dc",
+    "minimum-scale/reports/FUND-1/check_numeric.py": "74a968f1d26886b9f9aa8fe6f3435d9fa9d8cd22f950899b7d55654c7429dea3",
+    "minimum-scale/reports/FUND-1/deps.json": "cf528e801a8575c8090ca1e8b3b80249c299bd037a6afef152fa461dfcf28847",
+    "minimum-scale/reports/FUND-1/gaps.json": "c9743d763b007f74b3528145f52794ffa2e50407fc3291b1f4655c180291d10b",
+    "minimum-scale/reports/FUND-1/guard.json": "30f80a9e735715ee62163d67098789522f56964254acc4c6018540da0e17eafe",
+    "minimum-scale/reports/FUND-1/laws.json": "bf67728aa0fc1b56b71daf20483f29ba1c61b57b7b288b91d3e89780c620b771",
+    "minimum-scale/reports/FUND-1/numeric.json": "30e851d0bfefe2e922ccc61ca231817b91742b5e6bb56a563471c0d4e0973f8b",
+    "minimum-scale/reports/FUND-1/register.json": "6d1d001e70626ec4ee51b78d58dbeda1fb20cb5f25b1fc2cdfec73c646fc2256"
+  }
+}

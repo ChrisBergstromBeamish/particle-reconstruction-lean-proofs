@@ -1,0 +1,3058 @@
+{
+ "unit": "QS-07",
+ "script": "quarks/reports/QS-07/numeric_check.py",
+ "checks": 342,
+ "passed": 342,
+ "all_passed": true,
+ "resolution": "circle grids N = 64, 128, 256 (periodic trapezoid); centred differences h = 1e-5 (wave), 1e-6 C (centre), second differences h = 1e-3 (free equation)",
+ "results": [
+  {
+   "name": "wave_energy prep0 tau=0.0 N=64",
+   "value": 0.999999999938445,
+   "expected": 1.0,
+   "abs_error": 6.155498333271225e-11,
+   "tolerance": 1e-08,
+   "passed": true,
+   "note": "energy by quadrature of finite-difference derivatives = kappa A^2 n^2 nu^2/2"
+  },
+  {
+   "name": "wave_mean_zero u prep0 tau=0.0 N=64",
+   "value": -5.898059818321144e-17,
+   "expected": 0.0,
+   "abs_error": 5.898059818321144e-17,
+   "tolerance": 1e-12,
+   "passed": true,
+   "note": "IP4 domain"
+  },
+  {
+   "name": "wave_mean_zero u_tau prep0 tau=0.0 N=64",
+   "value": 0.0,
+   "expected": 0.0,
+   "abs_error": 0.0,
+   "tolerance": 1e-09,
+   "passed": true,
+   "note": "IP4 domain"
+  },
+  {
+   "name": "wave_quadratures kin prep0 tau=0.0 N=64",
+   "value": 0.0,
+   "expected": 0.0,
+   "abs_error": 0.0,
+   "tolerance": 1.5548450863667917e-10,
+   "passed": true,
+   "note": "int u_tau^2 dmu; tolerance = centred-difference truncation bound"
+  },
+  {
+   "name": "wave_quadratures pot prep0 tau=0.0 N=64",
+   "value": 0.999999999938445,
+   "expected": 1.0,
+   "abs_error": 6.155498333271225e-11,
+   "tolerance": 1.5548450863667917e-10,
+   "passed": true,
+   "note": "int u_theta^2 dmu; tolerance = centred-difference truncation bound"
+  },
+  {
+   "name": "wave_energy prep0 tau=0.37 N=64",
+   "value": 0.9999999999429676,
+   "expected": 1.0,
+   "abs_error": 5.7032378819599217e-11,
+   "tolerance": 1e-08,
+   "passed": true,
+   "note": "energy by quadrature of finite-difference derivatives = kappa A^2 n^2 nu^2/2"
+  },
+  {
+   "name": "wave_mean_zero u prep0 tau=0.37 N=64",
+   "value": -6.245004513516506e-17,
+   "expected": 0.0,
+   "abs_error": 6.245004513516506e-17,
+   "tolerance": 1e-12,
+   "passed": true,
+   "note": "IP4 domain"
+  },
+  {
+   "name": "wave_mean_zero u_tau prep0 tau=0.37 N=64",
+   "value": 4.337155634637213e-14,
+   "expected": 0.0,
+   "abs_error": 4.337155634637213e-14,
+   "tolerance": 1e-09,
+   "passed": true,
+   "note": "IP4 domain"
+  },
+  {
+   "name": "wave_quadratures kin prep0 tau=0.37 N=64",
+   "value": 0.13076572063144581,
+   "expected": 0.13076572063520606,
+   "abs_error": 3.760242117678558e-12,
+   "tolerance": 1.5548450863667917e-10,
+   "passed": true,
+   "note": "int u_tau^2 dmu; tolerance = centred-difference truncation bound"
+  },
+  {
+   "name": "wave_quadratures pot prep0 tau=0.37 N=64",
+   "value": 0.8692342793115219,
+   "expected": 0.869234279364794,
+   "abs_error": 5.3272164457496274e-11,
+   "tolerance": 1.5548450863667917e-10,
+   "passed": true,
+   "note": "int u_theta^2 dmu; tolerance = centred-difference truncation bound"
+  },
+  {
+   "name": "wave_energy prep0 tau=1.9 N=64",
+   "value": 0.9999999999711753,
+   "expected": 1.0,
+   "abs_error": 2.882472038834294e-11,
+   "tolerance": 1e-08,
+   "passed": true,
+   "note": "energy by quadrature of finite-difference derivatives = kappa A^2 n^2 nu^2/2"
+  },
+  {
+   "name": "wave_mean_zero u prep0 tau=1.9 N=64",
+   "value": 2.0816681711721685e-17,
+   "expected": 0.0,
+   "abs_error": 2.0816681711721685e-17,
+   "tolerance": 1e-12,
+   "passed": true,
+   "note": "IP4 domain"
+  },
+  {
+   "name": "wave_mean_zero u_tau prep0 tau=1.9 N=64",
+   "value": -3.253300406846904e-14,
+   "expected": 0.0,
+   "abs_error": 3.253300406846904e-14,
+   "tolerance": 1e-09,
+   "passed": true,
+   "note": "IP4 domain"
+  },
+  {
+   "name": "wave_quadratures kin prep0 tau=1.9 N=64",
+   "value": 0.8954838559348361,
+   "expected": 0.8954838559572084,
+   "abs_error": 2.2372215191523992e-11,
+   "tolerance": 1.5548450863667917e-10,
+   "passed": true,
+   "note": "int u_tau^2 dmu; tolerance = centred-difference truncation bound"
+  },
+  {
+   "name": "wave_quadratures pot prep0 tau=1.9 N=64",
+   "value": 0.1045161440363392,
+   "expected": 0.10451614404279161,
+   "abs_error": 6.4524080523042926e-12,
+   "tolerance": 1.5548450863667917e-10,
+   "passed": true,
+   "note": "int u_theta^2 dmu; tolerance = centred-difference truncation bound"
+  },
+  {
+   "name": "wave_energy prep0 tau=5.2 N=64",
+   "value": 0.9999999999042704,
+   "expected": 1.0,
+   "abs_error": 9.57296464321189e-11,
+   "tolerance": 1e-08,
+   "passed": true,
+   "note": "energy by quadrature of finite-difference derivatives = kappa A^2 n^2 nu^2/2"
+  },
+  {
+   "name": "wave_mean_zero u prep0 tau=5.2 N=64",
+   "value": -3.642919299551295e-17,
+   "expected": 0.0,
+   "abs_error": 3.642919299551295e-17,
+   "tolerance": 1e-12,
+   "passed": true,
+   "note": "IP4 domain"
+  },
+  {
+   "name": "wave_mean_zero u_tau prep0 tau=5.2 N=64",
+   "value": -7.589588679746129e-14,
+   "expected": 0.0,
+   "abs_error": 7.589588679746129e-14,
+   "tolerance": 1e-09,
+   "passed": true,
+   "note": "IP4 domain"
+  },
+  {
+   "name": "wave_quadratures kin prep0 tau=5.2 N=64",
+   "value": 0.7804921286312806,
+   "expected": 0.7804921287136143,
+   "abs_error": 8.233369541699176e-11,
+   "tolerance": 1.5548450863667917e-10,
+   "passed": true,
+   "note": "int u_tau^2 dmu; tolerance = centred-difference truncation bound"
+  },
+  {
+   "name": "wave_quadratures pot prep0 tau=5.2 N=64",
+   "value": 0.2195078712729897,
+   "expected": 0.2195078712863856,
+   "abs_error": 1.3395895503975908e-11,
+   "tolerance": 1.5548450863667917e-10,
+   "passed": true,
+   "note": "int u_theta^2 dmu; tolerance = centred-difference truncation bound"
+  },
+  {
+   "name": "wave_energy prep1 tau=0.0 N=64",
+   "value": 0.47911499990466216,
+   "expected": 0.479115,
+   "abs_error": 9.533784872672868e-11,
+   "tolerance": 1e-08,
+   "passed": true,
+   "note": "energy by quadrature of finite-difference derivatives = kappa A^2 n^2 nu^2/2"
+  },
+  {
+   "name": "wave_mean_zero u prep1 tau=0.0 N=64",
+   "value": -1.8580514730970332e-17,
+   "expected": 0.0,
+   "abs_error": 1.8580514730970332e-17,
+   "tolerance": 1e-12,
+   "passed": true,
+   "note": "IP4 domain"
+  },
+  {
+   "name": "wave_mean_zero u_tau prep1 tau=0.0 N=64",
+   "value": 1.0162660643575627e-14,
+   "expected": 0.0,
+   "abs_error": 1.0162660643575627e-14,
+   "tolerance": 1e-09,
+   "passed": true,
+   "note": "IP4 domain"
+  },
+  {
+   "name": "wave_quadratures kin prep1 tau=0.0 N=64",
+   "value": 0.8399584735255283,
+   "expected": 0.8399584737126836,
+   "abs_error": 1.8715529126467345e-10,
+   "tolerance": 6.636801937972118e-10,
+   "passed": true,
+   "note": "int u_tau^2 dmu; tolerance = centred-difference truncation bound"
+  },
+  {
+   "name": "wave_quadratures pot prep1 tau=0.0 N=64",
+   "value": 0.3129831515988627,
+   "expected": 0.31298315164929974,
+   "abs_error": 5.043704343066224e-11,
+   "tolerance": 2.5197122599785515e-10,
+   "passed": true,
+   "note": "int u_theta^2 dmu; tolerance = centred-difference truncation bound"
+  },
+  {
+   "name": "wave_energy prep1 tau=0.37 N=64",
+   "value": 0.47911499989773915,
+   "expected": 0.479115,
+   "abs_error": 1.0226086644138377e-10,
+   "tolerance": 1e-08,
+   "passed": true,
+   "note": "energy by quadrature of finite-difference derivatives = kappa A^2 n^2 nu^2/2"
+  },
+  {
+   "name": "wave_mean_zero u prep1 tau=0.37 N=64",
+   "value": 6.383240290508407e-18,
+   "expected": 0.0,
+   "abs_error": 6.383240290508407e-18,
+   "tolerance": 1e-12,
+   "passed": true,
+   "note": "IP4 domain"
+  },
+  {
+   "name": "wave_mean_zero u_tau prep1 tau=0.37 N=64",
+   "value": -5.078782446682473e-15,
+   "expected": 0.0,
+   "abs_error": 5.078782446682473e-15,
+   "tolerance": 1e-09,
+   "passed": true,
+   "note": "IP4 domain"
+  },
+  {
+   "name": "wave_quadratures kin prep1 tau=0.37 N=64",
+   "value": 1.2560622188130597,
+   "expected": 1.2560622190870523,
+   "abs_error": 2.7399260638105716e-10,
+   "tolerance": 6.636801937972118e-10,
+   "passed": true,
+   "note": "int u_tau^2 dmu; tolerance = centred-difference truncation bound"
+  },
+  {
+   "name": "wave_quadratures pot prep1 tau=0.37 N=64",
+   "value": 0.06676791768921092,
+   "expected": 0.06676791769996929,
+   "abs_error": 1.0758366419949539e-11,
+   "tolerance": 2.5197122599785515e-10,
+   "passed": true,
+   "note": "int u_theta^2 dmu; tolerance = centred-difference truncation bound"
+  },
+  {
+   "name": "wave_energy prep1 tau=1.9 N=64",
+   "value": 0.47911499992074785,
+   "expected": 0.479115,
+   "abs_error": 7.925216038984217e-11,
+   "tolerance": 1e-08,
+   "passed": true,
+   "note": "energy by quadrature of finite-difference derivatives = kappa A^2 n^2 nu^2/2"
+  },
+  {
+   "name": "wave_mean_zero u prep1 tau=1.9 N=64",
+   "value": -2.2036409155767878e-17,
+   "expected": 0.0,
+   "abs_error": 2.2036409155767878e-17,
+   "tolerance": 1e-12,
+   "passed": true,
+   "note": "IP4 domain"
+  },
+  {
+   "name": "wave_mean_zero u_tau prep1 tau=1.9 N=64",
+   "value": 2.3040163527054958e-14,
+   "expected": 0.0,
+   "abs_error": 2.3040163527054958e-14,
+   "tolerance": 1e-09,
+   "passed": true,
+   "note": "IP4 domain"
+  },
+  {
+   "name": "wave_quadratures kin prep1 tau=1.9 N=64",
+   "value": 0.25172143037709205,
+   "expected": 0.25172143042416667,
+   "abs_error": 4.7074621978282494e-11,
+   "tolerance": 6.636801937972118e-10,
+   "passed": true,
+   "note": "int u_tau^2 dmu; tolerance = centred-difference truncation bound"
+  },
+  {
+   "name": "wave_quadratures pot prep1 tau=1.9 N=64",
+   "value": 0.6610524079269071,
+   "expected": 0.6610524080330376,
+   "abs_error": 1.0613043777141229e-10,
+   "tolerance": 2.5197122599785515e-10,
+   "passed": true,
+   "note": "int u_theta^2 dmu; tolerance = centred-difference truncation bound"
+  },
+  {
+   "name": "wave_energy prep1 tau=5.2 N=64",
+   "value": 0.4791149998668397,
+   "expected": 0.479115,
+   "abs_error": 1.3316031610699497e-10,
+   "tolerance": 1e-08,
+   "passed": true,
+   "note": "energy by quadrature of finite-difference derivatives = kappa A^2 n^2 nu^2/2"
+  },
+  {
+   "name": "wave_mean_zero u prep1 tau=5.2 N=64",
+   "value": 7.237049501340742e-18,
+   "expected": 0.0,
+   "abs_error": 7.237049501340742e-18,
+   "tolerance": 1e-12,
+   "passed": true,
+   "note": "IP4 domain"
+  },
+  {
+   "name": "wave_mean_zero u_tau prep1 tau=5.2 N=64",
+   "value": -4.336965899257028e-14,
+   "expected": 0.0,
+   "abs_error": 4.336965899257028e-14,
+   "tolerance": 1e-09,
+   "passed": true,
+   "note": "IP4 domain"
+  },
+  {
+   "name": "wave_quadratures kin prep1 tau=5.2 N=64",
+   "value": 1.2622844299074443,
+   "expected": 1.2622844302707754,
+   "abs_error": 3.633311429496189e-10,
+   "tolerance": 6.636801937972118e-10,
+   "passed": true,
+   "note": "int u_tau^2 dmu; tolerance = centred-difference truncation bound"
+  },
+  {
+   "name": "wave_quadratures pot prep1 tau=5.2 N=64",
+   "value": 0.06308613592431822,
+   "expected": 0.06308613593445254,
+   "abs_error": 1.0134323935595546e-11,
+   "tolerance": 2.5197122599785515e-10,
+   "passed": true,
+   "note": "int u_theta^2 dmu; tolerance = centred-difference truncation bound"
+  },
+  {
+   "name": "wave_energy prep2 tau=0.0 N=64",
+   "value": 14.513579998145923,
+   "expected": 14.51358,
+   "abs_error": 1.8540760038376902e-09,
+   "tolerance": 1.451358e-07,
+   "passed": true,
+   "note": "energy by quadrature of finite-difference derivatives = kappa A^2 n^2 nu^2/2"
+  },
+  {
+   "name": "wave_mean_zero u prep2 tau=0.0 N=64",
+   "value": -9.974659986866641e-18,
+   "expected": 0.0,
+   "abs_error": 9.974659986866641e-18,
+   "tolerance": 1e-12,
+   "passed": true,
+   "note": "IP4 domain"
+  },
+  {
+   "name": "wave_mean_zero u_tau prep2 tau=0.0 N=64",
+   "value": -1.5178743678623263e-13,
+   "expected": 0.0,
+   "abs_error": 1.5178743678623263e-13,
+   "tolerance": 1e-09,
+   "passed": true,
+   "note": "IP4 domain"
+  },
+  {
+   "name": "wave_quadratures kin prep2 tau=0.0 N=64",
+   "value": 8.13412989661682,
+   "expected": 8.134129897421001,
+   "abs_error": 8.04181610192245e-10,
+   "tolerance": 2.4845680139280043e-09,
+   "passed": true,
+   "note": "int u_tau^2 dmu; tolerance = centred-difference truncation bound"
+  },
+  {
+   "name": "wave_quadratures pot prep2 tau=0.0 N=64",
+   "value": 3.415194728297224,
+   "expected": 3.4151947293861027,
+   "abs_error": 1.088878764932133e-09,
+   "tolerance": 1.637605068988001e-08,
+   "passed": true,
+   "note": "int u_theta^2 dmu; tolerance = centred-difference truncation bound"
+  },
+  {
+   "name": "wave_energy prep2 tau=0.37 N=64",
+   "value": 14.51357999614674,
+   "expected": 14.51358,
+   "abs_error": 3.853259045172308e-09,
+   "tolerance": 1.451358e-07,
+   "passed": true,
+   "note": "energy by quadrature of finite-difference derivatives = kappa A^2 n^2 nu^2/2"
+  },
+  {
+   "name": "wave_mean_zero u prep2 tau=0.37 N=64",
+   "value": -4.7271214720367993e-17,
+   "expected": 0.0,
+   "abs_error": 4.7271214720367993e-17,
+   "tolerance": 1e-12,
+   "passed": true,
+   "note": "IP4 domain"
+  },
+  {
+   "name": "wave_mean_zero u_tau prep2 tau=0.37 N=64",
+   "value": 1.517904725523156e-13,
+   "expected": 0.0,
+   "abs_error": 1.517904725523156e-13,
+   "tolerance": 1e-09,
+   "passed": true,
+   "note": "IP4 domain"
+  },
+  {
+   "name": "wave_quadratures kin prep2 tau=0.37 N=64",
+   "value": 2.4257451307860607,
+   "expected": 2.4257451310579494,
+   "abs_error": 2.718887337493925e-10,
+   "tolerance": 2.4845680139280043e-09,
+   "passed": true,
+   "note": "int u_tau^2 dmu; tolerance = centred-difference truncation bound"
+  },
+  {
+   "name": "wave_quadratures pot prep2 tau=0.37 N=64",
+   "value": 19.271819074244345,
+   "expected": 19.271819080394582,
+   "abs_error": 6.1502376524913416e-09,
+   "tolerance": 1.637605068988001e-08,
+   "passed": true,
+   "note": "int u_theta^2 dmu; tolerance = centred-difference truncation bound"
+  },
+  {
+   "name": "wave_energy prep2 tau=1.9 N=64",
+   "value": 14.513579997627048,
+   "expected": 14.51358,
+   "abs_error": 2.3729516129833428e-09,
+   "tolerance": 1.451358e-07,
+   "passed": true,
+   "note": "energy by quadrature of finite-difference derivatives = kappa A^2 n^2 nu^2/2"
+  },
+  {
+   "name": "wave_mean_zero u prep2 tau=1.9 N=64",
+   "value": 2.1250362580715887e-17,
+   "expected": 0.0,
+   "abs_error": 2.1250362580715887e-17,
+   "tolerance": 1e-12,
+   "passed": true,
+   "note": "IP4 domain"
+  },
+  {
+   "name": "wave_mean_zero u_tau prep2 tau=1.9 N=64",
+   "value": -8.239884469185554e-13,
+   "expected": 0.0,
+   "abs_error": 8.239884469185554e-13,
+   "tolerance": 1e-09,
+   "passed": true,
+   "note": "IP4 domain"
+  },
+  {
+   "name": "wave_quadratures kin prep2 tau=1.9 N=64",
+   "value": 5.9413591817358204,
+   "expected": 5.9413591821750416,
+   "abs_error": 4.3922110393168623e-10,
+   "tolerance": 2.4845680139280043e-09,
+   "passed": true,
+   "note": "int u_tau^2 dmu; tolerance = centred-difference truncation bound"
+  },
+  {
+   "name": "wave_quadratures pot prep2 tau=1.9 N=64",
+   "value": 9.506224490925671,
+   "expected": 9.506224493958213,
+   "abs_error": 3.032541329162086e-09,
+   "tolerance": 1.637605068988001e-08,
+   "passed": true,
+   "note": "int u_theta^2 dmu; tolerance = centred-difference truncation bound"
+  },
+  {
+   "name": "wave_energy prep2 tau=5.2 N=64",
+   "value": 14.51357999661014,
+   "expected": 14.51358,
+   "abs_error": 3.3898590601211254e-09,
+   "tolerance": 1.451358e-07,
+   "passed": true,
+   "note": "energy by quadrature of finite-difference derivatives = kappa A^2 n^2 nu^2/2"
+  },
+  {
+   "name": "wave_mean_zero u prep2 tau=5.2 N=64",
+   "value": 1.452830911130576e-17,
+   "expected": 0.0,
+   "abs_error": 1.452830911130576e-17,
+   "tolerance": 1e-12,
+   "passed": true,
+   "note": "IP4 domain"
+  },
+  {
+   "name": "wave_mean_zero u_tau prep2 tau=5.2 N=64",
+   "value": -1.3957324879187993e-13,
+   "expected": 0.0,
+   "abs_error": 1.3957324879187993e-13,
+   "tolerance": 1e-09,
+   "passed": true,
+   "note": "IP4 domain"
+  },
+  {
+   "name": "wave_quadratures kin prep2 tau=5.2 N=64",
+   "value": 8.513757513475007,
+   "expected": 8.513757515391255,
+   "abs_error": 1.916248493216699e-09,
+   "tolerance": 2.4845680139280043e-09,
+   "passed": true,
+   "note": "int u_tau^2 dmu; tolerance = centred-difference truncation bound"
+  },
+  {
+   "name": "wave_quadratures pot prep2 tau=5.2 N=64",
+   "value": 2.3606735676055166,
+   "expected": 2.360673568357621,
+   "abs_error": 7.521046008207577e-10,
+   "tolerance": 1.637605068988001e-08,
+   "passed": true,
+   "note": "int u_theta^2 dmu; tolerance = centred-difference truncation bound"
+  },
+  {
+   "name": "wave_energy prep3 tau=0.0 N=64",
+   "value": 2.419999995161969,
+   "expected": 2.420000000000001,
+   "abs_error": 4.83803175299613e-09,
+   "tolerance": 2.4200000000000008e-08,
+   "passed": true,
+   "note": "energy by quadrature of finite-difference derivatives = kappa A^2 n^2 nu^2/2"
+  },
+  {
+   "name": "wave_mean_zero u prep3 tau=0.0 N=64",
+   "value": -1.2508982565051507e-17,
+   "expected": 0.0,
+   "abs_error": 1.2508982565051507e-17,
+   "tolerance": 1e-12,
+   "passed": true,
+   "note": "IP4 domain"
+  },
+  {
+   "name": "wave_mean_zero u_tau prep3 tau=0.0 N=64",
+   "value": 3.86242687139271e-14,
+   "expected": 0.0,
+   "abs_error": 3.86242687139271e-14,
+   "tolerance": 1e-09,
+   "passed": true,
+   "note": "IP4 domain"
+  },
+  {
+   "name": "wave_quadratures kin prep3 tau=0.0 N=64",
+   "value": 1.7335375041821344,
+   "expected": 1.7335375111789926,
+   "abs_error": 6.996858203933698e-09,
+   "tolerance": 3.9081746517133484e-08,
+   "passed": true,
+   "note": "int u_tau^2 dmu; tolerance = centred-difference truncation bound"
+  },
+  {
+   "name": "wave_quadratures pot prep3 tau=0.0 N=64",
+   "value": 0.6418310921780586,
+   "expected": 0.6418310927316132,
+   "abs_error": 5.535546465651464e-10,
+   "tolerance": 1.6844302350606698e-09,
+   "passed": true,
+   "note": "int u_theta^2 dmu; tolerance = centred-difference truncation bound"
+  },
+  {
+   "name": "wave_energy prep3 tau=0.37 N=64",
+   "value": 2.419999997298044,
+   "expected": 2.420000000000001,
+   "abs_error": 2.701956880457601e-09,
+   "tolerance": 2.4200000000000008e-08,
+   "passed": true,
+   "note": "energy by quadrature of finite-difference derivatives = kappa A^2 n^2 nu^2/2"
+  },
+  {
+   "name": "wave_mean_zero u prep3 tau=0.37 N=64",
+   "value": 1.2034644114589099e-17,
+   "expected": 0.0,
+   "abs_error": 1.2034644114589099e-17,
+   "tolerance": 1e-12,
+   "passed": true,
+   "note": "IP4 domain"
+  },
+  {
+   "name": "wave_mean_zero u_tau prep3 tau=0.37 N=64",
+   "value": -2.712619625450108e-15,
+   "expected": 0.0,
+   "abs_error": 2.712619625450108e-15,
+   "tolerance": 1e-09,
+   "passed": true,
+   "note": "IP4 domain"
+  },
+  {
+   "name": "wave_quadratures kin prep3 tau=0.37 N=64",
+   "value": 0.38735269628866775,
+   "expected": 0.3873526978520526,
+   "abs_error": 1.5633848660101535e-09,
+   "tolerance": 3.9081746517133484e-08,
+   "passed": true,
+   "note": "int u_tau^2 dmu; tolerance = centred-difference truncation bound"
+  },
+  {
+   "name": "wave_quadratures pot prep3 tau=0.37 N=64",
+   "value": 0.9199684500635166,
+   "expected": 0.9199684508570142,
+   "abs_error": 7.934976009593697e-10,
+   "tolerance": 1.6844302350606698e-09,
+   "passed": true,
+   "note": "int u_theta^2 dmu; tolerance = centred-difference truncation bound"
+  },
+  {
+   "name": "wave_energy prep3 tau=1.9 N=64",
+   "value": 2.419999990412151,
+   "expected": 2.420000000000001,
+   "abs_error": 9.587849625347644e-09,
+   "tolerance": 2.4200000000000008e-08,
+   "passed": true,
+   "note": "energy by quadrature of finite-difference derivatives = kappa A^2 n^2 nu^2/2"
+  },
+  {
+   "name": "wave_mean_zero u prep3 tau=1.9 N=64",
+   "value": -2.6156377411212794e-18,
+   "expected": 0.0,
+   "abs_error": 2.6156377411212794e-18,
+   "tolerance": 1e-12,
+   "passed": true,
+   "note": "IP4 domain"
+  },
+  {
+   "name": "wave_mean_zero u_tau prep3 tau=1.9 N=64",
+   "value": -2.218277644905342e-15,
+   "expected": 0.0,
+   "abs_error": 2.218277644905342e-15,
+   "tolerance": 1e-09,
+   "passed": true,
+   "note": "IP4 domain"
+  },
+  {
+   "name": "wave_quadratures kin prep3 tau=1.9 N=64",
+   "value": 4.71417120421808,
+   "expected": 4.714171223285265,
+   "abs_error": 1.9067185164090006e-08,
+   "tolerance": 3.9081746517133484e-08,
+   "passed": true,
+   "note": "int u_tau^2 dmu; tolerance = centred-difference truncation bound"
+  },
+  {
+   "name": "wave_quadratures pot prep3 tau=1.9 N=64",
+   "value": 0.02599768111698814,
+   "expected": 0.025997681139408403,
+   "abs_error": 2.2420263562361598e-11,
+   "tolerance": 1.6844302350606698e-09,
+   "passed": true,
+   "note": "int u_theta^2 dmu; tolerance = centred-difference truncation bound"
+  },
+  {
+   "name": "wave_energy prep3 tau=5.2 N=64",
+   "value": 2.4199999979124316,
+   "expected": 2.420000000000001,
+   "abs_error": 2.087569228592656e-09,
+   "tolerance": 2.4200000000000008e-08,
+   "passed": true,
+   "note": "energy by quadrature of finite-difference derivatives = kappa A^2 n^2 nu^2/2"
+  },
+  {
+   "name": "wave_mean_zero u prep3 tau=5.2 N=64",
+   "value": -1.4094628242311558e-17,
+   "expected": 0.0,
+   "abs_error": 1.4094628242311558e-17,
+   "tolerance": 1e-12,
+   "passed": true,
+   "note": "IP4 domain"
+  },
+  {
+   "name": "wave_mean_zero u_tau prep3 tau=5.2 N=64",
+   "value": 0.0,
+   "expected": 0.0,
+   "abs_error": 0.0,
+   "tolerance": 1e-09,
+   "passed": true,
+   "note": "IP4 domain"
+  },
+  {
+   "name": "wave_quadratures kin prep3 tau=5.2 N=64",
+   "value": 0.0004591052360268623,
+   "expected": 0.00045910523794067407,
+   "abs_error": 1.9138117739875282e-12,
+   "tolerance": 3.9081746517133484e-08,
+   "passed": true,
+   "note": "int u_tau^2 dmu; tolerance = centred-difference truncation bound"
+  },
+  {
+   "name": "wave_quadratures pot prep3 tau=5.2 N=64",
+   "value": 0.9999051426836437,
+   "expected": 0.9999051435458803,
+   "abs_error": 8.622366154398264e-10,
+   "tolerance": 1.6844302350606698e-09,
+   "passed": true,
+   "note": "int u_theta^2 dmu; tolerance = centred-difference truncation bound"
+  },
+  {
+   "name": "wave_energy prep0 tau=0.0 N=256",
+   "value": 0.9999999999387561,
+   "expected": 1.0,
+   "abs_error": 6.124389884121229e-11,
+   "tolerance": 1e-08,
+   "passed": true,
+   "note": "energy by quadrature of finite-difference derivatives = kappa A^2 n^2 nu^2/2"
+  },
+  {
+   "name": "wave_mean_zero u prep0 tau=0.0 N=256",
+   "value": -3.8163916471489756e-17,
+   "expected": 0.0,
+   "abs_error": 3.8163916471489756e-17,
+   "tolerance": 1e-12,
+   "passed": true,
+   "note": "IP4 domain"
+  },
+  {
+   "name": "wave_mean_zero u_tau prep0 tau=0.0 N=256",
+   "value": 0.0,
+   "expected": 0.0,
+   "abs_error": 0.0,
+   "tolerance": 1e-09,
+   "passed": true,
+   "note": "IP4 domain"
+  },
+  {
+   "name": "wave_quadratures kin prep0 tau=0.0 N=256",
+   "value": 0.0,
+   "expected": 0.0,
+   "abs_error": 0.0,
+   "tolerance": 1.5548450863667917e-10,
+   "passed": true,
+   "note": "int u_tau^2 dmu; tolerance = centred-difference truncation bound"
+  },
+  {
+   "name": "wave_quadratures pot prep0 tau=0.0 N=256",
+   "value": 0.9999999999387561,
+   "expected": 1.0,
+   "abs_error": 6.124389884121229e-11,
+   "tolerance": 1.5548450863667917e-10,
+   "passed": true,
+   "note": "int u_theta^2 dmu; tolerance = centred-difference truncation bound"
+  },
+  {
+   "name": "wave_energy prep0 tau=0.37 N=256",
+   "value": 0.9999999999425515,
+   "expected": 1.0,
+   "abs_error": 5.7448490409228725e-11,
+   "tolerance": 1e-08,
+   "passed": true,
+   "note": "energy by quadrature of finite-difference derivatives = kappa A^2 n^2 nu^2/2"
+  },
+  {
+   "name": "wave_mean_zero u prep0 tau=0.37 N=256",
+   "value": -3.209238430557093e-17,
+   "expected": 0.0,
+   "abs_error": 3.209238430557093e-17,
+   "tolerance": 1e-12,
+   "passed": true,
+   "note": "IP4 domain"
+  },
+  {
+   "name": "wave_mean_zero u_tau prep0 tau=0.37 N=256",
+   "value": 8.673617379884035e-14,
+   "expected": 0.0,
+   "abs_error": 8.673617379884035e-14,
+   "tolerance": 1e-09,
+   "passed": true,
+   "note": "IP4 domain"
+  },
+  {
+   "name": "wave_quadratures kin prep0 tau=0.37 N=256",
+   "value": 0.13076572063093325,
+   "expected": 0.13076572063520606,
+   "abs_error": 4.2728043325723775e-12,
+   "tolerance": 1.5548450863667917e-10,
+   "passed": true,
+   "note": "int u_tau^2 dmu; tolerance = centred-difference truncation bound"
+  },
+  {
+   "name": "wave_quadratures pot prep0 tau=0.37 N=256",
+   "value": 0.8692342793116183,
+   "expected": 0.869234279364794,
+   "abs_error": 5.317568607665635e-11,
+   "tolerance": 1.5548450863667917e-10,
+   "passed": true,
+   "note": "int u_theta^2 dmu; tolerance = centred-difference truncation bound"
+  },
+  {
+   "name": "wave_energy prep0 tau=1.9 N=256",
+   "value": 0.9999999999715055,
+   "expected": 1.0,
+   "abs_error": 2.8494540060819418e-11,
+   "tolerance": 1e-08,
+   "passed": true,
+   "note": "energy by quadrature of finite-difference derivatives = kappa A^2 n^2 nu^2/2"
+  },
+  {
+   "name": "wave_mean_zero u prep0 tau=1.9 N=256",
+   "value": 1.6046192152785466e-17,
+   "expected": 0.0,
+   "abs_error": 1.6046192152785466e-17,
+   "tolerance": 1e-12,
+   "passed": true,
+   "note": "IP4 domain"
+  },
+  {
+   "name": "wave_mean_zero u_tau prep0 tau=1.9 N=256",
+   "value": -1.727090692682509e-14,
+   "expected": 0.0,
+   "abs_error": 1.727090692682509e-14,
+   "tolerance": 1e-09,
+   "passed": true,
+   "note": "IP4 domain"
+  },
+  {
+   "name": "wave_quadratures kin prep0 tau=1.9 N=256",
+   "value": 0.89548385593509,
+   "expected": 0.8954838559572084,
+   "abs_error": 2.211841820809468e-11,
+   "tolerance": 1.5548450863667917e-10,
+   "passed": true,
+   "note": "int u_tau^2 dmu; tolerance = centred-difference truncation bound"
+  },
+  {
+   "name": "wave_quadratures pot prep0 tau=1.9 N=256",
+   "value": 0.10451614403641565,
+   "expected": 0.10451614404279161,
+   "abs_error": 6.375955319271043e-12,
+   "tolerance": 1.5548450863667917e-10,
+   "passed": true,
+   "note": "int u_theta^2 dmu; tolerance = centred-difference truncation bound"
+  },
+  {
+   "name": "wave_energy prep0 tau=5.2 N=256",
+   "value": 0.9999999999041218,
+   "expected": 1.0,
+   "abs_error": 9.587819427281374e-11,
+   "tolerance": 1e-08,
+   "passed": true,
+   "note": "energy by quadrature of finite-difference derivatives = kappa A^2 n^2 nu^2/2"
+  },
+  {
+   "name": "wave_mean_zero u prep0 tau=5.2 N=256",
+   "value": -3.122502256758253e-17,
+   "expected": 0.0,
+   "abs_error": 3.122502256758253e-17,
+   "tolerance": 1e-12,
+   "passed": true,
+   "note": "IP4 domain"
+  },
+  {
+   "name": "wave_mean_zero u_tau prep0 tau=5.2 N=256",
+   "value": -7.445433158892456e-15,
+   "expected": 0.0,
+   "abs_error": 7.445433158892456e-15,
+   "tolerance": 1e-09,
+   "passed": true,
+   "note": "IP4 domain"
+  },
+  {
+   "name": "wave_quadratures kin prep0 tau=5.2 N=256",
+   "value": 0.7804921286312263,
+   "expected": 0.7804921287136143,
+   "abs_error": 8.238798532289593e-11,
+   "tolerance": 1.5548450863667917e-10,
+   "passed": true,
+   "note": "int u_tau^2 dmu; tolerance = centred-difference truncation bound"
+  },
+  {
+   "name": "wave_quadratures pot prep0 tau=5.2 N=256",
+   "value": 0.2195078712728954,
+   "expected": 0.2195078712863856,
+   "abs_error": 1.3490208949917815e-11,
+   "tolerance": 1.5548450863667917e-10,
+   "passed": true,
+   "note": "int u_theta^2 dmu; tolerance = centred-difference truncation bound"
+  },
+  {
+   "name": "wave_energy prep1 tau=0.0 N=256",
+   "value": 0.4791149999044569,
+   "expected": 0.479115,
+   "abs_error": 9.554312896398187e-11,
+   "tolerance": 1e-08,
+   "passed": true,
+   "note": "energy by quadrature of finite-difference derivatives = kappa A^2 n^2 nu^2/2"
+  },
+  {
+   "name": "wave_mean_zero u prep1 tau=0.0 N=256",
+   "value": -1.940721888749053e-17,
+   "expected": 0.0,
+   "abs_error": 1.940721888749053e-17,
+   "tolerance": 1e-12,
+   "passed": true,
+   "note": "IP4 domain"
+  },
+  {
+   "name": "wave_mean_zero u_tau prep1 tau=0.0 N=256",
+   "value": -6.014546499732987e-14,
+   "expected": 0.0,
+   "abs_error": 6.014546499732987e-14,
+   "tolerance": 1e-09,
+   "passed": true,
+   "note": "IP4 domain"
+  },
+  {
+   "name": "wave_quadratures kin prep1 tau=0.0 N=256",
+   "value": 0.8399584735251588,
+   "expected": 0.8399584737126836,
+   "abs_error": 1.875247734872687e-10,
+   "tolerance": 6.636801937972118e-10,
+   "passed": true,
+   "note": "int u_tau^2 dmu; tolerance = centred-difference truncation bound"
+  },
+  {
+   "name": "wave_quadratures pot prep1 tau=0.0 N=256",
+   "value": 0.31298315159873413,
+   "expected": 0.31298315164929974,
+   "abs_error": 5.0565607256913836e-11,
+   "tolerance": 2.5197122599785515e-10,
+   "passed": true,
+   "note": "int u_theta^2 dmu; tolerance = centred-difference truncation bound"
+  },
+  {
+   "name": "wave_energy prep1 tau=0.37 N=256",
+   "value": 0.479114999897677,
+   "expected": 0.479115,
+   "abs_error": 1.0232303893076278e-10,
+   "tolerance": 1e-08,
+   "passed": true,
+   "note": "energy by quadrature of finite-difference derivatives = kappa A^2 n^2 nu^2/2"
+  },
+  {
+   "name": "wave_mean_zero u prep1 tau=0.37 N=256",
+   "value": 8.294146619514109e-18,
+   "expected": 0.0,
+   "abs_error": 8.294146619514109e-18,
+   "tolerance": 1e-12,
+   "passed": true,
+   "note": "IP4 domain"
+  },
+  {
+   "name": "wave_mean_zero u_tau prep1 tau=0.37 N=256",
+   "value": 1.6830287163926982e-14,
+   "expected": 0.0,
+   "abs_error": 1.6830287163926982e-14,
+   "tolerance": 1e-09,
+   "passed": true,
+   "note": "IP4 domain"
+  },
+  {
+   "name": "wave_quadratures kin prep1 tau=0.37 N=256",
+   "value": 1.256062218812935,
+   "expected": 1.2560622190870523,
+   "abs_error": 2.74117395449025e-10,
+   "tolerance": 6.636801937972118e-10,
+   "passed": true,
+   "note": "int u_tau^2 dmu; tolerance = centred-difference truncation bound"
+  },
+  {
+   "name": "wave_quadratures pot prep1 tau=0.37 N=256",
+   "value": 0.06676791768917964,
+   "expected": 0.06676791769996929,
+   "abs_error": 1.0789646953668353e-11,
+   "tolerance": 2.5197122599785515e-10,
+   "passed": true,
+   "note": "int u_theta^2 dmu; tolerance = centred-difference truncation bound"
+  },
+  {
+   "name": "wave_energy prep1 tau=1.9 N=256",
+   "value": 0.47911499992086043,
+   "expected": 0.479115,
+   "abs_error": 7.913958377514518e-11,
+   "tolerance": 1e-08,
+   "passed": true,
+   "note": "energy by quadrature of finite-difference derivatives = kappa A^2 n^2 nu^2/2"
+  },
+  {
+   "name": "wave_mean_zero u prep1 tau=1.9 N=256",
+   "value": -2.0816681711721685e-17,
+   "expected": 0.0,
+   "abs_error": 2.0816681711721685e-17,
+   "tolerance": 1e-12,
+   "passed": true,
+   "note": "IP4 domain"
+  },
+  {
+   "name": "wave_mean_zero u_tau prep1 tau=1.9 N=256",
+   "value": 3.016207075767774e-14,
+   "expected": 0.0,
+   "abs_error": 3.016207075767774e-14,
+   "tolerance": 1e-09,
+   "passed": true,
+   "note": "IP4 domain"
+  },
+  {
+   "name": "wave_quadratures kin prep1 tau=1.9 N=256",
+   "value": 0.251721430377953,
+   "expected": 0.25172143042416667,
+   "abs_error": 4.6213644022685685e-11,
+   "tolerance": 6.636801937972118e-10,
+   "passed": true,
+   "note": "int u_tau^2 dmu; tolerance = centred-difference truncation bound"
+  },
+  {
+   "name": "wave_quadratures pot prep1 tau=1.9 N=256",
+   "value": 0.6610524079265883,
+   "expected": 0.6610524080330376,
+   "abs_error": 1.0644929382408463e-10,
+   "tolerance": 2.5197122599785515e-10,
+   "passed": true,
+   "note": "int u_theta^2 dmu; tolerance = centred-difference truncation bound"
+  },
+  {
+   "name": "wave_energy prep1 tau=5.2 N=256",
+   "value": 0.4791149998668464,
+   "expected": 0.479115,
+   "abs_error": 1.3315359925769599e-10,
+   "tolerance": 1e-08,
+   "passed": true,
+   "note": "energy by quadrature of finite-difference derivatives = kappa A^2 n^2 nu^2/2"
+  },
+  {
+   "name": "wave_mean_zero u prep1 tau=5.2 N=256",
+   "value": 9.053088140253962e-18,
+   "expected": 0.0,
+   "abs_error": 9.053088140253962e-18,
+   "tolerance": 1e-12,
+   "passed": true,
+   "note": "IP4 domain"
+  },
+  {
+   "name": "wave_mean_zero u_tau prep1 tau=5.2 N=256",
+   "value": 2.3897550605056495e-14,
+   "expected": 0.0,
+   "abs_error": 2.3897550605056495e-14,
+   "tolerance": 1e-09,
+   "passed": true,
+   "note": "IP4 domain"
+  },
+  {
+   "name": "wave_quadratures kin prep1 tau=5.2 N=256",
+   "value": 1.2622844299075187,
+   "expected": 1.2622844302707754,
+   "abs_error": 3.63256758006969e-10,
+   "tolerance": 6.636801937972118e-10,
+   "passed": true,
+   "note": "int u_tau^2 dmu; tolerance = centred-difference truncation bound"
+  },
+  {
+   "name": "wave_quadratures pot prep1 tau=5.2 N=256",
+   "value": 0.06308613592428547,
+   "expected": 0.06308613593445254,
+   "abs_error": 1.0167075514821988e-11,
+   "tolerance": 2.5197122599785515e-10,
+   "passed": true,
+   "note": "int u_theta^2 dmu; tolerance = centred-difference truncation bound"
+  },
+  {
+   "name": "wave_energy prep2 tau=0.0 N=256",
+   "value": 14.51357999814273,
+   "expected": 14.51358,
+   "abs_error": 1.8572698934349319e-09,
+   "tolerance": 1.451358e-07,
+   "passed": true,
+   "note": "energy by quadrature of finite-difference derivatives = kappa A^2 n^2 nu^2/2"
+  },
+  {
+   "name": "wave_mean_zero u prep2 tau=0.0 N=256",
+   "value": -3.469446951953614e-17,
+   "expected": 0.0,
+   "abs_error": 3.469446951953614e-17,
+   "tolerance": 1e-12,
+   "passed": true,
+   "note": "IP4 domain"
+  },
+  {
+   "name": "wave_mean_zero u_tau prep2 tau=0.0 N=256",
+   "value": -9.893474928190926e-14,
+   "expected": 0.0,
+   "abs_error": 9.893474928190926e-14,
+   "tolerance": 1e-09,
+   "passed": true,
+   "note": "IP4 domain"
+  },
+  {
+   "name": "wave_quadratures kin prep2 tau=0.0 N=256",
+   "value": 8.134129896615011,
+   "expected": 8.134129897421001,
+   "abs_error": 8.059899414547544e-10,
+   "tolerance": 2.4845680139280043e-09,
+   "passed": true,
+   "note": "int u_tau^2 dmu; tolerance = centred-difference truncation bound"
+  },
+  {
+   "name": "wave_quadratures pot prep2 tau=0.0 N=256",
+   "value": 3.4151947282965187,
+   "expected": 3.4151947293861027,
+   "abs_error": 1.0895839785973749e-09,
+   "tolerance": 1.637605068988001e-08,
+   "passed": true,
+   "note": "int u_theta^2 dmu; tolerance = centred-difference truncation bound"
+  },
+  {
+   "name": "wave_energy prep2 tau=0.37 N=256",
+   "value": 14.513579996142129,
+   "expected": 14.51358,
+   "abs_error": 3.857870467527391e-09,
+   "tolerance": 1.451358e-07,
+   "passed": true,
+   "note": "energy by quadrature of finite-difference derivatives = kappa A^2 n^2 nu^2/2"
+  },
+  {
+   "name": "wave_mean_zero u prep2 tau=0.37 N=256",
+   "value": -1.0408340855860843e-16,
+   "expected": 0.0,
+   "abs_error": 1.0408340855860843e-16,
+   "tolerance": 1e-12,
+   "passed": true,
+   "note": "IP4 domain"
+  },
+  {
+   "name": "wave_mean_zero u_tau prep2 tau=0.37 N=256",
+   "value": 1.836308882730009e-13,
+   "expected": 0.0,
+   "abs_error": 1.836308882730009e-13,
+   "tolerance": 1e-09,
+   "passed": true,
+   "note": "IP4 domain"
+  },
+  {
+   "name": "wave_quadratures kin prep2 tau=0.37 N=256",
+   "value": 2.425745130783245,
+   "expected": 2.4257451310579494,
+   "abs_error": 2.747042593398419e-10,
+   "tolerance": 2.4845680139280043e-09,
+   "passed": true,
+   "note": "int u_tau^2 dmu; tolerance = centred-difference truncation bound"
+  },
+  {
+   "name": "wave_quadratures pot prep2 tau=0.37 N=256",
+   "value": 19.271819074243908,
+   "expected": 19.271819080394582,
+   "abs_error": 6.150674636273834e-09,
+   "tolerance": 1.637605068988001e-08,
+   "passed": true,
+   "note": "int u_theta^2 dmu; tolerance = centred-difference truncation bound"
+  },
+  {
+   "name": "wave_energy prep2 tau=1.9 N=256",
+   "value": 14.513579997624971,
+   "expected": 14.51358,
+   "abs_error": 2.3750281741286017e-09,
+   "tolerance": 1.451358e-07,
+   "passed": true,
+   "note": "energy by quadrature of finite-difference derivatives = kappa A^2 n^2 nu^2/2"
+  },
+  {
+   "name": "wave_mean_zero u prep2 tau=1.9 N=256",
+   "value": 6.938893903907228e-17,
+   "expected": 0.0,
+   "abs_error": 6.938893903907228e-17,
+   "tolerance": 1e-12,
+   "passed": true,
+   "note": "IP4 domain"
+  },
+  {
+   "name": "wave_mean_zero u_tau prep2 tau=1.9 N=256",
+   "value": -3.9505898552505414e-13,
+   "expected": 0.0,
+   "abs_error": 3.9505898552505414e-13,
+   "tolerance": 1e-09,
+   "passed": true,
+   "note": "IP4 domain"
+  },
+  {
+   "name": "wave_quadratures kin prep2 tau=1.9 N=256",
+   "value": 5.9413591817346205,
+   "expected": 5.9413591821750416,
+   "abs_error": 4.404210329767011e-10,
+   "tolerance": 2.4845680139280043e-09,
+   "passed": true,
+   "note": "int u_tau^2 dmu; tolerance = centred-difference truncation bound"
+  },
+  {
+   "name": "wave_quadratures pot prep2 tau=1.9 N=256",
+   "value": 9.506224490925286,
+   "expected": 9.506224493958213,
+   "abs_error": 3.032926798596236e-09,
+   "tolerance": 1.637605068988001e-08,
+   "passed": true,
+   "note": "int u_theta^2 dmu; tolerance = centred-difference truncation bound"
+  },
+  {
+   "name": "wave_energy prep2 tau=5.2 N=256",
+   "value": 14.513579996608692,
+   "expected": 14.51358,
+   "abs_error": 3.3913067909452366e-09,
+   "tolerance": 1.451358e-07,
+   "passed": true,
+   "note": "energy by quadrature of finite-difference derivatives = kappa A^2 n^2 nu^2/2"
+  },
+  {
+   "name": "wave_mean_zero u prep2 tau=5.2 N=256",
+   "value": 3.8163916471489756e-17,
+   "expected": 0.0,
+   "abs_error": 3.8163916471489756e-17,
+   "tolerance": 1e-12,
+   "passed": true,
+   "note": "IP4 domain"
+  },
+  {
+   "name": "wave_mean_zero u_tau prep2 tau=5.2 N=256",
+   "value": -4.879430193227563e-14,
+   "expected": 0.0,
+   "abs_error": 4.879430193227563e-14,
+   "tolerance": 1e-09,
+   "passed": true,
+   "note": "IP4 domain"
+  },
+  {
+   "name": "wave_quadratures kin prep2 tau=5.2 N=256",
+   "value": 8.513757513474584,
+   "expected": 8.513757515391255,
+   "abs_error": 1.9166712661444762e-09,
+   "tolerance": 2.4845680139280043e-09,
+   "passed": true,
+   "note": "int u_tau^2 dmu; tolerance = centred-difference truncation bound"
+  },
+  {
+   "name": "wave_quadratures pot prep2 tau=5.2 N=256",
+   "value": 2.360673567604099,
+   "expected": 2.360673568357621,
+   "abs_error": 7.535221335785991e-10,
+   "tolerance": 1.637605068988001e-08,
+   "passed": true,
+   "note": "int u_theta^2 dmu; tolerance = centred-difference truncation bound"
+  },
+  {
+   "name": "wave_energy prep3 tau=0.0 N=256",
+   "value": 2.4199999951693396,
+   "expected": 2.420000000000001,
+   "abs_error": 4.830661204380249e-09,
+   "tolerance": 2.4200000000000008e-08,
+   "passed": true,
+   "note": "energy by quadrature of finite-difference derivatives = kappa A^2 n^2 nu^2/2"
+  },
+  {
+   "name": "wave_mean_zero u prep3 tau=0.0 N=256",
+   "value": 8.673617379884035e-19,
+   "expected": 0.0,
+   "abs_error": 8.673617379884035e-19,
+   "tolerance": 1e-12,
+   "passed": true,
+   "note": "IP4 domain"
+  },
+  {
+   "name": "wave_mean_zero u_tau prep3 tau=0.0 N=256",
+   "value": -1.942890293094024e-15,
+   "expected": 0.0,
+   "abs_error": 1.942890293094024e-15,
+   "tolerance": 1e-09,
+   "passed": true,
+   "note": "IP4 domain"
+  },
+  {
+   "name": "wave_quadratures kin prep3 tau=0.0 N=256",
+   "value": 1.7335375041819598,
+   "expected": 1.7335375111789926,
+   "abs_error": 6.997032730993169e-09,
+   "tolerance": 3.9081746517133484e-08,
+   "passed": true,
+   "note": "int u_tau^2 dmu; tolerance = centred-difference truncation bound"
+  },
+  {
+   "name": "wave_quadratures pot prep3 tau=0.0 N=256",
+   "value": 0.6418310921811403,
+   "expected": 0.6418310927316132,
+   "abs_error": 5.504728894933919e-10,
+   "tolerance": 1.6844302350606698e-09,
+   "passed": true,
+   "note": "int u_theta^2 dmu; tolerance = centred-difference truncation bound"
+  },
+  {
+   "name": "wave_energy prep3 tau=0.37 N=256",
+   "value": 2.4199999973085733,
+   "expected": 2.420000000000001,
+   "abs_error": 2.691427525292056e-09,
+   "tolerance": 2.4200000000000008e-08,
+   "passed": true,
+   "note": "energy by quadrature of finite-difference derivatives = kappa A^2 n^2 nu^2/2"
+  },
+  {
+   "name": "wave_mean_zero u prep3 tau=0.37 N=256",
+   "value": -4.336808689942018e-18,
+   "expected": 0.0,
+   "abs_error": 4.336808689942018e-18,
+   "tolerance": 1e-12,
+   "passed": true,
+   "note": "IP4 domain"
+  },
+  {
+   "name": "wave_mean_zero u_tau prep3 tau=0.37 N=256",
+   "value": -2.456368441983159e-14,
+   "expected": 0.0,
+   "abs_error": 2.456368441983159e-14,
+   "tolerance": 1e-09,
+   "passed": true,
+   "note": "IP4 domain"
+  },
+  {
+   "name": "wave_quadratures kin prep3 tau=0.37 N=256",
+   "value": 0.38735269628843394,
+   "expected": 0.3873526978520526,
+   "abs_error": 1.5636186789791395e-09,
+   "tolerance": 3.9081746517133484e-08,
+   "passed": true,
+   "note": "int u_tau^2 dmu; tolerance = centred-difference truncation bound"
+  },
+  {
+   "name": "wave_quadratures pot prep3 tau=0.37 N=256",
+   "value": 0.9199684500679158,
+   "expected": 0.9199684508570142,
+   "abs_error": 7.890983422242925e-10,
+   "tolerance": 1.6844302350606698e-09,
+   "passed": true,
+   "note": "int u_theta^2 dmu; tolerance = centred-difference truncation bound"
+  },
+  {
+   "name": "wave_energy prep3 tau=1.9 N=256",
+   "value": 2.4199999904124008,
+   "expected": 2.420000000000001,
+   "abs_error": 9.587600047211708e-09,
+   "tolerance": 2.4200000000000008e-08,
+   "passed": true,
+   "note": "energy by quadrature of finite-difference derivatives = kappa A^2 n^2 nu^2/2"
+  },
+  {
+   "name": "wave_mean_zero u prep3 tau=1.9 N=256",
+   "value": 5.421010862427522e-19,
+   "expected": 0.0,
+   "abs_error": 5.421010862427522e-19,
+   "tolerance": 1e-12,
+   "passed": true,
+   "note": "IP4 domain"
+  },
+  {
+   "name": "wave_mean_zero u_tau prep3 tau=1.9 N=256",
+   "value": -2.3592239273284576e-16,
+   "expected": 0.0,
+   "abs_error": 2.3592239273284576e-16,
+   "tolerance": 1e-09,
+   "passed": true,
+   "note": "IP4 domain"
+  },
+  {
+   "name": "wave_quadratures kin prep3 tau=1.9 N=256",
+   "value": 4.714171204217983,
+   "expected": 4.714171223285265,
+   "abs_error": 1.9067281975537753e-08,
+   "tolerance": 3.9081746517133484e-08,
+   "passed": true,
+   "note": "int u_tau^2 dmu; tolerance = centred-difference truncation bound"
+  },
+  {
+   "name": "wave_quadratures pot prep3 tau=1.9 N=256",
+   "value": 0.025997681117111135,
+   "expected": 0.025997681139408403,
+   "abs_error": 2.229726819846789e-11,
+   "tolerance": 1.6844302350606698e-09,
+   "passed": true,
+   "note": "int u_theta^2 dmu; tolerance = centred-difference truncation bound"
+  },
+  {
+   "name": "wave_energy prep3 tau=5.2 N=256",
+   "value": 2.419999997923437,
+   "expected": 2.420000000000001,
+   "abs_error": 2.076563809794152e-09,
+   "tolerance": 2.4200000000000008e-08,
+   "passed": true,
+   "note": "energy by quadrature of finite-difference derivatives = kappa A^2 n^2 nu^2/2"
+  },
+  {
+   "name": "wave_mean_zero u prep3 tau=5.2 N=256",
+   "value": 6.071532165918825e-18,
+   "expected": 0.0,
+   "abs_error": 6.071532165918825e-18,
+   "tolerance": 1e-12,
+   "passed": true,
+   "note": "IP4 domain"
+  },
+  {
+   "name": "wave_mean_zero u_tau prep3 tau=5.2 N=256",
+   "value": 0.0,
+   "expected": 0.0,
+   "abs_error": 0.0,
+   "tolerance": 1e-09,
+   "passed": true,
+   "note": "IP4 domain"
+  },
+  {
+   "name": "wave_quadratures kin prep3 tau=5.2 N=256",
+   "value": 0.0004591052360381758,
+   "expected": 0.00045910523794067407,
+   "abs_error": 1.902498286947968e-12,
+   "tolerance": 3.9081746517133484e-08,
+   "passed": true,
+   "note": "int u_tau^2 dmu; tolerance = centred-difference truncation bound"
+  },
+  {
+   "name": "wave_quadratures pot prep3 tau=5.2 N=256",
+   "value": 0.9999051426881891,
+   "expected": 0.9999051435458803,
+   "abs_error": 8.576912513547086e-10,
+   "tolerance": 1.6844302350606698e-09,
+   "passed": true,
+   "note": "int u_theta^2 dmu; tolerance = centred-difference truncation bound"
+  },
+  {
+   "name": "wave_equation residual prep0",
+   "value": 4.440892098500626e-10,
+   "expected": 0.0,
+   "abs_error": 4.440892098500626e-10,
+   "tolerance": 0.0001,
+   "passed": true,
+   "note": "max |u_tautau - nu^2 u_thetatheta| over 50 random points, second differences h = 1e-3"
+  },
+  {
+   "name": "wave_periodic prep0",
+   "value": 7.771561172376096e-16,
+   "expected": 0.0,
+   "abs_error": 7.771561172376096e-16,
+   "tolerance": 1e-12,
+   "passed": true,
+   "note": "return after one turn"
+  },
+  {
+   "name": "wave_equation residual prep1",
+   "value": 9.72926184061862e-07,
+   "expected": 0.0,
+   "abs_error": 9.72926184061862e-07,
+   "tolerance": 0.0006760000000000001,
+   "passed": true,
+   "note": "max |u_tautau - nu^2 u_thetatheta| over 50 random points, second differences h = 1e-3"
+  },
+  {
+   "name": "wave_periodic prep1",
+   "value": 1.3322676295501878e-15,
+   "expected": 0.0,
+   "abs_error": 1.3322676295501878e-15,
+   "tolerance": 1e-12,
+   "passed": true,
+   "note": "return after one turn"
+  },
+  {
+   "name": "wave_equation residual prep2",
+   "value": 3.7049119328003144e-06,
+   "expected": 0.0,
+   "abs_error": 3.7049119328003144e-06,
+   "tolerance": 0.000324,
+   "passed": true,
+   "note": "max |u_tautau - nu^2 u_thetatheta| over 50 random points, second differences h = 1e-3"
+  },
+  {
+   "name": "wave_periodic prep2",
+   "value": 4.440892098500626e-15,
+   "expected": 0.0,
+   "abs_error": 4.440892098500626e-15,
+   "tolerance": 1e-12,
+   "passed": true,
+   "note": "return after one turn"
+  },
+  {
+   "name": "wave_equation residual prep3",
+   "value": 0.00027332813124303357,
+   "expected": 0.0,
+   "abs_error": 0.00027332813124303357,
+   "tolerance": 0.012100000000000001,
+   "passed": true,
+   "note": "max |u_tautau - nu^2 u_thetatheta| over 50 random points, second differences h = 1e-3"
+  },
+  {
+   "name": "wave_periodic prep3",
+   "value": 7.771561172376096e-16,
+   "expected": 0.0,
+   "abs_error": 7.771561172376096e-16,
+   "tolerance": 1e-12,
+   "passed": true,
+   "note": "return after one turn"
+  },
+  {
+   "name": "wave_action prep0",
+   "value": 1.0,
+   "expected": 1.0,
+   "abs_error": 0.0,
+   "tolerance": 1e-12,
+   "passed": true,
+   "note": "(1/2pi) contour integral p dz = E/(n nu)"
+  },
+  {
+   "name": "averaged_lagrangian_zero prep0",
+   "value": 5.551115123125783e-17,
+   "expected": 0.0,
+   "abs_error": 5.551115123125783e-17,
+   "tolerance": 1e-12,
+   "passed": true,
+   "note": "cycle average of L_* on the solved mode"
+  },
+  {
+   "name": "wave_action prep1",
+   "value": 0.18427500000000002,
+   "expected": 0.184275,
+   "abs_error": 2.7755575615628914e-17,
+   "tolerance": 1e-12,
+   "passed": true,
+   "note": "(1/2pi) contour integral p dz = E/(n nu)"
+  },
+  {
+   "name": "averaged_lagrangian_zero prep1",
+   "value": 0.0,
+   "expected": 0.0,
+   "abs_error": 0.0,
+   "tolerance": 1e-12,
+   "passed": true,
+   "note": "cycle average of L_* on the solved mode"
+  },
+  {
+   "name": "wave_action prep2",
+   "value": 8.063099999999999,
+   "expected": 8.0631,
+   "abs_error": 1.7763568394002505e-15,
+   "tolerance": 1e-12,
+   "passed": true,
+   "note": "(1/2pi) contour integral p dz = E/(n nu)"
+  },
+  {
+   "name": "averaged_lagrangian_zero prep2",
+   "value": 0.0,
+   "expected": 0.0,
+   "abs_error": 0.0,
+   "tolerance": 1e-12,
+   "passed": true,
+   "note": "cycle average of L_* on the solved mode"
+  },
+  {
+   "name": "wave_action prep3",
+   "value": 0.22000000000000003,
+   "expected": 0.22000000000000008,
+   "abs_error": 5.551115123125783e-17,
+   "tolerance": 1e-12,
+   "passed": true,
+   "note": "(1/2pi) contour integral p dz = E/(n nu)"
+  },
+  {
+   "name": "averaged_lagrangian_zero prep3",
+   "value": 1.3877787807814457e-16,
+   "expected": 0.0,
+   "abs_error": 1.3877787807814457e-16,
+   "tolerance": 1e-12,
+   "passed": true,
+   "note": "cycle average of L_* on the solved mode"
+  },
+  {
+   "name": "standing_wave_on_wave E=0.3 prep0",
+   "value": 0.29999999998335125,
+   "expected": 0.3,
+   "abs_error": 1.6648737943825154e-11,
+   "tolerance": 1e-08,
+   "passed": true,
+   "note": "A = sqrt(2E/kappa)/(n nu)"
+  },
+  {
+   "name": "standing_wave_on_wave E=0.3 prep1",
+   "value": 0.2999999999511101,
+   "expected": 0.3,
+   "abs_error": 4.8889892134695856e-11,
+   "tolerance": 1e-08,
+   "passed": true,
+   "note": "A = sqrt(2E/kappa)/(n nu)"
+  },
+  {
+   "name": "standing_wave_on_wave E=0.3 prep2",
+   "value": 0.2999999999078532,
+   "expected": 0.3,
+   "abs_error": 9.214679019819982e-11,
+   "tolerance": 1e-08,
+   "passed": true,
+   "note": "A = sqrt(2E/kappa)/(n nu)"
+  },
+  {
+   "name": "standing_wave_on_wave E=0.3 prep3",
+   "value": 0.29999999894161467,
+   "expected": 0.3,
+   "abs_error": 1.0583853238266272e-09,
+   "tolerance": 1e-08,
+   "passed": true,
+   "note": "A = sqrt(2E/kappa)/(n nu)"
+  },
+  {
+   "name": "standing_wave_on_wave E=1.0 prep0",
+   "value": 0.9999999999448339,
+   "expected": 1.0,
+   "abs_error": 5.516609391520433e-11,
+   "tolerance": 1e-08,
+   "passed": true,
+   "note": "A = sqrt(2E/kappa)/(n nu)"
+  },
+  {
+   "name": "standing_wave_on_wave E=1.0 prep1",
+   "value": 0.9999999998372318,
+   "expected": 1.0,
+   "abs_error": 1.6276824332805973e-10,
+   "tolerance": 1e-08,
+   "passed": true,
+   "note": "A = sqrt(2E/kappa)/(n nu)"
+  },
+  {
+   "name": "standing_wave_on_wave E=1.0 prep2",
+   "value": 0.9999999996925715,
+   "expected": 1.0,
+   "abs_error": 3.074285270798782e-10,
+   "tolerance": 1e-08,
+   "passed": true,
+   "note": "A = sqrt(2E/kappa)/(n nu)"
+  },
+  {
+   "name": "standing_wave_on_wave E=1.0 prep3",
+   "value": 0.999999996472038,
+   "expected": 1.0,
+   "abs_error": 3.5279620336226003e-09,
+   "tolerance": 1e-08,
+   "passed": true,
+   "note": "A = sqrt(2E/kappa)/(n nu)"
+  },
+  {
+   "name": "standing_wave_on_wave E=7.5 prep0",
+   "value": 7.4999999995949835,
+   "expected": 7.5,
+   "abs_error": 4.050164648106147e-10,
+   "tolerance": 7.5e-08,
+   "passed": true,
+   "note": "A = sqrt(2E/kappa)/(n nu)"
+  },
+  {
+   "name": "standing_wave_on_wave E=7.5 prep1",
+   "value": 7.499999998783767,
+   "expected": 7.5,
+   "abs_error": 1.2162333362653044e-09,
+   "tolerance": 7.5e-08,
+   "passed": true,
+   "note": "A = sqrt(2E/kappa)/(n nu)"
+  },
+  {
+   "name": "standing_wave_on_wave E=7.5 prep2",
+   "value": 7.4999999976963085,
+   "expected": 7.5,
+   "abs_error": 2.303691459815127e-09,
+   "tolerance": 7.5e-08,
+   "passed": true,
+   "note": "A = sqrt(2E/kappa)/(n nu)"
+  },
+  {
+   "name": "standing_wave_on_wave E=7.5 prep3",
+   "value": 7.499999973540398,
+   "expected": 7.5,
+   "abs_error": 2.6459601620842932e-08,
+   "tolerance": 7.5e-08,
+   "passed": true,
+   "note": "A = sqrt(2E/kappa)/(n nu)"
+  },
+  {
+   "name": "centre momentum from the coupled action prep0 V/C=0.000",
+   "value": 0.0,
+   "expected": 0.0,
+   "abs_error": 0.0,
+   "tolerance": 1e-06,
+   "passed": true,
+   "note": "dL/dV at fixed laboratory data of the mode = E V/(C^2 k)"
+  },
+  {
+   "name": "centre energy H prep0 V/C=0.000",
+   "value": 0.9999999999745529,
+   "expected": 1.0,
+   "abs_error": 2.5447088880525826e-11,
+   "tolerance": 1e-07,
+   "passed": true,
+   "note": "H = E/k"
+  },
+  {
+   "name": "invariant prep0 V/C=0.000",
+   "value": 0.9999999999491058,
+   "expected": 1.0,
+   "abs_error": 5.089417776105165e-11,
+   "tolerance": 1e-07,
+   "passed": true,
+   "note": "H^2 - C^2 P^2 = E^2"
+  },
+  {
+   "name": "Legendre term prep0 V/C=0.000",
+   "value": 0.9999999999745529,
+   "expected": 1.0,
+   "abs_error": 2.5447088880525826e-11,
+   "tolerance": 1e-07,
+   "passed": true,
+   "note": "H - PV = kE"
+  },
+  {
+   "name": "action reading prep0 V/C=0.000",
+   "value": 0.9999999999745529,
+   "expected": 1.0,
+   "abs_error": 2.5447088880525826e-11,
+   "tolerance": 1e-07,
+   "passed": true,
+   "note": "(H - PV)/(k n nu) = E/(n nu), the same at every V"
+  },
+  {
+   "name": "centre momentum from the coupled action prep0 V/C=0.600",
+   "value": 0.44117647058459486,
+   "expected": 0.4411764705882354,
+   "abs_error": 3.640532320048351e-12,
+   "tolerance": 1e-06,
+   "passed": true,
+   "note": "dL/dV at fixed laboratory data of the mode = E V/(C^2 k)"
+  },
+  {
+   "name": "centre energy H prep0 V/C=0.600",
+   "value": 1.2499999999796425,
+   "expected": 1.25,
+   "abs_error": 2.035749346873672e-11,
+   "tolerance": 1.25e-07,
+   "passed": true,
+   "note": "H = E/k"
+  },
+  {
+   "name": "invariant prep0 V/C=0.600",
+   "value": 0.999999999949106,
+   "expected": 1.0,
+   "abs_error": 5.0893955716446726e-11,
+   "tolerance": 1e-07,
+   "passed": true,
+   "note": "H^2 - C^2 P^2 = E^2"
+  },
+  {
+   "name": "Legendre term prep0 V/C=0.600",
+   "value": 0.7999999999796423,
+   "expected": 0.7999999999999999,
+   "abs_error": 2.0357604491039183e-11,
+   "tolerance": 1e-07,
+   "passed": true,
+   "note": "H - PV = kE"
+  },
+  {
+   "name": "action reading prep0 V/C=0.600",
+   "value": 0.999999999974553,
+   "expected": 1.0,
+   "abs_error": 2.5446977858223363e-11,
+   "tolerance": 1e-07,
+   "passed": true,
+   "note": "(H - PV)/(k n nu) = E/(n nu), the same at every V"
+  },
+  {
+   "name": "centre momentum from the coupled action prep0 V/C=-0.400",
+   "value": -0.2567269296822475,
+   "expected": -0.25672692968940286,
+   "abs_error": 7.155387393709134e-12,
+   "tolerance": 1e-06,
+   "passed": true,
+   "note": "dL/dV at fixed laboratory data of the mode = E V/(C^2 k)"
+  },
+  {
+   "name": "centre energy H prep0 V/C=-0.400",
+   "value": 1.0910894511566394,
+   "expected": 1.0910894511799618,
+   "abs_error": 2.3322455078300663e-11,
+   "tolerance": 1.0910894511799618e-07,
+   "passed": true,
+   "note": "H = E/k"
+  },
+  {
+   "name": "invariant prep0 V/C=-0.400",
+   "value": 0.999999999949106,
+   "expected": 1.0,
+   "abs_error": 5.0893955716446726e-11,
+   "tolerance": 1e-07,
+   "passed": true,
+   "note": "H^2 - C^2 P^2 = E^2"
+  },
+  {
+   "name": "Legendre term prep0 V/C=-0.400",
+   "value": 0.9165151389678454,
+   "expected": 0.916515138991168,
+   "abs_error": 2.3322566100603126e-11,
+   "tolerance": 1e-07,
+   "passed": true,
+   "note": "H - PV = kE"
+  },
+  {
+   "name": "action reading prep0 V/C=-0.400",
+   "value": 0.999999999974553,
+   "expected": 1.0,
+   "abs_error": 2.5446977858223363e-11,
+   "tolerance": 1e-07,
+   "passed": true,
+   "note": "(H - PV)/(k n nu) = E/(n nu), the same at every V"
+  },
+  {
+   "name": "centre momentum from the coupled action prep0 V/C=0.950",
+   "value": 1.7896676018108413,
+   "expected": 1.7896676013509747,
+   "abs_error": 4.598665892530107e-10,
+   "tolerance": 1.7896676013509746e-06,
+   "passed": true,
+   "note": "dL/dV at fixed laboratory data of the mode = E V/(C^2 k)"
+  },
+  {
+   "name": "centre energy H prep0 V/C=0.950",
+   "value": 3.2025630760937984,
+   "expected": 3.2025630761017436,
+   "abs_error": 7.94520005342747e-12,
+   "tolerance": 3.2025630761017435e-07,
+   "passed": true,
+   "note": "H = E/k"
+  },
+  {
+   "name": "invariant prep0 V/C=0.950",
+   "value": 0.9999999999491074,
+   "expected": 1.0,
+   "abs_error": 5.0892623448817176e-11,
+   "tolerance": 1e-07,
+   "passed": true,
+   "note": "H^2 - C^2 P^2 = E^2"
+  },
+  {
+   "name": "Legendre term prep0 V/C=0.950",
+   "value": 0.31224989991197427,
+   "expected": 0.3122498999199198,
+   "abs_error": 7.945533120334858e-12,
+   "tolerance": 1e-07,
+   "passed": true,
+   "note": "H - PV = kE"
+  },
+  {
+   "name": "action reading prep0 V/C=0.950",
+   "value": 0.9999999999745539,
+   "expected": 1.0,
+   "abs_error": 2.5446089679803663e-11,
+   "tolerance": 1e-07,
+   "passed": true,
+   "note": "(H - PV)/(k n nu) = E/(n nu), the same at every V"
+  },
+  {
+   "name": "centre momentum from the coupled action prep1 V/C=0.000",
+   "value": 0.0,
+   "expected": 0.0,
+   "abs_error": 0.0,
+   "tolerance": 1e-06,
+   "passed": true,
+   "note": "dL/dV at fixed laboratory data of the mode = E V/(C^2 k)"
+  },
+  {
+   "name": "centre energy H prep1 V/C=0.000",
+   "value": 0.47911499990521345,
+   "expected": 0.479115,
+   "abs_error": 9.478656748385106e-11,
+   "tolerance": 1e-07,
+   "passed": true,
+   "note": "H = E/k"
+  },
+  {
+   "name": "invariant prep1 V/C=0.000",
+   "value": 0.2295511831341727,
+   "expected": 0.229551183225,
+   "abs_error": 9.082731788900844e-11,
+   "tolerance": 1e-07,
+   "passed": true,
+   "note": "H^2 - C^2 P^2 = E^2"
+  },
+  {
+   "name": "Legendre term prep1 V/C=0.000",
+   "value": 0.47911499990521345,
+   "expected": 0.479115,
+   "abs_error": 9.478656748385106e-11,
+   "tolerance": 1e-07,
+   "passed": true,
+   "note": "H - PV = kE"
+  },
+  {
+   "name": "action reading prep1 V/C=0.000",
+   "value": 0.18427499996354363,
+   "expected": 0.184275,
+   "abs_error": 3.645636570404065e-11,
+   "tolerance": 1e-07,
+   "passed": true,
+   "note": "(H - PV)/(k n nu) = E/(n nu), the same at every V"
+  },
+  {
+   "name": "centre momentum from the coupled action prep1 V/C=0.600",
+   "value": 0.2113742646845646,
+   "expected": 0.21137426470588241,
+   "abs_error": 2.1317808629461865e-11,
+   "tolerance": 1e-06,
+   "passed": true,
+   "note": "dL/dV at fixed laboratory data of the mode = E V/(C^2 k)"
+  },
+  {
+   "name": "centre energy H prep1 V/C=0.600",
+   "value": 0.5988937499241708,
+   "expected": 0.5988937500000001,
+   "abs_error": 7.582934280492282e-11,
+   "tolerance": 1e-07,
+   "passed": true,
+   "note": "H = E/k"
+  },
+  {
+   "name": "invariant prep1 V/C=0.600",
+   "value": 0.22955118313417264,
+   "expected": 0.229551183225,
+   "abs_error": 9.082737340015967e-11,
+   "tolerance": 1e-07,
+   "passed": true,
+   "note": "H^2 - C^2 P^2 = E^2"
+  },
+  {
+   "name": "Legendre term prep1 V/C=0.600",
+   "value": 0.38329199992417073,
+   "expected": 0.38329199999999997,
+   "abs_error": 7.582923178262035e-11,
+   "tolerance": 1e-07,
+   "passed": true,
+   "note": "H - PV = kE"
+  },
+  {
+   "name": "action reading prep1 V/C=0.600",
+   "value": 0.18427499996354363,
+   "expected": 0.184275,
+   "abs_error": 3.645636570404065e-11,
+   "tolerance": 1e-07,
+   "passed": true,
+   "note": "(H - PV)/(k n nu) = E/(n nu), the same at every V"
+  },
+  {
+   "name": "centre momentum from the coupled action prep1 V/C=-0.400",
+   "value": -0.12300172290016624,
+   "expected": -0.12300172291813825,
+   "abs_error": 1.7972012766875878e-11,
+   "tolerance": 1e-06,
+   "passed": true,
+   "note": "dL/dV at fixed laboratory data of the mode = E V/(C^2 k)"
+  },
+  {
+   "name": "centre energy H prep1 V/C=-0.400",
+   "value": 0.5227573223152142,
+   "expected": 0.5227573224020875,
+   "abs_error": 8.687328634238156e-11,
+   "tolerance": 1e-07,
+   "passed": true,
+   "note": "H = E/k"
+  },
+  {
+   "name": "invariant prep1 V/C=-0.400",
+   "value": 0.22955118313417275,
+   "expected": 0.229551183225,
+   "abs_error": 9.082726237785721e-11,
+   "tolerance": 1e-07,
+   "passed": true,
+   "note": "H^2 - C^2 P^2 = E^2"
+  },
+  {
+   "name": "Legendre term prep1 V/C=-0.400",
+   "value": 0.4391161507308802,
+   "expected": 0.43911615081775346,
+   "abs_error": 8.687328634238156e-11,
+   "tolerance": 1e-07,
+   "passed": true,
+   "note": "H - PV = kE"
+  },
+  {
+   "name": "action reading prep1 V/C=-0.400",
+   "value": 0.18427499996354366,
+   "expected": 0.184275,
+   "abs_error": 3.6456337948465034e-11,
+   "tolerance": 1e-07,
+   "passed": true,
+   "note": "(H - PV)/(k n nu) = E/(n nu), the same at every V"
+  },
+  {
+   "name": "centre momentum from the coupled action prep1 V/C=0.950",
+   "value": 0.8574565928651736,
+   "expected": 0.8574565928212723,
+   "abs_error": 4.390132701814764e-11,
+   "tolerance": 1e-06,
+   "passed": true,
+   "note": "dL/dV at fixed laboratory data of the mode = E V/(C^2 k)"
+  },
+  {
+   "name": "centre energy H prep1 V/C=0.950",
+   "value": 1.53439600817689,
+   "expected": 1.534396008206487,
+   "abs_error": 2.95969915242722e-11,
+   "tolerance": 1.5343960082064867e-07,
+   "passed": true,
+   "note": "H = E/k"
+  },
+  {
+   "name": "invariant prep1 V/C=0.950",
+   "value": 0.22955118313417255,
+   "expected": 0.229551183225,
+   "abs_error": 9.082745666688652e-11,
+   "tolerance": 1e-07,
+   "passed": true,
+   "note": "H^2 - C^2 P^2 = E^2"
+  },
+  {
+   "name": "Legendre term prep1 V/C=0.950",
+   "value": 0.1496036107705352,
+   "expected": 0.14960361080013238,
+   "abs_error": 2.959718581330151e-11,
+   "tolerance": 1e-07,
+   "passed": true,
+   "note": "H - PV = kE"
+  },
+  {
+   "name": "action reading prep1 V/C=0.950",
+   "value": 0.18427499996354352,
+   "expected": 0.184275,
+   "abs_error": 3.645647672634311e-11,
+   "tolerance": 1e-07,
+   "passed": true,
+   "note": "(H - PV)/(k n nu) = E/(n nu), the same at every V"
+  },
+  {
+   "name": "centre momentum from the coupled action prep2 V/C=0.000",
+   "value": 0.0,
+   "expected": 0.0,
+   "abs_error": 0.0,
+   "tolerance": 1e-06,
+   "passed": true,
+   "note": "dL/dV at fixed laboratory data of the mode = E V/(C^2 k)"
+  },
+  {
+   "name": "centre energy H prep2 V/C=0.000",
+   "value": 14.513579997628216,
+   "expected": 14.51358,
+   "abs_error": 2.3717827701830174e-09,
+   "tolerance": 1.4513579999999999e-06,
+   "passed": true,
+   "note": "H = E/k"
+  },
+  {
+   "name": "invariant prep2 V/C=0.000",
+   "value": 210.64400434755387,
+   "expected": 210.64400441639998,
+   "abs_error": 6.884610570523364e-08,
+   "tolerance": 2.1064400441639998e-05,
+   "passed": true,
+   "note": "H^2 - C^2 P^2 = E^2"
+  },
+  {
+   "name": "Legendre term prep2 V/C=0.000",
+   "value": 14.513579997628216,
+   "expected": 14.51358,
+   "abs_error": 2.3717827701830174e-09,
+   "tolerance": 1.4513579999999999e-06,
+   "passed": true,
+   "note": "H - PV = kE"
+  },
+  {
+   "name": "action reading prep2 V/C=0.000",
+   "value": 8.063099998682343,
+   "expected": 8.0631,
+   "abs_error": 1.3176570945461208e-09,
+   "tolerance": 1e-07,
+   "passed": true,
+   "note": "(H - PV)/(k n nu) = E/(n nu), the same at every V"
+  },
+  {
+   "name": "centre momentum from the coupled action prep2 V/C=0.600",
+   "value": 6.4030499997572,
+   "expected": 6.403050000000001,
+   "abs_error": 2.4280133459342323e-10,
+   "tolerance": 6.403050000000001e-06,
+   "passed": true,
+   "note": "dL/dV at fixed laboratory data of the mode = E V/(C^2 k)"
+  },
+  {
+   "name": "centre energy H prep2 V/C=0.600",
+   "value": 18.141974998102576,
+   "expected": 18.141975000000002,
+   "abs_error": 1.897426216146414e-09,
+   "tolerance": 1.8141975000000002e-06,
+   "passed": true,
+   "note": "H = E/k"
+  },
+  {
+   "name": "invariant prep2 V/C=0.600",
+   "value": 210.6440043475539,
+   "expected": 210.64400441639998,
+   "abs_error": 6.884607728352421e-08,
+   "tolerance": 2.1064400441639998e-05,
+   "passed": true,
+   "note": "H^2 - C^2 P^2 = E^2"
+  },
+  {
+   "name": "Legendre term prep2 V/C=0.600",
+   "value": 11.610863998102575,
+   "expected": 11.610863999999998,
+   "abs_error": 1.897422663432735e-09,
+   "tolerance": 1.4513579999999999e-06,
+   "passed": true,
+   "note": "H - PV = kE"
+  },
+  {
+   "name": "action reading prep2 V/C=0.600",
+   "value": 8.063099998682345,
+   "expected": 8.0631,
+   "abs_error": 1.3176553181892814e-09,
+   "tolerance": 1e-07,
+   "passed": true,
+   "note": "(H - PV)/(k n nu) = E/(n nu), the same at every V"
+  },
+  {
+   "name": "centre momentum from the coupled action prep2 V/C=-0.400",
+   "value": -3.7260268316492957,
+   "expected": -3.726026832201523,
+   "abs_error": 5.522271528946021e-10,
+   "tolerance": 3.7260268322015226e-06,
+   "passed": true,
+   "note": "dL/dV at fixed laboratory data of the mode = E V/(C^2 k)"
+  },
+  {
+   "name": "centre energy H prep2 V/C=-0.400",
+   "value": 15.835614034682692,
+   "expected": 15.835614036856471,
+   "abs_error": 2.173779378722429e-09,
+   "tolerance": 1.5835614036856472e-06,
+   "passed": true,
+   "note": "H = E/k"
+  },
+  {
+   "name": "invariant prep2 V/C=-0.400",
+   "value": 210.64400434755373,
+   "expected": 210.64400441639998,
+   "abs_error": 6.884624781378079e-08,
+   "tolerance": 2.1064400441639998e-05,
+   "passed": true,
+   "note": "H^2 - C^2 P^2 = E^2"
+  },
+  {
+   "name": "Legendre term prep2 V/C=-0.400",
+   "value": 13.301915788785657,
+   "expected": 13.301915790959436,
+   "abs_error": 2.173779378722429e-09,
+   "tolerance": 1.4513579999999999e-06,
+   "passed": true,
+   "note": "H - PV = kE"
+  },
+  {
+   "name": "action reading prep2 V/C=-0.400",
+   "value": 8.063099998682342,
+   "expected": 8.0631,
+   "abs_error": 1.3176588709029602e-09,
+   "tolerance": 1e-07,
+   "passed": true,
+   "note": "(H - PV)/(k n nu) = E/(n nu), the same at every V"
+  },
+  {
+   "name": "centre momentum from the coupled action prep2 V/C=0.950",
+   "value": 25.974483907914244,
+   "expected": 25.97448390561548,
+   "abs_error": 2.29876562229947e-09,
+   "tolerance": 2.5974483905615477e-05,
+   "passed": true,
+   "note": "dL/dV at fixed laboratory data of the mode = E V/(C^2 k)"
+  },
+  {
+   "name": "centre energy H prep2 V/C=0.950",
+   "value": 46.480655409308156,
+   "expected": 46.48065541004874,
+   "abs_error": 7.405844826280372e-10,
+   "tolerance": 4.648065541004874e-06,
+   "passed": true,
+   "note": "H = E/k"
+  },
+  {
+   "name": "invariant prep2 V/C=0.950",
+   "value": 210.64400434755385,
+   "expected": 210.64400441639998,
+   "abs_error": 6.884613412694307e-08,
+   "tolerance": 2.1064400441639998e-05,
+   "passed": true,
+   "note": "H^2 - C^2 P^2 = E^2"
+  },
+  {
+   "name": "Legendre term prep2 V/C=0.950",
+   "value": 4.5318639017391575,
+   "expected": 4.531863902479749,
+   "abs_error": 7.405915880553948e-10,
+   "tolerance": 1.4513579999999999e-06,
+   "passed": true,
+   "note": "H - PV = kE"
+  },
+  {
+   "name": "action reading prep2 V/C=0.950",
+   "value": 8.063099998682338,
+   "expected": 8.0631,
+   "abs_error": 1.317662423616639e-09,
+   "tolerance": 1e-07,
+   "passed": true,
+   "note": "(H - PV)/(k n nu) = E/(n nu), the same at every V"
+  },
+  {
+   "name": "centre momentum from the coupled action prep3 V/C=0.000",
+   "value": 0.0,
+   "expected": 0.0,
+   "abs_error": 0.0,
+   "tolerance": 1e-06,
+   "passed": true,
+   "note": "dL/dV at fixed laboratory data of the mode = E V/(C^2 k)"
+  },
+  {
+   "name": "centre energy H prep3 V/C=0.000",
+   "value": 2.419999996945954,
+   "expected": 2.420000000000001,
+   "abs_error": 3.0540467932382853e-09,
+   "tolerance": 2.420000000000001e-07,
+   "passed": true,
+   "note": "H = E/k"
+  },
+  {
+   "name": "invariant prep3 V/C=0.000",
+   "value": 5.856399985218418,
+   "expected": 5.856400000000004,
+   "abs_error": 1.4781586621381848e-08,
+   "tolerance": 5.856400000000004e-07,
+   "passed": true,
+   "note": "H^2 - C^2 P^2 = E^2"
+  },
+  {
+   "name": "Legendre term prep3 V/C=0.000",
+   "value": 2.419999996945954,
+   "expected": 2.420000000000001,
+   "abs_error": 3.0540467932382853e-09,
+   "tolerance": 2.420000000000001e-07,
+   "passed": true,
+   "note": "H - PV = kE"
+  },
+  {
+   "name": "action reading prep3 V/C=0.000",
+   "value": 0.21999999972235945,
+   "expected": 0.22000000000000008,
+   "abs_error": 2.7764063270652173e-10,
+   "tolerance": 1e-07,
+   "passed": true,
+   "note": "(H - PV)/(k n nu) = E/(n nu), the same at every V"
+  },
+  {
+   "name": "centre momentum from the coupled action prep3 V/C=0.600",
+   "value": 1.0676470575595145,
+   "expected": 1.06764705882353,
+   "abs_error": 1.2640155588883317e-09,
+   "tolerance": 1.06764705882353e-06,
+   "passed": true,
+   "note": "dL/dV at fixed laboratory data of the mode = E V/(C^2 k)"
+  },
+  {
+   "name": "centre energy H prep3 V/C=0.600",
+   "value": 3.0249999975567636,
+   "expected": 3.0250000000000012,
+   "abs_error": 2.443237612226312e-09,
+   "tolerance": 3.025000000000001e-07,
+   "passed": true,
+   "note": "H = E/k"
+  },
+  {
+   "name": "invariant prep3 V/C=0.600",
+   "value": 5.856399985218416,
+   "expected": 5.856400000000004,
+   "abs_error": 1.4781588397738687e-08,
+   "tolerance": 5.856400000000004e-07,
+   "passed": true,
+   "note": "H^2 - C^2 P^2 = E^2"
+  },
+  {
+   "name": "Legendre term prep3 V/C=0.600",
+   "value": 1.935999997556763,
+   "expected": 1.9360000000000004,
+   "abs_error": 2.4432373901817073e-09,
+   "tolerance": 2.420000000000001e-07,
+   "passed": true,
+   "note": "H - PV = kE"
+  },
+  {
+   "name": "action reading prep3 V/C=0.600",
+   "value": 0.21999999972235945,
+   "expected": 0.22000000000000008,
+   "abs_error": 2.7764063270652173e-10,
+   "tolerance": 1e-07,
+   "passed": true,
+   "note": "(H - PV)/(k n nu) = E/(n nu), the same at every V"
+  },
+  {
+   "name": "centre momentum from the coupled action prep3 V/C=-0.400",
+   "value": -0.6212791690911079,
+   "expected": -0.6212791698483551,
+   "abs_error": 7.572471538708214e-10,
+   "tolerance": 1e-06,
+   "passed": true,
+   "note": "dL/dV at fixed laboratory data of the mode = E V/(C^2 k)"
+  },
+  {
+   "name": "centre energy H prep3 V/C=-0.400",
+   "value": 2.640436469056428,
+   "expected": 2.6404364718555087,
+   "abs_error": 2.7990805229194393e-09,
+   "tolerance": 2.6404364718555085e-07,
+   "passed": true,
+   "note": "H = E/k"
+  },
+  {
+   "name": "invariant prep3 V/C=-0.400",
+   "value": 5.856399985218415,
+   "expected": 5.856400000000004,
+   "abs_error": 1.4781589285917107e-08,
+   "tolerance": 5.856400000000004e-07,
+   "passed": true,
+   "note": "H^2 - C^2 P^2 = E^2"
+  },
+  {
+   "name": "Legendre term prep3 V/C=-0.400",
+   "value": 2.2179666335595467,
+   "expected": 2.2179666363586272,
+   "abs_error": 2.7990805229194393e-09,
+   "tolerance": 2.420000000000001e-07,
+   "passed": true,
+   "note": "H - PV = kE"
+  },
+  {
+   "name": "action reading prep3 V/C=-0.400",
+   "value": 0.21999999972235942,
+   "expected": 0.22000000000000008,
+   "abs_error": 2.7764066046209734e-10,
+   "tolerance": 1e-07,
+   "passed": true,
+   "note": "(H - PV)/(k n nu) = E/(n nu), the same at every V"
+  },
+  {
+   "name": "centre momentum from the coupled action prep3 V/C=0.950",
+   "value": 4.330995590397807,
+   "expected": 4.330995595269361,
+   "abs_error": 4.871553827001662e-09,
+   "tolerance": 4.330995595269361e-06,
+   "passed": true,
+   "note": "dL/dV at fixed laboratory data of the mode = E V/(C^2 k)"
+  },
+  {
+   "name": "centre energy H prep3 V/C=0.950",
+   "value": 7.750202643212598,
+   "expected": 7.750202644166222,
+   "abs_error": 9.536247347341487e-10,
+   "tolerance": 7.750202644166222e-07,
+   "passed": true,
+   "note": "H = E/k"
+  },
+  {
+   "name": "invariant prep3 V/C=0.950",
+   "value": 5.856399985218417,
+   "expected": 5.856400000000004,
+   "abs_error": 1.4781587509560268e-08,
+   "tolerance": 5.856400000000004e-07,
+   "passed": true,
+   "note": "H^2 - C^2 P^2 = E^2"
+  },
+  {
+   "name": "Legendre term prep3 V/C=0.950",
+   "value": 0.7556447568525799,
+   "expected": 0.7556447578062062,
+   "abs_error": 9.536262890463831e-10,
+   "tolerance": 2.420000000000001e-07,
+   "passed": true,
+   "note": "H - PV = kE"
+  },
+  {
+   "name": "action reading prep3 V/C=0.950",
+   "value": 0.21999999972235934,
+   "expected": 0.22000000000000008,
+   "abs_error": 2.776407437288242e-10,
+   "tolerance": 1e-07,
+   "passed": true,
+   "note": "(H - PV)/(k n nu) = E/(n nu), the same at every V"
+  },
+  {
+   "name": "momentum_deriv E=1.0 V/C=0.00",
+   "value": 0.34602076124584774,
+   "expected": 0.34602076124567477,
+   "abs_error": 1.729727472365994e-13,
+   "tolerance": 1e-06,
+   "passed": true,
+   "note": "dP/dV = E/(C^2 k^3); E/C^2 at rest"
+  },
+  {
+   "name": "momentum_deriv E=1.0 V/C=0.60",
+   "value": 0.6758217993563244,
+   "expected": 0.6758217993079587,
+   "abs_error": 4.836564482246786e-11,
+   "tolerance": 1e-06,
+   "passed": true,
+   "note": "dP/dV = E/(C^2 k^3); E/C^2 at rest"
+  },
+  {
+   "name": "momentum_deriv E=1.0 V/C=0.80",
+   "value": 1.601947968851877,
+   "expected": 1.6019479687299776,
+   "abs_error": 1.2189937947937324e-10,
+   "tolerance": 1e-06,
+   "passed": true,
+   "note": "dP/dV = E/(C^2 k^3); E/C^2 at rest"
+  },
+  {
+   "name": "momentum_deriv E=2.5 V/C=0.00",
+   "value": 0.8650519031146197,
+   "expected": 0.8650519031141869,
+   "abs_error": 4.32764934998886e-13,
+   "tolerance": 1e-06,
+   "passed": true,
+   "note": "dP/dV = E/(C^2 k^3); E/C^2 at rest"
+  },
+  {
+   "name": "momentum_deriv E=2.5 V/C=0.60",
+   "value": 1.6895544983989743,
+   "expected": 1.689554498269897,
+   "abs_error": 1.2907741542278472e-10,
+   "tolerance": 1e-06,
+   "passed": true,
+   "note": "dP/dV = E/(C^2 k^3); E/C^2 at rest"
+  },
+  {
+   "name": "momentum_deriv E=2.5 V/C=0.80",
+   "value": 4.004869922031731,
+   "expected": 4.004869921824944,
+   "abs_error": 2.0678747603142256e-10,
+   "tolerance": 1e-06,
+   "passed": true,
+   "note": "dP/dV = E/(C^2 k^3); E/C^2 at rest"
+  },
+  {
+   "name": "finite_speed_tensor W/C=[0.6, 0.0, 0.0]",
+   "value": 1.5790546648020154e-10,
+   "expected": 0.0,
+   "abs_error": 1.5790546648020154e-10,
+   "tolerance": 1e-06,
+   "passed": true,
+   "note": "dP_i/dV_j = (E/(C^2 k)) delta_ij + (E/(C^4 k^3)) V_i V_j"
+  },
+  {
+   "name": "longitudinal W/C=[0.6, 0.0, 0.0]",
+   "value": 1.284061418527216,
+   "expected": 1.2840614186851216,
+   "abs_error": 1.5790568852480646e-10,
+   "tolerance": 1e-06,
+   "passed": true,
+   "note": "E/(C^2 k^3) along the motion"
+  },
+  {
+   "name": "transverse W/C=[0.6, 0.0, 0.0]",
+   "value": 0.8217993079586996,
+   "expected": 0.8217993079584777,
+   "abs_error": 2.219335826225688e-13,
+   "tolerance": 1e-06,
+   "passed": true,
+   "note": "E/(C^2 k) across the motion"
+  },
+  {
+   "name": "finite_speed_tensor W/C=[0.3, -0.5, 0.2]",
+   "value": 1.758371226401323e-10,
+   "expected": 0.0,
+   "abs_error": 1.758371226401323e-10,
+   "tolerance": 1e-06,
+   "passed": true,
+   "note": "dP_i/dV_j = (E/(C^2 k)) delta_ij + (E/(C^4 k^3)) V_i V_j"
+  },
+  {
+   "name": "longitudinal W/C=[0.3, -0.5, 0.2]",
+   "value": 1.3466918257166203,
+   "expected": 1.3466918255405846,
+   "abs_error": 1.7603563051693527e-10,
+   "tolerance": 1e-06,
+   "passed": true,
+   "note": "E/(C^2 k^3) along the motion"
+  },
+  {
+   "name": "transverse W/C=[0.3, -0.5, 0.2]",
+   "value": 0.8349489318646692,
+   "expected": 0.8349489318351626,
+   "abs_error": 2.950661937006771e-11,
+   "tolerance": 1e-06,
+   "passed": true,
+   "note": "E/(C^2 k) across the motion"
+  },
+  {
+   "name": "finite_speed_tensor W/C=[0.0, 0.0, 0.0]",
+   "value": 1.1379786002407855e-13,
+   "expected": 0.0,
+   "abs_error": 1.1379786002407855e-13,
+   "tolerance": 1e-06,
+   "passed": true,
+   "note": "dP_i/dV_j = (E/(C^2 k)) delta_ij + (E/(C^4 k^3)) V_i V_j"
+  },
+  {
+   "name": "two_speeds k^2 at 3C/5",
+   "value": "16/25",
+   "expected": "16/25",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "name": "two_speeds P at 3C/5",
+   "value": "35/34",
+   "expected": "35/34",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "name": "two_speeds H at 3C/5",
+   "value": "35/12",
+   "expected": "35/12",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "name": "two_speeds invariant at 3C/5",
+   "value": "49/9",
+   "expected": "49/9",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "name": "two_speeds H - PV at 3C/5",
+   "value": "28/15",
+   "expected": "28/15",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "name": "two_speeds dP/dV at 3C/5",
+   "value": "21875/13872",
+   "expected": "21875/13872",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "name": "two_speeds transverse at 3C/5",
+   "value": "875/867",
+   "expected": "875/867",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "name": "two_speeds at rest P, H, dP/dV",
+   "value": "(Fraction(0, 1), Fraction(7, 3), Fraction(700, 867))",
+   "expected": "(Fraction(0, 1), Fraction(7, 3), Fraction(700, 867))",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "name": "lab_rate t=-0.154",
+   "value": 0.502609998187084,
+   "expected": 0.502609998187084,
+   "abs_error": 0.0,
+   "tolerance": 1e-12,
+   "passed": true,
+   "note": "u(k t) = mode of rate k nu at t"
+  },
+  {
+   "name": "lab_rate t=-0.251",
+   "value": 0.07816493982196918,
+   "expected": 0.07816493982196918,
+   "abs_error": 0.0,
+   "tolerance": 1e-12,
+   "passed": true,
+   "note": "u(k t) = mode of rate k nu at t"
+  },
+  {
+   "name": "lab_rate t=-1.382",
+   "value": 0.22720195827750878,
+   "expected": 0.22720195827750855,
+   "abs_error": 2.220446049250313e-16,
+   "tolerance": 1e-12,
+   "passed": true,
+   "note": "u(k t) = mode of rate k nu at t"
+  },
+  {
+   "name": "lab_rate t=-1.896",
+   "value": -0.5206902139376018,
+   "expected": -0.5206902139376018,
+   "abs_error": 0.0,
+   "tolerance": 1e-12,
+   "passed": true,
+   "note": "u(k t) = mode of rate k nu at t"
+  },
+  {
+   "name": "lab_rate t=-0.562",
+   "value": -0.13271412130475854,
+   "expected": -0.13271412130475854,
+   "abs_error": 0.0,
+   "tolerance": 1e-12,
+   "passed": true,
+   "note": "u(k t) = mode of rate k nu at t"
+  },
+  {
+   "name": "redistributions_rank n=1",
+   "value": "(0, 1)",
+   "expected": "(0, 1)",
+   "passed": true,
+   "note": "dim ker = n - 1, rank with the total = n"
+  },
+  {
+   "name": "redistributions_rank n=2",
+   "value": "(1, 2)",
+   "expected": "(1, 2)",
+   "passed": true,
+   "note": "dim ker = n - 1, rank with the total = n"
+  },
+  {
+   "name": "redistributions_rank n=3",
+   "value": "(2, 3)",
+   "expected": "(2, 3)",
+   "passed": true,
+   "note": "dim ker = n - 1, rank with the total = n"
+  },
+  {
+   "name": "redistributions_rank n=4",
+   "value": "(3, 4)",
+   "expected": "(3, 4)",
+   "passed": true,
+   "note": "dim ker = n - 1, rank with the total = n"
+  },
+  {
+   "name": "redistributions_rank n=5",
+   "value": "(4, 5)",
+   "expected": "(4, 5)",
+   "passed": true,
+   "note": "dim ker = n - 1, rank with the total = n"
+  },
+  {
+   "name": "redistributions_rank n=6",
+   "value": "(5, 6)",
+   "expected": "(5, 6)",
+   "passed": true,
+   "note": "dim ker = n - 1, rank with the total = n"
+  },
+  {
+   "name": "redistributions_rank n=7",
+   "value": "(6, 7)",
+   "expected": "(6, 7)",
+   "passed": true,
+   "note": "dim ker = n - 1, rank with the total = n"
+  },
+  {
+   "name": "allocation_freedom n=4 trial=0 V/C=0.0",
+   "value": 0.0,
+   "expected": 0.0,
+   "abs_error": 0.0,
+   "tolerance": 1e-12,
+   "passed": true,
+   "note": "same centre momentum at every velocity for the same total"
+  },
+  {
+   "name": "allocation_freedom n=4 trial=0 V/C=0.6",
+   "value": 3.5027708815696506,
+   "expected": 3.5027708815696506,
+   "abs_error": 0.0,
+   "tolerance": 1e-12,
+   "passed": true,
+   "note": "same centre momentum at every velocity for the same total"
+  },
+  {
+   "name": "allocation_freedom n=6 trial=1 V/C=0.0",
+   "value": 0.0,
+   "expected": 0.0,
+   "abs_error": 0.0,
+   "tolerance": 1e-12,
+   "passed": true,
+   "note": "same centre momentum at every velocity for the same total"
+  },
+  {
+   "name": "allocation_freedom n=6 trial=1 V/C=0.6",
+   "value": 4.3047754847530335,
+   "expected": 4.3047754847530335,
+   "abs_error": 0.0,
+   "tolerance": 1e-12,
+   "passed": true,
+   "note": "same centre momentum at every velocity for the same total"
+  },
+  {
+   "name": "allocation_freedom n=2 trial=2 V/C=0.0",
+   "value": 0.0,
+   "expected": 0.0,
+   "abs_error": 0.0,
+   "tolerance": 1e-12,
+   "passed": true,
+   "note": "same centre momentum at every velocity for the same total"
+  },
+  {
+   "name": "allocation_freedom n=2 trial=2 V/C=0.6",
+   "value": 0.5685339692687409,
+   "expected": 0.5685339692687409,
+   "abs_error": 0.0,
+   "tolerance": 1e-12,
+   "passed": true,
+   "note": "same centre momentum at every velocity for the same total"
+  },
+  {
+   "name": "allocation_freedom n=6 trial=3 V/C=0.0",
+   "value": 0.0,
+   "expected": 0.0,
+   "abs_error": 0.0,
+   "tolerance": 1e-12,
+   "passed": true,
+   "note": "same centre momentum at every velocity for the same total"
+  },
+  {
+   "name": "allocation_freedom n=6 trial=3 V/C=0.6",
+   "value": 5.3552726418393615,
+   "expected": 5.3552726418393615,
+   "abs_error": 0.0,
+   "tolerance": 1e-12,
+   "passed": true,
+   "note": "same centre momentum at every velocity for the same total"
+  },
+  {
+   "name": "allocation_freedom n=5 trial=4 V/C=0.0",
+   "value": 0.0,
+   "expected": 0.0,
+   "abs_error": 0.0,
+   "tolerance": 1e-12,
+   "passed": true,
+   "note": "same centre momentum at every velocity for the same total"
+  },
+  {
+   "name": "allocation_freedom n=5 trial=4 V/C=0.6",
+   "value": 3.9428415714979956,
+   "expected": 3.9428415714979956,
+   "abs_error": 0.0,
+   "tolerance": 1e-12,
+   "passed": true,
+   "note": "same centre momentum at every velocity for the same total"
+  },
+  {
+   "name": "indicator_freedom",
+   "value": 4.0,
+   "expected": 4.0,
+   "abs_error": 0.0,
+   "tolerance": 1e-15,
+   "passed": true,
+   "note": "(1,0)(E0,x) and (1,1)(E0-x,x)"
+  },
+  {
+   "name": "inverse from H E=0.5 V/C=0.25",
+   "value": 0.49999999999999994,
+   "expected": 0.5,
+   "abs_error": 5.551115123125783e-17,
+   "tolerance": 1e-12,
+   "passed": true,
+   "note": "E = k H"
+  },
+  {
+   "name": "inverse from P E=0.5 V/C=0.25",
+   "value": 0.5,
+   "expected": 0.5,
+   "abs_error": 0.0,
+   "tolerance": 1e-12,
+   "passed": true,
+   "note": "E = C^2 k P/V"
+  },
+  {
+   "name": "impulse relation E=0.5 V/C=0.25",
+   "value": -5.898059818321144e-17,
+   "expected": 0.0,
+   "abs_error": 5.898059818321144e-17,
+   "tolerance": 1e-12,
+   "passed": true,
+   "note": "2EW + W^2 - C^2 I^2 = 0"
+  },
+  {
+   "name": "impulse inverse E=0.5 V/C=0.25",
+   "value": 0.5000000000000018,
+   "expected": 0.5,
+   "abs_error": 1.7763568394002505e-15,
+   "tolerance": 1e-10,
+   "passed": true,
+   "note": "E = (C^2 I^2 - W^2)/(2W)"
+  },
+  {
+   "name": "inverse from H E=0.5 V/C=-0.7",
+   "value": 0.5,
+   "expected": 0.5,
+   "abs_error": 0.0,
+   "tolerance": 1e-12,
+   "passed": true,
+   "note": "E = k H"
+  },
+  {
+   "name": "inverse from P E=0.5 V/C=-0.7",
+   "value": 0.5,
+   "expected": 0.5,
+   "abs_error": 0.0,
+   "tolerance": 1e-12,
+   "passed": true,
+   "note": "E = C^2 k P/V"
+  },
+  {
+   "name": "impulse relation E=0.5 V/C=-0.7",
+   "value": 1.1102230246251565e-16,
+   "expected": 0.0,
+   "abs_error": 1.1102230246251565e-16,
+   "tolerance": 1e-12,
+   "passed": true,
+   "note": "2EW + W^2 - C^2 I^2 = 0"
+  },
+  {
+   "name": "impulse inverse E=0.5 V/C=-0.7",
+   "value": 0.4999999999999997,
+   "expected": 0.5,
+   "abs_error": 2.7755575615628914e-16,
+   "tolerance": 1e-10,
+   "passed": true,
+   "note": "E = (C^2 I^2 - W^2)/(2W)"
+  },
+  {
+   "name": "inverse from the rest coefficient E=0.5",
+   "value": 0.5000000000002499,
+   "expected": 0.5,
+   "abs_error": 2.4991120284312274e-13,
+   "tolerance": 1e-08,
+   "passed": true,
+   "note": "E = C^2 dP/dV|0"
+  },
+  {
+   "name": "inverse from H E=3.0 V/C=0.25",
+   "value": 3.0,
+   "expected": 3.0,
+   "abs_error": 0.0,
+   "tolerance": 1e-12,
+   "passed": true,
+   "note": "E = k H"
+  },
+  {
+   "name": "inverse from P E=3.0 V/C=0.25",
+   "value": 3.0,
+   "expected": 3.0,
+   "abs_error": 0.0,
+   "tolerance": 1e-12,
+   "passed": true,
+   "note": "E = C^2 k P/V"
+  },
+  {
+   "name": "impulse relation E=3.0 V/C=0.25",
+   "value": 7.771561172376096e-16,
+   "expected": 0.0,
+   "abs_error": 7.771561172376096e-16,
+   "tolerance": 1e-12,
+   "passed": true,
+   "note": "2EW + W^2 - C^2 I^2 = 0"
+  },
+  {
+   "name": "impulse inverse E=3.0 V/C=0.25",
+   "value": 2.999999999999996,
+   "expected": 3.0,
+   "abs_error": 3.9968028886505635e-15,
+   "tolerance": 1e-10,
+   "passed": true,
+   "note": "E = (C^2 I^2 - W^2)/(2W)"
+  },
+  {
+   "name": "inverse from H E=3.0 V/C=-0.7",
+   "value": 3.0,
+   "expected": 3.0,
+   "abs_error": 0.0,
+   "tolerance": 1e-12,
+   "passed": true,
+   "note": "E = k H"
+  },
+  {
+   "name": "inverse from P E=3.0 V/C=-0.7",
+   "value": 3.0,
+   "expected": 3.0,
+   "abs_error": 0.0,
+   "tolerance": 1e-12,
+   "passed": true,
+   "note": "E = C^2 k P/V"
+  },
+  {
+   "name": "impulse relation E=3.0 V/C=-0.7",
+   "value": 0.0,
+   "expected": 0.0,
+   "abs_error": 0.0,
+   "tolerance": 1e-12,
+   "passed": true,
+   "note": "2EW + W^2 - C^2 I^2 = 0"
+  },
+  {
+   "name": "impulse inverse E=3.0 V/C=-0.7",
+   "value": 3.0,
+   "expected": 3.0,
+   "abs_error": 0.0,
+   "tolerance": 1e-10,
+   "passed": true,
+   "note": "E = (C^2 I^2 - W^2)/(2W)"
+  },
+  {
+   "name": "inverse from the rest coefficient E=3.0",
+   "value": 3.0000000000015006,
+   "expected": 3.0,
+   "abs_error": 1.5005774400833616e-12,
+   "tolerance": 1e-08,
+   "passed": true,
+   "note": "E = C^2 dP/dV|0"
+  },
+  {
+   "name": "mixed_response R1 at V=0.0C",
+   "value": 5.0,
+   "expected": 5.0,
+   "abs_error": 0.0,
+   "tolerance": 5e-11,
+   "passed": true,
+   "note": "one store on the clock, one off"
+  },
+  {
+   "name": "mixed_response R2 at V=0.0C",
+   "value": 5.0,
+   "expected": 5.0,
+   "abs_error": 0.0,
+   "tolerance": 1e-12,
+   "passed": true,
+   "note": "both on the clock"
+  },
+  {
+   "name": "mixed_response closed form at V=0.0C",
+   "value": 25.0,
+   "expected": 25.0,
+   "abs_error": 0.0,
+   "tolerance": 1e-10,
+   "passed": true,
+   "note": "E1^2 + 2 E1 E2/k + E2^2"
+  },
+  {
+   "name": "mixed_response R1 at V=0.9C",
+   "value": 6.366308825722124,
+   "expected": 6.3663088257,
+   "abs_error": 2.212363625631042e-11,
+   "tolerance": 5e-11,
+   "passed": true,
+   "note": "one store on the clock, one off"
+  },
+  {
+   "name": "mixed_response R2 at V=0.9C",
+   "value": 4.999999999999998,
+   "expected": 5.0,
+   "abs_error": 1.7763568394002505e-15,
+   "tolerance": 1e-12,
+   "passed": true,
+   "note": "both on the clock"
+  },
+  {
+   "name": "mixed_response closed form at V=0.9C",
+   "value": 40.52988806446741,
+   "expected": 40.529888064467414,
+   "abs_error": 7.105427357601002e-15,
+   "tolerance": 1e-10,
+   "passed": true,
+   "note": "E1^2 + 2 E1 E2/k + E2^2"
+  },
+  {
+   "name": "carried_stores_deriv V/C=0.3",
+   "value": 0.17465613111333766,
+   "expected": 0.17465613108229483,
+   "abs_error": 3.104283496924154e-11,
+   "tolerance": 1e-06,
+   "passed": true,
+   "note": "dL/dk = -sum chi_i E_i"
+  },
+  {
+   "name": "carried_centre_momentum V/C=0.3",
+   "value": -0.03230988950243084,
+   "expected": -0.032309889503662134,
+   "abs_error": 1.2312928454605299e-12,
+   "tolerance": 1e-05,
+   "passed": true,
+   "note": "dL/dV = (sum chi E) V/(C^2 k) at fixed laboratory velocities"
+  },
+  {
+   "name": "carried_stores_deriv V/C=0.0",
+   "value": 0.20111762083496743,
+   "expected": 0.2011176207401384,
+   "abs_error": 9.482903351454297e-11,
+   "tolerance": 1e-06,
+   "passed": true,
+   "note": "dL/dk = -sum chi_i E_i"
+  },
+  {
+   "name": "carried_centre_momentum V/C=0.0",
+   "value": 0.0,
+   "expected": -0.0,
+   "abs_error": 0.0,
+   "tolerance": 1e-05,
+   "passed": true,
+   "note": "dL/dV = (sum chi E) V/(C^2 k) at fixed laboratory velocities"
+  },
+  {
+   "name": "own_clock m=1.3 U=0.4",
+   "value": -0.8976562500401242,
+   "expected": -0.8976562499999998,
+   "abs_error": 4.012434828837286e-11,
+   "tolerance": 1e-08,
+   "passed": true,
+   "note": "partial_k L = -E0"
+  },
+  {
+   "name": "own_clock m=2.0 U=-1.1",
+   "value": 1.0688581314477474,
+   "expected": 1.0688581314878893,
+   "abs_error": 4.0141889812161935e-11,
+   "tolerance": 1e-08,
+   "passed": true,
+   "note": "partial_k L = -E0"
+  }
+ ]
+}

@@ -1,0 +1,315 @@
+{
+  "unit": "MIN-1",
+  "reviewer": "Claude, independent R(u)",
+  "date": "2026-11-30",
+  "protocol": "Iron Man protocol with G.1 and G.2 and the reviewer orientation (author's text, word for word, in the MIN-1 brief); rules 7 to 10; the six unfounded objections; standing notes on paper 1 and on statements known to be false; the 7 November 2026 Planck-anchor ruling; the obligation test; PHYSICS_FINAL_REVIEW_PROMPT.md audit text (Rule 1, Rule 2, three-layer boundary). One pass, author's audit text and independent check together.",
+  "files_read": [
+    {"path": "lean/patterns/reports/quarks/dispatch/MIN-1_codex_message.md", "role": "brief (same as Codex's)"},
+    {"path": "projects/design-engine-round-loop/PHYSICS_RULES.md"},
+    {"path": "projects/design-engine-round-loop/PREMISE_RULE.md"},
+    {"path": "projects/design-engine-round-loop/PHYSICS_KNOWN_FALSE.md"},
+    {"path": "projects/design-engine-round-loop/PHYSICS_FINAL_REVIEW_PROMPT.md"},
+    {"path": "Downloads/PHYSICS_Minimum_Collapse_Step_Full_Proof.md", "title": "Minimum Collapse Separation in M^{3,1}: Full conditional proof from successive-wave admissibility, 28 November 2026, v1.0", "sha256": "9875235ab8e9c032cb3b2e21db38c87e3a96d15b299185cd712fa96cd1bfba50", "read": "in full, read only"},
+    {"path": "Downloads/PHYSICS_Causal_Domain_Planck_Step_Proof.md", "title": "Minimum Collapse Step in an Accessible Region: Full proof with Planck's constant as the action anchor, 28 November 2026, v1.0", "sha256": "d116e7e18db81d11694a1f34decf9c06fe4a2a9446efef9af846b3f64562803b", "read": "in full, read only"},
+    {"path": "projects/github-ChrisBergstromBeamish/general-relativity/Bridge/Minimum-Collapse-Step/Minimum-Collapse-Step.md", "sha256": "3006f619cdc52041437e33f5aad116d5e7a5f4fb3e956eb160be2bcf4a5a21f7", "note": "identical to git show v2.8.0 of the same path"},
+    {"path": "wp47_four_part_sequence/appendices/II-granularity.md", "sections": "What admission passes to Collapse and to the minimum-step theorem (lines 544-603); CAL rows (lines 177, 222, 595, 661)"},
+    {"path": "wp47_four_part_sequence/appendices/II-collapse.md", "sections": "II-M, M-register, displacement theorem, Interface 1 and Interface 2 verdicts (lines 446-625)"},
+    {"path": "lean/patterns/minimum-scale/README.md"},
+    {"path": "lean/patterns/minimum-scale/MinimumScale.lean and MinimumScale/{Action,Bridge,Forms,Geometric,Pairing,Targets,Units}.lean"},
+    {"path": "lean/patterns/minimum-scale/reports/{sources_found.md,receipt.json,register.json,laws.json,gaps.json,numeric.json,check_numeric.py (header and I/O only, not run),axioms.txt,build.log,guard.json}", "note": "deps.json skipped as instructed; Axioms.lean coverage checked through axioms.txt"},
+    {"path": "PHYSICS_SPRINT_ONE_v0.1/wp39_second_paper/codex_engine/exchanges/min1/01/reply.md"},
+    {"path": "lean/patterns/collapse/collapse-from-observation/CollapseFromObservation/{Admission.lean (WholeTurn, wholeTurn_iff, wholeTurn_iff_nat, wholeTurn_pos_ge), TripsMath.lean (turnFactor, tripAvg, tendsto_tripAvg), TripsWholeTurn.lean (premise header, TripRoutes, WaveExists, TripPhase, wave_exists_iff_wholeTurn, returnRoutes)} and WHOLE_TURN.md (certification table)"},
+    {"path": "lean/patterns/Pilot/R/Algebra2.lean", "sections": "Pilot.Faithful.Q_SCALE_family_general statement"},
+    {"path": "lean/patterns/internal-wave-speed/InternalWaveSpeed/{Dispersion.lean (Mode, factor, eigenvalue, Dispersion, frequency_speedC), Identification.lean (size_partner)}"},
+    {"path": "lean/patterns/Patterns/Finite/Historical.lean", "sections": "oil_holdout, lithium_slopes, published_h, kappa_and_published_s, training_sQ"}
+  ],
+  "verdict": "PASS WITH EDITS",
+  "audit_text": {
+    "verdict": "PASS",
+    "layer1": "Layer 1 (conservation alone): no MIN-1 result is presented as following from conservation alone. The only conservation statement is the agreed I03-TIME input (README 'The author's setup'), quoted at its agreed conditional status; it concerns same-time compensation and decides no GR-specific feature. The separation theorems rest on stated mathematics plus named premises P1-P7 and A1-A8.",
+    "layer2": "Layer 2 (model premises and closures): P1-P7, A1-A8, LIFT (C-LIFT, C-DOMAIN), CAL, FORM, SIZE-S, SPEED-REG, VIB, PRIMITIVE-Q, ROUTE-TURN, TRIP-PHASE, EXIST-READING and CYCLE-Q are each labelled in register.json and laws.json and named in the receipt rows that use them. Two labels need correction (findings S3, S4). A5, c|k_j| <= omega_j, is labelled UNTRACED as a model premise and used only in the spatial term; it is not presented as a conservation consequence.",
+    "layer3": "Layer 3 (GR premises and comparisons): no GR equation, regularity condition, light-cone detector response or retarded propagation enters any proof. MS (34), whose forward-trajectory condition II-collapse labels OPL-0062 IMPORT from special relativity, is not used. The SI h and c enter only numerical conversion, labelled IMPORT (LIGHT-SI). Identifying the internal C with external light speed is fenced as the RP premise 2 clock/ruler comparison. Not yet fenced: A5 has the form of the special-relativistic spectral condition (four-wavevector inside the light cone) and is not named as such on the comparison side, and the observer scope of MS (26) is not stated against GR's single shared metric (finding S1)."
+  },
+  "findings": [
+    {
+      "id": "S1",
+      "severity": "should-fix",
+      "category": "gr-premise",
+      "location": "README.md, Appendix C, first paragraph (line 152); also reports/sources_found.md lines 60-61, receipt.json 'gr_premise', laws.json 'gr'",
+      "quote": "**GR premise touched by either separation theorem, the turn lattice or the unit algebra — none.** The calculations use one observer's positive rulers. They supply no cross-frame horizon identification.",
+      "issue": "Rule 8 asks for the premise of general relativity each result touches. No step uses a GR premise, and no horizon is identified across frames, but three results touch GR premises. (1) One metric shared by every observer, with lengths as frame-independent invariants: MS (26) is scoped to one observer's accessible class C(D,I) with that observer's own cap, and the source states that a common minimum for every observer and epoch is not derived. Each observer keeps its own floor and nothing merges them, the same structure as the step under attack. (2) The light-cone spectral condition: A5 is that condition on the external c; it is load-bearing for the spatial term and absent from the pure-time bound. (3) A body's history as a continuous curve with arbitrarily small displacements: on P1-P6 or A1-A7, successive collapse configurations of one particle have a positive least displacement.",
+      "evidence": "MS §6.3 table: 'The same positive minimum applies to every observer and every epoch. | Not derived. The cap and admissible class may depend on observer and comparison interval.' MS §3.2 A5: '|k_j| <= omega_j/c ... Additional spatial bridge.' Lean: MinimumScale.MS.Packet.pure_time has no A5 hypothesis; packet_step and ms26 take hA5. Reviewer control computation: with |k| = 1e9 m^-1 >> omega/c the spatial bound (1-|A|)Qc/E = 3.0e-6 m fails at r = 1.57e-9 m, where |A| = 6e-17. A5 is load-bearing there. Geometric (34) and MS (26) give the positive least displacement.",
+      "proposed_edit": {
+        "old": "**GR premise touched by either separation theorem, the turn lattice or the unit algebra — none.** The calculations use one observer's positive rulers. They supply no cross-frame horizon identification.",
+        "new": "**GR premises touched.** No step uses a premise of general relativity, and no result identifies a horizon across frames. Three results touch its premises. (1) *One metric shared by every observer, with each length a frame-independent invariant.* MS (26) is scoped to one observer's accessible class, with that observer's own cap $E_D^{\\rm cap}$. The manuscript states that a common minimum for every observer and epoch is not derived (MS §6.3). Nothing in MIN-1 merges different observers' floors into one value. (2) *The light-cone spectral condition*, $c\\|\\mathbf k_j\\|\\le\\omega_j$ on the external light speed. It enters MS (25)–(26) only as A5 (UNTRACED), and only in the spatial term. `pure_time` needs no such condition. Timing an indexed mode and measuring its wavelength on independently registered rulers tests A5 for that mode. (3) *A body's history as a continuous curve with arbitrarily small displacements.* On P1–P6 or on A1–A7, successive collapse configurations of one particle have a positive least displacement. No observation supplied to MIN-1 decides between the two; the physical identifications G1–G5 come first. MS (34)'s forward-trajectory condition (OPL-0062, IMPORT from special relativity) is not used."
+      },
+      "weakens": false
+    },
+    {
+      "id": "S2",
+      "severity": "should-fix",
+      "category": "other",
+      "location": "README.md, Appendix C (after the GR paragraph)",
+      "quote": "## Appendix C. GR comparison and obligations",
+      "issue": "Iron Man item 5 asks that differences from established physics in any branch be recorded plainly in an appendix. Appendix C records only the GR comparison and the obligations. It leaves out the standard-quantum-theory, quantum-speed-limit, Planck-length and SI comparisons that the results invite. Each is a comparison only (IMPORT) and decides nothing.",
+      "evidence": "Iron Man protocol, reviewer orientation item 5. MS §2: 'It does not import a quantum measurement postulate, a time-energy uncertainty formula, a Hamiltonian operator, or a preassigned minimum tick.' MS (32): |Delta t| >= (1-eta)Q/E. Units table: action, speed and one vibration. The SI defining constants include h, c and the caesium-133 hyperfine frequency (NIST SP 330, already cited by MS §3.1 and LIGHT-SI).",
+      "proposed_edit": {
+        "old": "## Appendix C. GR comparison and obligations",
+        "new": "## Appendix C. GR comparison, differences from established physics, and obligations\n\n**Differences from established physics** (comparison only, IMPORT; they decide nothing). (1) Standard quantum theory sets no least displacement between one particle's successive collapse configurations. MS (26) and geometric (34) give one on their stated premises. (2) The pure-time bound $|\\Delta t|\\ge(1-\\eta)Q/E$ has the form of the standard quantum speed limits (Mandelstam–Tamm, Margolus–Levitin), which standard physics obtains from a Hamiltonian and Schrödinger evolution. MS obtains it from the mode-sum pairing with no Hamiltonian, commutator or uncertainty relation (MS §2). Its energy is the whole positive mode energy, with coefficient one in place of Margolus–Levitin's $\\pi/2$ on the mean energy above the ground level. (3) The standard Planck length $\\sqrt{\\hbar G/c^3}$ contains $G$. MIN-1's lengths are $\\hbar c/E_D^{\\rm cap}$ and the size of one registered vibration, and no $G$ enters. (4) The SI fixes its units by an action $h$, a speed $c$ and one measured vibration, the caesium-133 hyperfine frequency. The units table has the same three-anchor structure, with an indexed internal vibration of the particle's own standing wave as its third anchor."
+      },
+      "weakens": false
+    },
+    {
+      "id": "S3",
+      "severity": "should-fix",
+      "category": "label",
+      "location": "reports/register.json line 84 and reports/laws.json line 86 (premise A1)",
+      "quote": "\"id\": \"A1\",\n      \"label\": \"DERIVED\",",
+      "issue": "A1 carries the bare label DERIVED, which means shown step by step from the three objects and raw observations. A1 rests on C-LIFT and C-DOMAIN (UNTRACED) and on CAL. The statement field itself says 'Conditional on ...'. The brief, II-granularity's MS table and the README's own premise table all give A1 as Conditional. As it stands the machine-readable register overstates A1 (Iron Man 3).",
+      "evidence": "MS §3.2 A1: 'Retains G1's C-LIFT/C-DOMAIN and CAL.' II-granularity line 595: 'A1 | **Conditional** for spin on C-LIFT, C-DOMAIN, CAL'. README premise table: 'A1, GT G17–G21 | Conditional | DERIVED on UNTRACED C-LIFT and C-DOMAIN ...'. Brief: 'A1 Conditional, A2 Derived on its families, A3 to A7 UNTRACED, A8 a separate physical claim'.",
+      "proposed_edit": {
+        "old": "\"id\": \"A1\",\n      \"label\": \"DERIVED\",",
+        "new": "\"id\": \"A1\",\n      \"label\": \"Conditional (DERIVED on UNTRACED C-LIFT and C-DOMAIN, with the CAL anchor)\","
+      },
+      "weakens": false
+    },
+    {
+      "id": "S4",
+      "severity": "should-fix",
+      "category": "planck-anchor",
+      "location": "reports/register.json line 77 and reports/laws.json line 78 (CAL); README.md premise table, A1 row (line 135); receipt.json 'calibration_status'",
+      "quote": "\"id\": \"CAL\",\n      \"label\": \"IMPORT\",",
+      "issue": "The Planck anchor is stated as an anchor everywhere and is never called derived, proved or approximate, which is correct. Its premise label, however, is a single IMPORT. That follows II-collapse's M-register, but II-granularity's agreed register row OPL-0381 labels the identification s_*=hbar UNTRACED, so the two agreed appendices disagree. A single IMPORT also files the author's anchor under 'comes from standard physics'. II-collapse itself says that the SI definition, the physical identification s_*=hbar and the CE trigger value are three separate inputs. The register should carry those parts separately, with the ruling as the anchor. This leaves the anchor exactly as ruled and changes no claim.",
+      "evidence": "II-collapse M-register A1 row: 'CAL, s_*=hbar, is **IMPORT** as the retained physical calibration'; II-collapse after the table: 'The SI definition, the physical identification s_*=hbar, and the CE trigger value A_c=s_* are three separate inputs.' II-granularity line 661: '| OPL-0381, CAL | s_*=hbar for the identified elementary spin preparation. | UNTRACED | Physical match at its foundation; received as a calibration by downstream uses.' 7 November 2026 ruling: the floor is ANCHORED by Planck's constant.",
+      "proposed_edit": {
+        "old": "\"id\": \"CAL\",\n      \"label\": \"IMPORT\",\n      \"reference\": \"7 November 2026 standing ruling, MS §3.1, II-collapse M-register\",\n      \"statement\": \"Planck's constant anchors the smallest transition. In angular units the action scale s* equals h/(2π). The ruling supplies the calibration.\",",
+        "new": "\"id\": \"CAL\",\n      \"label\": \"HINT (the anchor: the author's 7 November 2026 standing ruling); value IMPORT (SI definition) and OBSERVED (Millikan 1913, 1916, with RED-M reductions); identification s*=ℏ for the elementary spin preparation UNTRACED (II-granularity OPL-0381; II-collapse M-register lists CAL as IMPORT)\",\n      \"reference\": \"7 November 2026 standing ruling, MS §3.1, II-collapse M-register, II-granularity OPL-0381\",\n      \"statement\": \"Planck's constant anchors the smallest transition. It is an anchor, not a derivation. In angular units the action scale s* equals h/(2π). The ruling supplies the calibration.\","
+      },
+      "weakens": false
+    },
+    {
+      "id": "S5",
+      "severity": "should-fix",
+      "category": "faithfulness",
+      "location": "README.md, Appendix D table (after row G8, line 165); reports/gaps.json",
+      "quote": "| G8. Correlated wave domain, msg_865 | Determines which waves must close on their own turns. | The whole may contain fractional or cancelling components. | Derive the supported whole and the turn made by each independently complete wave, then test isolated and joint preparations. |",
+      "issue": "The agreed II-collapse §II-M, which the brief names as an agreed restatement, records a stop that bears directly on the physical use of both bounds. A3 for CE's nontrivial reset stops at changed modal magnitudes at fixed event coordinates: the agreed collapse event changes the configuration at zero displacement. The CE wave passes the numerical A4 predicate only for eta >= 1/2 (minus branch) or eta >= sqrt3/2 (plus branch) and fails literal disjoint internal support. Appendix D does not log this stop. Iron Man 6 asks for every gap to be flagged. Logging it narrows no PROVED ON statement; it says where the physical application is not yet understood.",
+      "evidence": "II-collapse Interface 2: 'In the CE point lab the incoming and outgoing one-sided states have Delta T = Delta X = 0, ||b'-b||/sqrt Q = sqrt(2(1-sqrt p_sigma)) > 0 ... The actual CE wave passes the proposed numerical A4 predicate on the minus branch for eta >= 1/2 and on the plus branch for eta >= sqrt3/2. Both fail literal disjoint internal support.' M-change verdict: 'A3 for CE's nontrivial reset is **stopped at [changed modal magnitudes at fixed event coordinates]**.' Geometric §6.5 and §6.6 item 5 name the same need: 'Cover the actual collapse changes, rather than only fixed-profile translations.'",
+      "proposed_edit": {
+        "old": "| G8. Correlated wave domain, msg_865 | Determines which waves must close on their own turns. | The whole may contain fractional or cancelling components. | Derive the supported whole and the turn made by each independently complete wave, then test isolated and joint preparations. |",
+        "new": "| G8. Correlated wave domain, msg_865 | Determines which waves must close on their own turns. | The whole may contain fractional or cancelling components. | Derive the supported whole and the turn made by each independently complete wave, then test isolated and joint preparations. |\n| G9. The agreed CE event as a displacement, II-collapse Interface 2, geometric §6.5 | Decides whether MS (25)–(26) and the geometric bound apply to the agreed collapse event itself. | The agreed M-change verdict stops A3 for CE's nontrivial reset at changed modal magnitudes at fixed event coordinates: $\\Delta T=\\Delta\\mathbf X=0$ with $\\|b'-b\\|/\\sqrt Q=\\sqrt{2(1-\\sqrt{p_\\sigma})}>0$. The CE wave passes the numerical A4 predicate only for $\\eta\\ge1/2$ or $\\eta\\ge\\sqrt3/2$ by branch, and fails literal disjoint internal support. | Derive the physical comparison between the CE event's incoming and outgoing complete pattern, and the displacement bound or replacement bound it obeys (geometric (64)–(65) gives the form). |"
+      },
+      "weakens": false
+    },
+    {
+      "id": "S6",
+      "severity": "should-fix",
+      "category": "faithfulness",
+      "location": "README.md, 'Which action has a least positive value?', second paragraph (line 81)",
+      "quote": "The same selection holds for the equal-weight sum on signed trip counts $-N,\\dots,N-1$ in the limit.",
+      "issue": "This sentence is the unit's direct answer to msg_864 ('this twas derived from the wave function interferring with itself in thre past and future'). Read as the wave's returns before and after the comparison, the signed trip counts select the whole turns, with least positive action s on TRIP-1's premises. The README does not say that this is the msg_864 derivation. Codex's reply does ('The signed past/future trip averages select the same whole turns'). The reader is left with the STOPPED AT of the next paragraph as the visible answer, which leaves the result out in effect (rule 9). The Lean object is also the equal-weight mean, (sum)/2N, not the sum, which diverges at whole turns. The past/future reading of signed counts is an identification and must keep its label.",
+      "evidence": "Lean MinimumScale.Action.signedTripMean x N = (tripAvg x N + turnFactor(-x) * tripAvg(-x) N)/2 and signed_trip_limit: limit 1 if x is an integer, 0 otherwise. Docstring: 'Interpreting these formal trips as the two physical histories requires a registered cycle and phase.' TRIP-1 wave_exists_iff_wholeTurn; trip_least: IsLeast (tripReadings s) s.",
+      "proposed_edit": {
+        "old": "The same selection holds for the equal-weight sum on signed trip counts $-N,\\dots,N-1$ in the limit.",
+        "new": "The same selection holds for the equal-weight mean over signed trip counts $-N,\\dots,N-1$ in the limit. Read with negative counts as the wave's returns before the comparison and positive counts as its returns after it, this is the wave interfering with itself in the past and the future (msg_864). On TRIP-1's premises only whole turns survive, and the least positive action is $s$. Reading signed counts as past and future returns is an identification of the cycle (UNTRACED, with ROUTE-TURN and TRIP-DOMAIN)."
+      },
+      "weakens": false
+    },
+    {
+      "id": "S7",
+      "severity": "should-fix",
+      "category": "rule-of-physics",
+      "location": "README.md, premise table, rows P4 (line 133), P5-P7 (line 134) and A8 (line 142)",
+      "quote": "Physical admission goes to Chris.",
+      "issue": "Rule 10: never write that a rule is the author's to make; where a derivation stops, say what is not yet understood. 'Physical admission goes to Chris', 'Physical applications go to Chris' and 'A3–A8 go to Chris' read as the author deciding whether an admission condition is imposed. The intended meaning is the premise rule's disposition: on the law list for his review. The three cells also name 'Chris' while the rest of the public page says 'the author'. The P4 row should also name the HINT behind the formulation, msg_864 and msg_865, as TRIP-1 does for EXIST-READING.",
+      "evidence": "PHYSICS_RULES.md rule 10. README line 5 and elsewhere: 'the author'. msg_864: 'We needed a minimum distance in space and time so that the internal spaces of the particle didn't interfere with themselves.' msg_865: 'it can't interfere with itself in the past and future.' Other occurrences: line 134 'Physical applications go to Chris.'; line 142 'A3–A8 go to Chris outside the restricted derived cases.'",
+      "proposed_edit": {
+        "old": "Literal occupied exclusion or a specified threshold. Physical admission goes to Chris.",
+        "new": "Literal occupied exclusion or a specified threshold, the formal reading of msg_864 and msg_865 (HINT). On the law list for the author's review. Whether actual admission implies it is not yet understood: it needs the actual event comparison (G1, G9) or an observation that constrains it. [Same change at line 134: 'Physical applications go to Chris.' becomes 'On the law list for the author's review. Their physical source is not yet understood (G1, G2, G5).' At line 142: 'A3–A8 go to Chris outside the restricted derived cases.' becomes 'A3–A8 are on the law list for the author's review outside the restricted derived cases. What fixes them physically is not yet understood (G3–G5, G9).']"
+      },
+      "weakens": false
+    },
+    {
+      "id": "M1",
+      "severity": "minor",
+      "category": "overclaim",
+      "location": "README.md, 'What the two proofs establish', bold opening (line 30)",
+      "quote": "**The geometric manuscript proves a separation in all four directions. The published manuscript proves an observer-scoped displacement bound from a finite positive energy cap. Planck's constant anchors the action floor.**",
+      "issue": "The headline states both proofs without their premises. Both manuscripts call themselves conditional, and the paragraphs below carry PROVED ON. Iron Man 3: state the exact conditional status so that a critic cannot score on an unstated assumption.",
+      "evidence": "Geometric subtitle: 'Full conditional proof from successive-wave admissibility'. MS 'Result': 'This is a complete conditional theorem.'",
+      "proposed_edit": {
+        "old": "**The geometric manuscript proves a separation in all four directions. The published manuscript proves an observer-scoped displacement bound from a finite positive energy cap. Planck's constant anchors the action floor.**",
+        "new": "**The geometric manuscript proves, on its premises P1–P4, a separation in all four directions. The published manuscript proves, on A1–A7, an observer-scoped displacement bound from a finite positive energy cap. Planck's constant anchors the action floor.**"
+      },
+      "weakens": false
+    },
+    {
+      "id": "M2",
+      "severity": "minor",
+      "category": "lean-mismatch",
+      "location": "README.md lines 45, 69 and 125",
+      "quote": "The excluded sublevel of $a^TKa$ is therefore an ellipsoid.",
+      "issue": "Several statements sit in paragraphs that end with a list of Lean names, but no Lean theorem carries them. They should be attributed to their source. The ellipsoid rests on positive definiteness (manuscript §5.2), which is not formalized. The cancellation of phase contributions despite occupied overlap is MS (16). The window normalization is MS (45). The log-uncertainty propagation at line 125 is elementary first-order algebra but is linked to Units.lean. Everything else tagged PROVED or PROVED ON was checked against its Lean statement and matches (see lean_statement_check).",
+      "evidence": "No theorem in Geometric.lean states positive definiteness of K or an ellipsoid; excluded_near_zero gives an open neighbourhood (eventually in nhds 0). Pairing.lean has no theorem for |A| <= ∫|psi||psi_a| or for restricted-window norms. Units.lean has no derivative or uncertainty statement.",
+      "proposed_edit": {
+        "old": "The excluded sublevel of $a^TKa$ is therefore an ellipsoid.",
+        "new": "The excluded sublevel of $a^TKa$ is therefore an ellipsoid (manuscript §5.2, (15) and (23); positive definiteness is not formalized here, and `excluded_near_zero` carries the open neighbourhood). [Line 69: append '(MS (16) and (45); not formalized)' after 'cannot be assumed for a fixed observational window.' Line 125: append '(first-order propagation; not formalized)' after 'with covariances retained for correlated readings.']"
+      },
+      "weakens": false
+    },
+    {
+      "id": "M3",
+      "severity": "minor",
+      "category": "faithfulness",
+      "location": "README.md lines 47 and 69",
+      "quote": "P7 is the separate physical existence question.",
+      "issue": "Rule 9 counts leaving a result out. Several results the two manuscripts prove are not on the page. From the geometric manuscript: nonemptiness and closedness of {B <= eta} for every 0<eta<1, from B(a) -> 0 at infinity (§5.8); affine coordinate consistency (§5.10); the extension beyond translated copies (§6.5). From MS: the bounded-box counterexample, which shows that a boundary and Planck's constant alone fix no step ((37)-(40)); the bounded density and volume sufficient condition ((35)-(36)); the finite-domain profile route ((46)); and MS (34) with its imported trajectory condition, which MIN-1 rightly does not use and should say so.",
+      "evidence": "Geometric (38)-(40), (54)-(56), (64)-(65). MS (34)-(40), (46). The reviewer recomputed (37)-(40): n*t_n = L/(2c) for n = 1, 10, 100, so t_n -> 0.",
+      "proposed_edit": {
+        "old": "P7 is the separate physical existence question.",
+        "new": "P7 is the separate physical existence question. The manuscript also proves that for every $0<\\eta<1$ the passing set $\\{B\\le\\eta\\}$ is nonempty and closed, since $B(a)\\to0$ as $|a|\\to\\infty$ for every $L^2$ profile (§5.8; not formalized). It proves that $a^TKa$, with a ruler transformed alongside, is unchanged under affine coordinate changes (§5.10, (54)–(56); checked numerically here). It also proves that a general candidate with $\\|f-g_a\\|_2\\le L\\,d_h(a)$ obeys the same kind of bound (§6.5, (64)–(65)). [Line 69, after 'cannot be assumed for a fixed observational window.': 'The manuscript also shows that a fixed bounded domain at $Q=\\hbar$ admits phase zeros at $t_n=L/(2nc)\\to0$ as the positive energy grows (MS (37)–(40)), so a boundary and Planck's constant alone fix no step. Bounded density and volume suffice for a finite cap (MS (35)–(36)). A separate finite-domain profile route is MS (46). MS (34) adds a forward path $r\\le c\\Delta t$, which II-collapse labels OPL-0062, IMPORT from special relativity. MIN-1 does not use it.']"
+      },
+      "weakens": false
+    },
+    {
+      "id": "M4",
+      "severity": "minor",
+      "category": "label",
+      "location": "reports/sources_found.md line 31 (P4); reports/register.json and laws.json entries P4, P4b, A4",
+      "quote": "UNTRACED physical exclusion. The manuscript's attribution to the user does not trace this integral to his words.",
+      "issue": "UNTRACED is the right label for the integral formulation. The author's words behind it should still be named, as TRIP-1 does for EXIST-READING ('the author's sentence of msg_855 is the HINT behind it'). As written, the sentence reads as if the formulation had no tie to the author's words.",
+      "evidence": "Geometric §3 P4: 'The user's proposed new transition condition.' msg_864, msg_865 (HINT). TRIP-1 TripsWholeTurn.lean header on EXIST-READING.",
+      "proposed_edit": {
+        "old": "UNTRACED physical exclusion. The manuscript's attribution to the user does not trace this integral to his words.",
+        "new": "UNTRACED physical exclusion. HINT behind it: msg_864 ('so that the internal spaces of the particle didn't interfere with themselves') and msg_865 ('it can't interfere with itself in the past and future'). The integral $B(a)=0$ is the manuscript's formulation. [Add the same 'HINT behind it: msg_864, msg_865' to the statement of P4, P4b and A4 in register.json and laws.json.]"
+      },
+      "weakens": false
+    },
+    {
+      "id": "M5",
+      "severity": "minor",
+      "category": "faithfulness",
+      "location": "README.md, 'Measured action' (line 119)",
+      "quote": "The modern SI definition gives $\\hbar=6.62607015\\times10^{-34}/(2\\pi)$ J s.",
+      "issue": "The page gives the two historical values and the SI value without stating their difference. Iron Man 5 asks that differences be recorded plainly. Stating them neither weakens nor corrects the anchor; the ruling anchors the floor by Planck's constant.",
+      "evidence": "numeric.json: published_sQ 1.0454926408892946e-27, training_sQ 1.0458787229648874e-27, SI hbar 1.0545718176461565e-34 J s = 1.0545718176461565e-27 erg s. Ratios -0.861% and -0.824%. (1.05457182-1.04587872)/0.00568 = 1.53.",
+      "proposed_edit": {
+        "old": "The modern SI definition gives $\\hbar=6.62607015\\times10^{-34}/(2\\pi)$ J s.",
+        "new": "The modern SI definition gives $\\hbar=6.62607015\\times10^{-34}/(2\\pi)$ J s. The two historical routes lie below the SI value, by 0.86% (published charge) and by 0.82% (drops 1–57 with the sodium slope). The second is 1.5 times its stated propagated uncertainty."
+      },
+      "weakens": false
+    },
+    {
+      "id": "M6",
+      "severity": "minor",
+      "category": "faithfulness",
+      "location": "reports/sources_found.md line 22",
+      "quote": "The second proof cites the first and replaces its squared-gradient estimate with an estimate on the first positive frequency moment.",
+      "issue": "'Replaces' suggests the second proof supersedes the first. MS calls it an alternative conditional route, and neither theorem's physical premises are inferred from the other.",
+      "evidence": "MS §2: 'The earlier geometric proof used the squared derivatives of a normalized spacetime profile. This proof uses a different quantity'. MS §6.2: 'This provides an alternative conditional route; neither theorem's full physical premises are inferred from the other.'",
+      "proposed_edit": {
+        "old": "The second proof cites the first and replaces its squared-gradient estimate with an estimate on the first positive frequency moment.",
+        "new": "The second proof cites the first and gives an alternative conditional route: in place of the squared-gradient estimate it uses the first positive frequency moment (MS §2, §6.2)."
+      },
+      "weakens": false
+    },
+    {
+      "id": "M7",
+      "severity": "minor",
+      "category": "mechanical",
+      "location": "README.md line 103",
+      "quote": "**PROVED** for the frozen edition-1 observation predicate on its original premises,",
+      "issue": "The receipt and register mark this result (VIBRATION, observation_partner) PROVED ON CAL, FORM, SPEED-REG, VIB and LEDGER (LEDGER IMPORT). The README tag reads PROVED.",
+      "evidence": "receipt.json VIBRATION: status 'PROVED ON', premises ['CAL','FORM','SPEED-REG','VIB for fixing','LEDGER for the stronger partner']. Lean observation_partner takes hRows, hSpeed, hFloor, hK.",
+      "proposed_edit": {
+        "old": "**PROVED** for the frozen edition-1 observation predicate on its original premises,",
+        "new": "**PROVED ON** LEDGER and the original premises of the frozen edition-1 observation predicate,"
+      },
+      "weakens": false
+    },
+    {
+      "id": "M8",
+      "severity": "minor",
+      "category": "mechanical",
+      "location": "reports/guard.json ('root', 'srcDir'); reports/build.log (python runtime path)",
+      "quote": "\"root\": \"<producer copy root>\",",
+      "issue": "The public README links guard.json and build.log, and both carry absolute local user paths. guard.json's root is Codex's writable copy, not the real project. README.md itself contains no local path (check 12 passes).",
+      "evidence": "guard.json root and srcDir; build.log lines invoking the Codex runtime's python.exe by absolute path.",
+      "proposed_edit": {
+        "old": "\"root\": \"<producer copy root>\",",
+        "new": "\"root\": \"<producer copy root>\", [and the same for srcDir and the build.log interpreter path; if the guard was re-run in the real project, record that run]"
+      },
+      "weakens": false
+    },
+    {
+      "id": "M9",
+      "severity": "minor",
+      "category": "paper-1",
+      "location": "README.md premise table, TRIP-1 row (line 143)",
+      "quote": "IMPORT PAP1-1 summation",
+      "issue": "Paper 1 is not used anywhere. PAP1-1 is premise 1 of the all-paths run AP1, but on a public page 'PAP1' can be misread as a paper-1 item.",
+      "evidence": "TripsWholeTurn.lean header: 'AP1 labels its summing law PAP1-1 \"import, observed\"'.",
+      "proposed_edit": {
+        "old": "IMPORT PAP1-1 summation",
+        "new": "IMPORT PAP1-1 summation (premise 1 of the all-paths run AP1; not paper 1)"
+      },
+      "weakens": false
+    }
+  ],
+  "lean_statement_check": {
+    "result": "Every PROVED and PROVED ON tag in README.md, receipt.json and register.json names Lean theorems whose statements match: the named hypotheses are present, none is hidden, and no claim is stronger than the theorem. Where Lean is more general than the README (geometric_bound and excluded need no nonnegativity or eta<1; ruler_floor needs the tensor bound only at the tested displacement), the README claim follows by specialization. The exceptions are the unformalized statements of M2 and the tag of M7.",
+    "items": [
+      "GEO: geometric_bound (H1 f g, ||f||=1 => 2(1-overlap f a) <= quad g a); literal_separation (overlap = 0 => 2 <= quad); excluded (overlap <= eta => 2(1-eta) <= quad); axis_separation (Pi.single i z, any sign); overlap_neg; nonoverlap_iff (needs a.e. nonnegativity, as README says); of_component_limits and tensor_integral make K the integral of the H1 derivative limits. H1 is the closure of smooth compactly supported profiles in the value and derivative norms, the manuscript's (2).",
+      "RULER: ruler_floor is the pointwise form (quad g a <= Lambda^2 d^2, d >= 0); applied to each member of the class it gives geometric (34). attained_on_closed_set: R a linear equivalence to Euclidean 4-space (positive ruler), S closed, nonempty, admitted with eta<1 => attained positive minimum. Nonemptiness is a hypothesis, as README says. excluded_near_zero: an open neighbourhood of zero is excluded.",
+      "MS25: packet_step (c>0, Q>0, E>0, A4, A5 => (1-eta)Qc/E <= ||x||+c|t|); A2 is built into Packet (nonneg omega, integrable action and energy); A3 is the definition of pairing, and canonical_pairing proves equivalence with the published Q^-1 sum of conj(b) b'. counting_pairing gives the published sum on countable families. pure_time has no A5. common_frequency: ||pairing 0 t|| = 1.",
+      "MS26: ms26 takes A1 exactly as published (exists n in N+, Q = n s), A4, A5, A6 (0<E<=cap), A7 (eta<=eta_max<1); uniform_floor uses only s <= Q. observer_class quantifies over the accepted set with cap and eta_max outside. euclidean_step gives MS (29). s is generic; s = hbar is the CAL anchor, not a Lean step.",
+      "FREE-ACTION: rescaled_comparison and smaller_action_same_pairing (d>0, every x, t).",
+      "GT/TRIP: least_sector, action_difference, trip_least, unit_from_common_floor (identification hypothesis hsame explicit), calibrated_packet (J = Q and s = hbar explicit), step_from_trips, trip_scale, signed_trip_limit (a mean, not a sum: see S6). These use the certified TRIP-1 names wholeTurn_iff, wholeTurn_pos_ge, wholeTurn_iff_nat, wave_exists_iff_wholeTurn, tendsto_tripAvg and turnFactor lemmas.",
+      "FORMS: dispersion_iff, form_symmetry, shape_symmetry, amplitude_symmetry, electric_symmetry (Pilot Q_SCALE_family_general at lL = lv = d, lalpha = 1/(d u^2), lkappa = ls = 1; amplitude factor sqrt(ls/(lalpha lv)) = u; En factor ls lv/lL = 1). The README's seven-row f table matches InternalWaveSpeed.Mode.factor exactly.",
+      "UNITS: classify, scale_orbit, unfixed_length, reading_inverse, three_anchors (exists unique), indexed_vibration (period factor 2pi/f, energy factor n f).",
+      "MILLIKAN: millikan_inverse (Delta = kappa sQ, S = 600pi/kappa => sQ = (Delta S/300)/(2pi)); millikan_training = Historical.training_sQ.2.2; millikan_action = published_h with kappa_and_published_s.2.2. The holdouts and the propagated uncertainty quoted on the page are the certified Historical.oil_holdout, lithium_slopes and propagated_uncertainties.",
+      "Axioms: axioms.txt has 70 printouts, all [propext, Classical.choice, Quot.sound]; each of the 68 authored theorems has its own printout; no sorry, admit, native_decide or axiom declaration in the unit's modules. Targets.lean holds 6 definitions and no theorem."
+    ]
+  },
+  "recomputations": [
+    {"item": "7(a) 2[1-B(a)] <= a^T K a, rotated anisotropic Gaussian with cross terms", "route": "Reviewer's own analytic route: f = C exp(-X^T M X/4), B(a) = exp(-a^T M a/8) by completing the square, K = M/4 from grad f = -(1/2) M X f; 2000 random positive-definite M and displacements; a 2D grid quadrature cross-check of K and B.", "result": "max(lhs-rhs) = -1.40e-9 (never violated); grid K vs M/4: 1.0e-4 (finite-difference error); grid B vs exact: 4.1e-15", "agrees": true},
+    {"item": "7(a) 4D product of tent profiles, widths (0.3, 0.9, 1.4, 2.0)", "route": "Exact piecewise Gauss-Legendre overlap per axis, K = diag(3/w^2); 3000 displacements", "result": "max(lhs-rhs) = -4.3e-6; smallest a^T K a on literal nonoverlap = 13.37 >= 2 (12 expected from |a_A| >= 2 w_A)", "agrees": true},
+    {"item": "7(a) non-product compact profile, 2D radial bump (1-r^2)^2", "route": "Grid quadrature of K and of B under 300 grid shifts", "result": "K = 3.3331 I; max(lhs-rhs) = -0.0036; smallest a^T K a on nonoverlap = 13.36 >= 2", "agrees": true},
+    {"item": "7(b) MS (25) from A = sum p_j e^{i theta_j}", "route": "20000 random families in SI units (omega 1e12-1e17 rad/s, Q = n hbar, wavevectors with c|k| <= omega), eta = |A|", "result": "max relative excess of (1-eta)Qc/E over r+c|dt| = -0.357 (never violated)", "agrees": true},
+    {"item": "7(b) MS (26) and MS (29) with A1-A7", "route": "Same families with eta_max >= |A| and E_cap >= E", "result": "max relative excess -0.710 (26) and -0.716 (29)", "agrees": true},
+    {"item": "7(b) control: A5 load-bearing for the spatial term", "route": "Two modes omega = 1e14 rad/s, k = +-1e9 m^-1 (|k| >> omega/c), pure space shift x = pi/(2k)", "result": "|A| = 6.1e-17 at r = 1.57e-9 m, while (1-|A|)Qc/E = 3.0e-6 m: the bound fails without A5", "agrees": true},
+    {"item": "7(b) pure time needs no A5", "route": "5000 random families, arbitrary k", "result": "max relative excess -0.295", "agrees": true},
+    {"item": "7(b) MS (37)-(43)", "route": "Direct evaluation", "result": "two-mode zero residual 6.1e-17, exact/bound = pi; bounded box: n*t_n = L/(2c) for n = 1, 10, 100 (t_n -> 0)", "agrees": true},
+    {"item": "7(b) MS (47) numerators", "route": "SI h/(2pi) times c", "result": "hbar c = 3.1615267735e-26 J m; hbar c/sqrt2 = 2.2355370204e-26 J m", "agrees": true},
+    {"item": "7(c) units table and inverses", "route": "Exact rational arithmetic (fractions), 2pi kept as a free rational factor tau: E T = s, L/T = C; (dL, dT, E/d) for d in {1/3, 2, 17/5}; length L = y/f_L; period y = (tau/f) T with omega = f C/L gives L = C y/f_T; pure-mode energy n s omega = (n f) E_0 gives L = f_E s C/y", "result": "all identities exact; first-order d log L/d log y = +1 (length), +1 (period), -1 (energy), as README states", "agrees": true},
+    {"item": "7(d) compact sine packet L = (0.8, 1.1, 1.7, 2.3)", "route": "Closed form (46) against composite Simpson quadrature; positivity of B below each width; random search of 200000 points inside radius 0.8; witness (0.8,0,0,0)", "result": "formula vs Simpson 3.3e-16; B > 0 for d < L (near d = L, B ~ pi^2 eps^3/3 > 0); exact attained minimum 0.8; no nonoverlap point inside 0.8; guaranteed bound sqrt(2/lambda_max) = sqrt2*0.8/pi = 0.3601265264628425", "agrees": true},
+    {"item": "Release v2.8.0 versus the second manuscript", "route": "diff of the two files; git show v2.8.0 of the published path; sha256", "result": "only lines 119-122 (the four reference entries of §4) differ; v2.8.0 file sha256 3006f619...a21f7 equals sources_found.md", "agrees": true},
+    {"item": "Millikan routes versus SI hbar", "route": "numeric.json values against SI h/(2pi) in erg s", "result": "published-charge route -0.861%, training route -0.824% (1.53 times the stated 0.00568e-27 uncertainty)", "agrees": true}
+  ],
+  "planck_anchor_check": "PASS, with the label correction S4. Every mention of hbar, h, CAL or the floor states Planck's constant as an anchor and never as proved or derived: README line 30 ('Planck's constant anchors the action floor'), line 79 ('The 7 November standing ruling fixes s_*=hbar by CAL, the Planck anchor'), lines 107-117 (units at s = hbar), line 119 (SI definition); receipt calibration_status ('The 7 November ruling anchors the floor by Planck's constant'); register and laws CAL ('Planck's constant anchors the smallest transition ... The ruling supplies the calibration'; disposition 'standing anchor'); sources_found line 52; Action.lean and Units.lean docstrings. In Lean, s is a generic positive constant, and s = hbar enters only as the explicit hypothesis hcal or the identification hsame (unit_from_common_floor, calibrated_packet, step_from_trips). 'Forces s = hbar' in the TRIP receipt row is the arithmetic of that identification, not a derivation of hbar. Nowhere is the anchor weakened, dismissed or 'corrected' (no 'similar to Planck's constant'). Only the single IMPORT label is off: it follows II-collapse but disagrees with II-granularity OPL-0381 and leaves out the ruling's anchor status.",
+  "paper1_check": "PASS. No file of the unit uses 'Why Is It Impossible to Escape from a Black Hole?', its Appendix A, the Photon Thought Experiment or 'Do All Frames of Reference Have the Same Yardstick' as source, premise, constraint or judge, and none brings in their formulas, tables or axioms. 'RP premise 2' refers to the second paper. 'AP1' and 'PAP1-1' are the all-paths run, not paper 1 (clarity edit M9).",
+  "premise_label_check": "Each premise and law in register.json and laws.json carries one of the six labels, and laws.json gives each a disposition. Against the sources: P1-P7 match geometric §3 (UNTRACED as physical identifications; the manuscript gives P1 as the proof's domain, P2 as 'Not yet derived for the project's full-history wave', P4 as 'The user's proposed new transition condition', P6 as 'Must be supplied by the model', P7 as existence). A2-A8 match MS §3.2 and II-granularity's MS table (A2 derived on the specified free families, A3-A7 UNTRACED generally, A8 separate). Corrections needed: A1 is labelled bare DERIVED in register and laws, but should be Conditional, as in the README, II-granularity and the brief (S3); CAL is a single IMPORT where II-granularity says UNTRACED and the ruling makes it an anchor (S4); P4, P4b and A4 should name the HINT behind them (M4). TRIP-1 premises carry TRIP-1's own labels (ANCHOR-EXT OBSERVED provisional, PAP1-1 IMPORT, ROUTE-TURN, TRIP-PHASE, EXIST-READING UNTRACED). Millikan OBS-M OBSERVED with RED-M IMPORT (Stokes drag with slip and the stopping-work relation are reductions) is correct. No result rests on an unlabelled law. The law list is complete for the premises the Lean theorems take as hypotheses.",
+  "rule_of_physics_check": "No text offers a rule of physics to be imposed or adopted, and the manuscripts' 'proposed collapse rule' and 'admissibility rule' wording is not carried into the unit. Where derivations stop, Appendix D says what is required. Three premise-table cells ('Physical admission goes to Chris', 'Physical applications go to Chris', 'A3–A8 go to Chris') read as the author deciding an admission condition; S7 rewrites them as law-list dispositions that say what is not yet understood.",
+  "terminology_check": "PASS. No 'mass', no field as a thing, no 'fit' or 'tune', no 'parameters', no 'pull', no flux, no 'stage'; 'record' appears only inside the msg_714 quotation. 'field' appears only as the Lean tactic field_simp. 'Chris' appears in three public-page cells where the page otherwise says 'the author' (fixed by S7).",
+  "faithfulness": {
+    "geometric_source": "Faithful in its main line. P1-P7 are given as the manuscript states them. The tensor inequality (20), literal (21) and threshold (22) bounds, the axis bounds (25)-(26), the ruler theorem (33)-(36), attainment on a nonempty closed set (§5.8), the sine packet (exact minimum min L_A and guaranteed bound sqrt2 min L_A/pi), the Gaussian (61), the dilation counterexample (57)-(59, in G2), the infinite whole-time G24 norm (6) and the persistent-profile result (63, in gaps.json G1) are all represented. The manuscript's own statement that no unconditional universal physical length is derived is kept. Omitted: nonemptiness of {B <= eta} for 0<eta<1 (§5.8), coordinate consistency (§5.10) and the §6.5 extension (M3). The headline omits the premises (M1).",
+    "accessible_region_source": "Faithful in its main line. A1-A8 are given at the manuscript's and II-granularity's strength (except the register's A1 label, S3). The chain (8)-(29) is formalized exactly, with pure time (32), the common-frequency case (§4), the same-pairing support implication (16) and the window caution (45) stated. The manuscript's observer scope (§6.3: no common minimum for every observer and epoch) is carried by observer_class but not stated on the page (used in S1). Omitted: (34) with its imported trajectory condition, (35)-(36), the bounded-box counterexample (37)-(40) and (46) (M3). The relation between the two manuscripts is correct except for 'replaces' (M6). The agreed II-collapse stop on the CE reset is missing from Appendix D (S5).",
+    "release_comparison": "Confirmed. The local Bridge/Minimum-Collapse-Step/Minimum-Collapse-Step.md equals git show v2.8.0 of that path (sha256 3006f619cdc52041437e33f5aad116d5e7a5f4fb3e956eb160be2bcf4a5a21f7). A diff against the Downloads manuscript (sha256 d116e7e1...803b) differs only at lines 119-122, the four reference entries of §4: three links changed to published pages or 'not published' notes. Header, equations, premise register, examples and code are identical."
+  },
+  "gr_premises_touched": [
+    {"premise": "One metric shared by every observer, with each physical length a frame-independent invariant (general covariance; a single minimum length would be one invariant of that metric).", "result": "MS (26), observer_class", "math_or_observation": "MS (26) quantifies over one observer's class C(D,I) with that observer's own cap E_D^cap; MS §6.3: a common minimum for every observer and epoch is 'Not derived'. No step merges different observers' floors into one value, the same structure as the step under attack (each frame's own value, not merged). No observation supplied to MIN-1 decides it."},
+    {"premise": "The special-relativistic spectral condition: every mode's wavevector satisfies c|k| <= omega for the external light speed (local Lorentz invariance in GR).", "result": "MS (25)-(26) spatial term, through A5", "math_or_observation": "A5 is UNTRACED in this framework and load-bearing only for the spatial term (reviewer control computation: the bound fails without it). The pure-time bound (32), Lean pure_time, needs no such condition. Observation that bears on it: an indexed mode timed and its wavelength measured on independently registered rulers (README Appendix C's own test)."},
+    {"premise": "A body's history is a continuous timelike curve, so displacements between its successive positions can be arbitrarily small.", "result": "Geometric (34) and MS (26)", "math_or_observation": "On P1-P6, or on A1-A7, successive collapse configurations of one particle have a positive least displacement. The physical identifications G1-G5 (and G9 of S5) come before any observation can decide. No observation is supplied."}
+  ],
+  "obligations_not_required": [
+    {"obligation": "Measure the step by GR's indefinite spacetime interval of one shared metric.", "source": "GR's metric premise; the sources instead use declared positive comparison distances (geometric P5, (28); MS (2)).", "status": "Not shown to follow from the conservation laws; no claim narrowed."},
+    {"obligation": "One minimum step common to every observer and every epoch.", "source": "GR's single shared metric and frame-invariant lengths (Lorentz invariance of a minimum length).", "status": "MS §6.3 says not derived; not proved from conservation; no claim narrowed."},
+    {"obligation": "Each accepted step lies on a forward light-cone path r <= c dt.", "source": "Special relativity (II-collapse OPL-0062, IMPORT; MS (34)).", "status": "Not proved from conservation; correctly not used by MIN-1."},
+    {"obligation": "An actual successor must be exhibited before the lower bound stands.", "source": "Geometric P7 wording ('an empty set of successors is not a successful collapse model').", "status": "The bounds quantify over accepted transitions; existence is separate (A8, P7, G5). Not from conservation; no claim narrowed."},
+    {"obligation": "Each internal space's wave must be read directly by itself to fix its size.", "source": "Single-observable measurement picture (the session's earlier electric stop quoted in msg_856).", "status": "The README's third-anchor test lets a probe's calibrated change supply the reading (msg_856). Not from conservation; no claim narrowed."},
+    {"obligation": "Already listed by the unit (laws.json obligations_not_required), confirmed: propagation of the complete update at a finite speed; a wall or energy cap inferred solely from a causal boundary; independent closing of every component of a correlated whole; one quantum per coherent component.", "source": "As in laws.json obligation_provenance.", "status": "Confirmed not required."}
+  ],
+  "unfounded_objections_check": "None of the six unfounded objections is raised or relied on. The unit treats no agreement with GR as a result (1). It requires no change to move at light speed: Appendix C says conservation supplies no obligation to propagate the complete update at that speed, and MS (34) is unused (2). It makes no horizon identification (3). It needs no frame at rest, since one observer's rulers suffice (4). It narrows no claim because a premise is not derived from conservation; the premises are stated and labelled (5). It uses no Einstein-equation linearity argument (6). The reviewer raises none of them either.",
+  "known_false_check": "No statement of PHYSICS_KNOWN_FALSE.md (U-1, U-2) is set out to be proved, used or implied.",
+  "summary": "PASS WITH EDITS: 0 blocking, 7 should-fix, 9 minor. The Lean faithfully carries both manuscripts' chains: the geometric tensor bound and its ruler and attainment forms on P1-P6, and MS (25), (26), (29) and pure time on A1-A7, with an observer-class theorem. It also carries the whole-turn least action, the TRIP-1 link (s = hbar only through an explicit identification) and the full units algebra: two anchors leave one length scale free, and one registered vibration fixes all three units. Statements match their Lean theorems, the axioms are standard, my independent recomputations agree on every item, and the release claim is exact. The Planck anchor is always an anchor, never derived and never weakened. Paper 1 is unused, the terminology is clean, and the audit text passes. The edits name the GR premises the results touch instead of 'none' (observer-scoped floor against one shared metric; A5 as the light-cone spectral condition; continuous history) (S1). They add the differences from established physics to Appendix C (S2), correct the A1 and CAL labels (S3, S4), log the agreed II-collapse stop on the CE reset (S5) and state that the signed-trip mean is the msg_864 past-and-future self-interference result, with its identification labelled (S6). They also replace 'goes to Chris' with law-list dispositions that say what is not yet understood (S7), plus nine minor attribution, omission and mechanical fixes. No proposed edit weakens any result."
+}

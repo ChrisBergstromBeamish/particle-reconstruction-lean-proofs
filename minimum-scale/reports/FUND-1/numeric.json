@@ -1,0 +1,103 @@
+{
+  "unit": "FUND-1",
+  "status": "PASS",
+  "units": {
+    "exact_inverses": 243,
+    "two_anchor_partners": 2187,
+    "by_channel_then_omitted": [
+      [
+        243,
+        243,
+        243
+      ],
+      [
+        243,
+        243,
+        243
+      ],
+      [
+        243,
+        243,
+        243
+      ]
+    ],
+    "fixed_action_and_speed_orbits": 81
+  },
+  "ratios": {
+    "exact_ratio_comparisons": 405,
+    "absent_at_both_points": 135
+  },
+  "modes": {
+    "form_cases": 216,
+    "positive_periods": 189,
+    "zero_frequency_cases": 27,
+    "tagged_readings": 567,
+    "actions_below_proposed_bound": 5
+  },
+  "pilot": {
+    "historical_rank": 3,
+    "full_rank": 27,
+    "rank_without_each_candidate": [
+      26,
+      26,
+      26,
+      26,
+      26,
+      26,
+      26,
+      26,
+      26,
+      26,
+      26,
+      26,
+      26,
+      26,
+      26,
+      26,
+      26,
+      26,
+      26,
+      26,
+      26,
+      26,
+      26,
+      26
+    ],
+    "constant_partners": [
+      "LQ",
+      "vQ",
+      "αQ",
+      "aC",
+      "νC",
+      "MC",
+      "LF",
+      "vF",
+      "IF",
+      "ΩS",
+      "sS",
+      "aI",
+      "vI",
+      "κI",
+      "C",
+      "aG",
+      "vG",
+      "κG",
+      "lamG",
+      "RE",
+      "cE",
+      "κE",
+      "g",
+      "η"
+    ]
+  },
+  "frozen": {
+    "individual_beat_rates_rad_per_ns": {
+      "K": "529/100",
+      "D": "529/50",
+      "Bd": "12696/25",
+      "Bs": "888191/50"
+    },
+    "same_C_double_speed_pairs": 4
+  },
+  "scope": "Arithmetic witnesses and matrix ranks. Universal claims are checked in Lean."
+}

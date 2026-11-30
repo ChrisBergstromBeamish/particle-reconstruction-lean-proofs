@@ -1,0 +1,211 @@
+{
+  "unit": "SPEED-2",
+  "laws": [
+    {
+      "id": "UNIT-C",
+      "label": "HINT",
+      "reference": "msg_872, 30 November 2026",
+      "statement": "The author's words (msg_872): “C can be the units that all speed is expressed as.” The mathematical coordinate is defined for every positive C.",
+      "what_rests_on_it": "Choice of units in all claims. The numerical identities hold for each positive C.",
+      "disposition": "Search direction or unit choice. Conditional where the internal equality is explicitly tested. The author's words supply no proof."
+    },
+    {
+      "id": "ZERO",
+      "label": "HINT",
+      "reference": "msgs_723–725, 28 November 2026",
+      "statement": "The author's words (msgs_723–725): “There's no requirement to have frames of rest for the math to work.” The rest of this row is Codex's reading for this unit (its wording, UNTRACED, and nothing rests on it): the zero of a reading is relative to the reader, and S2-ZERO quantifies over any family of readings.",
+      "what_rests_on_it": "Orientation for S2-ZERO. No physical zero-speed preparation is needed.",
+      "disposition": "Search direction or unit choice. Conditional where the internal equality is explicitly tested. The author's words supply no proof."
+    },
+    {
+      "id": "SPEED-C",
+      "label": "HINT",
+      "reference": "msg_860, 30 November 2026. SPEED-1, InternalWaveSpeed.SpeedC in Dispersion.lean.",
+      "statement": "The common internal speed v=C is the hypothesis tested by the common-speed witness. It also gives the MIN-1 period and energy factors when using that branch.",
+      "what_rests_on_it": "Common-speed test in S2-ROWS and the optional MIN-1 indexed common-speed factors in S2-UNITS.",
+      "disposition": "Search direction or unit choice. Conditional where the internal equality is explicitly tested. The author's words supply no proof."
+    },
+    {
+      "id": "FORMS",
+      "label": "UNTRACED",
+      "reference": "SPEED-1 Dispersion.lean, Mode.factor, Mode.domain, Dispersion. Inertia/Patterns.md §M, IP1/IP2/IP4.",
+      "statement": "The selected Form gives ω²=v²λ/r² on one space with its own clock. The gravity factor F is positive. The inertia Form identifies the carried store to which (2) applies.",
+      "what_rests_on_it": "S2-FORMS and the physical inertia store selected in S2-INERTIA and S2-BOUNDARY.",
+      "disposition": "Physical premise for the author's law list at the stated provenance. Conditional wherever used."
+    },
+    {
+      "id": "SIZE-S",
+      "label": "UNTRACED",
+      "reference": "SPEED-1 Dispersion.lean, rate_radius. Identification.lean, logSize.",
+      "statement": "Physical ruler interpretation of spin's effective radius C/Ω. The numerical change of its log coordinate holds algebraically.",
+      "what_rests_on_it": "Physical spin ruler in S2-FORMS. The effective length changes units without this identification.",
+      "disposition": "Physical premise for the author's law list at the stated provenance. Conditional wherever used."
+    },
+    {
+      "id": "HIST",
+      "label": "IMPORT",
+      "reference": "Quarks.Core.Evidence.Obs.anchor, Row.anchorValue and SPEED-1 anchor_readings",
+      "statement": "Historical oil, stopping-potential and torsion-arm reductions compared in their published instrument units.",
+      "what_rests_on_it": "Historical reduction portion of the edition 1 witness in S2-ROWS.",
+      "disposition": "Physical premise for the author's law list at the stated provenance. Conditional wherever used."
+    },
+    {
+      "id": "WINDOWS",
+      "label": "IMPORT",
+      "reference": "Quarks.Core.Evidence.Row.mesonWindow and observations.json, WINDOW-K/D/Bd/Bs. MX-P05 in the flavour construction.",
+      "statement": "Four evaluated windows in rad/ns and the laboratory clock conversion. They enter as evaluated constraints on the source domain.",
+      "what_rests_on_it": "Meson-row interpretation and edition 1 witness in S2-ROWS.",
+      "disposition": "Physical premise for the author's law list at the stated provenance. Conditional wherever used."
+    },
+    {
+      "id": "MAPS",
+      "label": "UNTRACED",
+      "reference": "Quarks.Core.Evidence.holds and SPEED-1 seed_agrees. MX-P06, electric P5, spin-sector identification and OP02-E3 inventory.",
+      "statement": "The source maps charge shares, the spin labels, integer flavour gaps on a carried clock, and a tagged inventory to whole readings. The archived ownership and binding terms are counted once.",
+      "what_rests_on_it": "The physical reading of each tagged quantity in S2-ROWS.",
+      "disposition": "Physical premise for the author's law list at the stated provenance. Conditional wherever used."
+    },
+    {
+      "id": "ROSTER",
+      "label": "OBSERVED",
+      "reference": "Quarks.Core.Evidence.Row.edition1, rosterQ and measuredTwiceSpin. Frozen edition 1, BNC-E01 and BN-E03.",
+      "statement": "41 whole charges and five reported spins. The edition also contains three historical anchor rows, four evaluated windows and zero populated whole rest-energy rows.",
+      "what_rests_on_it": "The edition 1 existence witness in S2-ROWS uses the frozen roster values.",
+      "disposition": "Observation with the indicated domain. This is a ledger input."
+    },
+    {
+      "id": "IP3-CLOCK",
+      "label": "IMPORT",
+      "reference": "Pilot.Leaf.P5.H_ip3_clock. Inertia/Patterns.md §M (2), §3, OPL-0195. Local special relativity.",
+      "statement": "In the reading frame q²=1−V²/C² with the nonnegative clock root. The source takes q>0 on the regular branch. OP-G2 is the derivation sought from the conservation laws.",
+      "what_rests_on_it": "S2-INERTIA, S2-BOUNDARY, S2-CLOCK and the positive-energy interval in S2-UNITS.",
+      "disposition": "Physical premise for the author's law list at the stated provenance. Conditional wherever used."
+    },
+    {
+      "id": "IP3-BOUNDARY",
+      "label": "UNTRACED",
+      "reference": "SpeedUnit.ClockEnergy (0≤q). Inertia/Patterns.md §M (2) and §3 state IP3 for q>0. Added in the review round (finding R4).",
+      "statement": "ClockEnergy includes the clock's boundary q=0. This extension of the IMPORT is written for this unit; the IP3 source does not state it.",
+      "what_rests_on_it": "The endpoint statement E=0 ⇔ |β|=1 at H>0 in S2-BOUNDARY (zero_store_iff_endpoint). No other claim uses q=0: at E>0 the relation Hq=E itself excludes it.",
+      "disposition": "Physical premise for the author's law list at the stated provenance. Conditional wherever used."
+    },
+    {
+      "id": "IP3-COUPLING",
+      "label": "UNTRACED",
+      "reference": "Inertia/Patterns.md §M (2) and §3, IP3/OPL-0195. WM MS-P4.",
+      "statement": "Uniform L=qL*(u,u_t/q) on the common clock gives Hq=E and P=EV/(C²q) for the specified carried energy. Physical use for a whole requires that its counted rest energy is carried in this way.",
+      "what_rests_on_it": "Physical relation Hq=E in S2-INERTIA and both centre equations in S2-BOUNDARY.",
+      "disposition": "Physical premise for the author's law list at the stated provenance. Conditional wherever used."
+    },
+    {
+      "id": "WM-P3",
+      "label": "IMPORT",
+      "reference": "WM §3 MS-P3 and the directed travelling preparation. Inertia/Patterns.md §M, Which energy belongs to the wave. SPEED-1 photon_empty.",
+      "statement": "Local special relativity applied to the complete moving preparation. The whole boost gives H=E/q on that reading. For each nonnegative co-moving free store e on a directed ray, e²≤H²−(C|p|)².",
+      "what_rests_on_it": "Co-moving store conclusion in S2-PHOTON, or whole-energy identification in S2-INERTIA when used.",
+      "disposition": "Physical premise for the author's law list at the stated provenance. Conditional wherever used."
+    },
+    {
+      "id": "RP2",
+      "label": "IMPORT",
+      "reference": "RP premise 2, OPL-0010. Inertia/Patterns.md §N1. PH-A06 for the matched clocks and rulers.",
+      "statement": "The clock-comparison speed C equals the locally timed optical speed c.",
+      "what_rests_on_it": "The optical endpoint in units of the inertia C in S2-PHOTON and S2-UNITS.",
+      "disposition": "Physical premise for the author's law list at the stated provenance. Conditional wherever used."
+    },
+    {
+      "id": "PH-RAY",
+      "label": "UNTRACED",
+      "reference": "PH-E3, directed collinear pulse, and WM MS-P14 on the ideal preparation.",
+      "statement": "The ideal occupied wave travels in one direction with positive energy. The group velocity reads the dispersion slope on its propagation axis. Frequency spread is allowed on the same directed branch.",
+      "what_rests_on_it": "Directed group-speed reading and travelling energy of the physical ray in S2-PHOTON.",
+      "disposition": "Physical premise for the author's law list at the stated provenance. Conditional wherever used."
+    },
+    {
+      "id": "PH-P08",
+      "label": "IMPORT",
+      "reference": "The Photon §3 PH-P08, §11 PH-E3. Flat free Maxwell comparison.",
+      "statement": "The optical dispersion is ω(k)=c|k|. The travelling energy and momentum of the co-directed preparation satisfy H=c|p|>0. Transversality and optical action calibration do not enter the speed derivative.",
+      "what_rests_on_it": "The optical slope and positive directed energy in S2-PHOTON and the optical part of S2-UNITS.",
+      "disposition": "Physical premise for the author's law list at the stated provenance. Conditional wherever used."
+    },
+    {
+      "id": "CAL",
+      "label": "OBSERVED, used as the anchor",
+      "label_source": "The author's decision, 30 November 2026, msg_874: the Planck anchor is labelled \"OBSERVED, used as the anchor\" (Planck's constant is a measured quantity).",
+      "reference": "MIN-1 Units.lean, README, Which scale a vibration fixes, and MIN-1 premise register. Standing Planck calibration, 7 November 2026.",
+      "statement": "The physical action unit s is identified with ħ. The unit theorem holds for every s>0.",
+      "what_rests_on_it": "Selecting s=ħ in the physical reading of S2-UNITS.",
+      "disposition": "Anchor. The unit theorems hold for every s>0; the physical reading sets s=ħ."
+    },
+    {
+      "id": "VIB",
+      "label": "UNTRACED",
+      "reference": "MIN-1 MinimumScale.Units.indexed_vibration and MinimumScale.Targets.vibrationRegistration",
+      "statement": "Physical assignment of one positive reading y to a registered mode with known factor f. A period needs its clock and index. A pure-mode energy also needs its action count and ownership. Direct size uses the registered ruler.",
+      "what_rests_on_it": "Identifying the positive third reading with a particular vibration in S2-UNITS.",
+      "disposition": "Physical premise for the author's law list at the stated provenance. Conditional wherever used."
+    },
+    {
+      "id": "GR-LOCAL",
+      "label": "IMPORT",
+      "reference": "GR comparison in SPEED-1 Appendix C. RP premise 2 as the point of contact.",
+      "statement": "One universal local invariant speed c in every local inertial frame. Comparison only.",
+      "what_rests_on_it": "Comparison of S2-INERTIA, S2-PHOTON and S2-OP-G2. Its universality over every local process, internal characteristic speeds included, is not used. Its local clock enters the proofs as IP3-CLOCK (IMPORT, local special relativity), load-bearing for S2-INERTIA, S2-BOUNDARY, S2-CLOCK and the positive-energy interval in S2-UNITS, and its light-speed identification enters as RP2 (IMPORT). No equation of GR's field theory enters a proof or a numerical check.",
+      "disposition": "Criterion 2. Comparison only."
+    },
+    {
+      "id": "D-UNIT",
+      "label": "DERIVED",
+      "statement": "Speed coordinates, the zero and the scale orbit",
+      "what_rests_on_it": "S2-UNIT and S2-ZERO",
+      "reference": "Division by a positive speed and MinimumScale.Units.scale_orbit.",
+      "disposition": "Criterion 1 for the algebra on the hypotheses listed in register.json. The physical inputs retain their own labels."
+    },
+    {
+      "id": "D-ROWS",
+      "label": "DERIVED",
+      "statement": "Seven indexed rate and radius transformations and the frozen forward equations",
+      "what_rests_on_it": "S2-FORMS and S2-ROWS",
+      "reference": "Dispersion scales on both sides by k². In ledger coordinates lengths subtract log k and rates add log k. Read back the flavour rate divided by k, and carry the same count. Each other reading follows its own frozen forward equation.",
+      "disposition": "Criterion 1 for the algebra on the hypotheses listed in register.json. The physical inputs retain their own labels."
+    },
+    {
+      "id": "D-FINITE",
+      "label": "DERIVED",
+      "statement": "Sharp open endpoint and energy limit",
+      "what_rests_on_it": "S2-INERTIA",
+      "reference": "Hq=E>0 excludes q=0. IP3 gives |β|<1. For every interior β the positive square root and E/q are a finite witness. For |β|→1 the positive clock tends to zero, so fixed positive E divided by it tends to +∞.",
+      "disposition": "Criterion 1 for the algebra on the hypotheses listed in register.json. The physical inputs retain their own labels."
+    },
+    {
+      "id": "D-NULL",
+      "label": "DERIVED",
+      "statement": "Signed nonzero-momentum inertia boundary and physical photon endpoint",
+      "what_rests_on_it": "S2-BOUNDARY and S2-PHOTON",
+      "reference": "The two centre equations yield H²=E²+(Cp)² and V=C²p/H. The positive root at fixed p≠0 supplies the limiting sign. The independent PH slope at k≠0 gives the actual optical speed, and photon_empty gives each co-moving energy on WM. At H>0, Hq=0 forces q=0 and the clock then gives β²=1, and conversely (zero_store_iff_endpoint, on IP3-BOUNDARY).",
+      "disposition": "Criterion 1 for the algebra on the hypotheses listed in register.json. The physical inputs retain their own labels."
+    },
+    {
+      "id": "D-FIX",
+      "label": "DERIVED",
+      "statement": "Vibration and clock inverses",
+      "what_rests_on_it": "S2-UNITS and S2-CLOCK",
+      "reference": "MIN-1's three positive reading channels give a unique triple. For the clock inverse, solve 1−q²=(V/C)² on 0<q<1.",
+      "disposition": "Criterion 1 for the algebra on the hypotheses listed in register.json. The physical inputs retain their own labels."
+    }
+  ],
+  "gr_comparison": "GR posits one universal local invariant speed c in each local inertial frame. Identifying the IP3 speed with it uses RP premise 2. No GR equation is a premise or a check. The horizon identification is outside the domain of this unit.",
+  "obligations_not_required": [
+    {
+      "demand": "Supply a body or a frame held at rest to define stopped.",
+      "origin": "Physical-rest interpretation of a numerical reference, addressed in msgs_723–725.",
+      "test": "No implication from conservation is supplied. zero_in_frame quantifies over any family of readings."
+    },
+    {
+      "demand": "Every internal characteristic speed must equal, or be bounded by, the optical speed because C is a unit.",
+      "origin": "GR's one universal local speed (GR-LOCAL, IMPORT) extended to independent internal Forms, together with the reading that a unit choice forces the bound. The author's hints point toward C as a search direction, not as a demand: msg_860 (HINT), “My intuition is that the wave is vibrating at a speed of C, but this is just a guess.”, and msg_872 (HINT, words in author_setup), C as the unit of all speed between stopped and the fastest possible speed. Whether every internal characteristic speed lies on [0, C] is not yet understood: comparing an internal speed with C needs a registered map between internal and external rulers and clocks, and the archive admits both v=C and v_Q=2C at the same C (SPEED-1 speed_not_forced).",
+      "test": "No implication from conservation is supplied. SPEED-1 speed_not_forced and the agreeing fixed-C electric partner separate this requirement from the archive."
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+# source: M.E. Sadler et al., Phys. Rev. D 35 (1987) 2718, doi:10.1103/PhysRevD.35.2718; HEPData ins250023 (doi:10.17182/hepdata.23362.v1) Table 23, description 'Total elastic cross sections.', pi+ p block (all 10 momenta kept; 378 to 471 MeV/c are in scope). T_pi_MeV_computed: this agent, IMPORT local special relativity.
+p_beam_MeV_per_c,sigma_elastic_integrated_mb,uncertainty_mb,T_pi_MeV_computed
+378.0,91.6,2.9,263.4
+408.0,71.6,2.9,291.6
+427.0,57.3,1.5,309.7
+471.0,40.8,1.6,351.7
+509.0,30.6,1.2,388.2
+547.0,24.74,0.66,425.0
+586.0,19.83,0.57,462.8
+625.0,15.75,0.48,500.8
+657.0,14.71,0.79,532.1
+687.0,12.2,1.8,561.5

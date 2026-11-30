@@ -1,7 +1,7 @@
 name = "patterns"
 version = "0.1.0"
 keywords = ["math"]
-defaultTargets = ["Patterns", "Pilot", "CollapseFromObservation"]
+defaultTargets = ["Patterns", "Pilot", "CollapseFromObservation", "Quarks", "InternalWaveSpeed", "MinimumScale", "DeltaSpin"]
 
 [leanOptions]
 pp.unicode.fun = true # pretty-prints `fun a ↦ b`
@@ -23,3 +23,19 @@ name = "Pilot"
 [[lean_lib]]
 name = "CollapseFromObservation"
 srcDir = "collapse/collapse-from-observation"
+
+[[lean_lib]]
+name = "Quarks"
+srcDir = "quarks"
+
+[[lean_lib]]
+name = "InternalWaveSpeed"
+srcDir = "internal-wave-speed"
+
+[[lean_lib]]
+name = "MinimumScale"
+srcDir = "minimum-scale"
+
+[[lean_lib]]
+name = "DeltaSpin"
+srcDir = "delta-spin"

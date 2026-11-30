@@ -1,0 +1,55 @@
+{
+  "unit": "QS-06",
+  "title": "Appendix D. Open Gaps and What Is Required to Close Each",
+  "edition": "2, after the one independent review and the one consolidated edit round, 30 November 2026",
+  "domain": "Spin of the prepared whole, the complete-packet comparison and the edition-1 measured-whole test.",
+  "gaps": [
+    {
+      "id": "QS-06-D1",
+      "kind": "O/R",
+      "claim": "UP-T04, extension to the Δ⁺⁺ magnitude",
+      "exact_gap": "III-up III-21, III-19 and III-33. Two pieces are missing. (O) The π⁺p angular data through the Δ(1232) region are absent from the assigned evidence; Row.measuredTwiceSpin H06a is none. (R) Reading 2j from such data needs a forward relation from the degree-three spin wave of the up-only whole to the observed angular distribution, which the model does not yet supply: III-19, 'The supplied maps give no angular distribution. The conventional template for an intermediate state of j = 3/2 is IMPORT, comparison only', with the III-19 end state stopped at [no derived interaction or supported two-to-one map]; III-hadrons, 'The tag-to-sector map is the missing physical step in each case'.",
+      "why_it_matters": "A measured j for the up-only whole would test the proposed ℓ=3 magnitude. Its full-turn sign alone cannot distinguish ℓ=1 from ℓ=3.",
+      "current_status": "STOPPED AT the measured Δ⁺⁺ magnitude only. Lemma.degree_three_parity proves (−1)³=(−1)^B on the classified B=1 row. The degree-three harmonic, its frequency and its energy difference at equal spin action are calculated. UP-T04 passes both sign and magnitude for p, n and the three pions.",
+      "required_to_close": "(O) Supply the primary π⁺p angular distribution through the Δ⁺⁺ region identified in III-21, including beam-momentum calibration, angular acceptance, uncertainties and the extraction of the rotation response. The total transmission series or an assigned spin entry alone supplies no angular distribution. (R) Derive, in the model's variables, the map from the degree-three spin wave of the whole (its coefficient vector on the ℓ=3, k=1 sector and its left-turn response under M1) to the angular distribution of the outgoing (π⁺, p) pair, or register the rotation response of an independently tagged whole directly (QS-06-D3); then compare the 2j that this map infers from the data with ℓ=3. The conventional j=3/2 partial-wave template stays on the comparison side.",
+      "source": "III-up III-21, frozen evidence boundary, π⁺p row (Anderson, Fermi and colleagues, 1952 transmission series, A §3.23, and later angular data). III-19 ('Complete outgoing states', end state), III-33, III-hadrons 'Magnitude as well as spin sign'. claims.json UP-T04.stop."
+    },
+    {
+      "id": "QS-06-D2",
+      "kind": "R",
+      "claim": "Physical registration of the complete-packet test",
+      "exact_gap": "I-sp, Granularity and §3, and manuscript §2.4. The physical identification of the comparison at each admitted projective line is C-LIFT on C-DOMAIN. What is not yet understood: why a complete spin packet realizes that comparison on each projective line with one spin unit s_S (I-sp Appendix D: 'why do complete packets implement C-LIFT on C-DOMAIN?'), and which preparations are complete. The Lean leaves the complete-family predicate free (Lemma.complete_domain_iff holds for every family), so no QS-06 result decides that domain.",
+      "why_it_matters": "Application of the derived integer spectrum to a complete physical packet uses that comparison. Application to every labelled piece of a coefficient would change its domain.",
+      "current_status": "PROVED ON C-LIFT and C-DOMAIN for physical application. The curvature density computed from the chart connections is (Q/2) sin θ and the projective-line curvature has period 2πQ (Lemma.phase_from_curvature). For positive s_S the return predicate has exactly the positive integer multiples of s_S. This yields the least passing action s_S and the results at s_S/3, s_S/2, s_S and 2s_S. Lemma.complete_domain_iff spells out both named predicates. The pilot split is used on the equatorial return predicate only; the pilot's M leaves for the geometric lift (PhaseLiftWithPrescribedCurvature: Chern-Weil on ℂP¹, the bundle O(n)) stay open in Pilot.MF and are not needed here, because the frozen C_LIFT atom states the equatorial return itself.",
+      "where_to_look": [
+        {"label": "HINT", "source": "Chris, 30 November 2026, msg_855 (archived word for word; no ruling ID was supplied)", "quote": "If it's not a proper stanging wave, then you have constructive and destructive interference. The wave function can't exist. Is this the question you were asking?"},
+        {"label": "HINT", "source": "Chris, 30 November 2026, msg_864, its first paragraph (archived word for word; no ruling ID was supplied)", "quote": "We chose a minimum positive action before, and this twas derived from the wave function interferring with itself in thre past and future. We needed a minimum distance in space and time so that the internal spaces of the particle didn't interfere with themselves. Codex can find the derivation and we can convert it into lean."},
+        {"label": "HINT", "source": "Chris, 30 November 2026, msg_865 (archived word for word; no ruling ID was supplied)", "quote": "The science can tell us, but we need a standing wave in all internal dimensions, and it can't interfere with itself in the past and future. There's a (very unlikely) chance that a pattern in a single dimension or space (a subset of the full standing wave)  can exist if and only iff it's part of a larger standing wave (frequency components cancel in that one wave but are carried by other internal spaces), but it doubt it. But, we need to allow for this idea."},
+        {"label": "EXPLANATION", "source": "the session's side proof MIN-1 (library MinimumScale, freeze edition 6)", "quote": "Where the minimum-action route of msg_864 is being worked. QS-06 takes no result from it."}
+      ],
+      "required_to_close": "To remove the physical identification as a premise, derive on the complete spin family which comparison is realized on each projective line, with phase exp(i times its curvature period divided by s_S) and one spin action unit for that family, and derive which preparations are complete, keeping open the possibility of msg_865 that a pattern on one space is complete only as part of a larger standing wave. The equatorial arithmetic already supplies both directions of the return test.",
+      "source": "C-LIFT OPL-0031, C-DOMAIN OPL-0032. Pilot.MF.Splits, separate physical H leaf ppl_C_LIFT_C_DOMAIN. III-up III-14 spin row; III-up Appendix D D1 (the electric counterpart)."
+    },
+    {
+      "id": "QS-06-D3",
+      "kind": "O/R",
+      "claim": "Independent tag-to-sector or tagged spin-action registration",
+      "exact_gap": "Manuscript §2.4 and III-hadrons, Magnitude as well as spin sign. A tag by itself supplies neither the wave's right winding and degree nor its dimensional spin action. This carries III-up Appendix D, D11: 'The spin store of a composite whole and its identification with a CE packet' (UNTRACED identification; closing: 'The construction of the whole's spin wave from its preparation, and a second spin-sector pair with the same Ωs_*').",
+      "why_it_matters": "A physical identification or a new determination of Ω_S or s_S on a tagged preparation needs a registered spin response. A whole rest-energy difference can include other carried stores.",
+      "current_status": "The prepared doublet, scalar and degree-three capacities, the five measured-whole comparisons, and the absence of a separate up spin reading all have their stated proofs. The proposal to identify the Δ–proton rest-energy difference with the spin-store difference is UNTRACED. This unit gives no empirical spin-scale inverse from those two rest energies.",
+      "required_to_close": "Register the angular response of an independently tagged whole on its spin sector. For a degree-three/degree-one beat on one calibrated spin clock, Ω_S=Δω/(√15−√3). On an independently prepared complete one-action axial flip, the received mechanical angular impulse fixes s_S=|ΔL|. The independent ratio test is ω₃/ω₁=√5. A proposed whole energy attribution would also need the other carried store and interaction differences accounted for, with a separate matched pair as a test (III-up D11's second spin-sector pair with the same Ωs_*).",
+      "source": "Manuscript §2.4, Constants and Not yet understood. III-up III-19, proposed anchor use; III-up Appendix D, D11. No certified all-evidence freedom claim belongs to QS-06."
+    },
+    {
+      "id": "QS-06-D4",
+      "kind": "M",
+      "claim": "III-09-SP, III-19-SP: the wave-level action and energy of the axial packet in Lean",
+      "exact_gap": "Lemma.axial_wave_stores evaluates the S274 functionals Q = −I Im⟨Φ, ∂_τΦ⟩ and E = (I/2)(‖∂_τΦ‖² + Ω²‖∇Φ‖²) by hand on Φ(τ) = A e^{−iωτ} Y_{0,1}: the time derivative and the reduction to the two integrals N and D are written out, and D is the integrand the pilot's MA goal writes out (S309–315), not computed from the harmonic by differentiation in Lean.",
+      "why_it_matters": "It is the Lean step between the frozen doublet readings and the wave's own stores. The values are not in question: N = 1 is proved (spin_highest_norm), D = 3 is proved for the written integrand, and both functionals are evaluated on the wave itself by the numeric routes (numeric_check.py; the review's finite differences in another chart, RC1 and RC2).",
+      "current_status": "The doublet readings are proved as frozen; the wave-level action s and energy ω₁s are proved from N and D as written.",
+      "required_to_close": "Apply Pilot.R.SS.Qsp and Pilot.R.SS.Esp (with gradSqHopf) to Φ(τ) = A e^{−iωτ} highestMonomial 0 1 in Lean, computing the time and angle derivatives of the harmonic, and reduce them to spin_highest_norm and the gradient integral.",
+      "source": "Review finding R6 (review.json); I-sp S274, S309–315."
+    }
+  ],
+  "GR_premise_touched": "none"
+}

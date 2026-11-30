@@ -1,0 +1,148 @@
+{
+  "unit": "DELTA-1",
+  "title": "The spin of the Δ⁺⁺ whole from π⁺p elastic directions",
+  "date": "2026-11-30",
+  "edition": "Producer handoff, then the integrator's one consolidated edit round in the real project, 30 November 2026 (review R1–R12; see reports/review.json and reports/review_disposition.json)",
+  "predecessor": "QS-06-D1, edition 2, observation O and response R",
+  "setup": {
+    "author_locators": ["msg_870", "msg_714", "msg_871"],
+    "source_and_label": "Exact HINT passages open the public page. No ruling ID supplied.",
+    "preparation": "A positive-pion beam on a proton at rest in the laboratory, with the outgoing pion angle relative to the incoming beam in the centre-of-momentum frame. One proposed up-only whole. Compare ℓ=3 with ℓ=1 on the right winding k=1.",
+    "collapse": "One common update of the correlated configuration, with either a distinct action on each space or a distinct action on every dimension. Both readings include the centres at all times. Successive pion centres encode the outgoing velocity."
+  },
+  "inputs": {
+    "QS-06": "quarks/Quarks/Up/Spin.lean and quarks/reports/QS-06/gaps.json, D1. The frozen measured-spin entry remains at its original evidence edition.",
+    "harmonics": "Patterns/Analysis/Spin.lean, highestMonomial and spin_highest_norm. Spin-from-Internal-Geometry/Patterns.md, M, equations (1)–(3), SHA-256 d192484dca44e222908abc4fc3d301a75ee720d2024129a8ab1e1172b2958038.",
+    "encounter": "Agreed work/III-up.md, III-19, III-21 and III-33. SHA-256 2167c65650cd80f7cb689d5bbecf62e6004c9dcf508ee0562cbc151ef3217c96. III-19 explicitly leaves the two-input formation and angular dynamics open.",
+    "I-03": {
+      "source": "Agreed work/I-03.md, as indexed by the handoff bundle README. SHA-256 3af32c82a3fabfbd2e627d3d6b971c0fb629a8dfd2b2590232c636605185e3f7 matches SHA256SUMS.txt.",
+      "I03-TIME": "CE complete point laboratory. A common event time is conditionally constructed on COL-P08–P16, GT C-LIFT, C-DOMAIN and its preparation. Necessity from conservation stops at balanced intermediates and changes invisible to equation (T).",
+      "I03-SPACE": "DY separate participating spaces, CE/FX support and recipients. The typed interface is conditionally constructed on LT-P04–P09, FC57, COL-P14 and COL-P17. Necessity from conservation stops at the support and component actions among the equal-total endpoints of (S).",
+      "use": "Neither necessity is used to supply a probability measure. The all-times and per-dimension extensions in msg_871 are tested as hints."
+    },
+    "observation": {
+      "path": "quarks/evidence/III-delta",
+      "manifest_sha256": "56df8cc16ed60d653d74ca34909547d7609009fd305d33ef52022cc24e597f62",
+      "verified_files": 12,
+      "primary_sha256": "3187a1fd3f7c26d22d54470ff23547f2f5f442ecd7636c3e56aa1c83d6d5cd9d",
+      "primary": "Pavan et al., Phys. Rev. C 64, 064611 (2001), DOI 10.1103/PhysRevC.64.064611, Tables III–IX. Every used CSV line is individually identified in compare.json. Secondary and compiled entries contributed zero rows.",
+      "ledger_status": "Hash-pinned III-delta edition received for this side proof, outside the QS-06 frozen ledger."
+    }
+  },
+  "claims": [
+    {
+      "id": "DELTA-TURN",
+      "status": "PROVED",
+      "result": "The two middle ℓ=3, k=1 harmonics have squared norm 1/4 in the raw basis and squared middle projection (1+3 cos²θ)/4 after rotation of a unit central pair. The ℓ=1 projection is 1. Both full-turn signs are negative. Edit round (R3): the two middle ℓ=5, k=1 harmonics have squared norm 1/6, the doublet's axial characters, a negative full-turn sign and squared middle projection (1−2cos²θ+5cos⁴θ)/4; the six quintic shares sum to 1. Lean checks the substitutions, the middle radial integrals and the share algebra; harmonicity, character orthogonality and the Haar reduction to dt are hand steps on the page (R8).",
+      "lean": ["highest_norms", "middle_radial_norms", "winding_one", "full_turn", "axial_characters", "linear_turn", "cubic_turn", "block_norm", "cubic_weights", "projected_turn", "quintic_radial_norms", "quintic_full_turn", "quintic_winding_one", "quintic_axial_characters", "quintic_turn", "quintic_weights", "projected_quintic"],
+      "unreviewed_laws_or_imports": "none for the polynomial, norm and interval identities. Physical free spin-wave and turn interpretation uses A1, A2, A3, OPL-0179 and M1 at their indicated scopes."
+    },
+    {
+      "id": "DELTA-CENTRES",
+      "status": "PROVED",
+      "result": "For either typed index choice, by construction, the all-times centre example recovers the actual incoming and outgoing steps. Two positive normalized measures on the same directions have central-bin shares 1/2 and 5/16. The timing, indexing and kinematic specifications, as written, carry no measure on the directions, so the odds must come from the wave dynamics (R2).",
+      "lean": ["next_centre", "past_centre", "opposite_momenta", "ray_geometry", "labelled_history", "density_positive", "angular_bins", "distinct_bin_shares"],
+      "unreviewed_laws_or_imports": "none for the histories, projection onto the beam, integrals, or additive cancellation. Their physical elastic balance example uses III-19 kinematics and RP energy and momentum conservation, IMPORT at OP-02's stated domains. The CE/DY physical interpretations retain their I-03 premises."
+    },
+    {
+      "id": "DELTA-CONDITIONAL-RESPONSE",
+      "status": "PROVED ON",
+      "result": "Pure differential forms K, K(1+3x²) and K(1−2x²+5x⁴). Coherent common-channel forms have a=|s|²+|p|²/4, b=2 Re(s̄p), c=3|p|²/4, hence 16c²+9b² ≤ 48ac and c/a ≤ 3. The amplitude cone and square tests follow directly. With the reflected channel identification the interference term is Re(s̄p)(3x²−1) and c/a is not bounded by 3.",
+      "premises": ["A1", "A2", "A3 and OPL-0179 for the free action interpretation", "M1", "ENTRANCE", "CENTRE", "SINGLE for a pure inclusive distribution", "COHERENCE, CHANNEL-ID and the unpolarized incident column mean for the two-amplitude alternative"],
+      "lean": ["projected_turn", "projected_quintic", "mixed_quadratic", "coefficient_constraints", "coherent_square", "scalar_coherent_ratio", "reflected_quadratic"],
+      "unreviewed_laws_or_imports": "The named physical selections are UNTRACED. Textbook angular-momentum addition, Clebsch–Gordan coefficients, partial-wave formulas, and GR contribute no premise."
+    },
+    {
+      "id": "DELTA-O",
+      "status": "PROVED ON",
+      "result": "The primary angular observation needed by QS-06-D1 is supplied. The measured domain has 107 π⁺p cross sections in 18 sets at seven energies. A deleted point is preserved in its source status.",
+      "premises": ["PAVAN, OBSERVED", "PAVAN-REDUCTION, published calibration and instrumental corrections"],
+      "unreviewed_laws_or_imports": "The experimental reduction includes Bethe–Bloch energy loss, GEANT acceptance (with multiple Coulomb scattering), hadronic-loss corrections and the special-relativistic laboratory-to-c.m. transformation (RP-PREMISE-2). No calculated Coulomb contribution was removed and no radiative correction applied. The rows fix a measured shape descriptor and test responses."
+    },
+    {
+      "id": "DELTA-SHAPE",
+      "status": "PROVED ON",
+      "result": "Both pure shapes, and the degree-five shape, have an empty shared-scale interval (POINT-BOX) in all 18 measured sets. Peak LH₂ discrepancy lower bounds after point and angle ranges are 53.02% and 9.44% (degree five 31.83%). Peak CH₂ gives 52.51% and 8.15% (31.24%). These bound a signed differential remainder at some measured angle, for any normalization. Strength (minimax with angle extrema): flat 19.8 to 65.7 point errors, cubic 1.68 to 27.2 (peak 9.40 LH₂, 7.21 CH₂; smallest 1.68 at 168.8 MeV LH₂ B), degree five 15.5 to 41.3. Degree three has the smallest of the three in every set.",
+      "premises": ["DELTA-O", "constant, cubic or quintic projection shape as a comparison function", "one common positive normalization within each set", "POINT-BOX"],
+      "lean": ["remainder_bound"],
+      "unreviewed_laws_or_imports": "PAVAN-REDUCTION for the measurements. The numerical interval result is independent of a spin assignment and of point-error correlations. Its physical single-sector interpretation additionally rests on DELTA-CONDITIONAL-RESPONSE."
+    },
+    {
+      "id": "DELTA-COEFFICIENTS",
+      "status": "PROVED ON",
+      "result": "Three angle-selected observations per set fix all three quadratic coefficients. The other 53 observations test them. On the central fixes the CH₂ peak value lies in the two-amplitude cone and the LH₂ value lies outside. With individually allowed angular and point ranges both admit explicit coherent comparisons. Above the peak the central coefficients of all seven sets lie outside the scalar two-amplitude cone, by 3.8 to 10.8 point errors (R1); a second, reflected degree-one coupling realizes all 18 descriptors exactly.",
+      "premises": ["DELTA-O", "three distinct anchor cosines", "POINT-COVARIANCE for propagated standard uncertainties"],
+      "unreviewed_laws_or_imports": "PAVAN-REDUCTION. The assumed diagonal point covariance is named separately. Per-angle feasibility uses componentwise uncertainty ranges. An amplitude attribution further uses ENTRANCE, CENTRE and COHERENCE."
+    },
+    {
+      "id": "DELTA-DEGREE-FLOOR",
+      "status": "PROVED ON",
+      "result": "The elastic yield is not the readout of degree-one amplitudes alone in any of the 18 sets; it contains an amplitude of degree three or higher. On any registration diagonal in the axial characters a degree-one reading is a combination of (1+x)/2 and (1−x)/2, with no x² term, while c > 0 in all 18 sets (at least 30.5 point errors in every two-arm set; 6.7, 9.7 and 13.1 in the single-arm sets). At 193.15 MeV c/a = 3.05 ± 0.09 (LH₂) and 2.95 ± 0.12 (CH₂), point errors with the full a–c covariance, ±0.02 first-order angle bound, independent of the common normalization: the pure degree-three value 3 (0.5 and 0.4 errors from 3; 33 and 25 errors from 0). Added in the edit round (review R3).",
+      "premises": ["A1", "A2", "M1", "AXIAL-ENTRANCE", "CENTRE-ANGLE", "SPIN-MAP-ALL", "PAVAN, OBSERVED", "PAVAN-REDUCTION, IMPORT", "RP-PREMISE-2 for the c.m. angle, IMPORT"],
+      "lean": ["degree_one_no_square", "linear_turn", "projected_turn"],
+      "numeric": "compare.json cos2_test and each set's quadratic.c_over_a and quadratic.c_in_point_errors.",
+      "not_claimed": "That the higher-degree amplitude is degree three alone: c/a near 3 is reached by other admitted extensions (CHANNEL-ID factors, higher degrees), b ≠ 0 at the peak (11.4 and 8.1 point errors) shows the pure degree-three reading is not the whole yield, and above the peak the scalar coherent form fails. Not needed: SINGLE, COHERENCE, CHANNEL-ID, the equal-response readout.",
+      "unreviewed_laws_or_imports": "AXIAL-ENTRANCE, CENTRE-ANGLE and SPIN-MAP-ALL are UNTRACED, to the author. PAVAN-REDUCTION and RP-PREMISE-2 are IMPORT. No textbook angular-momentum result is used."
+    },
+    {
+      "id": "DELTA-R",
+      "status": "STOPPED AT",
+      "result": "The actual two-input formation and conditional measure on daughter centre histories, for either index choice. The missing map must carry the incoming ensemble to the parent coefficients and through the correlated event to the direction bins.",
+      "gaps": ["DELTA-R1", "DELTA-R2"],
+      "unreviewed_laws_or_imports": "none used to decide against a hint. ENTRANCE and CENTRE specify exactly the untraced physical identifications needed to use the conditional formulas."
+    },
+    {
+      "id": "DELTA-MAGNITUDE",
+      "status": "STOPPED AT",
+      "result": "Degree ℓ = 3 itself of the intermediate up-only whole from the measured π⁺p rate. The proposed j=3/2 passes its full-turn sign. The degree floor (DELTA-DEGREE-FLOOR) excludes degree one alone and shows an amplitude of degree three or higher, with c/a at the peak equal to the pure degree-three value. Identifying that amplitude as degree three of the whole additionally needs the tagged response and the other elastic contributions with their phases, channel factors or exclusive shares.",
+      "gaps": ["DELTA-R1", "DELTA-R2", "DELTA-R3"],
+      "unreviewed_laws_or_imports": "none used to assign a magnitude. The conventional spin assignment and templates have comparison-only IMPORT status."
+    }
+  ],
+  "numeric": {
+    "command": "python -I -B delta-spin/reports/compare.py --plot",
+    "edit_round": "Rerun in the real project after the edit round without --plot (python -I -B delta-spin/reports/compare.py, exit 0). Added: the degree-five shape, the minimax point errors per pure shape (POINT-BOX strength), c/a with the full covariance, the scalar-form bound, the margins in point errors, and the cos2_test summary. Every value present in the producer's compare.json is unchanged (checked key by key). peak.svg is the producer's figure; none of its plotted values changed.",
+    "cos2_test": {"c_positive_sets": 18, "min_c_in_point_errors_two_arm": 30.45, "peak_c_over_a": {"LH2": [3.048, 0.092], "CH2": [2.953, 0.116]}, "scalar_margin_negative_above_peak": "7 of 7, by 3.8 to 10.8 point errors", "point_errors_needed_range": {"flat": [19.75, 65.68], "cubic": [1.68, 27.15], "quintic": [15.53, 41.29]}, "degree_three_least_discrepant_sets": 18},
+    "result": "PASS",
+    "coverage": {"energies": 7, "sets": 18, "primary_values": 107, "deleted": 1, "peak_values": 12, "quadratic_fix_rows": 54, "quadratic_test_rows": 53},
+    "units": "All coefficients and K values are in mb/sr. The energy is lab pion kinetic energy. The angle is the pion scattering angle in the centre-of-momentum frame.",
+    "peak": {
+      "lab_energy_MeV": [193.15, 0.7],
+      "coefficient_anchor_angles_deg": [74.8, 110.9, 161.3],
+      "single_scale_anchor_deg": 91.0,
+      "common_norm_percent_per_set": 2.5,
+      "LH2": {"abc": [7.561168, 3.374383, 23.043818], "point_sigma": [0.097951, 0.295476, 0.488727], "angular_first_order_bound": [0.029183, 0.088274, 0.124643]},
+      "CH2": {"abc": [7.952099, 3.027796, 23.479368], "point_sigma": [0.127486, 0.374752, 0.645747], "angular_first_order_bound": [0.029908, 0.090023, 0.128228]}
+    },
+    "decisions": "Use the nearest-to-90° point for each single scale and the extreme cosines plus the point nearest their midpoint for the quadratic inverse. Keep targets, arm settings and detection modes separate. Propagate point errors with diagonal covariance and the reported run scale as common. Treat ±0.1° as an angular range. Use the peak interval witnesses solely to test compatibility.",
+    "output": "reports/compare.json contains the verified hashes, all observations, covariance matrices, interval tests, residuals, explicit witnesses and plot data. The standard-library calculation runs without --plot. The optional SVG renderer uses ReportLab.",
+    "arithmetic_check": "All 107 used CSV lines matched once. A direct matrix solve and matrix covariance calculation reproduced the 18 Lagrange inverses and covariance matrices. The largest absolute coefficient difference was 2 × 10⁻¹⁴ mb/sr."
+  },
+  "verification_after_edit_round": {
+    "where": "The real project, 30 November 2026, by the Claude integrator, one Lean process at a time.",
+    "build": {"DeltaSpin": {"exit": 0, "lake_jobs": 18304, "log": "reports/build.log", "warnings": "style linters only"}},
+    "certified_modules_with_declarations": ["DeltaSpin.Harmonics", "DeltaSpin.Histories", "DeltaSpin.Response", "DeltaSpin.Quintic"],
+    "axioms": {"file": "reports/Axioms.lean", "output": "reports/axioms.txt", "exit": 0, "named_theorems": 32, "named_definitions": 20, "printed_declarations": 52, "union": ["propext", "Classical.choice", "Quot.sound"], "coverage": "every theorem and definition of the four certified modules is printed"},
+    "forbidden_tokens": "no sorry, admit, axiom declaration or native_decide",
+    "kernel": {"command_prefix": "lake env leanchecker", "exit_by_module": {"DeltaSpin.Harmonics": 0, "DeltaSpin.Histories": 0, "DeltaSpin.Response": 0, "DeltaSpin.Quintic": 0, "DeltaSpin": 0}},
+    "open_targets": "DeltaSpin/Targets.lean elaborates (exit 0); not imported by the certified root.",
+    "numeric": "compare.py exit 0; 12 manifest hashes verified.",
+    "quarks_guard": "Not rerun. guard.json below is the producer's run in the writable copy; the guard has no DELTA-1 entry, so G5 is the expected result in any copy (review R12).",
+    "deps": "reports/deps.json is the producer's dependency read of the three original modules; it was not regenerated for DeltaSpin.Quintic or the three added Response theorems, whose axioms are in axioms.txt."
+  },
+  "verification": {
+    "lean_toolchain": "leanprover/lean4:v4.37.0-rc1",
+    "build": {"Quarks": {"exit": 0, "lake_jobs": 18371}, "DeltaSpin": {"exit": 0, "lake_jobs": 18302}},
+    "certified_root": "DeltaSpin",
+    "certified_modules_with_declarations": ["DeltaSpin.Harmonics", "DeltaSpin.Histories", "DeltaSpin.Response"],
+    "open_targets": "DeltaSpin/Targets.lean contains proposition definitions, elaborated separately. The certified root imports only the three proof modules.",
+    "open_targets_exit": 0,
+    "axioms": {"file": "reports/Axioms.lean", "output": "reports/axioms.txt", "exit": 0, "named_theorems": 22, "named_definitions": 12, "printed_declarations": 34, "union": ["propext", "Classical.choice", "Quot.sound"]},
+    "dependency_reader": {"exit": 0, "modules_with_declarations": 3, "elaborated_declarations_including_generated": 52, "file": "reports/deps.json"},
+    "kernel": {"command_prefix": "lakec.cmd env leanchecker", "exit_by_module": {"DeltaSpin.Harmonics": 0, "DeltaSpin.Histories": 0, "DeltaSpin.Response": 0, "DeltaSpin": 0}, "log": "The producer's build.log (writable copy, with the Quarks build) was replaced in the edit round by the real-project log; the producer's copy stays in the session's staging folder."},
+    "quarks_guard": {"command": "python -I -B quarks/tools/guard_quarks.py audit --unit DELTA-1 --deps delta-spin/reports/deps.json --axioms delta-spin/reports/axioms.txt --kernel --json delta-spin/reports/guard.json", "exit": 1, "passed": false, "code": "G5", "message": "unknown unit DELTA-1", "scope": "The frozen Quarks contract has no DELTA-1 entry. The unit audit exits before its kernel stage. Each DeltaSpin module was replayed directly with the same Lean checker."},
+    "freeze_check": {"command": "python -I -B quarks/tools/guard_quarks.py check quarks/reports/freeze.json --root .", "exit": 0, "frozen_files": 194, "changed_or_missing": 0}
+  },
+  "gr_premise_touched": "Local special relativity (RP premise 2, OP-G2; IMPORT in Pavan's laboratory-to-c.m. transformation and in III-19's kinematics), through the frame of the comparison angle only. GR's causal ordering (an event changes only its causal future) stands against msg_871's all-times update, carried as HINT; these time-integrated data do not test that difference, and I-03's branch-resolved timing measurement could. No GR premise enters the internal turn, the harmonics or the interference algebra. The part under attack (one event horizon for all frames) has no variable or observable in this encounter.",
+  "external_review": "One independent Claude reviewer under the Iron Man protocol: reports/review.json (READY WITH EDITS; 0 blocking, 4 major, 8 minor). The integrator's one consolidated edit round: reports/review_disposition.json."
+}

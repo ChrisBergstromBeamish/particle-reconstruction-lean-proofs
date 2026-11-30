@@ -1,0 +1,30 @@
+import InternalWaveSpeed.SpeedFix
+
+#print axioms InternalWaveSpeed.SpeedFix.tagged_pair_iff
+#print axioms InternalWaveSpeed.SpeedFix.line_and_circle_inverses
+#print axioms InternalWaveSpeed.SpeedFix.pair_tests
+#print axioms InternalWaveSpeed.SpeedFix.pair_bounds
+#print axioms InternalWaveSpeed.SpeedFix.dispersion_dilate
+#print axioms InternalWaveSpeed.SpeedFix.frequency_premise_not_forcing
+#print axioms InternalWaveSpeed.SpeedFix.dilate_onFile
+#print axioms InternalWaveSpeed.SpeedFix.dilate_readings
+#print axioms InternalWaveSpeed.SpeedFix.onFile_any_tagged_size
+#print axioms InternalWaveSpeed.SpeedFix.onFile_no_tagged_pair
+#print axioms InternalWaveSpeed.SpeedFix.ledger_forms
+#print axioms InternalWaveSpeed.SpeedFix.ledger_two_speeds
+#print axioms InternalWaveSpeed.SpeedFix.one_speed_product_iff
+#print axioms InternalWaveSpeed.SpeedFix.whole_equation_forces
+#print axioms InternalWaveSpeed.SpeedFix.product_mode_rest_frequency
+#print axioms InternalWaveSpeed.SpeedFix.separate_forms_any_speed
+#print axioms InternalWaveSpeed.SpeedFix.separate_forms_not_forced
+#print axioms InternalWaveSpeed.SpeedFix.pde_conjunct_idle
+#print axioms InternalWaveSpeed.SpeedFix.moving_consistency
+#print axioms InternalWaveSpeed.SpeedFix.moving_family
+#print axioms InternalWaveSpeed.SpeedFix.moving_two_speeds
+#print axioms InternalWaveSpeed.SpeedFix.whole_centre_account
+#print axioms InternalWaveSpeed.SpeedFix.external_block_gives_clock
+#print axioms InternalWaveSpeed.SpeedFix.coefficient_norm
+#print axioms InternalWaveSpeed.SpeedFix.update_keeps_step
+#print axioms InternalWaveSpeed.SpeedFix.same_frequency_any_speed
+#print axioms InternalWaveSpeed.SpeedFix.all_times_countermodels
+#print axioms InternalWaveSpeed.SpeedFix.ceiling_excludes_two_not_forces

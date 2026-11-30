@@ -1,0 +1,92 @@
+{
+  "title": "DELTA-OBS: what no reached experiment detects, for pi+ p at beam kinetic energy about 100 to 350 MeV",
+  "compiled": "2026-11-30",
+  "how_to_read": "'Not observed' means: no reading of it appears in any source reached for this list (HEPData, SAID, arXiv, INSPIRE abstracts, PDG; Pavan 2001 in full text). Each item says what a detection would have to read, and what the closest existing reading is.",
+  "items": [
+    {
+      "id": "NO-01",
+      "what": "a track, a displaced vertex, or any reading of a Delta++ between the incoming pi+ and the outgoing pi+ p",
+      "what_a_detection_would_read": "a third object between the beam track and the two outgoing tracks: a separate track segment, a gap or kink, or a vertex displaced from the point where the beam track ends",
+      "closest_readings": "Pavan 2001: counter telescopes and time of flight only, no tracking (EL-01). Homa 1954 and Grigor'ev/Mitin (Kelly comments) used nuclear emulsion, which shows tracks; the reached sources report 'pion-hydrogen scatterings' and 'elastic events' identified from tracks, and no third track; the emulsion papers' track criteria were not reached.",
+      "status": "not observed in any reached source"
+    },
+    {
+      "id": "NO-02",
+      "what": "a time interval between the meeting and the outgoing pair",
+      "what_a_detection_would_read": "a delay between the arrival of the beam pion and the departure of the outgoing pion and proton",
+      "closest_readings": "the finest timing in the reached readings is the time-of-flight difference peak of Pavan's two-arm events, 'narrow Gaussians with sigma ~ 300ps' (EL-01, PS-01); beam bursts are 3-4 ns wide, ADC gates 30 ns. Any interval shorter than about 0.3 ns is not read by these experiments.",
+      "status": "not observed"
+    },
+    {
+      "id": "NO-03",
+      "what": "the size of the region in which the pion and proton meet",
+      "what_a_detection_would_read": "a spatial distribution of interaction points finer than the target",
+      "closest_readings": "LH2 target 15.04+-0.06 mm thick; beam spot typically 10 x 8 mm2 (Pavan); the Monte Carlo averages over this extended source",
+      "status": "not observed"
+    },
+    {
+      "id": "NO-04",
+      "what": "the spin of any intermediate object",
+      "what_a_detection_would_read": "a polarization or angular-momentum reading of something other than the incoming proton (target polarization) or the outgoing proton (recoil polarization)",
+      "closest_readings": "analysing powers with polarized targets (POL-01 to POL-06), recoil-proton polarization (POL-07, POL-08), spin rotation of the recoil proton (POL-09)",
+      "status": "not observed; spin 3/2 is inferred (inferred.json INF-02)"
+    },
+    {
+      "id": "NO-05",
+      "what": "a rest energy (1232 MeV) or width (117 MeV) as a reading",
+      "what_a_detection_would_read": "for example a peak in the distribution of the outgoing pair's combined rest energy (computed from its momenta with local special relativity, IMPORT), or a direct energy reading of an intermediate object",
+      "closest_readings": "in elastic pi+ p the c.m. energy is fixed by the beam; the reading is cross section against beam energy (TOT-06). At higher beam momentum a HEPData entry titled 'STUDY OF DELTA++ PRODUCTION IN THE REACTION pi+ p ---> pi+ pi0 p AT 13.1-GeV/c' (ins67685) exists; outside this scope, not examined.",
+      "status": "not observed in this range; the values are model parameters (INF-03)"
+    },
+    {
+      "id": "NO-06",
+      "what": "a phase shift or a P33 amplitude as a reading",
+      "what_a_detection_would_read": "no detector reads a phase; phases are outputs of partial-wave analyses",
+      "closest_readings": "all observables in observed.json",
+      "status": "not observable directly (INF-05)"
+    },
+    {
+      "id": "NO-07",
+      "what": "a charge-exchange final state of pi+ p (a pi0 with one baryon of charge +2)",
+      "what_a_detection_would_read": "two photons from a pi0 (or neutral energy) with one heavily ionizing track of charge +2 and no other charged particle, at the missing energy fixed by two-body kinematics; or, in a transmission-type measurement, a 'pi+ p --> neutrals plus one doubly charged track' channel",
+      "closest_readings": "for pi- p the same group read 'PI- P --> NEUTRALS' and published pi- p -> pi0 n (Carter et al. 1971, NPB 26, 588; HEPData ins68770). For pi+ p: the final states read in this range are pi+ p, pi+ p gamma, pi+ pi+ n and pi+ pi0 p only. SAID's charge-exchange listing is pi- p -> pi0 n only.",
+      "search_made": "no search found (HEPData, SAID, INSPIRE abstracts, arXiv searched 2026-11-30)",
+      "status": "not observed; no search found"
+    },
+    {
+      "id": "NO-08",
+      "what": "the sign of each outgoing charge in the elastic data",
+      "what_a_detection_would_read": "bending direction of each outgoing track in a magnet",
+      "closest_readings": "Pavan: scintillator hits with pulse height and time only. Magnetic spectrometers are named in abstracts (CHAOS, LAS, OMICRON) but no reached text reports reading the outgoing charge signs for elastic pi+ p",
+      "status": "not found in reached text"
+    },
+    {
+      "id": "NO-09",
+      "what": "a radiation of the intermediate object separated from the rest of pi+ p gamma",
+      "what_a_detection_would_read": "a photon component attributable to a Delta++ magnetic moment, distinct from photons from the incoming and outgoing charges",
+      "closest_readings": "photon spectra fall monotonically with photon energy and lack 'the predicted structure due to the Delta(1232) resonance' (Leung 1976 abstract; RAD-03); the separation is done only through models (INF-07)",
+      "status": "not observed"
+    },
+    {
+      "id": "NO-10",
+      "what": "raw forward-angle elastic data at the peak energy",
+      "what_a_detection_would_read": "dsigma/dOmega below about 74 deg c.m. at T near 190 MeV without a calculated correction",
+      "closest_readings": "Pavan 193.15 MeV starts at 74.8 deg; forward angles near the peak exist only in Bussey (DERIVED, from 36.4 deg) and Mukhin (COMPILATION, from 26.3 deg) (III-delta)",
+      "status": "a gap in the observations"
+    },
+    {
+      "id": "NO-11",
+      "what": "any reading between the moment the incoming pion is counted and the moment the outgoing pair is counted, other than the counts themselves",
+      "what_a_detection_would_read": "anything emitted or absorbed in between: photons (read only as pi+ p gamma, RAD), extra pions (read only as pi+ pi+ n, pi+ pi0 p, INEL), or other particles",
+      "closest_readings": "in Pavan the VETO counter downstream reads extra beam particles; in the two-arm mode only the pion-proton pair at conjugate angles is counted",
+      "status": "no other reading found"
+    },
+    {
+      "id": "NO-12",
+      "what": "a step in which general relativity enters any reduction",
+      "what_a_detection_would_read": "a gravitational, curvature or clock-height correction in a reduction chain",
+      "closest_readings": "none in any reached source; special relativity enters as IMPORT (rule_8_summary in observed.json)",
+      "status": "none found"
+    }
+  ]
+}

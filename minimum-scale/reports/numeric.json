@@ -1,0 +1,51 @@
+{
+  "unit": "MIN-1",
+  "seed": 20261128,
+  "geometric": {
+    "quadrature_order": 160,
+    "overlap_comparisons": 121,
+    "displacements": 1000,
+    "coordinate_changes": 1000,
+    "maximum_excess": 0.0,
+    "maximum_quadrature_error": 3.6637359812630166e-15,
+    "normalization_error": 3.4416913763379853e-15,
+    "gradient_error": 7.105427357601002e-15,
+    "maximum_relative_covariance_error": 6.334480397132729e-12,
+    "reversal_error": 0.0,
+    "dilation_error": 0.0,
+    "example_exact_minimum": 0.8,
+    "example_guaranteed_bound": 0.3601265264628425
+  },
+  "published": {
+    "mode_families": 10000,
+    "maximum_chain_excess": 0.0,
+    "maximum_step_excess": 0.0,
+    "maximum_euclidean_excess": 0.0,
+    "two_mode_temporal_zero_residual": 6.123233995736765e-17,
+    "two_mode_spatial_zero_residual": 6.123233995736766e-17,
+    "canonical_rescaling_error": 8.95090418262362e-16
+  },
+  "millikan": {
+    "training_drops": 57,
+    "reserved_drop": 58,
+    "sodium_slopes": 9,
+    "mean_sodium_slope_in_1e_minus15_V_s": 4.131111111111111,
+    "reported_sodium_slope_in_same_units": 4.128,
+    "training_delta_in_1e_minus10_statC": 4.775762954378436,
+    "training_sQ_in_1e_minus27_erg_s": 1.0458787229648874,
+    "published_sQ_in_same_units": 1.0454926408892946,
+    "drop58_prediction_minus_reading": 0.001885184513446596,
+    "reserved_lithium_mean": 4.1375,
+    "lithium_minus_sodium_percent": 0.23013565891472076,
+    "SI_hbar_J_s": 1.0545718176461565e-34,
+    "SI_hbar_c_J_m": 3.1615267734966903e-26,
+    "SI_hbar_c_over_sqrt2_J_m": 2.2355370204423357e-26
+  },
+  "units_and_trips": {
+    "rational_anchor_and_partner_cases": 256,
+    "trips": 256,
+    "one_turn_average_error": 3.2088916222342003e-14,
+    "quarter_turn_average_norm": 6.277685997803953e-16
+  },
+  "status": "PASS"
+}

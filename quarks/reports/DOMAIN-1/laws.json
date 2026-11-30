@@ -1,0 +1,403 @@
+{
+  "unit": "DOMAIN-1",
+  "interpretation": "HINT labels the archived words. Each domain predicate is a conditional mathematical formulation. Every UNTRACED or IMPORT entry is listed for the author's review (rule 7); each names what is not yet understood, the missing physical derivation, with no prescribed new law (rule 10). Integration round: dispositions rewritten per review finding R5; DIRECT-DELIVERY added (R6); two comparison entries added (R9); msg_864 added to SETUP (R14); PART-OWNS-TRIP states its exact relation to ORTH-TRIPS (R1).",
+  "laws": [
+    {
+      "id": "D-SPACE",
+      "label": "HINT",
+      "source": "msg_865 (30 November 2026)",
+      "statement": "Each complete space wave is the tested object in the main reading.",
+      "used_in_parts": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "disposition": "The quotation motivates a conditional branch. Listed for the author's review (rule 7). Which reading the physics selects is not yet understood: DOMAIN-D1 names the derivation (the return of each prepared wave under its repeats, from the three objects) and the comparison that would decide."
+    },
+    {
+      "id": "D-JOINT",
+      "label": "HINT",
+      "source": "msg_865 (30 November 2026)",
+      "statement": "The allowed alternative tests one repeat of the complete particle.",
+      "used_in_parts": [
+        1,
+        4,
+        5,
+        6
+      ],
+      "disposition": "The quotation motivates a conditional branch that the author asks to allow. Listed for the author's review (rule 7). Which reading the physics selects is not yet understood: DOMAIN-D1 names the derivation (the return of each prepared wave under its repeats, from the three objects) and the comparison that would decide."
+    },
+    {
+      "id": "SETUP",
+      "label": "HINT",
+      "source": "msg_855, msg_112 (OPL-0108), msg_856, msg_714 (OPL-0006), msg_864",
+      "statement": "Self-interference, the whole proton before its transform (msg_112: the author quoted the session's sentence as an important point and added his own, 'I don't think it has the three patterns, just what is observed ...'), particle probes, the common time and separate component maps, and (msg_864) the minimum positive action from self-interference in the past and future with an anchor for the scale.",
+      "used_in_parts": [
+        1,
+        2,
+        3,
+        5,
+        6
+      ],
+      "disposition": "Criterion 2 for the quotations themselves. The formal identifications have their own entries. msg_864 is a pointer for the local units s_a, not yet used (DOMAIN-D2)."
+    },
+    {
+      "id": "ANCHOR-EXT",
+      "label": "OBSERVED",
+      "source": "AP1 OQ1–OQ4 and TRIP-1 Part B",
+      "statement": "Opened external routes exhibit interference. The source extracts supply its external domain.",
+      "used_in_parts": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "disposition": "Observation input to the physical reading of TRIP-1."
+    },
+    {
+      "id": "PAP1-1",
+      "label": "IMPORT",
+      "source": "AP1 law L1, PAP1-1. AP1_RESULT_FOR_CHRIS_v0.1.md, ‘What came back’. PAP1 names the laws of AP1 (the all-possible-paths project), not paper 1.",
+      "statement": "Represent the opened routes by complex amplitudes and sum them.",
+      "used_in_parts": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "disposition": "Listed for the author's review. Not yet understood: the derivation of the route sum from the three objects for internal repeats. Pure factor and counting implications need no imported physics."
+    },
+    {
+      "id": "ROUTE-TURN",
+      "label": "UNTRACED",
+      "source": "TRIP-1 Part B, TripRoutes; AP1 RAP1-3",
+      "statement": "Every repeated internal trip in the candidate domain is an open route.",
+      "used_in_parts": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "disposition": "Listed for the author's review. Not yet understood: which internal repeats are routes, from the three objects."
+    },
+    {
+      "id": "TRIP-PHASE",
+      "label": "UNTRACED",
+      "source": "TRIP-1 Part B, TripPhase, TripRoutes.EachTrip",
+      "statement": "Each traversal has the same lossless multiplier, with action phase A/s on the specified turn. Reversal of that same phase uses its inverse. Reading msg_865's 'in the past and future' as the forward and the reversed repeat is the session's reading, carried by this reversal clause.",
+      "used_in_parts": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "disposition": "Listed for the author's review. Not yet understood: the physical multiplier of one trip, from the three objects."
+    },
+    {
+      "id": "EXIST-READING",
+      "label": "UNTRACED",
+      "source": "TRIP-1 Part B, WaveExists; msg_855 is the HINT",
+      "statement": "A nonzero limit of the amplitude per trip signifies survival.",
+      "used_in_parts": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "disposition": "Listed for the author's review. Not yet understood: the derivation of the existence reading. Bounded versus growing sums are mathematical."
+    },
+    {
+      "id": "FLAVOUR-FORM",
+      "label": "UNTRACED",
+      "source": "QS-05, fixed-end interval P1, positive quadratic action P2, boundary conditions P3",
+      "statement": "The specified scalar interval and its free wave represent the flavour preparation.",
+      "used_in_parts": [
+        2
+      ],
+      "disposition": "UNTRACED as a physical identification; listed for the author's review. QS-05 derives the frequencies, quadratic energy and orbit actions on these data. Not yet understood: the flavour form's derivation from the Geometry (DOMAIN-D2)."
+    },
+    {
+      "id": "UP-N1",
+      "label": "UNTRACED",
+      "source": "III-up §III-09 and QS-05, example_modes and example_wave",
+      "statement": "The labelled up preparation has indices 1 and 2 and the specified shares.",
+      "used_in_parts": [
+        2
+      ],
+      "disposition": "Listed for the author's review. The solved wave and its two shares are explicit. Not yet understood: the physical labels of the indices (QS-05's UP-N1)."
+    },
+    {
+      "id": "FLAVOUR-TIME",
+      "label": "UNTRACED",
+      "source": "msg_865, session's temporal reading; QS-05 candidate_cycles and gap QS-05-D1",
+      "statement": "Compare the finite free flavour wave on the selected T_F = 2π/ω₁, in its own positive unit s_F.",
+      "used_in_parts": [
+        2
+      ],
+      "disposition": "UNTRACED as a physical identification; listed for the author's review. Both time translates and the action on this period are derived. Not yet understood: which cycle is the flavour wave's repeat, from its own wave and clock (DOMAIN-D2)."
+    },
+    {
+      "id": "ELECTRIC-FORM",
+      "label": "UNTRACED",
+      "source": "QS-03, electric P1–P6 and its III-up §III-09 preparation",
+      "statement": "Use the oriented electric interval, modal solutions and signed circulation in the specified preparation.",
+      "used_in_parts": [
+        3,
+        4
+      ],
+      "disposition": "UNTRACED as a physical identification; listed for the author's review. No laboratory calibration enters. Not yet understood: the electric form's derivation from the Geometry (QS-03-D1–D2)."
+    },
+    {
+      "id": "TURN-Q",
+      "label": "UNTRACED",
+      "source": "TRIP-1 Part B, electric_whole_turn; CU-P11 turn choice and QS-03-D2",
+      "statement": "Use the electric value-plane circulation as the cycle reading.",
+      "used_in_parts": [
+        3,
+        4
+      ],
+      "disposition": "Listed for the author's review. The electric coordinates in Parts 3 and 4 use this specified turn. Not yet understood: the physical domain of this turn (DOMAIN-D2)."
+    },
+    {
+      "id": "CC-P01",
+      "label": "UNTRACED",
+      "source": "QS-04, I-col marked loop, OPL-0376",
+      "statement": "The colour line changes sign after one marked spatial circuit.",
+      "used_in_parts": [
+        4
+      ],
+      "disposition": "UNTRACED as a physical identification; listed for the author's review. The oscillatory line factor has sign minus exactly at the half-integers. Not yet understood: the physical marked loop (QS-04-D1)."
+    },
+    {
+      "id": "COLOUR-CIRCUIT",
+      "label": "UNTRACED",
+      "source": "DOMAIN-1 Part 4; QS-04-D1; TRIP-1 Part C and TRIP-SIGN",
+      "statement": "Use the single-circuit sign itself as the colour component return on the chosen joint traversal.",
+      "used_in_parts": [
+        4
+      ],
+      "disposition": "Listed for the author's review. QS-04 supplies the boundary sign. TRIP-SIGN times a separate action phase is a distinct TRIP-1 candidate. Not yet understood: how the colour clock and the marked boundary circuit relate to a joint traversal (DOMAIN-D3)."
+    },
+    {
+      "id": "PRODUCT-RETURN",
+      "label": "UNTRACED",
+      "source": "DOMAIN-1 Part 4, ProductReturn; conditional composition proposed in the brief",
+      "statement": "A common physical traversal exists and its complete multiplier is the product of the seven dimensionless returns. Lean: the hypothesis hp of product_joint_only_iff, phase_joint_only_iff, electric_colour_joint_only and (integration round, R8) two_negative_returns.",
+      "used_in_parts": [
+        4
+      ],
+      "disposition": "Listed for the author's review. The product and integer-phase classifications follow algebraically once that relation holds. Not yet understood: the joint return on a timed common traversal (DOMAIN-D3)."
+    },
+    {
+      "id": "GT-TURN",
+      "label": "UNTRACED",
+      "source": "GT eq. (1), spin A1–A3; C-LIFT, C-DOMAIN; TRIP-1 Part D",
+      "statement": "The tested observed-fibre turn reads Q = Σ|bᵢ|², in the positive local unit.",
+      "used_in_parts": [
+        5,
+        6
+      ],
+      "disposition": "Listed for the author's review. Not yet understood: its physical application to the tagged configuration."
+    },
+    {
+      "id": "JOINT",
+      "label": "UNTRACED",
+      "source": "COLLAPSE-1, Joint, Bridge; EX-P05 type",
+      "statement": "The supported endpoint is represented by Ψ(i,r) = Σ b_l(i) φ_l(r).",
+      "used_in_parts": [
+        5,
+        6
+      ],
+      "disposition": "UNTRACED as a physical form; listed for the author's review. Contraction of this specified wave is mathematical."
+    },
+    {
+      "id": "TAGS",
+      "label": "UNTRACED",
+      "source": "COLLAPSE-1, TagsOrthonormal; II-geometry A4/A7",
+      "statement": "Retained tags have unit norm and distinct tags have zero pairing.",
+      "used_in_parts": [
+        5,
+        6
+      ],
+      "disposition": "Listed for the author's review for the general physical use. Orthogonality follows for normalized disjoint supports."
+    },
+    {
+      "id": "TAG-KEPT",
+      "label": "UNTRACED",
+      "source": "COLLAPSE-1 and I03-SPACE, COL-P17",
+      "statement": "The endpoint retains the stated photon tags.",
+      "used_in_parts": [
+        5,
+        6
+      ],
+      "disposition": "Listed for the author's review on the physical event domain."
+    },
+    {
+      "id": "PARTS",
+      "label": "UNTRACED",
+      "source": "COLLAPSE-1, PartsOrthogonal; TRIP-1 Part D",
+      "statement": "Occupied parts on the observed fibre are mutually orthogonal.",
+      "used_in_parts": [
+        5,
+        6
+      ],
+      "disposition": "Listed for the author's review as a general separation hypothesis. The canonical partsOf p satisfy it by calculation."
+    },
+    {
+      "id": "Q-KEPT",
+      "label": "UNTRACED",
+      "source": "CE COL-P09 and COLLAPSE-1, action total",
+      "statement": "The one-unit preparation has nonnegative part actions adding to s at the relevant endpoint.",
+      "used_in_parts": [
+        5,
+        6
+      ],
+      "disposition": "Listed for the author's review on the general endpoint. This is a separate action balance from the RP energy and momentum balances."
+    },
+    {
+      "id": "PART-OWNS-TRIP",
+      "label": "UNTRACED",
+      "source": "DOMAIN-1 Part 5, PartOwnsTrip; TRIP-1-D8",
+      "statement": "Each occupied b_l itself belongs to the tested domain with a return profile whose observed coordinate reads its own action. With D-SPACE, for orthonormal tags and orthogonal parts, some tested domain with this ownership exists exactly when ORTH-TRIPS holds (partOwns_dSpace_iff_taggedPass, partOwns_dSpace_iff_orthTrips): ORTH-TRIPS splits exactly into ownership and the test, and TRIP-1's TRIP-DOMAIN is carried here as this one premise.",
+      "used_in_parts": [
+        5,
+        6
+      ],
+      "disposition": "Listed for the author's review. This hypothesis specifies ownership without requiring an integer action. Not yet understood: which photon-separated waves own their trips (DOMAIN-D4)."
+    },
+    {
+      "id": "PHOTON-JOINT-RETURN",
+      "label": "UNTRACED",
+      "source": "DOMAIN-1 Part 5, PhotonJointReturn; TRIP-1, SurvivesJointTrips",
+      "statement": "The complete return on the tested photon-correlated preparation is exp(2πi jaction(Ψ)/s). msg_865 names the particle's other internal spaces as the carriers; the photon is not one of them, so applying the allowed reading to the particle–photon whole goes beyond the hint's words, as the task asked to test.",
+      "used_in_parts": [
+        5,
+        6
+      ],
+      "disposition": "Listed for the author's review. It identifies the correlated preparation to which D-JOINT is applied. Not yet understood: when the complete particle–photon return is this one (DOMAIN-D4)."
+    },
+    {
+      "id": "I03-TIME/SPACE",
+      "label": "UNTRACED",
+      "source": "Agreed work/I-03.md. OPL-0005, OPL-0007 and the CE/DY premises, with msg_714 HINT.",
+      "statement": "Common-time complete update and supported separate component maps, with their agreed conditional domains, at full strength as the plan's event-input binding gives them, including I-03's derived same-time pairing of compensating changes; by rule 7 each stop decides nothing against the author's setup.",
+      "used_in_parts": [
+        5,
+        6
+      ],
+      "disposition": "Listed for the author's review for necessity. Their exact end states and references are in the register and in DOMAIN.md Part 5."
+    },
+    {
+      "id": "RP-BALANCES",
+      "label": "IMPORT",
+      "source": "RP §2, OPL-0003–0004; agreed work/OP-02.md and work/I-03.md",
+      "statement": "Conservation of complete energy and linear momentum as used for the source's intermediate and endpoint balance tests.",
+      "used_in_parts": [
+        5,
+        6
+      ],
+      "disposition": "Criterion 2 here. Context for the I-03 necessity stops. No conversion of these balances to Q-KEPT."
+    },
+    {
+      "id": "OBS-LOCAL",
+      "label": "OBSERVED",
+      "source": "AP1 A08, Tonomura et al. 1989, DOI 10.1119/1.16104",
+      "statement": "Extract: 'an electron microscope equipped with an electron biprism and a position-sensitive electron-counting system. ... This article reports an experiment that successfully recorded the actual buildup process of the interference pattern with a series of incoming single electrons in the form of a movie.' Reading the counting output as one localized count per electron is the row's reading (UNTRACED).",
+      "used_in_parts": [
+        6
+      ],
+      "disposition": "Qualitative constraint at position-sensitive detector resolution. No action calibration. The theorems use its idealized form, exactly one registered place per single-particle preparation."
+    },
+    {
+      "id": "OBS-ANTICORRELATION",
+      "label": "OBSERVED",
+      "source": "AP1 A09, Grangier, Roger and Aspect 1986, DOI 10.1209/0295-5075/1/4/004",
+      "statement": "Extract: 'The first experiment shows a strong anticorrelation between the triggered detections on both sides of a beam splitter. ... The same source and detection scheme were used in a second experiment, where we have observed interferences'.",
+      "used_in_parts": [
+        6
+      ],
+      "disposition": "Qualitative second constraint. A strong, not a strict, anticorrelation. The supplied abstract gives no numerical confidence or visibility here."
+    },
+    {
+      "id": "LOCAL-UNIT-READOUT",
+      "label": "UNTRACED",
+      "source": "DOMAIN-1 Part 6, ReadsLocalUnit",
+      "statement": "Each resolved bin registers exactly when its terminal local recipient has action s.",
+      "used_in_parts": [
+        6
+      ],
+      "disposition": "Listed for the author's review. Supplies bin registration and response. Places no multiplicity condition on its own. Not yet understood: the bin response, established independently (DOMAIN-D5)."
+    },
+    {
+      "id": "DIRECT-DELIVERY",
+      "label": "UNTRACED",
+      "source": "DOMAIN-1 Part 6, the readout argument of dSpace_one_click, ce_direct_readout and dSpace_without_ownership_no_click; identity_transfer_iff_placement (integration round, review R6)",
+      "statement": "Each incoming part reaches its bin unchanged, so the bin's terminal action is the part's own action: the identity transfer q = p. It meets DETECTOR-TRANSFER's integrality at an incoming one-unit vector exactly when that vector is a one-place vector.",
+      "used_in_parts": [
+        6
+      ],
+      "disposition": "Listed for the author's review. Not yet understood: the transfer from incoming parts to recipients (DOMAIN-D5)."
+    },
+    {
+      "id": "DETECTOR-TRANSFER",
+      "label": "UNTRACED",
+      "source": "DOMAIN-1 Part 6, DetectorTransfer",
+      "statement": "Each supported transfer has a terminal vector of nonnegative whole local actions with the same total unit.",
+      "used_in_parts": [
+        6
+      ],
+      "disposition": "Listed for the author's review. On the one-unit domain its integrality is necessary and sufficient for a direct single click. Not yet understood: the supported interaction (p, q) between incoming and recipient actions (DOMAIN-D5)."
+    },
+    {
+      "id": "MATHEMATICAL-IMPLICATIONS",
+      "label": "DERIVED",
+      "source": "DomainReadings, DomainWaves, DomainCollapse, DomainObservation",
+      "statement": "Conditional phase and wave identities, tagged decomposition, cardinality and detector equivalence.",
+      "used_in_parts": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "disposition": "Criterion 1 for the mathematical consequences of the explicitly specified objects and hypotheses."
+    },
+    {
+      "id": "TEXTBOOK-POSTULATES",
+      "label": "IMPORT",
+      "source": "Textbook measurement postulate and composite quantization prescriptions, comparison only",
+      "statement": "Neither is a hypothesis in the DOMAIN-1 proofs.",
+      "used_in_parts": [],
+      "disposition": "Criterion 2. No result rests on either."
+    },
+    {
+      "id": "COMPARISON-DEFINITE-OUTCOME",
+      "label": "IMPORT",
+      "source": "Textbook measurement postulate, its definite-outcome clause; comparison only (integration round, review R9)",
+      "statement": "DETECTOR-TRANSFER states at the recipients what this clause states, one definite outcome, without its odds.",
+      "used_in_parts": [],
+      "disposition": "Comparison only; enters no proof. DETECTOR-TRANSFER is a named UNTRACED premise, not derived from the three objects."
+    },
+    {
+      "id": "COMPARISON-PHASE-COMPOSITION",
+      "label": "IMPORT",
+      "source": "Textbook composition of phase factors of independent parts; comparison only (integration round, review R9)",
+      "statement": "PRODUCT-RETURN has the form of this composition.",
+      "used_in_parts": [],
+      "disposition": "Comparison only; enters no proof. PRODUCT-RETURN is a named UNTRACED premise."
+    }
+  ]
+}

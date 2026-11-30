@@ -1,0 +1,192 @@
+{
+  "unit": "DOMAIN-1",
+  "role": "Claude integrator and review owner, 30 November 2026. One consolidated round of edits after the one independent Claude review under the Iron Man protocol.",
+  "review": {
+    "file": "quarks/reports/DOMAIN-1/review.json",
+    "brief": "quarks/reports/DOMAIN-1/review_brief.md",
+    "verdict": "READY",
+    "counts": {"blocking": 0, "major": 5, "minor": 12}
+  },
+  "weakening_check": "No result is written as weaker than its derivation after this round. No status was lowered. R13 replaces a caveat by a stronger derived statement. R4 restores I-03's derived result at full strength. R3 adds the GR premise the event parts touch. R1 and R2 add disclosures of exactly what the named premises carry (equivalences proved in Lean); every theorem stays at PROVED ON its premises, and the D-SPACE results of Parts 5 and 6 are unchanged. These two disclosures are listed for the author all the same.",
+  "dispositions": [
+    {
+      "id": "R1",
+      "severity": "major",
+      "decision": "accepted",
+      "action": "Added to DomainCollapse.lean the theorems partOwns_dSpace_iff_taggedPass (the converse of tagged_pass_of_dSpace) and partOwns_dSpace_iff_orthTrips, ported from the reviewer's scratch file. DOMAIN.md Part 5 now states the exact content of the D-SPACE branch: ORTH-TRIPS splits exactly into ownership (PART-OWNS-TRIP) and the test (D-SPACE); D-SPACE supplies the whole units; TRIP-1's TRIP-DOMAIN is carried as the one named premise PART-OWNS-TRIP, and which photon-separated waves own their trips is not yet understood. Appendix D (ownership row), laws.json (PART-OWNS-TRIP), register.json (claim 5) and gaps.json (DOMAIN-D4) say the same.",
+      "files": ["collapse/collapse-from-observation/CollapseFromObservation/DomainCollapse.lean", "collapse/collapse-from-observation/DOMAIN.md", "collapse/collapse-from-observation/README.md", "quarks/reports/DOMAIN-1/laws.json", "quarks/reports/DOMAIN-1/register.json", "quarks/reports/DOMAIN-1/gaps.json"]
+    },
+    {
+      "id": "R2",
+      "severity": "major",
+      "decision": "accepted",
+      "action": "Removed the one-sided sentence 'Thus D-JOINT alone does not imply the localized-count constraint'. Added the theorem dSpace_without_ownership_no_click to DomainObservation.lean (ported from the reviewer; its witness is the tested domain in which no photon-separated part is a tested whole) and a table row for it. Part 6 now says: neither reading alone implies the constraint; each meets it through one further premise (PART-OWNS-TRIP with DIRECT-DELIVERY for D-SPACE, DETECTOR-TRANSFER for D-JOINT), which with its reading's test is equivalent at the terminal recipients to whole terminal actions, the constraint itself; ownership and transfer are not yet understood. README Part 6 reworded to 'the two ownership premises make different demands'. register.json claim 6 matches.",
+      "files": ["collapse/collapse-from-observation/CollapseFromObservation/DomainObservation.lean", "collapse/collapse-from-observation/DOMAIN.md", "collapse/collapse-from-observation/README.md", "quarks/reports/DOMAIN-1/register.json"]
+    },
+    {
+      "id": "R3",
+      "severity": "major",
+      "decision": "accepted",
+      "action": "Appendix C rewritten: Parts 1–4 touch no premise of general relativity (Part 2's action reading is registration-independent by QS-05's Lemma.clock_registration, so it does not rest on the premise of one proper time for every clock of a body); Parts 5–6 sit against general relativity's premise that a change moves at the speed of light (OPL-0658, comparison only: A4, A9, A10, A19 at first order; unfounded objection 2), the common-time update of msg_714 stands in its place and no equation gives the update, transfer or readout a speed; the burden is on the premise; the deciding observations of the collapse document (via COLLAPSE-1's README) and of I-03 are quoted; conservation is not written as requiring the common time. register.json gr_premise_by_part (2, 5, 6) and receipt.json gr_premise updated; README Part 6 names the premise.",
+      "files": ["collapse/collapse-from-observation/DOMAIN.md", "collapse/collapse-from-observation/README.md", "quarks/reports/DOMAIN-1/register.json", "quarks/reports/DOMAIN-1/receipt.json"]
+    },
+    {
+      "id": "R4",
+      "severity": "major",
+      "decision": "accepted",
+      "action": "The I03-TIME and I03-SPACE table cells replaced by the plan's two binding texts word for word (QS-01_plan.md, event inputs), including I-03's derived same-time pairing of compensating changes and, for each stop, 'by rule 7 it decides nothing against the author’s setup'. The DomainCollapse module docstring and register.json event_inputs carry the same text.",
+      "files": ["collapse/collapse-from-observation/DOMAIN.md", "collapse/collapse-from-observation/CollapseFromObservation/DomainCollapse.lean", "quarks/reports/DOMAIN-1/register.json"]
+    },
+    {
+      "id": "R5",
+      "severity": "major",
+      "decision": "accepted",
+      "action": "'Physical selection goes to Chris' and every 'to Chris' disposition rewritten as 'Listed for the author's review (rule 7)' with what is not yet understood (the derivation that would settle it, by Appendix D row or DOMAIN-D gap). Row 1 of the law list: which reading the physics selects is not yet understood; Appendix D's first row names the derivation and the comparison that would decide. laws.json rewritten with the same dispositions; every entry kept.",
+      "files": ["collapse/collapse-from-observation/DOMAIN.md", "quarks/reports/DOMAIN-1/laws.json"]
+    },
+    {
+      "id": "R6",
+      "severity": "minor",
+      "decision": "accepted",
+      "action": "Named DIRECT-DELIVERY (UNTRACED): each incoming part reaches its bin unchanged, the identity transfer q = p. Added identity_transfer_iff_placement (ported from the reviewer). Named in the DomainObservation docstrings (module, dSpace_one_click, ce_direct_readout), in Part 6, the premise table, the law list, laws.json, register.json claim 6 and gaps.json DOMAIN-D5.",
+      "files": ["collapse/collapse-from-observation/CollapseFromObservation/DomainObservation.lean", "collapse/collapse-from-observation/DOMAIN.md", "quarks/reports/DOMAIN-1/laws.json", "quarks/reports/DOMAIN-1/register.json", "quarks/reports/DOMAIN-1/gaps.json"]
+    },
+    {
+      "id": "R7",
+      "severity": "minor",
+      "decision": "accepted",
+      "action": "Status lines of Parts 1, 2, 3, 4 and 5 now name the premises the register lists, with labels (PAP1-1 IMPORT and ANCHOR-EXT OBSERVED in Part 1; FLAVOUR-FORM and UP-N1 in Part 2; ELECTRIC-FORM in Part 3; COLOUR-CIRCUIT, CC-P01, TURN-Q and ELECTRIC-FORM for Part 4's example; the photon setup and the I-03 inputs in Part 5).",
+      "files": ["collapse/collapse-from-observation/DOMAIN.md"]
+    },
+    {
+      "id": "R8",
+      "severity": "minor",
+      "decision": "accepted",
+      "action": "two_negative_returns restated with the hypothesis hp : ProductReturn (electricColour (1/2)) whole and conclusion DJoint whole, and given a docstring naming PRODUCT-RETURN (UNTRACED). DOMAIN.md Part 4 says the last two theorems take PRODUCT-RETURN as hp. The theorem's content is otherwise unchanged.",
+      "files": ["collapse/collapse-from-observation/CollapseFromObservation/DomainWaves.lean", "collapse/collapse-from-observation/DOMAIN.md"]
+    },
+    {
+      "id": "R9",
+      "severity": "minor",
+      "decision": "accepted",
+      "action": "Two comparison rows added to the law list and laws.json: DETECTOR-TRANSFER states at the recipients what the definite-outcome clause of the textbook measurement postulate states, without its odds; PRODUCT-RETURN has the form of the textbook composition of phase factors of independent parts. Each textbook rule is IMPORT, comparison only, and enters no proof; each premise here is a named UNTRACED premise. The wording says 'states what that clause states' rather than the review's 'coincides in content', which is the more exact statement of what was compared.",
+      "files": ["collapse/collapse-from-observation/DOMAIN.md", "quarks/reports/DOMAIN-1/laws.json"]
+    },
+    {
+      "id": "R10",
+      "severity": "minor",
+      "decision": "accepted",
+      "action": "Checked against the archive (wp10_gr/chris_words_2026-11-12/msg_112_...txt): 'Only afterwards ...' is the session's sentence, which the author quoted as 'This is an important point...'. DOMAIN.md and the DomainWaves docstring now quote his message as written, with his own sentences ('I don't think it has the three patterns, just what is observed. That said, you might see the patterns if you take the fourier transform (or the equivalent for the internal space).  The stability comes from ...'). Part 3 points to it as the HINT for the reading of the thirds. laws.json SETUP updated.",
+      "files": ["collapse/collapse-from-observation/DOMAIN.md", "collapse/collapse-from-observation/CollapseFromObservation/DomainWaves.lean", "quarks/reports/DOMAIN-1/laws.json"]
+    },
+    {
+      "id": "R11",
+      "severity": "minor",
+      "decision": "accepted",
+      "action": "msg_856 quoted in full in Part 6, checked against the archive.",
+      "files": ["collapse/collapse-from-observation/DOMAIN.md"]
+    },
+    {
+      "id": "R12",
+      "severity": "minor",
+      "decision": "accepted",
+      "action": "A08 and A09 now quote the extracts of PATH_OBSERVATIONS_ON_FILE_2026-11-13.md; 'one localized count per electron' is labelled the row's reading (UNTRACED); one sentence states that the theorems use the idealized form, exactly one registered place per single-particle preparation, which A08 and A09 support qualitatively, A09 as a strong, not a strict, anticorrelation. The DomainObservation docstring, laws.json (OBS-LOCAL, OBS-ANTICORRELATION) and register.json (OBS-LOCAL) match. No theorem changed.",
+      "files": ["collapse/collapse-from-observation/DOMAIN.md", "collapse/collapse-from-observation/CollapseFromObservation/DomainObservation.lean", "quarks/reports/DOMAIN-1/laws.json", "quarks/reports/DOMAIN-1/register.json"]
+    },
+    {
+      "id": "R13",
+      "severity": "minor",
+      "decision": "accepted",
+      "action": "'It makes no measurement of separated quarks' replaced by the derived consequence: on the same premises an electric wave whose whole circulation is 2/3 or −1/3 fails its own test (proton_modal_thirds_fail with dSpace_single_iff); a third passes only as a mode of a passing whole wave.",
+      "files": ["collapse/collapse-from-observation/DOMAIN.md"]
+    },
+    {
+      "id": "R14",
+      "severity": "minor",
+      "decision": "accepted",
+      "action": "Part 1 says that reading 'in the past and future' as the forward and reversed repeat is the session's reading, carried by TRIP-PHASE's reversal clause (UNTRACED), and quotes msg_864 (HINT) as the author's pointer to the same self-interference. Appendix D row 2, gaps.json DOMAIN-D2 and the premise table cite msg_864 as the pointer for the local units, not yet used.",
+      "files": ["collapse/collapse-from-observation/DOMAIN.md", "quarks/reports/DOMAIN-1/gaps.json", "quarks/reports/DOMAIN-1/laws.json"]
+    },
+    {
+      "id": "R15",
+      "severity": "minor",
+      "decision": "accepted",
+      "action": "numeric_check.py: (a) the colour identity replaced by a complex-exponential check on the grid of eighths, of e^{2πim} = −1 and of the electric–colour product +1 exactly at m in Z + 1/2; (b) a new group flavour_quadrature_general evaluates QS-05's waveEnergy integrand by composite Simpson quadrature at non-unit constants (I = 1.7, v = 2.3, L = 1.9, s_F = 1.3, Q_F = 3s_F/4), against the modal sum and E_F/ω₁ = s_F, with a negative control (slope weighted by v instead of v², relative error 0.39) that must fail; the rule is exact to rounding for this integrand at every resolution, and the page says so; (c) the electric group computes J from QS-03's circles (circX, circV, sense) at five clock readings. The Verification paragraph is reworded. Eight groups pass; numeric.json regenerated; a rerun reproduces it.",
+      "files": ["quarks/reports/DOMAIN-1/numeric_check.py", "quarks/reports/DOMAIN-1/numeric.json", "collapse/collapse-from-observation/DOMAIN.md"]
+    },
+    {
+      "id": "R16",
+      "severity": "minor",
+      "decision": "accepted",
+      "action": "README Part 6 gives the counts (49 theorems, 14 definitions, 6 uncertified goals) and the certification; the Files list names the five Domain modules and DOMAIN.md. The Trips modules, also absent from that list, belong to TRIP-1 and were left as they are.",
+      "files": ["collapse/collapse-from-observation/README.md"]
+    },
+    {
+      "id": "R17",
+      "severity": "minor",
+      "decision": "accepted",
+      "action": "Part 5 adds: msg_865 names the particle's other internal spaces as the carriers; the photon is not one of them; applying the allowed reading to the particle–photon whole is the further identification PHOTON-JOINT-RETURN (UNTRACED), which the task asked to test. laws.json PHOTON-JOINT-RETURN matches.",
+      "files": ["collapse/collapse-from-observation/DOMAIN.md", "quarks/reports/DOMAIN-1/laws.json"]
+    }
+  ],
+  "integrator_findings": [
+    {
+      "id": "I1",
+      "what": "Root merge. Codex's copy of CollapseFromObservation.lean replaced the real root's three-line header comment with a one-line comment, beyond its additions. The real root kept its header; the DOMAIN-1 import block was added after the TRIP-1 block with a comment in the TRIP-1 style ('DomainTargets' uncertified, the other Domain modules certified).",
+      "files": ["collapse/collapse-from-observation/CollapseFromObservation.lean"]
+    },
+    {
+      "id": "I2",
+      "what": "README.md differed from the real file only by Codex's Part 6 addition; the addition was carried with Edit, and the result was byte-identical to Codex's copy before the edit round.",
+      "files": ["collapse/collapse-from-observation/README.md"]
+    },
+    {
+      "id": "I3",
+      "what": "DOMAIN.md named the author by first name in its two HINT headings; the sister pages of the library (WHOLE_TURN.md, README.md) write 'the author'. Changed to 'the author'. laws.json's 'to Chris' dispositions went with R5.",
+      "files": ["collapse/collapse-from-observation/DOMAIN.md"]
+    },
+    {
+      "id": "I4",
+      "what": "Method of writing. Authored text was written with the Write and Edit tools only. Byte-exact carries of Codex's files (cp), and the generated outputs axioms.txt, numeric.json and deps.json (the outputs of lean, numeric_check.py and quarks/tools/ReadDeps.lean), were written by the programs or copied from the scratchpad, never through a heredoc, sed or echo.",
+      "files": ["quarks/reports/DOMAIN-1/axioms.txt", "quarks/reports/DOMAIN-1/numeric.json", "quarks/reports/DOMAIN-1/deps.json"]
+    },
+    {
+      "id": "I5",
+      "what": "No mechanical breakage: the carried files built unchanged in the real project. Style warnings (line length, docstring form, one unused simp argument in supported_transfer_example) were left as they are.",
+      "files": []
+    }
+  ],
+  "post_edit_checks": {
+    "build": "lake build CollapseFromObservation: exit 0, Build completed successfully (18398 jobs); style warnings only.",
+    "kernel_replay": "lake env leanchecker -v for the five Domain modules: exit 0 each.",
+    "deps": "ReadDeps: 94 declarations of 5 modules (90 before: the four added theorems, no added generated helper).",
+    "axioms": "Axioms.lean: 74 #print axioms results (49 theorems, 25 generated helpers); only propext, Classical.choice and Quot.sound (11 helpers propext alone).",
+    "forbidden_tokens": "No sorry, admit, axiom declaration or native_decide in the five Domain modules.",
+    "numeric": "8 groups pass; numeric.json reproduced by a rerun.",
+    "guard": "Not run after the edits: the frozen quark guard stops at G5, unknown unit DOMAIN-1, for this side proof (expected; the brief excludes it).",
+    "local_paths": "None in DOMAIN.md or README.md; every relative link resolves in the project.",
+    "counts": {"certified_modules": 4, "theorems": 49, "definitions": 14, "open_targets": 6}
+  },
+  "sha256_after_edits": {
+    "collapse/collapse-from-observation/CollapseFromObservation.lean": "ccde38cf68b1234ac15c632f49ab838d3c7801dfb13762d43ab796bff5821a30",
+    "collapse/collapse-from-observation/CollapseFromObservation/DomainReadings.lean": "26e284b20452210ad9183e74c2e203e5755488234946bf1b7607f50a724a0e03",
+    "collapse/collapse-from-observation/CollapseFromObservation/DomainWaves.lean": "11dbd98673f0865533a1fa0b42ca7d75a0aaba48472f28dd8b1ef0d8d6564ab8",
+    "collapse/collapse-from-observation/CollapseFromObservation/DomainCollapse.lean": "ecae6bbc29e211b93f566afcbcf901937d0ccff6da583091e940d7e4aa88d05e",
+    "collapse/collapse-from-observation/CollapseFromObservation/DomainObservation.lean": "8cabbf36ebc0366e261caff82a81079bea060b7794934370dc8f52bde7167abc",
+    "collapse/collapse-from-observation/CollapseFromObservation/DomainTargets.lean": "47f2faeac0e5a6753970c76c540f68e83fe86942ef98c2f0a426ca34200842c7",
+    "collapse/collapse-from-observation/DOMAIN.md": "46822263934761cba8a8ac2ecd50ceed25cf876396eab649a473e51ecca649f4",
+    "collapse/collapse-from-observation/README.md": "e477523f2d4ca770916811ea75199a7501cba656831a607c03001db7b1ef58e9",
+    "quarks/reports/DOMAIN-1/Axioms.lean": "48dd13182a61d9b1c1b6f21d33b96d5ab8085f9f3e4d33885904e3f974899588",
+    "quarks/reports/DOMAIN-1/axioms.txt": "6133d7b77b09b05fd7943318c966cec54a4fe8c45698b8a1665e511970621c14",
+    "quarks/reports/DOMAIN-1/build.log": "7a4b08b2882b0a07f206d4aeedd5315a0a3b250f6385d4ece8229b8784357ab7",
+    "quarks/reports/DOMAIN-1/deps.json": "87e7cf7d30b6d9e6d80b6cdc5da43724409de3fd62108c342e59df11fb5d4ef2",
+    "quarks/reports/DOMAIN-1/gaps.json": "e0cd2024aceeb0b1dc6185e52adff670235edf8a62e57585188485447854a7ba",
+    "quarks/reports/DOMAIN-1/guard.json": "86a92644c2ae7057153af0aee3ffb82f67b659e28049fa0ad29398e6125b78f3",
+    "quarks/reports/DOMAIN-1/laws.json": "d9f7fb83b97527b8365d51d793ecbb7b4c9a60e97f779a20534bad4c5430326a",
+    "quarks/reports/DOMAIN-1/numeric.json": "496c859bc659501d395d38c91c769bc2cb8c047f9c9a814ea19b8d9bf888db43",
+    "quarks/reports/DOMAIN-1/numeric_check.py": "a3bd6dd0c2396463f35f6ee9bbbb2ed58f8dc6cbefbd4913f39d559085af4652",
+    "quarks/reports/DOMAIN-1/receipt.json": "65232ea33b6f192e2f5b299f7efb4c3d7285643290fa14e8a8f489faca4970bb",
+    "quarks/reports/DOMAIN-1/register.json": "4d6de50a80864bd94b25ea163b3361869a22b01b6f72311a6409973529a9fd96",
+    "quarks/reports/DOMAIN-1/review_brief.md": "e38025ff269022b22f5eb2975b6e454173e2f64ddbc15ddb9e16bf80e1fdad79"
+  }
+}

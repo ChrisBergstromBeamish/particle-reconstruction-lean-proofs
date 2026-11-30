@@ -1,0 +1,70 @@
+{
+  "unit": "SPEED-1",
+  "title": "Appendix D. Open Gaps and What Is Required to Close Each",
+  "gaps": [
+    {
+      "id": "D1",
+      "where": "A, C–E",
+      "exact_gap": "Internal rulers and clocks in external SI units; whether each physical wave speed equals C.",
+      "why_it_matters": "Absolute lengths and a direct test of SPEED-C.",
+      "current_status": "All formulas retain C. RP premise 2 gives the displayed light-speed comparison. At fixed C, doubling v_Q and L_Q preserves the observations and violates the hint.",
+      "required_to_close": "Register an internal metric length and time an indexed angular oscillation independently. Recover v=ωr/f on each space and compare against a separately registered C."
+    },
+    {
+      "id": "D2",
+      "where": "B, C, D",
+      "exact_gap": "Complete-packet comparison and unit on flavour, inertia and the two periodic receivers.",
+      "why_it_matters": "A mode number alone supplies no positive store energy threshold.",
+      "current_status": "Free energy equals the positive spectral sum. A chosen common-phase or time cycle has the stated conditional floor. The first-mode half-action wave satisfies spatial return.",
+      "required_to_close": "Derive the physical turn and its action-phase comparison on complete packets of each individual space. Measure its action unit and test a half-action preparation and an independently identified overtone."
+    },
+    {
+      "id": "D3",
+      "where": "B, C",
+      "exact_gap": "Choice of the colour cycle and identification of a tagged nonzero reading.",
+      "why_it_matters": "The least cost can involve half a band, a signed unit, or a half-offset.",
+      "current_status": "TRIP-1 gives four cycle readings, and its single circuit has negative return. No signed colour reading of a tagged whole is on file.",
+      "required_to_close": "Distinguish the double circuit, summed positive action, temporal return and sign-return circuit with the neutral pair and an overtone in TRIP-1. Register the signed seam and measure the physical action unit."
+    },
+    {
+      "id": "D4",
+      "where": "B, C, D",
+      "exact_gap": "The electric value-plane trip phase and tagged unit, and applicability of the spin lift to a tagged occupied family.",
+      "why_it_matters": "Connects the mathematical sharp floors to particular wholes.",
+      "current_status": "CU-P11 is UNTRACED. TRIP-1 certifies its form on its finite own-trip domain. C-LIFT and C-DOMAIN give the integer spin action on their own domain.",
+      "required_to_close": "Derive or measure phase per signed electric circulation on the specified turn. Register the spin family, axial impulse and indexed frequency of a tagged closed packet."
+    },
+    {
+      "id": "D5",
+      "where": "C, D",
+      "exact_gap": "The tag's seven owned stores and signed interactions, including the sign of the full remainder for a chosen store.",
+      "why_it_matters": "Converting a store floor to a whole-rest-energy constraint and proving actual particle inventories.",
+      "current_status": "The signed residual always solves the inventory equation. With nonnegative binding the sum-of-floors test is exact at the level of owned energy budgets. The scalar HG branch specifies one conditional inventory.",
+      "required_to_close": "Independently determine store-specific delivered energy and ownership on the same tagged whole, and measure or derive its remaining interaction contribution in the same observer's units."
+    },
+    {
+      "id": "D6",
+      "where": "C, D",
+      "exact_gap": "No OBSERVED absolute tagged whole-rest-energy row in edition 1 (all PDG rest energies are evaluations, IMPORT; their sorting is QS-10B). Neutrino endpoint limits do not identify six individual energies or co-moving spin stores.",
+      "why_it_matters": "Status and precision of every numeric constraint from a listed energy.",
+      "current_status": "All PDG rest-energy numbers are evaluated IMPORT. A weighted effective limit constrains a common occupied doublet on the stated cap and weight premises. Both squared-difference orderings admit explicit witnesses.",
+      "required_to_close": "Supply a calibrated tagged rest-energy measurement with its apparatus and reduction free of the excluded theory dependence. For spin establish the supported-component ownership and action. For a specific neutrino energy resolve that component or supply its independent energy reading."
+    },
+    {
+      "id": "D7",
+      "where": "A, C, E",
+      "exact_gap": "A physical spin radius and the value of s_S in SI.",
+      "why_it_matters": "An angular unit sphere supplies a rate; the endpoint constrains a_S/s_S.",
+      "current_status": "The effective radius C/Ω_S has a partner for every admissible point. The spin action ratio in the numerical bounds stays explicit.",
+      "required_to_close": "Independently register a spin metric radius or time two indexed degrees at known C, and measure the axial angular impulse of a complete one-action doublet. Test the degree-five prediction."
+    },
+    {
+      "id": "D8",
+      "where": "C, E",
+      "exact_gap": "An observed frequency or minimum-energy store reading for each remaining size.",
+      "why_it_matters": "Decides between the partners and gives a numerical size.",
+      "current_status": "A certified minimum with known count/unit and C, or an indexed angular frequency and C, gives the inverse. Unresolved flavour gaps can double while the rate in every meson is preserved.",
+      "required_to_close": "Use a size observation from the fixing table in Part E with registered mode, clock and ruler. For an energy inverse establish minimum occupancy and action independently. Reserve a separate harmonic or preparation for a test."
+    }
+  ]
+}

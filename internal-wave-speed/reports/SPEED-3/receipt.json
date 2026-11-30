@@ -1,0 +1,379 @@
+{
+  "unit": "SPEED-3",
+  "date": "2026-11-30",
+  "edition": 1,
+  "producer": "Codex",
+  "library": "InternalWaveSpeed",
+  "working_copy": "<producer copy root>",
+  "toolchain": "leanprover/lean4:v4.37.0-rc1",
+  "author_setup": [
+    {
+      "locator": "msg_878",
+      "date": "2026-11-30",
+      "ruling_id": null,
+      "label": "HINT",
+      "words": "Two notes... I don't think an electric wave can travel independently. Also, if it's travelling in an internal dimension/space, it's possibly and probably fine. We can also look at what would fix the wave speed at C and not 2C. I don't think GR specifically requires C for internal dimensions, just m3,1."
+    },
+    {
+      "locator": "msg_860",
+      "date": "2026-11-30",
+      "ruling_id": null,
+      "label": "HINT",
+      "words": "My intuition is that the wave is vibrating at a speed of C, but this is just a guess."
+    },
+    {
+      "locator": "msg_872",
+      "date": "2026-11-30",
+      "ruling_id": null,
+      "label": "HINT",
+      "words": "C can be the units that all speed is expressed as. It defines speed as a measure between \"stopped\" and \"the fastest possible speed\"."
+    },
+    {
+      "locator": "msg_714",
+      "date": "2026-11-28",
+      "ruling_id": null,
+      "label": "HINT",
+      "words": "Yes, and remember that our premise that it collapses everywhere at once and separately in each internal dimension"
+    },
+    {
+      "locator": "msg_871",
+      "date": "2026-11-30",
+      "ruling_id": null,
+      "label": "HINT",
+      "words": "Finally, remember that it happens in all times as well. This is how motion is carried to the next frame (t+1). When we collapse at t, we also collapse at t+1, t-1, etc."
+    }
+  ],
+  "result": "The same-tag metric/frequency product fixes the coefficient. One isotropic product principal part with external coefficient C² is equivalent to v_s=C on all seven spaces. The frozen observations, the moving inertia equations and the all-times phase and centre constraints each admit partners at C and 2C (PROVED). Read on the internal coefficients, msg_872's 'the fastest possible speed' excludes 2C and does not fix C (added in the edit round).",
+  "claims": [
+    {
+      "id": "A1",
+      "status": "PROVED ON",
+      "statement": "On the registered positive mode and same-tag readings the unique speed is rω/f. A line has f=nπ. An ordinary circle has f=h>0. The inverse distinguishes C and 2C when the respective uncertainty ranges are disjoint.",
+      "premises": [
+        "FORM",
+        "METRIC"
+      ],
+      "theorems": [
+        "InternalWaveSpeed.SpeedFix.tagged_pair_iff",
+        "InternalWaveSpeed.SpeedFix.line_and_circle_inverses",
+        "InternalWaveSpeed.SpeedFix.pair_tests",
+        "InternalWaveSpeed.SpeedFix.pair_bounds"
+      ],
+      "kind": "Second-kind candidate measurement. Its inverse is DERIVED on the selected Form.",
+      "gr_premise": "none for internal speeds.",
+      "unreviewed_laws_and_imports": [
+        "FORM (UNTRACED)",
+        "METRIC (UNTRACED)"
+      ]
+    },
+    {
+      "id": "A2",
+      "status": "PROVED",
+      "statement": "At every prescribed C>0, the frozen predicate admits two points with identical angular frequencies on all tags and every admissible index, and with every metric size and speed doubled. No exact independent tagged size/rate pair is determined on this evidence domain. Even at fixed full spectrum the tagged size takes every positive value.",
+      "premises": [
+        "HIST",
+        "WINDOW",
+        "READOUT",
+        "ROSTER",
+        "FORM",
+        "METRIC"
+      ],
+      "theorems": [
+        "InternalWaveSpeed.SpeedFix.dilate_onFile",
+        "InternalWaveSpeed.SpeedFix.dilate_readings",
+        "InternalWaveSpeed.SpeedFix.onFile_any_tagged_size",
+        "InternalWaveSpeed.SpeedFix.onFile_no_tagged_pair",
+        "InternalWaveSpeed.SpeedFix.ledger_forms",
+        "InternalWaveSpeed.SpeedFix.ledger_two_speeds"
+      ],
+      "kind": "A mathematical theorem about edition 1. Historical, window and readout provenance qualify the physical interpretations. The spin radius is the free SIZE-S extension.",
+      "gr_premise": "none for internal speeds.",
+      "unreviewed_laws_and_imports": [
+        "HIST (IMPORT)",
+        "WINDOW (IMPORT)",
+        "READOUT (UNTRACED)",
+        "FORM (UNTRACED)",
+        "METRIC (UNTRACED)"
+      ],
+      "unreviewed_laws_and_imports_note": "The mathematical conclusion concerns the defined frozen predicate. These entries identify the physical meanings of its rows and the metric extension."
+    },
+    {
+      "id": "A3",
+      "status": "STOPPED AT",
+      "statement": "Fixing an actual speed by measurement awaits calibrated joint size and own-clock frequency readings with an identified index on the same tagged whole.",
+      "premises": [
+        "FORM",
+        "METRIC"
+      ],
+      "theorems": [],
+      "kind": "Second-kind measurement, pending the primary readings, common ruler and clock, uncertainties and probe registration.",
+      "gr_premise": "none for internal speeds.",
+      "unreviewed_laws_and_imports": [
+        "FORM (UNTRACED)",
+        "METRIC (UNTRACED)"
+      ]
+    },
+    {
+      "id": "B1",
+      "status": "PROVED ON",
+      "statement": "A single isotropic principal part normalized in external and internal metric units is equivalent to v_s=C for all seven spaces (one_speed_product_iff). The external-axis symbol fixes A=C². The seven internal-axis evaluations fix v_s²=A, and positivity fixes the sign. whole_equation_forces uses only the symbol premise; the equation conjunct alone is idle (pde_conjunct_idle). A product of modes has one rest frequency with Ω_0² = Σ_s ω_s² (product_mode_rest_frequency).",
+      "premises": [
+        "PRODUCT-EXT",
+        "PRODUCT-ISO",
+        "METRIC"
+      ],
+      "theorems": [
+        "InternalWaveSpeed.SpeedFix.one_speed_product_iff",
+        "InternalWaveSpeed.SpeedFix.whole_equation_forces",
+        "InternalWaveSpeed.SpeedFix.pde_conjunct_idle",
+        "InternalWaveSpeed.SpeedFix.product_mode_rest_frequency"
+      ],
+      "kind": "First-kind Geometry constraint: PRODUCT-ISO and METRIC UNTRACED, PRODUCT-EXT IMPORT (edit round, review finding F1).",
+      "gr_premise": "Uses general relativity's local premise on M^{3,1}, one invariant speed C (local special relativity, the content of the IP3 clock), in the external block PRODUCT-EXT. The internal isotropy is this unit's premise; general relativity makes no statement about internal spaces (msg_878).",
+      "unreviewed_laws_and_imports": [
+        "PRODUCT-EXT (IMPORT)",
+        "PRODUCT-ISO (UNTRACED)",
+        "METRIC (UNTRACED)"
+      ]
+    },
+    {
+      "id": "B2",
+      "status": "PROVED",
+      "statement": "With separate equations, every positive vector of speeds occurs with the same indexed spectrum. An explicit whole has electric coefficient 2C and the other six C.",
+      "premises": [
+        "FORM",
+        "SEPARATE",
+        "METRIC"
+      ],
+      "theorems": [
+        "InternalWaveSpeed.SpeedFix.separate_forms_any_speed",
+        "InternalWaveSpeed.SpeedFix.separate_forms_not_forced"
+      ],
+      "kind": "First-kind weaker Geometry constraint, UNTRACED. The counter-model satisfies every premise, so the non-forcing is PROVED (edit round, review finding F3).",
+      "gr_premise": "none for internal speeds.",
+      "unreviewed_laws_and_imports": [
+        "FORM (UNTRACED)",
+        "SEPARATE (UNTRACED)",
+        "METRIC (UNTRACED)"
+      ]
+    },
+    {
+      "id": "B3",
+      "status": "STOPPED AT",
+      "statement": "A derivation of the registered normalized product operator for physical wholes from the objects, or independent directional measurements distinguishing its coefficients.",
+      "premises": [
+        "PRODUCT-EXT",
+        "PRODUCT-ISO",
+        "METRIC"
+      ],
+      "theorems": [],
+      "kind": "First-kind Geometry identification. The conditional equivalence B1 is complete. Deriving the external block from the objects would derive the IP3 clock (OP-G2).",
+      "gr_premise": "As B1 for the external block; none for the internal isotropy.",
+      "unreviewed_laws_and_imports": [
+        "PRODUCT-EXT (IMPORT)",
+        "PRODUCT-ISO (UNTRACED)",
+        "METRIC (UNTRACED)"
+      ]
+    },
+    {
+      "id": "C",
+      "status": "PROVED",
+      "statement": "For every C,s,κ,ω>0 and |V/C|<1, any positive v_I occurs at a_I=v_I/ω with identical amplitude, ω, qω, E, E/C², q, P and H. H−PV=s qω and H²=E²+(CP)². At fixed co-carried remainder B the whole's H,P are likewise identical.",
+      "premises": [
+        "FORM",
+        "TURN-I",
+        "CLOCK",
+        "COUPLING",
+        "INVENTORY"
+      ],
+      "theorems": [
+        "InternalWaveSpeed.SpeedFix.moving_consistency",
+        "InternalWaveSpeed.SpeedFix.moving_family",
+        "InternalWaveSpeed.SpeedFix.moving_two_speeds",
+        "InternalWaveSpeed.SpeedFix.whole_centre_account"
+      ],
+      "kind": "Non-forcing PROVED: the counter-model satisfies every premise of the candidate at v_I=C and v_I=2C, for every s>0 (it does not rest on TURN-I). The identities H−PV=sqω and H²=E²+(CP)² are PROVED ON the premises (claim C-ID in register.json). The candidate is a first-kind Geometry constraint built on the inertia Form, TURN-I and the coupling (UNTRACED) and the IP3 clock (IMPORT, not a Geometry premise). METRIC is needed to compare v_I with C (edit round, review findings F3, F5, F8, F9).",
+      "gr_premise": "none for internal speeds. The IP3 clock is general relativity's local premise on M^{3,1} (local special relativity, IMPORT); granting it leaves v_I free.",
+      "unreviewed_laws_and_imports": [
+        "FORM (UNTRACED)",
+        "TURN-I (UNTRACED)",
+        "CLOCK (IMPORT)",
+        "COUPLING (UNTRACED)",
+        "METRIC (UNTRACED)"
+      ]
+    },
+    {
+      "id": "D",
+      "status": "PROVED",
+      "statement": "The same nontrivial permitted all-times update on one tagged whole gives identical centre and seven phase histories at v_Q=C and v_Q=2C, with only the electric length doubled. It preserves V across all intervals and can give all seven occupied modes the same positive ω and qω. The update may be indexed per space or per participating dimension, covering every space.",
+      "premises": [
+        "FORM",
+        "METRIC",
+        "I03-TIME",
+        "I03-SPACE",
+        "ALL-TIMES",
+        "KEEP-STEP"
+      ],
+      "theorems": [
+        "InternalWaveSpeed.SpeedFix.coefficient_norm",
+        "InternalWaveSpeed.SpeedFix.update_keeps_step",
+        "InternalWaveSpeed.SpeedFix.same_frequency_any_speed",
+        "InternalWaveSpeed.SpeedFix.all_times_countermodels"
+      ],
+      "kind": "Non-forcing PROVED for the candidate as formalized (edit round, review finding F3). The premise under test is the author's (COLLAPSE-HINT: HINT, msg_714, msg_871); ALL-TIMES and KEEP-STEP are its UNTRACED formal readings, covering its time clause. The counter-model uses any q>0 and any given permitted joint outcome.",
+      "gr_premise": "none. The update is at one T on all times and has no propagation speed.",
+      "unreviewed_laws_and_imports": [
+        "COLLAPSE-HINT (HINT)",
+        "FORM (UNTRACED)",
+        "METRIC (UNTRACED)",
+        "I03-TIME (UNTRACED)",
+        "I03-SPACE (UNTRACED)",
+        "ALL-TIMES (UNTRACED)",
+        "KEEP-STEP (UNTRACED)"
+      ],
+      "unreviewed_laws_and_imports_note": "RP OPL-0003/0004 are imports of the inherited I-03 balance tests. The history construction itself uses neither an unrestricted conservation postulate nor IP3."
+    },
+    {
+      "id": "E",
+      "status": "E1 PROVED ON CEILING; E2 PROVED",
+      "statement": "Added in the edit round (review finding F2). Read on the internal coefficients, msg_872's 'the fastest possible speed' (CEILING, HINT reading, v_s ≤ C) excludes 2C on every space and does not fix C: the frozen ledger admits every internal speed C/2 at the same C.",
+      "premises": [
+        "CEILING",
+        "SPEED-UNIT"
+      ],
+      "theorems": [
+        "InternalWaveSpeed.SpeedFix.ceiling_excludes_two_not_forces"
+      ],
+      "kind": "First-kind Geometry constraint, a HINT reading. What is not yet understood: whether an internal coefficient is a speed in the sense of msg_872 (gap E-CEILING).",
+      "gr_premise": "none.",
+      "unreviewed_laws_and_imports": [
+        "CEILING (HINT)"
+      ]
+    }
+  ],
+  "claims_note": "After the one round of edits, register.json carries the full claim list, including DIL (dispersion_dilate, frequency_premise_not_forcing, PROVED) and C-ID (the identities of (c), PROVED ON).",
+  "counts": {
+    "new_certified_theorems": 22,
+    "theorems_added_in_edit_round": 6,
+    "certified_theorems_after_edit_round": 28,
+    "new_definitions": 18,
+    "new_structures_including_predicate_structures": 7,
+    "new_uncertified_target_definitions": 2,
+    "earlier_speed_theorems": 71,
+    "all_speed_source_theorems_including_side_module": 99,
+    "claims_including_stops": 12,
+    "premise_rows": 22,
+    "law_rows": 38,
+    "appendix_D_rows": 5,
+    "elaborated_declarations_including_generated": 338,
+    "counts_note": "Producer values were 93 theorems, 8 claims, 18 premise rows, 28 law rows, 4 gap rows and 324 (314 + 10) elaborated declarations; the values here are after the edit round.",
+    "read_modules": [
+      {
+        "name": "InternalWaveSpeed.SpeedFix",
+        "declarations": 328
+      },
+      {
+        "name": "InternalWaveSpeed.Targets",
+        "declarations": 10
+      }
+    ],
+    "deliverable_files": 14
+  },
+  "checks": {
+    "build": {
+      "InternalWaveSpeed": "PASS",
+      "InternalWaveSpeed.SpeedFix": "PASS (built explicitly)",
+      "InternalWaveSpeed.Targets": "PASS",
+      "Quarks": "PASS",
+      "diagnostics": "The two length diagnostics in SpeedFix refer to verbatim author quotations. The build log summarizes replayed dependency diagnostics."
+    },
+    "axioms": {
+      "authored_theorems_checked": 22,
+      "foundation_union": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "authored_theorems_match_elaborated_declarations": true,
+      "scope": "Every SPEED-3 theorem has an individual #print axioms result. The dependency reader independently enumerates the foundations of all declarations in the two read modules."
+    },
+    "kernel": {
+      "result": "PASS",
+      "modules": [
+        "InternalWaveSpeed.SpeedFix",
+        "InternalWaveSpeed.Targets"
+      ],
+      "command": "lakec.cmd env leanchecker --verbose <module>"
+    },
+    "source_scan": {
+      "proof_placeholders_or_added_axiom_declarations_or_native_decide": 0,
+      "certified_imports_of_Targets": 0
+    },
+    "freeze": {
+      "checked": 194,
+      "changed_or_missing": 0,
+      "result": "PASS"
+    },
+    "guard": {
+      "passed": false,
+      "exit_code": 1,
+      "code": "G5",
+      "message": "unknown unit SPEED-3",
+      "scope": "The frozen Quarks contract checks the unit ID first. The audit exits before its kernel phase. The separate direct kernel replays and frozen-file check have their own results."
+    },
+    "numeric": {
+      "result": "PASS",
+      "byte_identical_rerun": true,
+      "tagged_mode_examples": 81,
+      "beat_window_comparisons": 8,
+      "product_symbol_checks": 24,
+      "separate_form_checks": 14,
+      "moving_states": 72,
+      "whole_centre_accounts": 216,
+      "sector_time_samples": 280
+    }
+  },
+  "source_scope": {
+    "evidence": "The frozen 14,826-row census and the edition-1 forward predicate. Directly measured pair is a target. All example speeds are in the same fixed example units.",
+    "observations_sha256": "07452bac0d9a9c22165f6f115790aae24e5dbfbb3f765f6b049edd6720f793ff",
+    "edition1_sha256": "3110fb1c8781c64a1f11a8c4937988776742425ba49cada33ac67abc52815e4f",
+    "SPEED-1/SPEED-2": "Reviewed sources. SpeedFix uses Dispersion, the edition-1 seed, the inertia ground amplitude and SpeedUnit's external kinematics.",
+    "MIN-1/FUND-1": "MIN-1 units and scale freedoms. FUND-1 (in review) supplies the definitions Forced and moveLogs and the checked lemma move_logs_agrees.",
+    "TRIP-1": "WHOLE_TURN.md §B, TripsCycles.circle_closings/inertia_cycles_differ. The test takes the fundamental one-unit inertia branch.",
+    "inertia_form": {
+      "path": "<site repository>\\Internal-Spaces\\Inertia\\Patterns.md",
+      "sections": "§M (1)–(4), §N5, D1 and D2",
+      "sha256": "913527c1e2a9a12df3d78d6d7c21fb67d067e0fe1e1b965b39ac2a908bf9f70f"
+    },
+    "event": {
+      "date": "2026-11-28",
+      "binding": "QS-01 §7, Event, agreed work/I-03.md and work/OP-02.md",
+      "I03_sha256": "3af32c82a3fabfbd2e627d3d6b971c0fb629a8dfd2b2590232c636605185e3f7",
+      "OP02_sha256": "bc6abdd3183a21279e227815cd99555a89b135e8674887cab0475fd03d85a490"
+    }
+  },
+  "domain_choices": [
+    "In the ledger subclass, all tags can share a radius per space. SIZE-S is tested with a free physical spin radius and its fixed angular rate. The dilation changes physical sizes and speeds at fixed rulers, ticks and external C.",
+    "The whole PDE in product coordinates takes the internal unit-metric Laplacians as inputs. The common-symbol proof compares their coefficients in the same normalized clock and metric units.",
+    "The inertia example uses the fundamental one-unit circle mode. A separate whole-energy identity allows any identified uniformly carried net remainder B.",
+    "The temporal counter-model is a uniform-motion history with a permitted correlated re-centring at T. It uses a positive mode on each space (spin degree one, zero frozen tide). The index of a separate map can denote a space or a participating dimension."
+  ],
+  "gr": "No GR premise about internal speeds is touched: GR concerns M^{3,1} and makes no statement about the internal spaces (msg_878). Its local premise on M^{3,1}, one invariant speed C (local special relativity, IMPORT), is used twice: as the IP3 clock imported in C, and as the external block PRODUCT-EXT of the product symbol in B1, which has the same content (external_block_gives_clock; corrected in the edit round, review finding F1). Granting it leaves every internal speed free. The internal isotropy PRODUCT-ISO belongs to the proposed internal model and alone carries C into the internal spaces.",
+  "handoff": "Producer files only. The independent Claude review, its disposition and integration belong to the real-project stage.",
+  "files": [
+    "internal-wave-speed/InternalWaveSpeed/SpeedFix.lean",
+    "internal-wave-speed/InternalWaveSpeed/Targets.lean",
+    "internal-wave-speed/README.md",
+    "internal-wave-speed/reports/SPEED-3/receipt.json",
+    "internal-wave-speed/reports/SPEED-3/register.json",
+    "internal-wave-speed/reports/SPEED-3/laws.json",
+    "internal-wave-speed/reports/SPEED-3/gaps.json",
+    "internal-wave-speed/reports/SPEED-3/deps.json",
+    "internal-wave-speed/reports/SPEED-3/Axioms.lean",
+    "internal-wave-speed/reports/SPEED-3/axioms.txt",
+    "internal-wave-speed/reports/SPEED-3/build.log",
+    "internal-wave-speed/reports/SPEED-3/guard.json",
+    "internal-wave-speed/reports/SPEED-3/check_numeric.py",
+    "internal-wave-speed/reports/SPEED-3/numeric.json"
+  ]
+}

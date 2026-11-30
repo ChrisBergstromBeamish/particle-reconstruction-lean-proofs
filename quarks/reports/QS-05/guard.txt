@@ -1,0 +1,3 @@
+G1 CHANGED frozen file README.md (manifest freeze.json)
+guard_quarks audit QS-05: 1 problems (codes G1)
+audit_exit 1

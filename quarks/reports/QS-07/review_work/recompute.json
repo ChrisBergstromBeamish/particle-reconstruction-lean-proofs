@@ -1,0 +1,1276 @@
+{
+ "checks": 130,
+ "passed": 130,
+ "results": [
+  {
+   "route": "R1",
+   "name": "energy at 64 own-clock readings, prep0 (max dev)",
+   "value": 1.0658141036401503e-14,
+   "target": 0.0,
+   "abs_error": 1.0658141036401503e-14,
+   "tolerance": 1e-12,
+   "passed": true,
+   "note": "spectral derivatives; kappa A^2 n^2 nu^2/2 at every tau"
+  },
+  {
+   "route": "R1",
+   "name": "free equation residual prep0",
+   "value": 3.9257486150745535e-13,
+   "target": 0.0,
+   "abs_error": 3.9257486150745535e-13,
+   "tolerance": 1e-09,
+   "passed": true,
+   "note": "u_tautau - nu^2 u_thetatheta, spectral"
+  },
+  {
+   "route": "R1",
+   "name": "mean of u prep0",
+   "value": 2.3852447794681098e-17,
+   "target": 0.0,
+   "abs_error": 2.3852447794681098e-17,
+   "tolerance": 1e-13,
+   "passed": true,
+   "note": "IP4"
+  },
+  {
+   "route": "R1",
+   "name": "mean of u_tau prep0",
+   "value": 2.5673907444456745e-16,
+   "target": 0.0,
+   "abs_error": 2.5673907444456745e-16,
+   "tolerance": 1e-11,
+   "passed": true,
+   "note": "IP4"
+  },
+  {
+   "route": "R1",
+   "name": "energy by Gauss-Legendre prep0",
+   "value": 0.33696000000000026,
+   "target": 0.3369600000000001,
+   "abs_error": 1.6653345369377348e-16,
+   "tolerance": 1e-12,
+   "passed": true,
+   "note": "96-node Gauss-Legendre on [0, 2pi]"
+  },
+  {
+   "route": "R1",
+   "name": "cycle action J = E/(n nu) prep0",
+   "value": 0.42120000000000163,
+   "target": 0.4212000000000001,
+   "abs_error": 1.5543122344752192e-15,
+   "tolerance": 1e-12,
+   "passed": true,
+   "note": "(N2)"
+  },
+  {
+   "route": "R1",
+   "name": "energy at 64 own-clock readings, prep1 (max dev)",
+   "value": 1.794120407794253e-13,
+   "target": 0.0,
+   "abs_error": 1.794120407794253e-13,
+   "tolerance": 9.552059999999999e-12,
+   "passed": true,
+   "note": "spectral derivatives; kappa A^2 n^2 nu^2/2 at every tau"
+  },
+  {
+   "route": "R1",
+   "name": "free equation residual prep1",
+   "value": 8.853362487570848e-12,
+   "target": 0.0,
+   "abs_error": 8.853362487570848e-12,
+   "tolerance": 5.776e-08,
+   "passed": true,
+   "note": "u_tautau - nu^2 u_thetatheta, spectral"
+  },
+  {
+   "route": "R1",
+   "name": "mean of u prep1",
+   "value": 3.077778917143226e-17,
+   "target": 0.0,
+   "abs_error": 3.077778917143226e-17,
+   "tolerance": 1e-13,
+   "passed": true,
+   "note": "IP4"
+  },
+  {
+   "route": "R1",
+   "name": "mean of u_tau prep1",
+   "value": 1.304512053934559e-15,
+   "target": 0.0,
+   "abs_error": 1.304512053934559e-15,
+   "tolerance": 1e-11,
+   "passed": true,
+   "note": "IP4"
+  },
+  {
+   "route": "R1",
+   "name": "energy by Gauss-Legendre prep1",
+   "value": 9.55206,
+   "target": 9.552059999999999,
+   "abs_error": 1.7763568394002505e-15,
+   "tolerance": 9.552059999999999e-12,
+   "passed": true,
+   "note": "96-node Gauss-Legendre on [0, 2pi]"
+  },
+  {
+   "route": "R1",
+   "name": "cycle action J = E/(n nu) prep1",
+   "value": 1.2568500000000045,
+   "target": 1.25685,
+   "abs_error": 4.440892098500626e-15,
+   "tolerance": 1e-12,
+   "passed": true,
+   "note": "(N2)"
+  },
+  {
+   "route": "R1",
+   "name": "energy at 64 own-clock readings, prep2 (max dev)",
+   "value": 3.1086244689504383e-13,
+   "target": 0.0,
+   "abs_error": 3.1086244689504383e-13,
+   "tolerance": 1.2006225000000003e-11,
+   "passed": true,
+   "note": "spectral derivatives; kappa A^2 n^2 nu^2/2 at every tau"
+  },
+  {
+   "route": "R1",
+   "name": "free equation residual prep2",
+   "value": 1.1102230246251565e-11,
+   "target": 0.0,
+   "abs_error": 1.1102230246251565e-11,
+   "tolerance": 9.9225e-09,
+   "passed": true,
+   "note": "u_tautau - nu^2 u_thetatheta, spectral"
+  },
+  {
+   "route": "R1",
+   "name": "mean of u prep2",
+   "value": 9.939965517347105e-16,
+   "target": 0.0,
+   "abs_error": 9.939965517347105e-16,
+   "tolerance": 1e-13,
+   "passed": true,
+   "note": "IP4"
+  },
+  {
+   "route": "R1",
+   "name": "mean of u_tau prep2",
+   "value": 7.563394355258879e-15,
+   "target": 0.0,
+   "abs_error": 7.563394355258879e-15,
+   "tolerance": 1e-11,
+   "passed": true,
+   "note": "IP4"
+  },
+  {
+   "route": "R1",
+   "name": "energy by Gauss-Legendre prep2",
+   "value": 12.006225000000013,
+   "target": 12.006225000000002,
+   "abs_error": 1.0658141036401503e-14,
+   "tolerance": 1.2006225000000003e-11,
+   "passed": true,
+   "note": "96-node Gauss-Legendre on [0, 2pi]"
+  },
+  {
+   "route": "R1",
+   "name": "cycle action J = E/(n nu) prep2",
+   "value": 3.8115000000000148,
+   "target": 3.811500000000001,
+   "abs_error": 1.3766765505351941e-14,
+   "tolerance": 1e-12,
+   "passed": true,
+   "note": "(N2)"
+  },
+  {
+   "route": "R2",
+   "name": "P from dL/dV at fixed lab data prep0 V/C=0.00",
+   "value": 0.0,
+   "target": 0.0,
+   "abs_error": 0.0,
+   "tolerance": 1e-12,
+   "passed": true,
+   "note": "complex step"
+  },
+  {
+   "route": "R2",
+   "name": "H by Legendre prep0 V/C=0.00",
+   "value": 0.3369600000000005,
+   "target": 0.3369600000000001,
+   "abs_error": 3.885780586188048e-16,
+   "tolerance": 1e-12,
+   "passed": true,
+   "note": "H = E/k"
+  },
+  {
+   "route": "R2",
+   "name": "H^2 - C^2 P^2 prep0 V/C=0.00",
+   "value": 0.11354204160000032,
+   "target": 0.11354204160000006,
+   "abs_error": 2.636779683484747e-16,
+   "tolerance": 1e-11,
+   "passed": true,
+   "note": "= E^2"
+  },
+  {
+   "route": "R2",
+   "name": "H - P V prep0 V/C=0.00",
+   "value": 0.3369600000000005,
+   "target": 0.3369600000000001,
+   "abs_error": 3.885780586188048e-16,
+   "tolerance": 1e-12,
+   "passed": true,
+   "note": "= k E"
+  },
+  {
+   "route": "R2",
+   "name": "P from dL/dV at fixed lab data prep0 V/C=0.31",
+   "value": 0.04776964503174387,
+   "target": 0.04776964503174381,
+   "abs_error": 6.245004513516506e-17,
+   "tolerance": 1e-12,
+   "passed": true,
+   "note": "complex step"
+  },
+  {
+   "route": "R2",
+   "name": "H by Legendre prep0 V/C=0.31",
+   "value": 0.3544199470097127,
+   "target": 0.3544199470097121,
+   "abs_error": 6.106226635438361e-16,
+   "tolerance": 1e-12,
+   "passed": true,
+   "note": "H = E/k"
+  },
+  {
+   "route": "R2",
+   "name": "H^2 - C^2 P^2 prep0 V/C=0.31",
+   "value": 0.11354204160000045,
+   "target": 0.11354204160000006,
+   "abs_error": 3.885780586188048e-16,
+   "tolerance": 1e-11,
+   "passed": true,
+   "note": "= E^2"
+  },
+  {
+   "route": "R2",
+   "name": "H - P V prep0 V/C=0.31",
+   "value": 0.3203601901020793,
+   "target": 0.3203601901020788,
+   "abs_error": 4.996003610813204e-16,
+   "tolerance": 1e-12,
+   "passed": true,
+   "note": "= k E"
+  },
+  {
+   "route": "R2",
+   "name": "P from dL/dV at fixed lab data prep0 V/C=0.60",
+   "value": 0.10987826086956541,
+   "target": 0.10987826086956526,
+   "abs_error": 1.5265566588595902e-16,
+   "tolerance": 1e-12,
+   "passed": true,
+   "note": "complex step"
+  },
+  {
+   "route": "R2",
+   "name": "H by Legendre prep0 V/C=0.60",
+   "value": 0.4212000000000007,
+   "target": 0.4212000000000001,
+   "abs_error": 6.106226635438361e-16,
+   "tolerance": 1e-12,
+   "passed": true,
+   "note": "H = E/k"
+  },
+  {
+   "route": "R2",
+   "name": "H^2 - C^2 P^2 prep0 V/C=0.60",
+   "value": 0.11354204160000037,
+   "target": 0.11354204160000006,
+   "abs_error": 3.0531133177191805e-16,
+   "tolerance": 1e-11,
+   "passed": true,
+   "note": "= E^2"
+  },
+  {
+   "route": "R2",
+   "name": "H - P V prep0 V/C=0.60",
+   "value": 0.2695680000000004,
+   "target": 0.2695680000000001,
+   "abs_error": 3.3306690738754696e-16,
+   "tolerance": 1e-12,
+   "passed": true,
+   "note": "= k E"
+  },
+  {
+   "route": "R2",
+   "name": "P from dL/dV at fixed lab data prep0 V/C=-0.88",
+   "value": -0.2714336195259411,
+   "target": -0.27143361952594075,
+   "abs_error": 3.3306690738754696e-16,
+   "tolerance": 1e-12,
+   "passed": true,
+   "note": "complex step"
+  },
+  {
+   "route": "R2",
+   "name": "H by Legendre prep0 V/C=-0.88",
+   "value": 0.7094287783064368,
+   "target": 0.7094287783064359,
+   "abs_error": 8.881784197001252e-16,
+   "tolerance": 1e-12,
+   "passed": true,
+   "note": "H = E/k"
+  },
+  {
+   "route": "R2",
+   "name": "H^2 - C^2 P^2 prep0 V/C=-0.88",
+   "value": 0.11354204160000037,
+   "target": 0.11354204160000006,
+   "abs_error": 3.0531133177191805e-16,
+   "tolerance": 1e-11,
+   "passed": true,
+   "note": "= E^2"
+  },
+  {
+   "route": "R2",
+   "name": "H - P V prep0 V/C=-0.88",
+   "value": 0.16004713238593204,
+   "target": 0.16004713238593188,
+   "abs_error": 1.6653345369377348e-16,
+   "tolerance": 1e-12,
+   "passed": true,
+   "note": "= k E"
+  },
+  {
+   "route": "R2",
+   "name": "P from dL/dV at fixed lab data prep1 V/C=0.00",
+   "value": 0.0,
+   "target": 0.0,
+   "abs_error": 0.0,
+   "tolerance": 9.552059999999999e-12,
+   "passed": true,
+   "note": "complex step"
+  },
+  {
+   "route": "R2",
+   "name": "H by Legendre prep1 V/C=0.00",
+   "value": 9.552059999999999,
+   "target": 9.552059999999999,
+   "abs_error": 0.0,
+   "tolerance": 9.552059999999999e-12,
+   "passed": true,
+   "note": "H = E/k"
+  },
+  {
+   "route": "R2",
+   "name": "H^2 - C^2 P^2 prep1 V/C=0.00",
+   "value": 91.24185024359998,
+   "target": 91.24185024359998,
+   "abs_error": 0.0,
+   "tolerance": 9.124185024359998e-10,
+   "passed": true,
+   "note": "= E^2"
+  },
+  {
+   "route": "R2",
+   "name": "H - P V prep1 V/C=0.00",
+   "value": 9.552059999999999,
+   "target": 9.552059999999999,
+   "abs_error": 0.0,
+   "tolerance": 9.552059999999999e-12,
+   "passed": true,
+   "note": "= k E"
+  },
+  {
+   "route": "R2",
+   "name": "P from dL/dV at fixed lab data prep1 V/C=0.31",
+   "value": 1.3541622611642883,
+   "target": 1.3541622611642883,
+   "abs_error": 0.0,
+   "tolerance": 9.552059999999999e-12,
+   "passed": true,
+   "note": "complex step"
+  },
+  {
+   "route": "R2",
+   "name": "H by Legendre prep1 V/C=0.31",
+   "value": 10.047010324767301,
+   "target": 10.0470103247673,
+   "abs_error": 1.7763568394002505e-15,
+   "tolerance": 1.00470103247673e-11,
+   "passed": true,
+   "note": "H = E/k"
+  },
+  {
+   "route": "R2",
+   "name": "H^2 - C^2 P^2 prep1 V/C=0.31",
+   "value": 91.24185024360001,
+   "target": 91.24185024359998,
+   "abs_error": 2.842170943040401e-14,
+   "tolerance": 9.124185024359998e-10,
+   "passed": true,
+   "note": "= E^2"
+  },
+  {
+   "route": "R2",
+   "name": "H - P V prep1 V/C=0.31",
+   "value": 9.081492632557163,
+   "target": 9.081492632557163,
+   "abs_error": 0.0,
+   "tolerance": 9.552059999999999e-12,
+   "passed": true,
+   "note": "= k E"
+  },
+  {
+   "route": "R2",
+   "name": "P from dL/dV at fixed lab data prep1 V/C=0.60",
+   "value": 3.114802173913044,
+   "target": 3.1148021739130436,
+   "abs_error": 4.440892098500626e-16,
+   "tolerance": 9.552059999999999e-12,
+   "passed": true,
+   "note": "complex step"
+  },
+  {
+   "route": "R2",
+   "name": "H by Legendre prep1 V/C=0.60",
+   "value": 11.940075,
+   "target": 11.940074999999998,
+   "abs_error": 1.7763568394002505e-15,
+   "tolerance": 1.1940074999999998e-11,
+   "passed": true,
+   "note": "H = E/k"
+  },
+  {
+   "route": "R2",
+   "name": "H^2 - C^2 P^2 prep1 V/C=0.60",
+   "value": 91.2418502436,
+   "target": 91.24185024359998,
+   "abs_error": 1.4210854715202004e-14,
+   "tolerance": 9.124185024359998e-10,
+   "passed": true,
+   "note": "= E^2"
+  },
+  {
+   "route": "R2",
+   "name": "H - P V prep1 V/C=0.60",
+   "value": 7.641648,
+   "target": 7.641648,
+   "abs_error": 0.0,
+   "tolerance": 9.552059999999999e-12,
+   "passed": true,
+   "note": "= k E"
+  },
+  {
+   "route": "R2",
+   "name": "P from dL/dV at fixed lab data prep1 V/C=-0.88",
+   "value": -7.694534127875583,
+   "target": -7.694534127875583,
+   "abs_error": 0.0,
+   "tolerance": 9.552059999999999e-12,
+   "passed": true,
+   "note": "complex step"
+  },
+  {
+   "route": "R2",
+   "name": "H by Legendre prep1 V/C=-0.88",
+   "value": 20.110714197856634,
+   "target": 20.110714197856634,
+   "abs_error": 0.0,
+   "tolerance": 2.0110714197856634e-11,
+   "passed": true,
+   "note": "H = E/k"
+  },
+  {
+   "route": "R2",
+   "name": "H^2 - C^2 P^2 prep1 V/C=-0.88",
+   "value": 91.24185024359997,
+   "target": 91.24185024359998,
+   "abs_error": 1.4210854715202004e-14,
+   "tolerance": 9.124185024359998e-10,
+   "passed": true,
+   "note": "= E^2"
+  },
+  {
+   "route": "R2",
+   "name": "H - P V prep1 V/C=-0.88",
+   "value": 4.536977123036454,
+   "target": 4.536977123036455,
+   "abs_error": 8.881784197001252e-16,
+   "tolerance": 9.552059999999999e-12,
+   "passed": true,
+   "note": "= k E"
+  },
+  {
+   "route": "R2",
+   "name": "P from dL/dV at fixed lab data prep2 V/C=0.00",
+   "value": 0.0,
+   "target": 0.0,
+   "abs_error": 0.0,
+   "tolerance": 1.2006225000000003e-11,
+   "passed": true,
+   "note": "complex step"
+  },
+  {
+   "route": "R2",
+   "name": "H by Legendre prep2 V/C=0.00",
+   "value": 12.006224999999988,
+   "target": 12.006225000000002,
+   "abs_error": 1.4210854715202004e-14,
+   "tolerance": 1.2006225000000003e-11,
+   "passed": true,
+   "note": "H = E/k"
+  },
+  {
+   "route": "R2",
+   "name": "H^2 - C^2 P^2 prep2 V/C=0.00",
+   "value": 144.1494387506247,
+   "target": 144.14943875062505,
+   "abs_error": 3.410605131648481e-13,
+   "tolerance": 1.4414943875062505e-09,
+   "passed": true,
+   "note": "= E^2"
+  },
+  {
+   "route": "R2",
+   "name": "H - P V prep2 V/C=0.00",
+   "value": 12.006224999999988,
+   "target": 12.006225000000002,
+   "abs_error": 1.4210854715202004e-14,
+   "tolerance": 1.2006225000000003e-11,
+   "passed": true,
+   "note": "= k E"
+  },
+  {
+   "route": "R2",
+   "name": "P from dL/dV at fixed lab data prep2 V/C=0.31",
+   "value": 1.702080681449571,
+   "target": 1.7020806814495735,
+   "abs_error": 2.4424906541753444e-15,
+   "tolerance": 1.2006225000000003e-11,
+   "passed": true,
+   "note": "complex step"
+  },
+  {
+   "route": "R2",
+   "name": "H by Legendre prep2 V/C=0.31",
+   "value": 12.628340539787143,
+   "target": 12.628340539787157,
+   "abs_error": 1.4210854715202004e-14,
+   "tolerance": 1.2628340539787157e-11,
+   "passed": true,
+   "note": "H = E/k"
+  },
+  {
+   "route": "R2",
+   "name": "H^2 - C^2 P^2 prep2 V/C=0.31",
+   "value": 144.14943875062474,
+   "target": 144.14943875062505,
+   "abs_error": 3.126388037344441e-13,
+   "tolerance": 1.4414943875062505e-09,
+   "passed": true,
+   "note": "= E^2"
+  },
+  {
+   "route": "R2",
+   "name": "H - P V prep2 V/C=0.31",
+   "value": 11.414757013913599,
+   "target": 11.414757013913611,
+   "abs_error": 1.2434497875801753e-14,
+   "tolerance": 1.2006225000000003e-11,
+   "passed": true,
+   "note": "= k E"
+  },
+  {
+   "route": "R2",
+   "name": "P from dL/dV at fixed lab data prep2 V/C=0.60",
+   "value": 3.915073369565214,
+   "target": 3.9150733695652185,
+   "abs_error": 4.440892098500626e-15,
+   "tolerance": 1.2006225000000003e-11,
+   "passed": true,
+   "note": "complex step"
+  },
+  {
+   "route": "R2",
+   "name": "H by Legendre prep2 V/C=0.60",
+   "value": 15.007781249999983,
+   "target": 15.007781250000003,
+   "abs_error": 1.9539925233402755e-14,
+   "tolerance": 1.5007781250000002e-11,
+   "passed": true,
+   "note": "H = E/k"
+  },
+  {
+   "route": "R2",
+   "name": "H^2 - C^2 P^2 prep2 V/C=0.60",
+   "value": 144.14943875062463,
+   "target": 144.14943875062505,
+   "abs_error": 4.263256414560601e-13,
+   "tolerance": 1.4414943875062505e-09,
+   "passed": true,
+   "note": "= E^2"
+  },
+  {
+   "route": "R2",
+   "name": "H - P V prep2 V/C=0.60",
+   "value": 9.604979999999987,
+   "target": 9.604980000000003,
+   "abs_error": 1.5987211554602254e-14,
+   "tolerance": 1.2006225000000003e-11,
+   "passed": true,
+   "note": "= k E"
+  },
+  {
+   "route": "R2",
+   "name": "P from dL/dV at fixed lab data prep2 V/C=-0.88",
+   "value": -9.67145390726743,
+   "target": -9.671453907267443,
+   "abs_error": 1.2434497875801753e-14,
+   "tolerance": 1.2006225000000003e-11,
+   "passed": true,
+   "note": "complex step"
+  },
+  {
+   "route": "R2",
+   "name": "H by Legendre prep2 V/C=-0.88",
+   "value": 25.277663621267145,
+   "target": 25.277663621267177,
+   "abs_error": 3.197442310920451e-14,
+   "tolerance": 2.5277663621267176e-11,
+   "passed": true,
+   "note": "H = E/k"
+  },
+  {
+   "route": "R2",
+   "name": "H^2 - C^2 P^2 prep2 V/C=-0.88",
+   "value": 144.14943875062465,
+   "target": 144.14943875062505,
+   "abs_error": 3.979039320256561e-13,
+   "tolerance": 1.4414943875062505e-09,
+   "passed": true,
+   "note": "= E^2"
+  },
+  {
+   "route": "R2",
+   "name": "H - P V prep2 V/C=-0.88",
+   "value": 5.702640912957865,
+   "target": 5.702640912957873,
+   "abs_error": 7.993605777301127e-15,
+   "tolerance": 1.2006225000000003e-11,
+   "passed": true,
+   "note": "= k E"
+  },
+  {
+   "route": "R3",
+   "name": "gradient P = E V/(C^2 k) at W/C=[0.0, 0.0, 0.0]",
+   "value": 0.0,
+   "target": 0.0,
+   "abs_error": 0.0,
+   "tolerance": 1e-14,
+   "passed": true,
+   "note": ""
+  },
+  {
+   "route": "R3",
+   "name": "tensor dP_i/dV_j at W/C=[0.0, 0.0, 0.0]",
+   "value": 0.0,
+   "target": 0.0,
+   "abs_error": 0.0,
+   "tolerance": 1e-13,
+   "passed": true,
+   "note": "(E/(C^2 k)) delta + (E/(C^4 k^3)) V V"
+  },
+  {
+   "route": "R3",
+   "name": "rest coefficient E/C^2 (diagonal)",
+   "value": 0.0,
+   "target": 0.0,
+   "abs_error": 0.0,
+   "tolerance": 1e-15,
+   "passed": true,
+   "note": ""
+  },
+  {
+   "route": "R3",
+   "name": "gradient P = E V/(C^2 k) at W/C=[0.6, 0.0, 0.0]",
+   "value": 5.551115123125783e-17,
+   "target": 0.0,
+   "abs_error": 5.551115123125783e-17,
+   "tolerance": 1e-14,
+   "passed": true,
+   "note": ""
+  },
+  {
+   "route": "R3",
+   "name": "tensor dP_i/dV_j at W/C=[0.6, 0.0, 0.0]",
+   "value": 0.0,
+   "target": 0.0,
+   "abs_error": 0.0,
+   "tolerance": 1e-13,
+   "passed": true,
+   "note": "(E/(C^2 k)) delta + (E/(C^4 k^3)) V V"
+  },
+  {
+   "route": "R3",
+   "name": "along the motion at W/C=[0.6, 0.0, 0.0]",
+   "value": 0.5058187618147449,
+   "target": 0.5058187618147448,
+   "abs_error": 1.1102230246251565e-16,
+   "tolerance": 1e-13,
+   "passed": true,
+   "note": ""
+  },
+  {
+   "route": "R3",
+   "name": "across the motion at W/C=[0.6, 0.0, 0.0]",
+   "value": 0.3237240075614367,
+   "target": 0.32372400756143677,
+   "abs_error": 5.551115123125783e-17,
+   "tolerance": 1e-13,
+   "passed": true,
+   "note": ""
+  },
+  {
+   "route": "R3",
+   "name": "gradient P = E V/(C^2 k) at W/C=[0.21, -0.48, 0.33]",
+   "value": 5.551115123125783e-17,
+   "target": 0.0,
+   "abs_error": 5.551115123125783e-17,
+   "tolerance": 1e-14,
+   "passed": true,
+   "note": ""
+  },
+  {
+   "route": "R3",
+   "name": "tensor dP_i/dV_j at W/C=[0.21, -0.48, 0.33]",
+   "value": 5.551115123125783e-17,
+   "target": 0.0,
+   "abs_error": 5.551115123125783e-17,
+   "tolerance": 1e-13,
+   "passed": true,
+   "note": "(E/(C^2 k)) delta + (E/(C^4 k^3)) V V"
+  },
+  {
+   "route": "R3",
+   "name": "along the motion at W/C=[0.21, -0.48, 0.33]",
+   "value": 0.5348840092483449,
+   "target": 0.5348840092483447,
+   "abs_error": 2.220446049250313e-16,
+   "tolerance": 1e-13,
+   "passed": true,
+   "note": ""
+  },
+  {
+   "route": "R3",
+   "name": "across the motion at W/C=[0.21, -0.48, 0.33]",
+   "value": 0.3298094801025294,
+   "target": 0.3298094801025294,
+   "abs_error": 0.0,
+   "tolerance": 1e-13,
+   "passed": true,
+   "note": ""
+  },
+  {
+   "route": "R3",
+   "name": "collinear work dP/dV = (dH/dV)/V at V/C=0.17",
+   "value": 0.2706256544445558,
+   "target": 0.2706256544445557,
+   "abs_error": 5.551115123125783e-17,
+   "tolerance": 1e-12,
+   "passed": true,
+   "note": "dH = V dP with H = E/k"
+  },
+  {
+   "route": "R3",
+   "name": "collinear work dP/dV = (dH/dV)/V at V/C=0.60",
+   "value": 0.5058187618147449,
+   "target": 0.5058187618147448,
+   "abs_error": 1.1102230246251565e-16,
+   "tolerance": 1e-12,
+   "passed": true,
+   "note": "dH = V dP with H = E/k"
+  },
+  {
+   "route": "R3",
+   "name": "collinear work dP/dV = (dH/dV)/V at V/C=0.93",
+   "value": 5.215330936361579,
+   "target": 5.215330936361578,
+   "abs_error": 8.881784197001252e-16,
+   "tolerance": 1e-12,
+   "passed": true,
+   "note": "dH = V dP with H = E/k"
+  },
+  {
+   "route": "R4",
+   "name": "k at 3C/5",
+   "value": "4/5",
+   "target": "4/5",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "route": "R4",
+   "name": "H = E cosh phi",
+   "value": "55/28",
+   "target": "55/28",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "route": "R4",
+   "name": "P = (E/C) sinh phi",
+   "value": "165/364",
+   "target": "165/364",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "route": "R4",
+   "name": "H - P V = E/cosh phi",
+   "value": "44/35",
+   "target": "44/35",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "route": "R4",
+   "name": "H^2 - C^2 P^2",
+   "value": "121/49",
+   "target": "121/49",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "route": "R4",
+   "name": "dP/dV along = E cosh^3 phi / C^2",
+   "value": "34375/75712",
+   "target": "34375/75712",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "route": "R4",
+   "name": "dP/dV across = E cosh phi / C^2",
+   "value": "1375/4732",
+   "target": "1375/4732",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "route": "R4",
+   "name": "at rest: P, H, dP/dV",
+   "value": "(Fraction(0, 1), Fraction(11, 7), Fraction(275, 1183))",
+   "target": "(Fraction(0, 1), Fraction(11, 7), Fraction(275, 1183))",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "route": "R5",
+   "name": "2EW + W^2 - C^2 I^2 at cosh=5/4",
+   "value": "0",
+   "target": "0",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "route": "R5",
+   "name": "inverse E = (C^2 I^2 - W^2)/(2W) at cosh=5/4",
+   "value": "11/7",
+   "target": "11/7",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "route": "R5",
+   "name": "2EW + W^2 - C^2 I^2 at cosh=13/12",
+   "value": "0",
+   "target": "0",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "route": "R5",
+   "name": "inverse E = (C^2 I^2 - W^2)/(2W) at cosh=13/12",
+   "value": "11/7",
+   "target": "11/7",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "route": "R5",
+   "name": "2EW + W^2 - C^2 I^2 at cosh=17/8",
+   "value": "0",
+   "target": "0",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "route": "R5",
+   "name": "inverse E = (C^2 I^2 - W^2)/(2W) at cosh=17/8",
+   "value": "11/7",
+   "target": "11/7",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "route": "R5",
+   "name": "I-in IP6 example W = 1, |I| = sqrt 3, C = 1",
+   "value": "1",
+   "target": "1",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "route": "R6",
+   "name": "dim ker(total) for n=1",
+   "value": 0.0,
+   "target": 0.0,
+   "abs_error": 0.0,
+   "tolerance": 0,
+   "passed": true,
+   "note": "SVD"
+  },
+  {
+   "route": "R6",
+   "name": "dim ker(total) for n=2",
+   "value": 1.0,
+   "target": 1.0,
+   "abs_error": 0.0,
+   "tolerance": 0,
+   "passed": true,
+   "note": "SVD"
+  },
+  {
+   "route": "R6",
+   "name": "dim ker(total) for n=3",
+   "value": 2.0,
+   "target": 2.0,
+   "abs_error": 0.0,
+   "tolerance": 0,
+   "passed": true,
+   "note": "SVD"
+  },
+  {
+   "route": "R6",
+   "name": "dim ker(total) for n=4",
+   "value": 3.0,
+   "target": 3.0,
+   "abs_error": 0.0,
+   "tolerance": 0,
+   "passed": true,
+   "note": "SVD"
+  },
+  {
+   "route": "R6",
+   "name": "dim ker(total) for n=5",
+   "value": 4.0,
+   "target": 4.0,
+   "abs_error": 0.0,
+   "tolerance": 0,
+   "passed": true,
+   "note": "SVD"
+  },
+  {
+   "route": "R6",
+   "name": "dim ker(total) for n=6",
+   "value": 5.0,
+   "target": 5.0,
+   "abs_error": 0.0,
+   "tolerance": 0,
+   "passed": true,
+   "note": "SVD"
+  },
+  {
+   "route": "R6",
+   "name": "dim ker(total) for n=7",
+   "value": 6.0,
+   "target": 6.0,
+   "abs_error": 0.0,
+   "tolerance": 0,
+   "passed": true,
+   "note": "SVD"
+  },
+  {
+   "route": "R6",
+   "name": "dim ker(total) for n=8",
+   "value": 7.0,
+   "target": 7.0,
+   "abs_error": 0.0,
+   "tolerance": 0,
+   "passed": true,
+   "note": "SVD"
+  },
+  {
+   "route": "R6",
+   "name": "dim ker(total) for n=9",
+   "value": 8.0,
+   "target": 8.0,
+   "abs_error": 0.0,
+   "tolerance": 0,
+   "passed": true,
+   "note": "SVD"
+  },
+  {
+   "route": "R6",
+   "name": "dim ker(total) for n=10",
+   "value": 9.0,
+   "target": 9.0,
+   "abs_error": 0.0,
+   "tolerance": 0,
+   "passed": true,
+   "note": "SVD"
+  },
+  {
+   "route": "R6",
+   "name": "dim ker(total) for n=11",
+   "value": 10.0,
+   "target": 10.0,
+   "abs_error": 0.0,
+   "tolerance": 0,
+   "passed": true,
+   "note": "SVD"
+  },
+  {
+   "route": "R6",
+   "name": "dim ker(total) for n=12",
+   "value": 11.0,
+   "target": 11.0,
+   "abs_error": 0.0,
+   "tolerance": 0,
+   "passed": true,
+   "note": "SVD"
+  },
+  {
+   "route": "R7",
+   "name": "R1 invariant at V=0.0C",
+   "value": 5.0,
+   "target": 5.0,
+   "abs_error": 0.0,
+   "tolerance": 5e-11,
+   "passed": true,
+   "note": "printed 6.3663088257 (10 decimals)"
+  },
+  {
+   "route": "R7",
+   "name": "R2 invariant at V=0.0C",
+   "value": 5.0,
+   "target": 5.0,
+   "abs_error": 0.0,
+   "tolerance": 1e-12,
+   "passed": true,
+   "note": ""
+  },
+  {
+   "route": "R7",
+   "name": "R1 closed form E1^2 + 2E1E2/k + E2^2 at V=0.0C",
+   "value": 25.0,
+   "target": 25.0,
+   "abs_error": 0.0,
+   "tolerance": 1e-11,
+   "passed": true,
+   "note": ""
+  },
+  {
+   "route": "R7",
+   "name": "R1 invariant at V=0.9C",
+   "value": 6.3663088257221245,
+   "target": 6.3663088257,
+   "abs_error": 2.212452443473012e-11,
+   "tolerance": 5e-11,
+   "passed": true,
+   "note": "printed 6.3663088257 (10 decimals)"
+  },
+  {
+   "route": "R7",
+   "name": "R2 invariant at V=0.9C",
+   "value": 4.999999999999998,
+   "target": 5.0,
+   "abs_error": 1.7763568394002505e-15,
+   "tolerance": 1e-12,
+   "passed": true,
+   "note": ""
+  },
+  {
+   "route": "R7",
+   "name": "R1 closed form E1^2 + 2E1E2/k + E2^2 at V=0.9C",
+   "value": 40.529888064467414,
+   "target": 40.529888064467414,
+   "abs_error": 0.0,
+   "tolerance": 1e-11,
+   "passed": true,
+   "note": ""
+  },
+  {
+   "route": "R8",
+   "name": "momentum inverse C^2 k P / V at V=0.3",
+   "value": 3.0,
+   "target": 3.0,
+   "abs_error": 0.0,
+   "tolerance": 1e-12,
+   "passed": true,
+   "note": "reads the carried E1"
+  },
+  {
+   "route": "R8",
+   "name": "energy inverse k H at V=0.3 (reads E1 + k E2, not E1)",
+   "value": 4.907878402833892,
+   "target": 4.907878402833891,
+   "abs_error": 8.881784197001252e-16,
+   "tolerance": 1e-12,
+   "passed": true,
+   "note": "H inverse reads the carried total only when no off-clock store enters H"
+  },
+  {
+   "route": "R8",
+   "name": "k H differs from the carried total at V=0.3",
+   "value": 1.0,
+   "target": 1.0,
+   "abs_error": 0.0,
+   "tolerance": 0.0,
+   "passed": true,
+   "note": ""
+  },
+  {
+   "route": "R8",
+   "name": "impulse pair reads E1 at V=0.3",
+   "value": 2.9999999999999876,
+   "target": 3.0,
+   "abs_error": 1.2434497875801753e-14,
+   "tolerance": 1e-12,
+   "passed": true,
+   "note": ""
+  },
+  {
+   "route": "R8",
+   "name": "momentum inverse C^2 k P / V at V=0.75",
+   "value": 3.0,
+   "target": 3.0,
+   "abs_error": 0.0,
+   "tolerance": 1e-12,
+   "passed": true,
+   "note": "reads the carried E1"
+  },
+  {
+   "route": "R8",
+   "name": "energy inverse k H at V=0.75 (reads E1 + k E2, not E1)",
+   "value": 4.322875655532296,
+   "target": 4.322875655532295,
+   "abs_error": 8.881784197001252e-16,
+   "tolerance": 1e-12,
+   "passed": true,
+   "note": "H inverse reads the carried total only when no off-clock store enters H"
+  },
+  {
+   "route": "R8",
+   "name": "k H differs from the carried total at V=0.75",
+   "value": 1.0,
+   "target": 1.0,
+   "abs_error": 0.0,
+   "tolerance": 0.0,
+   "passed": true,
+   "note": ""
+  },
+  {
+   "route": "R8",
+   "name": "impulse pair reads E1 at V=0.75",
+   "value": 2.9999999999999996,
+   "target": 3.0,
+   "abs_error": 4.440892098500626e-16,
+   "tolerance": 1e-12,
+   "passed": true,
+   "note": ""
+  },
+  {
+   "route": "R8",
+   "name": "rest coefficient reads E1/C^2 with the off-clock store present",
+   "value": 3.0,
+   "target": 3.0,
+   "abs_error": 0.0,
+   "tolerance": 1e-15,
+   "passed": true,
+   "note": ""
+  },
+  {
+   "route": "R9",
+   "name": "L0 = -m sqrt(1 - w^2), ydot=0.35, k=0.8",
+   "value": -1.890530687450811,
+   "target": -1.8905306874508112,
+   "abs_error": 2.220446049250313e-16,
+   "tolerance": 1e-13,
+   "passed": true,
+   "note": "(V1)"
+  },
+  {
+   "route": "R9",
+   "name": "L0 = -m sqrt(1 - w^2), ydot=-0.2, k=1.6",
+   "value": -1.7134389443084967,
+   "target": -1.7134389443084967,
+   "abs_error": 0.0,
+   "tolerance": 1e-13,
+   "passed": true,
+   "note": "(V1)"
+  },
+  {
+   "route": "R9",
+   "name": "L0 = cos(w) - U, ydot=0.35, k=0.8",
+   "value": 0.6911720459526594,
+   "target": 0.6911720459526594,
+   "abs_error": 0.0,
+   "tolerance": 1e-13,
+   "passed": true,
+   "note": "(V1)"
+  },
+  {
+   "route": "R9",
+   "name": "L0 = cos(w) - U, ydot=-0.2, k=1.6",
+   "value": 0.6077820089024825,
+   "target": 0.6077820089024825,
+   "abs_error": 0.0,
+   "tolerance": 1e-13,
+   "passed": true,
+   "note": "(V1)"
+  },
+  {
+   "route": "R9",
+   "name": "two-component velocity",
+   "value": -1.886734693877551,
+   "target": -1.8867346938775515,
+   "abs_error": 4.440892098500626e-16,
+   "tolerance": 1e-13,
+   "passed": true,
+   "note": "(V1) holds for a vector velocity; the module's Lemma.own_clock_deriv states a scalar one"
+  },
+  {
+   "route": "R10",
+   "name": "dH/dE_I at fixed P = q",
+   "value": 0.9219821056073614,
+   "target": 0.9219821056073614,
+   "abs_error": 0.0,
+   "tolerance": 1e-14,
+   "passed": true,
+   "note": ""
+  },
+  {
+   "route": "R10",
+   "name": "d2H/dE_I dE_s at fixed P = C^2 P^2/H^3",
+   "value": 0.02765005838645674,
+   "target": 0.027650058386456743,
+   "abs_error": 3.469446951953614e-18,
+   "tolerance": 1e-14,
+   "passed": true,
+   "note": ""
+  },
+  {
+   "route": "R10",
+   "name": "spectator lab rate d(q w_s)/dE_I at fixed P = w_s C^2 P^2/H^3",
+   "value": 0.047005099256976456,
+   "target": 0.04700509925697646,
+   "abs_error": 6.938893903907228e-18,
+   "tolerance": 1e-14,
+   "passed": true,
+   "note": "change one carried store, read another store's laboratory phase rate; a different experiment from R1 vs R2"
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+# source: A. Bosshard et al., Phys. Rev. Lett. 64 (1990) 2619, doi:10.1103/PhysRevLett.64.2619; HEPData ins303404 (doi:10.17182/hepdata.22827.v1) Table 1 (reaction PI+ P --> PI+ P, polarized target). Data abstract: 'Numerical values supplied by A Bosshard.' Bosshard et al. PRD 44 (1991) 1962 abstract: 'As a by-product, the analyzing power for elastic pi+p scattering at 415 MeV/c was also measured.'
+T_pi_MeV,angle_cm_deg,analysing_power,uncertainty
+298.0,87.5,0.438,0.039
+298.0,92.5,0.372,0.034
+298.0,97.5,0.393,0.035
+298.0,102.5,0.319,0.033
+298.0,107.5,0.244,0.028
+298.0,112.5,0.095,0.02
+298.0,117.5,0.028,0.015
+298.0,122.5,-0.068,0.017

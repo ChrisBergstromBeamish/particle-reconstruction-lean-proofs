@@ -1,0 +1,45 @@
+{
+  "unit": "DELTA-1",
+  "title": "Appendix D. Open Gaps and What Is Required to Close Each",
+  "upstream": "QS-06-D1, edition 2, UP-T04 extension to the measured magnitude",
+  "observation_update": {
+    "part": "O",
+    "status": "PROVED ON",
+    "premises": "Pavan et al., Tables III–IX, observed cross sections at the quoted effective angles, calibration and uncertainty conventions.",
+    "domain": "107 π⁺p elastic values, 18 separate target/arm sets at seven incident energies. Table VI supplies 12 values at 193.15 ± 0.7 MeV from 74.8° to 161.3°.",
+    "reference": "quarks/evidence/III-delta/sources.md §1, pinned by MANIFEST.txt. The earlier frozen ledger continues to describe its own edition."
+  },
+  "gaps": [
+    {
+      "id": "DELTA-R1",
+      "kind": "R",
+      "claim": "Formation of a tagged spin wave",
+      "where": "III-up, III-19, Complete outgoing states and end state. README §2, Entrance.",
+      "exact_gap": "Which single- or multi-sector coefficient ensemble b[ℓ,m] does the incident scalar pion and unpolarized proton preparation produce in the encounter at energy E?",
+      "why_it_matters": "Even with identical full-turn sign, central vs outer cubic occupation and the degree-one branch give different projected responses.",
+      "current_status": "The round winding-one spin space supplies dimension two, four or six (degrees one, three, five), the indicated harmonic basis, axial characters and the meridian turn. An axially intertwining formation map from the two doublet characters lands in the middle pair; it leaves the relative factor between the two channel components in each sector free (CHANNEL-ID). The encounter's formation map and its strength remain to be derived.",
+      "required_to_close": "Construct the supported two-input interaction and the pushforward of the actual incoming wave ensemble into the whole's coefficients. Identify which sectors and axial components occur, and the relative channel factor in each sector, as functions of incident energy, including correlations with the other spaces."
+    },
+    {
+      "id": "DELTA-R2",
+      "kind": "R",
+      "claim": "Daughter directions and their bin shares",
+      "where": "I03-TIME, I03-SPACE, msg_871. README §2. DeltaSpin.Targets.taggedResponse.",
+      "exact_gap": "The common event and its typed maps include centres at every time. Which joint event measure and maps give the pion and proton successor centres conditional on b[ℓ,m]?",
+      "why_it_matters": "The registered angle is the direction of a nonzero pion step relative to the beam. Different conditional weights on the same kinematic histories give different angular bin shares.",
+      "current_status": "A fixed indexed family can carry the same direction and both recoils through time under either reading. The normalized examples give central-bin shares 1/2 and 5/16. The squared middle projections give separate exact mathematical shapes. The connection between those projections and the pion angle is open.",
+      "required_to_close": "For (a) each space and (b) each dimension, obtain the admissible joint outcomes, their weights, and the event action yielding Xπ(T), Xπ(T+1) and proton recoil. Push those weights through b̂·ΔXπ/‖ΔXπ‖ for the given preparation and the angular acceptance. CE's finite analyser supplies its own ports only."
+    },
+    {
+      "id": "DELTA-R3",
+      "kind": "R/O",
+      "claim": "Spin magnitude of the intermediate up-only whole",
+      "where": "QS-06-D1, III-19, III-21, III-33. README §§3–4. DeltaSpin.Targets.magnitudeGoal.",
+      "exact_gap": "How much of the inclusive elastic rate and its angular interference belongs to the tagged intermediate whole? Can degree one and three be distinguished on the derived family of preparations?",
+      "why_it_matters": "Each pure central projection misses measured bins. A signed difference in a differential cross section does not count a separate physical process.",
+      "current_status": "The peak scale-independent size of the required remainder, its signed values with one reference, and the conditional coherent inverse and interval witnesses are calculated for both targets. Of the three pure sectors (degrees one, three, five) the cubic projection has the smallest discrepancy in all 18 sets. Degree one alone is excluded in every set on [A1, A2, M1, AXIAL-ENTRANCE, CENTRE-ANGLE, SPIN-MAP-ALL] (c > 0 by at least 30 point errors in every two-arm set); at the peak c/a = 3.05 ± 0.09 (LH₂) and 2.95 ± 0.12 (CH₂), the pure degree-three value. Above the peak the central coefficients of all seven sets lie outside the scalar two-amplitude cone, by 3.8 to 10.8 point errors. Which degree of three or higher, and which interfering contribution gives b ≠ 0 and c/a > 3 above the peak, is not yet tagged.",
+      "required_to_close": "Derive the complete elastic production and outgoing responses on the R1 and R2 maps, including any competing amplitudes and relative phases or supported exclusive shares. Compare both sectors in unused angular bins and at neighbouring energies. A separate route is a complete rotation spectrum registered on an independently tagged whole."
+    }
+  ],
+  "gr_premise_touched": "Local special relativity (RP premise 2, OP-G2; IMPORT in Pavan's laboratory-to-c.m. transformation and in III-19's kinematics), through the frame of the comparison angle only. GR's causal ordering stands against msg_871's all-times update, carried as HINT; not tested by these data. No gap above is closed or narrowed by a GR premise."
+}

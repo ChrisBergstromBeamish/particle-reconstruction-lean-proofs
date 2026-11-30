@@ -1,0 +1,151 @@
+{
+ "freeze": "The frozen upstream of the quark construction sequence (QS-02A; edition 4 by QS-02B)",
+ "edition": 8,
+ "edition_4": "QS-02B, 30 November 2026: contract.json at edition 3 (QS-08's IN atoms named; QS-02A-D5) and the QS-02B outputs frozen in the new section qs02b_outputs (the three Core modules, the eleven up target modules, claims.json with its atoms, claims and target hashes, observations.json evidence edition 1). Every other section is unchanged.",
+ "date": "2026-11-30",
+ "how": "python -I -B quarks/tools/guard_quarks.py freeze quarks/reports/freeze.json --spec quarks/reports/freeze_spec.json (from the project root). Every unit's guard run checks every file below (G1). A change to any of them is a new edition: the session refreezes, and every unit already passed is audited again.",
+ "not_frozen": {
+  "quarks/Quarks.lean": "the root grows as units pass",
+  "CollapseFromObservation": "not a dependency of Quarks (the guard rejects its use); it is being written by another track, so it is not frozen here",
+  "work/II-unification.md, U-II.md": "not yet agreed; results that use their stand-ins are conditional on them by name (COND)",
+  "QS-02B outputs": "frozen by QS-02B in edition 4 of this file (section qs02b_outputs); the reports of quarks/reports/QS-02B/ are its receipt and are hashed there, not here",
+  "reports/quarks/dispatch/": "not frozen: every dispatched prompt lists freeze.json among its Contract bindings, so freezing a prompt would change the hash it lists. Each prompt's sha256 is in its _receipt.json and in its unit's receipt; audit_assembler.py (19 of 19 pass, assembler edition 2, 30 November 2026) reruns the assembler and compares byte for byte. Each prompt is reassembled just before its dispatch."
+ },
+ "sections": {
+  "pins": [
+   "lean-toolchain",
+   "lake-manifest.json",
+   "lakefile.toml",
+   "reports/quarks/lakefile.toml.before_quarks"
+  ],
+  "upstream_libraries": [
+   "Patterns.lean",
+   "Patterns/**/*.lean",
+   "Pilot.lean",
+   "Pilot/**/*.lean"
+  ],
+  "upstream_manifests_and_tools": [
+   "reports/pilot/FREEZE_finite.json",
+   "reports/pilot/FREEZE_analysis.json",
+   "reports/pilot/scripts/guard.py",
+   "reports/pilot/scripts/gen_system.py",
+   "reports/pilot/scripts/blocks.py"
+  ],
+  "pilot_records": [
+   "reports/pilot/PILOT_BRIEF.md",
+   "reports/pilot/P/REPORT.md",
+   "reports/LEAN-3_audit.md"
+  ],
+  "plan": [
+   "reports/quarks/QS-01_plan.md",
+   "reports/quarks/RUN_QS-01.md",
+   "reports/quarks/RUN_QS-01_message.md"
+  ],
+  "common_block_sources": [
+   "<working folder>/PHYSICS_RULES.md",
+   "<working folder>/PHYSICS_KNOWN_FALSE.md",
+   "<working folder>/PREMISE_RULE.md",
+   "<working folder>/PHYSICS_IRON_MAN_PROTOCOL.md",
+   "<working folder>/PHYSICS_CODEX_WRITING_GUARDRAILS.md",
+   "<working folder>/PHYSICS_SPRINT_ONE_v0.1/wp47_four_part_sequence/scratchpad_copy/fourparts/companion/OP/common.md"
+  ],
+  "planning_packet": [
+   "<working folder>/PHYSICS_SPRINT_ONE_v0.1/wp39_second_paper/codex_engine/exchanges/qs01/ws_empty/FILES.md",
+   "<working folder>/PHYSICS_SPRINT_ONE_v0.1/wp39_second_paper/codex_engine/exchanges/qs01/ws_empty/LEAN_MODULES.md",
+   "<working folder>/PHYSICS_SPRINT_ONE_v0.1/wp39_second_paper/codex_engine/exchanges/qs01/ws_empty/lean_repo_README.md",
+   "<working folder>/PHYSICS_SPRINT_ONE_v0.1/wp39_second_paper/codex_engine/exchanges/qs01/ws_empty/page_standard_electric_charge.html"
+  ],
+  "bound_sources": [
+   "<working folder>/PHYSICS_SPRINT_ONE_v0.1/wp47_four_part_sequence/appendices/III-up.md",
+   "<working folder>/PHYSICS_SPRINT_ONE_v0.1/wp47_four_part_sequence/appendices/III-down.md",
+   "<working folder>/PHYSICS_SPRINT_ONE_v0.1/wp47_four_part_sequence/appendices/III-strange.md",
+   "<working folder>/PHYSICS_SPRINT_ONE_v0.1/wp47_four_part_sequence/appendices/III-charm.md",
+   "<working folder>/PHYSICS_SPRINT_ONE_v0.1/wp47_four_part_sequence/appendices/III-bottom.md",
+   "<working folder>/PHYSICS_SPRINT_ONE_v0.1/wp47_four_part_sequence/appendices/III-top.md",
+   "<working folder>/PHYSICS_SPRINT_ONE_v0.1/wp47_four_part_sequence/appendices/III-hadrons.md",
+   "<working folder>/PHYSICS_SPRINT_ONE_v0.1/wp47_four_part_sequence/appendices/III-antimatter.md",
+   "<working folder>/PHYSICS_SPRINT_ONE_v0.1/wp47_four_part_sequence/appendices/I-index.md",
+   "<working folder>/PHYSICS_SPRINT_ONE_v0.1/wp47_four_part_sequence/appendices/U-III.md",
+   "<working folder>/PHYSICS_SPRINT_ONE_v0.1/wp47_four_part_sequence/appendices/I-03.md",
+   "<working folder>/PHYSICS_SPRINT_ONE_v0.1/wp47_four_part_sequence/appendices/OP-02.md",
+   "<working folder>/PHYSICS_SPRINT_ONE_v0.1/wp47_four_part_sequence/appendices/I-q.md",
+   "<working folder>/PHYSICS_SPRINT_ONE_v0.1/wp47_four_part_sequence/appendices/I-col.md",
+   "<working folder>/PHYSICS_SPRINT_ONE_v0.1/wp47_four_part_sequence/appendices/I-fl.md",
+   "<working folder>/PHYSICS_SPRINT_ONE_v0.1/wp47_four_part_sequence/appendices/I-sp.md",
+   "<working folder>/PHYSICS_SPRINT_ONE_v0.1/wp47_four_part_sequence/appendices/I-in.md",
+   "<working folder>/PHYSICS_SPRINT_ONE_v0.1/wp47_four_part_sequence/appendices/I-gc.md",
+   "<working folder>/PHYSICS_SPRINT_ONE_v0.1/wp47_four_part_sequence/appendices/I-ec.md",
+   "<working folder>/PHYSICS_SPRINT_ONE_v0.1/wp47_four_part_sequence/appendices/I-orth.md",
+   "<local folder>/Claude Code Handoff docs/Internal_dimension_to_particles/publish_v1/III-patterns_manuscript.md",
+   "<local folder>/Claude Code Handoff docs/PHYSICS_Internal_Space_Summary_Electric_Charge_v2.html",
+   "README.md"
+  ],
+  "appendices_cited_inputs": [
+   "<working folder>/PHYSICS_SPRINT_ONE_v0.1/wp47_four_part_sequence/appendices/U-I.md",
+   "<working folder>/PHYSICS_SPRINT_ONE_v0.1/wp47_four_part_sequence/appendices/II-geometry.md",
+   "<working folder>/PHYSICS_SPRINT_ONE_v0.1/wp47_four_part_sequence/appendices/II-granularity.md",
+   "<working folder>/PHYSICS_SPRINT_ONE_v0.1/wp47_four_part_sequence/appendices/II-curvature-probability.md",
+   "<working folder>/PHYSICS_SPRINT_ONE_v0.1/wp47_four_part_sequence/appendices/II-collapse.md",
+   "<working folder>/PHYSICS_SPRINT_ONE_v0.1/wp47_four_part_sequence/appendices/II-forces.md"
+  ],
+  "evidence": [
+   "<working folder>/PHYSICS_SPRINT_ONE_v0.1/wp47_four_part_sequence/scratchpad_copy/fourparts/companion/PAT/evidence/III-pat/*",
+   "<working folder>/PHYSICS_SPRINT_ONE_v0.1/wp47_four_part_sequence/pdg_2026/*"
+  ],
+  "quarks_contract_and_tools": [
+   "quarks/reports/contract.json",
+   "quarks/reports/freeze_spec.json",
+   "quarks/tools/guard_quarks.py",
+   "quarks/tools/ReadDeps.lean",
+   "quarks/tools/test_guard.py",
+   "quarks/tools/audit_assembler.py",
+   "quarks/tools/fixtures/**/*"
+  ],
+  "assembler_and_dispatch": [
+   "quarks/tools/assemble.py"
+  ],
+  "qs02b_outputs": [
+   "quarks/Quarks/Core/Types.lean",
+   "quarks/Quarks/Core/Premises.lean",
+   "quarks/Quarks/Core/Evidence.lean",
+   "quarks/Quarks/Up/Targets/*.lean",
+   "quarks/reports/claims.json",
+   "quarks/reports/observations.json"
+  ]
+ },
+ "session_editions": [
+  {
+   "edition": 5,
+   "date": "2026-11-30",
+   "by": "the Claude session controller",
+   "why": [
+    "the published repository's README.md (a Pilot binding) gained two lines of Zenodo DOIs in commit 2ffd4c4 (msg_862); its new hash is frozen",
+    "lakefile.toml gained the session's entry [[lean_lib]] InternalWaveSpeed, srcDir internal-wave-speed, for the side proof SPEED-1 (msg_861); copy before: reports/quarks/lakefile.toml.before_internal_wave_speed. InternalWaveSpeed is not a dependency of Quarks"
+   ]
+  },
+  {
+   "edition": 6,
+   "date": "2026-11-30",
+   "by": "the Claude session controller",
+   "why": [
+    "lakefile.toml gained the session's entry [[lean_lib]] MinimumScale, srcDir minimum-scale, for the side proof MIN-1 (msg_864, msg_867); copy before: reports/quarks/lakefile.toml.before_minimum_scale. MinimumScale is not a dependency of Quarks"
+   ]
+  },
+  {
+   "edition": 7,
+   "date": "2026-11-30",
+   "by": "the Claude session controller",
+   "why": [
+    "lakefile.toml gained the session's entry [[lean_lib]] DeltaSpin, srcDir delta-spin, for the side proof DELTA-1 (msg_870, msg_871); copy before: reports/quarks/lakefile.toml.before_delta_spin. DeltaSpin may import Quarks; Quarks does not import it"
+   ]
+  },
+  {
+   "edition": 8,
+   "date": "2026-11-30",
+   "by": "the Claude session controller",
+   "why": [
+    "lakefile.toml gained the session's entry [[lean_lib]] ParticlePatterns, srcDir particle-patterns, for the support proof RECON-S2 of the next sequence (msg_880, msg_881); copy before: reports/quarks/lakefile.toml.before_particle_patterns. ParticlePatterns may import Quarks; Quarks does not import it"
+   ]
+  }
+ ]
+}

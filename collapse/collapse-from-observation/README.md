@@ -159,6 +159,25 @@ C-END's last clause, that the selected part keeps its phase, is not needed for a
 
 **Not yet shown.** The three chance premises from the three objects (the goal `ChanceRule_goal`).
 
+## Part 5: the whole turn from self-interference
+
+*TRIP-1, 30 November 2026, a side proof in six further modules, `CollapseFromObservation/Trips*.lean`. The full page is [WHOLE_TURN.md](WHOLE_TURN.md).*
+
+The author's answer to why a complete wave must pass the whole-turn test (msg_855, HINT): "If it's not a proper stanging wave, then you have constructive and destructive interference. The wave function can't exist."
+
+- **The mathematics (PROVED).** If every trip round a closed turn multiplies the contribution by the same phase factor, the sum over trips grows in proportion to the number of trips when the factor is one and stays bounded otherwise; with `e^{2πix}` the bound is `1/|sin(πx)|` and the averages tend to `1` or `0` (`norm_tripSum_le`, `tripAvg_limit_ne_zero_iff`). The dichotomy needs no averaging prescription; reading the bounded case as "the wave cannot exist" is a premise (EXIST-READING), and without the normalizing factor it fails (`tendsto_abelUnnormalized`).
+- **The whole-turn condition (PROVED ON the anchor's external clause, OBSERVED, and ROUTE-TURN, TRIP-PHASE and EXIST-READING, UNTRACED).** ROUTE-TURN: a wave's trips round its internal turn are routes. TRIP-PHASE: one trip multiplies the contribution by `e^{i·action/s}`, the same every trip, with no loss. Then the wave the trips leave exists exactly when `J ∈ sℤ` (`wave_exists_iff_wholeTurn`). On the electric value-plane turn, `∮Θ = 2πJ_Q`, and with the two parts of CU-P11 that remain premises (TURN-Q, the choice of that turn; TRIP-DOMAIN, that the wave makes its own trips) this is CU-P11's form `exp(2πiJ_Q/s) = 1` (`electric_whole_turn`). Without TRIP-PHASE the turn returns the wave exactly at every `J_Q` and every circulation passes (`tripPhase_not_implied`), as the documents' stop says.
+- **The circle spaces and the colour cycle (STOPPED AT each space's internal turn).** The documents of colour, inertia, gravitational coupling and charge coupling define several cycles each and not which one is the turn; every named cycle's closing is proved on TRIP-PHASE, and the choice changes which waves pass. For colour, `J_C` and `2J_C` are one closing up to the uncalibrated unit, a fifth candidate arises on TRIP-SIGN (UNTRACED), and three explicit waves separate every pair of candidates (`colour_closings`, `same_lattice_up_to_unit`, `lowest_line_closings`, `quarter_pair_closings`, `overtone_closings`).
+- **FIBRE-DATA (STOPPED AT TRIP-DOMAIN).** Proved: with the photon's outcomes at zero pairing, whatever multiplier each part's trips carry, no cross term between parts appears (`occ_tripAveragedParts`); WHOLES-ARE-PARTS gives FIBRE-DATA, so Part 3's two stops are one (`fibreData_of_wholesAreParts`); and FIBRE-DATA with orthogonal admitted wholes is equivalent to WHOLES-ARE-PARTS (`fibreDataOrth_iff_wholesAreParts`). The missing relationship is TRIP-DOMAIN: which waves make the trips when the observed wave is correlated with the photon. If the orthogonal waves of the observed data make them (ORTH-TRIPS, which is WHOLES-ARE-PARTS restated), the counts follow for every number of units (`orthTrips_placements`) and without the photon the shares stay free; if the joint wave makes them as one, neither FIBRE-DATA nor WHOLES-ARE-PARTS follows (`jointTrips_not_fibreData`). The two readings agree on every uncorrelated wave (`tripDomain_not_implied`). Nothing of Part 3's stop is derived; it is restated as one question, the same as CU-P11's "complete" clause, asked for a correlated configuration.
+
+120 further theorems, certified on `propext`, `Classical.choice` and `Quot.sound` only; 4 further goals in `CollapseFromObservation/TripsTargets.lean` (not certified). The modules of Parts 1 to 4 are unchanged. One independent Iron Man review found no blocking point; its findings are addressed in one consolidated round of edits.
+
+## Part 6: the domain of the whole-unit test
+
+D-SPACE tests one wave per internal space. The up flavour wave can close with two fractional modal actions, and the proton's electric thirds close with signed total one. D-JOINT allows two negative returns to close together on the product-return premise. In the photon experiment, testing the separated parts gives exactly $k$ placements of one unit in $k$ parts. Testing the correlated wave preserves CE's $3/4,1/4$ split. With D-SPACE, part ownership is equivalent to ORTH-TRIPS, so TRIP-1's open question is carried as one named premise. Neither reading alone gives one whole unit at one place on a detector; the two ownership premises make different demands on the transfer to it, and each such premise, with its reading's test, is equivalent at the recipients to the constraint itself. Parts 5–6 sit against general relativity's premise that a change moves at the speed of light; the common-time update stands in its place. [Proofs, premises and observation constraint](DOMAIN.md)
+
+49 further theorems and 14 definitions in four certified modules (`CollapseFromObservation/Domain*.lean`), certified on `propext`, `Classical.choice` and `Quot.sound` only; 6 further goals in `CollapseFromObservation/DomainTargets.lean` (not certified). One independent Iron Man review found no blocking point; its findings are addressed in one consolidated round of edits.
+
 ## Premise table
 
 | ID | Lean | Statement | Label | Source | Used by |
@@ -245,6 +264,9 @@ Every law below is a red flag under the author's rule 7. None passes as derived 
 - `.../Bridge.lean`: Part 3, the bridge, the independence of FIBRE-DATA, the two-unit counterexample.
 - `.../Chances.lean`: Part 4.
 - `.../Targets.lean`: the goals (not certified).
+- `.../DomainReadings.lean`, `.../DomainWaves.lean`, `.../DomainCollapse.lean`, `.../DomainObservation.lean`: Part 6, the two readings, the flavour, electric and colour waves, the Collapse with the photon, the detector constraint.
+- `.../DomainTargets.lean`: Part 6's goals (not certified).
+- `collapse/collapse-from-observation/DOMAIN.md`: Part 6's page.
 
 Build from the package root with `lake build CollapseFromObservation`.
 

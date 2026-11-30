@@ -1,0 +1,8 @@
+# source: GWU SAID pi-N database, solution WI08, reaction PI+P, observables A and R, Tlab 100 to 350 MeV (raw/said_go5pin_PIPP_A_100-350MeV.html and raw/said_go5pin_PIPP_R_100-350MeV.html, accessed 2026-11-30). Transcribed per point: A (c.m. angle), Obsx (the experimental value) and Err; a negative Err is printed by SAID for a flagged point (column flag). Obs (the WI08 solution value), Dchi and the renormalization N set by the solution are SAID outputs and were not transcribed. Fortran E-notation written as plain decimals (same values). Set codes, labs, references and NE (normalization uncertainty) as printed: said_WI08_listing_sets.csv.
+observable,T_pi_MeV,said_set,angle_cm_deg,value,uncertainty,flag
+A,309.61,1,144.390,1.03,0.25,
+A,309.61,1,148.540,0.73,0.18,
+A,309.61,1,152.370,0.52,0.26,
+R,309.61,1,144.390,0.25,0.16,
+R,309.61,1,148.540,0.82,0.19,
+R,309.61,1,152.370,0.96,0.2,

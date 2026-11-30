@@ -1,0 +1,57 @@
+{
+  "unit": "FUND-1",
+  "edition": 1,
+  "title": "Appendix D. Open Gaps and What Is Required to Close Each",
+  "gaps": [
+    {
+      "id": "D-VIB",
+      "where": "Registered, indexed_registration, registered_three_fundamental. MIN-1 gap G7.",
+      "exact_gap": "Which independently calibrated probe reading y and factor f identify one actual internal vibration in a named preparation?",
+      "why_it_matters": "It gives an absolute length, tick and energy unit once s and C are fixed.",
+      "current_status": "PROVED for every registered positive length, period or pure-mode energy. The forms and ratios alone admit every positive triple. No tagged physical value y is supplied for FUND-1.",
+      "required": "Supply the independently identified index, ruler, clock and response on the same preparation. For energy also supply the wave's action count and the energy delivered to it. Give y with uncertainty, invert y=fU and predict a second preparation."
+    },
+    {
+      "id": "D-SPEED",
+      "where": "speed_allowed_not_forced, double_speed_partner, T506 and T510.",
+      "exact_gap": "Which measured internal wave speed is selected on the same rulers and clock as the independently determined C?",
+      "why_it_matters": "The registered common-speed and electric double-speed preparations reproduce the same frozen observations.",
+      "current_status": "PROVED that edition 1 is nonempty at every prescribed C and does not force common internal speed; on every data set of the ledger's row kinds with an agreeing common-speed point, the agreeing points with the same C do not force it (ledger_cannot_force_speed). Internal mode equality is an explicit hypothesis when it is used for a vibration factor.",
+      "required": "For a positive factor g, independently register r and ω for the same mode so v=ωr/g. Compare its uncertainty with that of an independently registered C. A universal conclusion needs enough evidence or a derivation relating all supported modes."
+    },
+    {
+      "id": "D-CONSTANTS",
+      "where": "NotForced.<name>, pilot_not_forced, frozen_replace_constant, candidates_force_constants. III-patterns T506–T512.",
+      "exact_gap": "The numerical candidate observations for the 24 identified directions are absent in the two specified data predicates.",
+      "why_it_matters": "Supplies numerical values for the remaining physical constants of the seven Forms.",
+      "current_status": "PROVED that every one has a partner, including on the exact edition-1 windows. PROVED that the candidate and historical row vector is injective. The per-constant fixing subsets are in Pilot.Fixes.Constants.",
+      "required": "Make the named observations of T506–T512 with their indexed preparations, experiment-specific calibration and uncertainty. The README names the subset for every constant. Test the second index, direction, tide, force phase or external speed specified for that channel."
+    },
+    {
+      "id": "D-CLOCK",
+      "where": "GR comparison and the T510 C candidate. IP3, RP premise 2, OP-G2.",
+      "exact_gap": "A derivation of the moving clock from the objects and an independent registration of its C with the locally timed optical speed.",
+      "why_it_matters": "Determines whether a kinematic T510 reading fixes the same C used in the optical comparison.",
+      "current_status": "PROVED ON IP3 that an independently measured V and q determine |V|/√(1−q²) in the regular domain. RP premise 2 is IMPORT for the optical match. These conditions do not enter the three-anchor theorem.",
+      "required": "Derive the clock in its own variables or use the T510 route with its stated IMPORT. Compare a second speed and independently timed optical transit in the registered units, carrying both uncertainties."
+    },
+    {
+      "id": "D-KINDS",
+      "where": "dimensional_derivation_has_anchor, distinguishing_input_is_observation, README row 3 of the first FUND-1 table; the seven Forms (L-FORMS).",
+      "exact_gap": "Whether the underived inputs of a named physical derivation are only mathematics, Forms and observations (the scope premise KINDS), and which observations select the Forms themselves.",
+      "why_it_matters": "KINDS carries the step from a distinguishing input to a dimensional observation. A dimensionless result of the Forms rests on their selection, which FUND-1 does not trace to observations.",
+      "current_status": "PROVED that mathematics, the seven Forms and every ratio reading keep their truth under every rescaling, so none of them is the distinguishing input; the step to an observation is PROVED ON KINDS (distinguishing_input_is_observation). The registered Forms carry no dimensional constant of their own (forms_at_units); their physical selection is UNTRACED.",
+      "required": "For a named derivation, list its underived inputs and show each is mathematics, a Form or a registered observation. Derive the Forms from the Geometry; a Form with a dimensional constant of its own would add a constant needing its own anchor, to be named with its observation."
+    },
+    {
+      "id": "D-CENSUS",
+      "where": "speed_allowed_not_forced, double_speed_partner, ledger_cannot_force_speed, frozen_replace_constant, ledger_cannot_force_constant; quarks/reports/observations.json missing_maps.",
+      "exact_gap": "Whether census observations on file without a forward map (listings of rest energies, decays, lifetimes and searches; R-ratio and structure-function data) read the electric speed, C or any of the 24 constants.",
+      "why_it_matters": "The not-forced results cover the rows with a forward map. The author's words (msg_876) say every observation on file.",
+      "current_status": "PROVED that the partners exist on every data set of the ledger's row kinds, rest energies supplied through the ownership map included. The other census rows enter no agreement row.",
+      "required": "Derive the forward map from the seven waves of a tagged whole to each listed quantity (for example a rest energy through the ownership map, with each store energy written in the constants), add the row, and test whether a partner survives."
+    }
+  ],
+  "mathematical_stops": [],
+  "new_physical_laws": []
+}

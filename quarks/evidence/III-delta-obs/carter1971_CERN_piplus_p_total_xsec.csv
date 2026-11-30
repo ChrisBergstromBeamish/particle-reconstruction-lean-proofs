@@ -1,0 +1,35 @@
+# source: A.A. Carter, J.R. Williams, D.V. Bugg, P.J. Bussey, D.R. Dance, Nucl. Phys. B 26 (1971) 445, doi:10.1016/0550-3213(71)90188-X; numbers from HEPData ins68771 (doi:10.17182/hepdata.21874.v1) Tables 2, 5, 6, file raw/hepdata_ins68771_csv.tar.gz. Entry note: QUOTED ERRORS INCLUDE STATISTICAL AND SYSTEMATIC EFFECTS. Reaction keyword PI+ P --> X.
+p_beam_MeV_per_c,p_beam_low_MeV_per_c,p_beam_high_MeV_per_c,T_pi_GeV_as_given_in_HEPData,sigma_total_mb,uncertainty_mb,kind,hepdata_table
+158.4,158.0,158.8,0.0716,26.09,0.52,measured,"Table 2 (P) and Table 5 (EKIN), same points"
+191.5,191.0,192.0,0.0974,54.68,0.28,measured,"Table 2 (P) and Table 5 (EKIN), same points"
+217.6,217.1,218.1,0.1189,96.25,0.47,measured,"Table 2 (P) and Table 5 (EKIN), same points"
+219.3,218.8,219.8,0.1204,101.04,1.01,measured,"Table 2 (P) and Table 5 (EKIN), same points"
+237.6,237.0,238.2,0.136,141.19,0.57,measured,"Table 2 (P) and Table 5 (EKIN), same points"
+240.7,240.1,241.3,0.1387,148.6,0.55,measured,"Table 2 (P) and Table 5 (EKIN), same points"
+260.3,259.6,261.0,0.1558,189.66,0.64,measured,"Table 2 (P) and Table 5 (EKIN), same points"
+266.4,265.7,267.1,0.1612,198.38,0.64,measured,"Table 2 (P) and Table 5 (EKIN), same points"
+274.1,273.4,274.8,0.168,204.24,0.65,measured,"Table 2 (P) and Table 5 (EKIN), same points"
+290.3,289.5,291.1,0.1825,202.91,0.67,measured,"Table 2 (P) and Table 5 (EKIN), same points"
+315.4,314.6,316.2,0.2053,173.46,0.59,measured,"Table 2 (P) and Table 5 (EKIN), same points"
+340.6,339.7,341.5,0.2285,134.81,0.44,measured,"Table 2 (P) and Table 5 (EKIN), same points"
+368.1,367.2,369.0,0.2541,100.63,0.36,measured,"Table 2 (P) and Table 5 (EKIN), same points"
+398.6,397.6,399.6,0.2828,73.82,0.3,measured,"Table 2 (P) and Table 5 (EKIN), same points"
+,,,0.078,31.0156,0.41285,authors' quadratic interpolation (HEPData description: QUADRATIC INTERPOLATION.),Table 6
+,,,0.098,55.1532,0.9384,authors' quadratic interpolation (HEPData description: QUADRATIC INTERPOLATION.),Table 6
+,,,0.113,79.80085,0.9874,authors' quadratic interpolation (HEPData description: QUADRATIC INTERPOLATION.),Table 6
+,,,0.12,99.77861,0.87599,authors' quadratic interpolation (HEPData description: QUADRATIC INTERPOLATION.),Table 6
+,,,0.135,138.48007,0.58161,authors' quadratic interpolation (HEPData description: QUADRATIC INTERPOLATION.),Table 6
+,,,0.142,158.11544,0.57802,authors' quadratic interpolation (HEPData description: QUADRATIC INTERPOLATION.),Table 6
+,,,0.151,180.19778,0.62855,authors' quadratic interpolation (HEPData description: QUADRATIC INTERPOLATION.),Table 6
+,,,0.165,202.16502,0.64564,authors' quadratic interpolation (HEPData description: QUADRATIC INTERPOLATION.),Table 6
+,,,0.17,204.8608,0.65603,authors' quadratic interpolation (HEPData description: QUADRATIC INTERPOLATION.),Table 6
+,,,0.176,205.17905,0.66785,authors' quadratic interpolation (HEPData description: QUADRATIC INTERPOLATION.),Table 6
+,,,0.189,195.37623,0.654,authors' quadratic interpolation (HEPData description: QUADRATIC INTERPOLATION.),Table 6
+,,,0.194,189.11318,0.638,authors' quadratic interpolation (HEPData description: QUADRATIC INTERPOLATION.),Table 6
+,,,0.21,165.04065,0.55366,authors' quadratic interpolation (HEPData description: QUADRATIC INTERPOLATION.),Table 6
+,,,0.2,181.0605,0.61456,authors' quadratic interpolation (HEPData description: QUADRATIC INTERPOLATION.),Table 6
+,,,0.217,153.05635,0.50514,authors' quadratic interpolation (HEPData description: QUADRATIC INTERPOLATION.),Table 6
+,,,0.22,148.12358,0.4864,authors' quadratic interpolation (HEPData description: QUADRATIC INTERPOLATION.),Table 6
+,,,0.225,140.17344,0.45791,authors' quadratic interpolation (HEPData description: QUADRATIC INTERPOLATION.),Table 6
+,,,0.247,109.13958,0.37969,authors' quadratic interpolation (HEPData description: QUADRATIC INTERPOLATION.),Table 6
+,,,0.27,84.27406,0.32288,authors' quadratic interpolation (HEPData description: QUADRATIC INTERPOLATION.),Table 6

@@ -1,0 +1,288 @@
+{
+  "unit": "SPEED-1",
+  "laws": [
+    {
+      "id": "SPEED-C",
+      "label": "HINT",
+      "source": "30 November 2026, msg_860 and msg_861, no ruling ID supplied",
+      "statement": "Each tested internal characteristic speed equals inertia's C in matched length and time units.",
+      "used_by": "A–E conditional speed branch",
+      "disposition": "Author authorized the test. The observations permit a different electric speed at fixed C. Remains a candidate."
+    },
+    {
+      "id": "Internal ruler and clock registration",
+      "label": "UNTRACED",
+      "source": "I-in-G, independent internal and external length units; each space's N2",
+      "statement": "The named internal length and clock can be independently expressed in the units used for C.",
+      "used_by": "All SI comparisons and physical inverses",
+      "disposition": "To the author; no tagged internal ruler is on file."
+    },
+    {
+      "id": "RP premise 2 / OPL-0010",
+      "label": "IMPORT",
+      "source": "RP §3; I-in-V local moving-body comparison, I-in law list; Pilot P §6",
+      "statement": "Identify the local clock-comparison C with the external speed of light. The local moving-body clock is IP3.",
+      "used_by": "SI comparisons, optional independent C inverse; WM photon comparison",
+      "disposition": "To the author; local special relativity as received. No premise about a horizon."
+    },
+    {
+      "id": "Q P1–P4",
+      "label": "UNTRACED",
+      "source": "I-q-G; Electric-Charge/Patterns.md M",
+      "statement": "Oriented two-component wave on a fixed-end interval with positive quadratic energy.",
+      "used_by": "A, B and applicable C–E branch",
+      "disposition": "To the author as a physical selection."
+    },
+    {
+      "id": "CC-P01/02",
+      "label": "UNTRACED",
+      "source": "I-col-G; Color/Patterns.md M",
+      "statement": "Twisted circle, negative seam return, rate ν_C = v/a and positive quadratic energy.",
+      "used_by": "A, B and applicable C–E branch",
+      "disposition": "To the author as a physical selection."
+    },
+    {
+      "id": "F P1–P3",
+      "label": "UNTRACED",
+      "source": "I-fl-G/N; Flavor/Patterns.md M",
+      "statement": "Real fixed-end interval, specified clock and quadratic modal energy.",
+      "used_by": "A, B and applicable C–E branch",
+      "disposition": "To the author as a physical selection."
+    },
+    {
+      "id": "Spin A1–A3 / OPL-0379",
+      "label": "UNTRACED",
+      "source": "I-sp-G/N; Spin-from-Internal-Geometry/Patterns.md M",
+      "statement": "Round unit S³ and selected right character, ℓ = |k|+2h. The lifted branch has k=1.",
+      "used_by": "A, B and applicable C–E branch",
+      "disposition": "To the author as a physical selection."
+    },
+    {
+      "id": "IP1, IP2, IP4",
+      "label": "UNTRACED",
+      "source": "I-in-G; Inertia/Patterns.md M",
+      "statement": "Mean-zero periodic inertia wave, positive quadratic storage.",
+      "used_by": "A, B and applicable C–E branch",
+      "disposition": "To the author as a physical selection."
+    },
+    {
+      "id": "GP2–GP4",
+      "label": "UNTRACED",
+      "source": "I-gc-G/N; Gravitational-Coupling/Patterns.md M",
+      "statement": "Frozen tide F = 1+λh>0, positive periodic mean-zero receiver energy, effective radius a_G/√F.",
+      "used_by": "A, B and applicable C–E branch",
+      "disposition": "To the author as a physical selection."
+    },
+    {
+      "id": "EQP2",
+      "label": "UNTRACED",
+      "source": "I-ec-G/N; Charge-Coupling/Patterns.md M",
+      "statement": "Free mean-zero periodic response wave and positive quadratic receiver energy. The electric wave is a separate store.",
+      "used_by": "A, B and applicable C–E branch",
+      "disposition": "To the author as a physical selection."
+    },
+    {
+      "id": "SIZE-S",
+      "label": "UNTRACED",
+      "source": "Spin-from-Internal-Geometry/Patterns.md N1; I-sp-G",
+      "statement": "Interpreting C/Ω_S as an independently measurable physical radius requires a metric ruler on the spin sphere. C/Ω_S itself is defined at any positive rate.",
+      "used_by": "A, B and applicable C–E branch",
+      "disposition": "To the author as a physical selection."
+    },
+    {
+      "id": "SPECTRUM and modal energy",
+      "label": "DERIVED",
+      "source": "InternalWaveSpeed.frequency, InternalWaveSpeed.modal_minimum, InternalWaveSpeed.electric_whole, InternalWaveSpeed.translation_minimum and InternalWaveSpeed.spin_whole",
+      "statement": "Separation gives ω²=v²λ/r². Positive quadratic oscillator actions give E=ΣωᵢAᵢ. Signed currents use their own modal inequalities.",
+      "used_by": "A, B, costs in C–E",
+      "disposition": "Criterion 1 conditional on the named Form; each sum is on one space."
+    },
+    {
+      "id": "CU-P11 / TURN-Q",
+      "label": "UNTRACED",
+      "source": "I-q-N; Electric-Charge/Patterns.md M; TRIP-1 parts A–B",
+      "statement": "For an independently complete electric wave the turn compares its signed circulation J_Q to s_Q times an integer.",
+      "used_by": "B–D electric",
+      "disposition": "To the author; TRIP-1 gives this form on its stated trip hypotheses, for finite electric waves on that turn."
+    },
+    {
+      "id": "ANCHOR-EXT",
+      "label": "OBSERVED",
+      "source": "TRIP-1 WHOLE_TURN, Part B; AP1 OQ1–OQ4",
+      "statement": "External interference comparisons provisionally support route addition at the level of the cited abstracts.",
+      "used_by": "B alternate TRIP-1 route only",
+      "disposition": "External support only. No internal action or phase measured by these rows."
+    },
+    {
+      "id": "PAP1-1",
+      "label": "IMPORT",
+      "source": "AP1 and TRIP-1 Part B",
+      "statement": "Sum the complex route contributions. AP1 also reports external observational support.",
+      "used_by": "B alternate TRIP-1 route",
+      "disposition": "To the author; distinguish the external observations from this physical summation law."
+    },
+    {
+      "id": "ROUTE-TURN / PAP1-2, TRIP-PHASE, TRIP-DOMAIN, EXIST-READING, TRIP-SIGN",
+      "label": "UNTRACED",
+      "source": "TRIP-1 WHOLE_TURN Parts B–C, TripsWholeTurn, TripsCycles, TripsColour",
+      "statement": "Open trips of the complete internal wave carry action phase on a chosen turn. The physical existence reading selects constructive return. TRIP-SIGN includes the colour circuit's negative return.",
+      "used_by": "B alternate trip route and candidate cycle comparisons",
+      "disposition": "To the author. TRIP-SIGN enters the single-circuit colour candidate only. No event map used."
+    },
+    {
+      "id": "C-LIFT / C-DOMAIN",
+      "label": "UNTRACED",
+      "source": "I-sp-N, GT G18–G23; spin pattern M",
+      "statement": "Compare complete positive-action families on their projective lines; single-valued transition implies positive integer action count.",
+      "used_by": "B–D occupied spin family",
+      "disposition": "To the author as a physical premise. The integer consequence passes criterion 1 conditional on it."
+    },
+    {
+      "id": "CAL",
+      "label": "OBSERVED, used as the anchor",
+      "label_source": "The author's decision, 30 November 2026, msg_874: the Planck anchor is labelled \"OBSERVED, used as the anchor\" (Planck's constant is a measured quantity). Labelled IMPORT before that decision.",
+      "source": "Spin pattern N2; manuscript §§2.4, 3.5",
+      "statement": "Identify s_S with ħ.",
+      "used_by": "Only if the reader sets the displayed ratio s_S/ħ to one",
+      "disposition": "Anchor, used only where the reader sets s_S/ħ to one. No numeric spin constraint fixes this ratio, and the page keeps it explicit."
+    },
+    {
+      "id": "Complete-packet comparisons on C, F, I, G, EC and other spin families",
+      "label": "UNTRACED",
+      "source": "Respective I-space N sections; closing manuscript §3.6/P1; TRIP-1 B–C",
+      "statement": "A specific turn, return character, unit and tagged domain would apply a lattice to a complete wave.",
+      "used_by": "B hypothetical branches, their C–E costs",
+      "disposition": "To the author. Conditional alternatives are retained separately."
+    },
+    {
+      "id": "Electric P5, CU-P01/P12",
+      "label": "UNTRACED",
+      "source": "I-q-N/V; manuscript §§2.1 and 3.5; Pilot P §5",
+      "statement": "q=κ_Q J_Q and the primitive charge step Δ=κ_Q s_Q identify the measured signed unit.",
+      "used_by": "B–D charge interpretation and C calibration",
+      "disposition": "To the author."
+    },
+    {
+      "id": "Millikan reductions / CU-P02/P13",
+      "label": "IMPORT",
+      "source": "Millikan 1913, Phys. Rev. 2, 109; 1916, Phys. Rev. 7, 355; manuscript §3.5",
+      "statement": "Stokes drag with slip, stopping-work relation and conversion. The step s_Q=h/(2π) is the Planck anchor and carries its own label in the next row.",
+      "used_by": "C electric SI comparisons",
+      "disposition": "To the author; raw readings are separate OBSERVED rows."
+    },
+    {
+      "id": "Planck anchor s_Q=h/(2π)",
+      "label": "OBSERVED, used as the anchor",
+      "label_source": "The author's decision, 30 November 2026, msg_874. Split out of the Millikan IMPORT row, where it was labelled IMPORT before that decision.",
+      "source": "SI value of Planck's constant h; manuscript §3.5",
+      "statement": "Set the electric action unit s_Q equal to ħ=h/(2π).",
+      "used_by": "C–D electric SI comparisons and rate bound at s_Q=ħ",
+      "disposition": "Anchor. The historical reduction gives the separate value 1.04549264e-34 J s, shown beside it on the page."
+    },
+    {
+      "id": "OP02-E3 / counted energy",
+      "label": "DERIVED",
+      "source": "OP-02 energy inventory; I-in-V and Inertia/Patterns.md P,M; Quarks.Core.Evidence.Obs.restEnergy",
+      "statement": "Once the owners and interaction have been specified in one observer's units, D=Σ E_owned+U and D−E_s is the full remainder.",
+      "used_by": "C,D,E",
+      "disposition": "Criterion 1 for the inventory algebra on that identification. The tagged ownership and the physical interaction remain separate.",
+      "conditions": "OP-02 labels OP02-E3 Constructed as the single-count identity for identified shared stores, and Conditionally constructed on spin G2, FC26 and SC14–SC16 for the actual rest-energy, moving-body and interaction readings (review finding R8)."
+    },
+    {
+      "id": "Ownership and signed binding",
+      "label": "UNTRACED",
+      "source": "I-in-V; Inertia/Patterns.md §P and M",
+      "statement": "Which free stores contribute to a given measured whole, and what signed interaction energy they carry. The free energies are nonnegative on the selected Forms. U can be negative.",
+      "used_by": "C–E",
+      "disposition": "To the author. An unconstrained additive residual proves representability of totals only."
+    },
+    {
+      "id": "CAP / NONNEG-BIND",
+      "label": "UNTRACED",
+      "source": "SPEED-1 conditional test; inertia pattern P explicitly permits negative binding",
+      "statement": "CAP asserts a nonnegative combined remainder for a particular owned store. NONNEG-BIND asserts U≥0 and gives a joint budget for nonnegative owned stores.",
+      "used_by": "C and alternative D test",
+      "disposition": "To the author. Both signs of the source's residual are handled."
+    },
+    {
+      "id": "PH directed travelling branch",
+      "label": "UNTRACED",
+      "source": "Inertia/Patterns.md M, Photon; Spin-from-Internal-Geometry/Patterns.md M, Light and the gluon",
+      "statement": "For the matched travelling preparation H=C|P|. Polarization is the transverse rotation character about the external ray.",
+      "used_by": "D photon",
+      "disposition": "To the author for the channel identification."
+    },
+    {
+      "id": "WM MS-P3 and PH-P07",
+      "label": "IMPORT",
+      "source": "I-in-V, WM MS-P3 and spin pattern M; Maxwell transverse restriction PH-P07",
+      "statement": "The co-moving store contributes e²≤H²−C²P² on the matched branch. Maxwell's transverse restriction enters the optical polarization identification.",
+      "used_by": "D photon",
+      "disposition": "To the author. The algebra eliminates internal occupancy. No observed exact zero is asserted."
+    },
+    {
+      "id": "SPIN-TAG",
+      "label": "UNTRACED",
+      "source": "Spin pattern V/M, I-sp-N",
+      "statement": "Identify a supported neutrino component or another tagged whole with an occupied, closed internal spin eigenchannel and an owned store.",
+      "used_by": "C,D spin",
+      "disposition": "To the author. Observed helicity or a catalogue j alone does not supply the identification."
+    },
+    {
+      "id": "Endpoint and oscillation reductions",
+      "label": "IMPORT",
+      "source": "PDG 2026 S066MAE, S066MNE, S066MNM, S066MNT, S067DM3, S067DM1; frozen neutrinos.md",
+      "statement": "Tritium reports an upper limit for a weighted root-mean-square energy. The oscillation reductions give squared-energy differences on their ordering branches.",
+      "used_by": "C,D neutrino comparisons",
+      "disposition": "To the author; evaluated constraints with the stated coverage and forward maps."
+    },
+    {
+      "id": "Four windows and MX-P05",
+      "label": "IMPORT",
+      "source": "Manuscript §2.3, WINDOW-K/D/Bd/Bs; Patterns.Finite.Flavour.four_window_set",
+      "statement": "MX-P05: the flat local moving-body kinematics (H = γE*, c²p = VH, the special-relativistic comparison under RP premise 2) reducing each flight distance to a proper decay time t = ℓE*/(c²p) (IMPORT). The windows: each evaluated neutral-meson rate read as an admitted set at one quoted width (IMPORT). The forward map λ_i = d_i π v_F/L_F is on the MX-P06 carried-clock branch (UNTRACED).",
+      "used_by": "C flavour, D,E joint evidence",
+      "disposition": "To the author. The windows supply a conditional admitted set."
+    },
+    {
+      "id": "MX-P06",
+      "label": "UNTRACED",
+      "source": "I-fl and flavor pattern, carried clock; Pilot P §5",
+      "statement": "Register the meson comparison time against the internal flavour clock.",
+      "used_by": "C flavour, D,E joint evidence",
+      "disposition": "To the author."
+    },
+    {
+      "id": "HG scalar inventory",
+      "label": "UNTRACED",
+      "source": "Inertia pattern M, scalar branch; S126M and HG-P02 (evaluated IMPORT)",
+      "statement": "On the two-store scalar branch the spin store is empty and the owned inertia wave carries D_H.",
+      "used_by": "C optional inertia example",
+      "disposition": "To the author. Equating that store to one closed action adds its missing inertia comparison."
+    },
+    {
+      "id": "Evaluated catalogue inputs",
+      "label": "IMPORT",
+      "source": "PDG 2026 frozen bundle and quarks/reports/observations.json edition 1",
+      "statement": "Rest-energy central values, resonance locations, limits and spin assignments are taken at their individual experimental reductions.",
+      "used_by": "C,D comparison only",
+      "disposition": "No evaluated rest energy enters as an OBSERVED anchor."
+    },
+    {
+      "id": "Historic torsion reduction",
+      "label": "IMPORT",
+      "source": "Quarks.Core.Evidence.Row.edition1, manuscript §3.5",
+      "statement": "The frozen predicate also preserves the reduced Cavendish reading of the external G.",
+      "used_by": "D,E full ledger witness only",
+      "disposition": "Its inverse-square apparatus reduction has no size coefficient; no internal size rests on its value."
+    },
+    {
+      "id": "Shared lengths",
+      "label": "UNTRACED",
+      "source": "Test approved in msg_861; seven-space constant register in manuscript §3.5",
+      "statement": "Every particle uses the same length on a given space and may have its own actions, ownership and interaction.",
+      "used_by": "C,D,E",
+      "disposition": "Tested as a physical identification. The joint feasibility proof does not change a length between tags."
+    }
+  ]
+}

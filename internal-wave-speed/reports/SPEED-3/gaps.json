@@ -1,0 +1,51 @@
+{
+  "unit": "SPEED-3",
+  "title": "Appendix D. Open Gaps and What Is Required to Close Each",
+  "gaps": [
+    {
+      "id": "A-MEASURE",
+      "where": "A1–A3, edition 1 and Inertia/Patterns.md §N5.",
+      "exact_gap": "Supply a primary same-preparation pair consisting of an independently calibrated internal metric size and a nonzero own-clock angular frequency at a known index.",
+      "why_it_matters": "It determines one internal characteristic speed and permits a comparison with the external speed unit in commensurable units.",
+      "current_status": "The inverse v=rω/f is certified. The ledger has a continuous positive dilation at fixed C, including the exact C and 2C witnesses. Spin's independently variable metric radius tests SIZE-S.",
+      "required_to_close": "Establish the response of the whole-particle probe to the specified r and ω on that tag, with index, clock and length conversion, covariance and uncertainty. For a circumference read a=ℓ/(2π). Compare rω/f to an independently calibrated C and check a second indexed frequency. Match the implemented forward channels without reductions assuming the speed under test.",
+      "target": "InternalWaveSpeed.Targets.measured_mode_pair"
+    },
+    {
+      "id": "B-GEOMETRY",
+      "where": "B1 and B3, WholeWaveEquation and OneSpeedProduct.",
+      "exact_gap": "Is the principal part derived for the physical whole the isotropic one in the registered external and internal metric rulers?",
+      "why_it_matters": "This is the candidate that selects C for every direction in a single step. A common time coordinate or a sum of sector equations by itself leaves the seven spatial coefficients free.",
+      "current_status": "The coefficient implication and its converse at the symbol level are certified. Separate Forms give explicit simultaneous mixed-speed solutions.",
+      "required_to_close": "Derive the normalized highest-derivative terms of the whole equation from the objects: its external block (PRODUCT-EXT, now IMPORT from local special relativity; deriving it would derive the IP3 clock, OP-G2) and its internal isotropy (PRODUCT-ISO, UNTRACED, this unit's premise). Evaluate the resulting symbol on an external metric unit covector and one in each internal block, checking the mixed terms on general covectors. Alternatively measure and compare the directional coefficients using independent tagged metric and clock channels.",
+      "target": "InternalWaveSpeed.Targets.product_symbol_from_objects"
+    },
+    {
+      "id": "C-INERTIA",
+      "where": "C, moving_family and whole_centre_account. Inertia/Patterns.md §M (1)–(4), §N5, D1/D2.",
+      "exact_gap": "Can a physical inertia-circle metric be related independently to the centre clock? Identification of the physical one-unit turn and of any co-carried remainder are the inherited domain conditions.",
+      "why_it_matters": "The centre and modal readings fix v_I/a_I at n=1 while allowing every positive v_I. A registered radius would distinguish the two partners.",
+      "current_status": "Both partners have the same nonzero oscillator amplitude and action, lab rate, inertia, momentum and energy. They also agree after including any fixed, uniformly carried remainder B.",
+      "required_to_close": "Identify the occupied mode and own-clock period on the same whole. Derive or independently read its circumference in units comparable with the external C. Compare a_I ω with C. Count the identified contributions once when comparing whole H and P.",
+      "target": "InternalWaveSpeed.Targets.measured_mode_pair · InternalWaveSpeed.Targets.speed_from_objects · existing tagged_inventory for physical ownership"
+    },
+    {
+      "id": "D-COLLAPSE",
+      "where": "D, all_times_countermodels. work/I-03.md, I03-TIME and I03-SPACE at their agreed domains.",
+      "exact_gap": "A timed centre and seven synchronized phases leave the internal metric distance per turn free. An actual event's supported separate maps and its all-times action also require their own identification. What is not yet understood: whether the non-self-interference of the all-times collapse (msg_871, msg_864, HINT) gives each internal space a minimum length per minimum time step, and what that ratio is. If it does, it is the spatial coupling the counter-model lacks; (d) as formalized reads no length.",
+      "why_it_matters": "The centre's successor and the timing of the internal wave constrain temporal increments. Distinguishing the partners requires a spatial reading or a derived relation coupling an internal length to the centre clock.",
+      "current_status": "One nontrivial jointly permitted update at T moves every real-time centre and phase history. The same outgoing readings and positive rates occur at v_Q=C and v_Q=2C. Equation (T) admits balanced intermediate readings. Equation (S) locates equal-total endpoints and leaves their maps and support undetermined.",
+      "required_to_close": "On a specified correlated event, derive the maps and support on their own spaces or identify the branch experimentally. To determine the speed, resolve a normalized internal spatial phase gradient or size with the tagged clock, so that r_s ω_s/f_s is evaluable or related independently to C. Derive from the Geometry, Granularity and Collapse whether the condition that the wave function cannot interfere with its past and future versions sets a minimum internal length per minimum time step on each space, and its value.",
+      "target": "InternalWaveSpeed.Targets.measured_mode_pair · InternalWaveSpeed.Targets.speed_from_objects"
+    },
+    {
+      "id": "E-CEILING",
+      "where": "E1 and E2, ceiling_excludes_two_not_forces. msg_872 (HINT).",
+      "exact_gap": "Is an internal characteristic speed a speed in the sense of msg_872, between \"stopped\" and \"the fastest possible speed\"? SPEED-2's ceiling concerns the centre speeds of wholes with E>0 on the IP3 clock (IMPORT); no derivation on file relates a centre speed to an internal coefficient. On the CEILING reading, what would fix the coefficients at C from below is not yet understood.",
+      "why_it_matters": "On CEILING, 2C is excluded on every space. Without it, the ledger admits 2C at the same C (A2).",
+      "current_status": "E1: 2C excluded on CEILING. E2: CEILING does not fix C; the frozen ledger admits every internal speed C/2 at the same C.",
+      "required_to_close": "Derive from the objects how an internal characteristic speed relates to the centre speed of the whole it belongs to, in registered rulers (METRIC), or measure the coefficient on a tagged whole (A-MEASURE) and compare it with C.",
+      "target": "InternalWaveSpeed.Targets.measured_mode_pair · InternalWaveSpeed.Targets.speed_from_objects"
+    }
+  ]
+}

@@ -1,0 +1,502 @@
+{
+  "unit": "SPEED-1",
+  "edition": 1,
+  "author_setup": {
+    "date": "2026-11-30",
+    "message": "msg_860",
+    "label": "HINT",
+    "ruling_id": null,
+    "words": "Yeah, what sets the length and frequency of an internal wave? My intuition is that the wave is vibrating at a speed of C, but this is just a guess.",
+    "authorization": {
+      "message": "msg_861",
+      "words": "good. Let's test it with lean."
+    }
+  },
+  "claims": [
+    {
+      "id": "A",
+      "status": "PROVED ON",
+      "premises": [
+        "seven selected Forms",
+        "SPEED-C",
+        "SIZE-S for a physical spin ruler"
+      ],
+      "theorems": [
+        "InternalWaveSpeed.frequency",
+        "InternalWaveSpeed.frequency_speedC",
+        "InternalWaveSpeed.factor_sq",
+        "InternalWaveSpeed.published_rates",
+        "InternalWaveSpeed.rate_radius",
+        "InternalWaveSpeed.indexed_inverses"
+      ],
+      "statement": "All seven dispersions, five direct speed substitutions, colour and spin scale relations. Absolute SI uses RP premise 2 and internal registration."
+    },
+    {
+      "id": "B-Electric",
+      "status": "PROVED ON",
+      "premises": [
+        "electric Form",
+        "CU-P11 or TRIP-1's stated finite own-trip hypotheses",
+        "SPEED-C for size"
+      ],
+      "theorems": [
+        "InternalWaveSpeed.electric_whole",
+        "InternalWaveSpeed.electric_realization",
+        "InternalWaveSpeed.trip_electric_minimum",
+        "InternalWaveSpeed.electric_size"
+      ],
+      "statement": "The signed action floor is sharp for all summable electric states with nonzero whole value. Precisely the first circular mode saturates."
+    },
+    {
+      "id": "B-Spin",
+      "status": "PROVED ON",
+      "premises": [
+        "spin A1–A3",
+        "C-LIFT",
+        "C-DOMAIN",
+        "SPEED-C on SIZE-S for sizes"
+      ],
+      "theorems": [
+        "InternalWaveSpeed.spin_whole",
+        "InternalWaveSpeed.spin_lowest",
+        "InternalWaveSpeed.doublet_rest_size"
+      ],
+      "statement": "Every complete eigenchannel in the stated domain has E=n s_S ω_l. The lowest occupied doublet frequency is √3 Ω_S."
+    },
+    {
+      "id": "B-Other",
+      "status": "PROVED ON",
+      "premises": [
+        "relevant Form",
+        "specified common-phase, time or signed-translation comparison of that space",
+        "SPEED-C for size"
+      ],
+      "theorems": [
+        "InternalWaveSpeed.modal_minimum",
+        "InternalWaveSpeed.ground_amplitude",
+        "InternalWaveSpeed.whole_action_minimum",
+        "InternalWaveSpeed.complete_size",
+        "InternalWaveSpeed.time_return_energy",
+        "InternalWaveSpeed.colour_signed_size",
+        "InternalWaveSpeed.translation_minimum",
+        "InternalWaveSpeed.subunit_ground"
+      ],
+      "statement": "Positive-action and signed-current minima with their different equality cases. The twisted fundamental has factor one half."
+    },
+    {
+      "id": "B-Admission",
+      "status": "STOPPED AT",
+      "premises": [
+        "missing physical complete-packet comparison, tag domain and action unit"
+      ],
+      "theorems": [],
+      "statement": "Unselected closings on colour, flavour, inertia, GC and EC and unspecified spin families."
+    },
+    {
+      "id": "C-Electric",
+      "status": "PROVED ON",
+      "premises": [
+        "SPEED-C",
+        "electric Form",
+        "CU-P11",
+        "P5",
+        "primitive signed charge step",
+        "CAP"
+      ],
+      "theorems": [
+        "InternalWaveSpeed.rest_size",
+        "InternalWaveSpeed.unit_charge_size",
+        "InternalWaveSpeed.historical_electric_numerator"
+      ],
+      "statement": "At the evaluated S003M centre, 1213.1551177 fm using modern SI ħ, 1202.710642 fm using the historical reduction. RP premise 2 and registration for SI. PDG-S003M is IMPORT."
+    },
+    {
+      "id": "C-Flavour",
+      "status": "PROVED ON",
+      "premises": [
+        "SPEED-C",
+        "F P1–P3",
+        "MX-P05",
+        "MX-P06",
+        "four evaluated windows with source's admitted-width convention"
+      ],
+      "theorems": [
+        "InternalWaveSpeed.flavour_window_size"
+      ],
+      "statement": "Exact reciprocal of the disconnected spacing set; lower endpoint 0.1777379108 m on RP2."
+    },
+    {
+      "id": "C-Spin",
+      "status": "PROVED ON",
+      "premises": [
+        "SPEED-C on SIZE-S",
+        "C-LIFT/C-DOMAIN",
+        "tagged, owned doublet on every positive-weight component",
+        "CAP",
+        "normalized endpoint reduction and stated upper limit"
+      ],
+      "theorems": [
+        "InternalWaveSpeed.neutrino_effective",
+        "InternalWaveSpeed.doublet_rest_size"
+      ],
+      "statement": "a_S > 7.595119e-7 m times s_S/ħ, on evaluated S066MAE at 90% and RP2. Contains no assumption that all components have energies below the effective limit."
+    },
+    {
+      "id": "C-TaggedRest",
+      "status": "STOPPED AT",
+      "premises": [
+        "no OBSERVED absolute whole-rest-energy row in edition 1 (evaluations IMPORT; sorting for quantum electrodynamics and general relativity QS-10B)",
+        "missing nonzero whole-action tags or units where specified"
+      ],
+      "theorems": [],
+      "statement": "A bound anchored to an eligible absolute tagged rest energy, and the lightest nonzero whole on each incompletely registered space. The conditional algebra and evaluated comparisons stand. For the electron, FARNHAM 1995's cyclotron ratio carries no bound electron; its eligibility turns on the conversion from u to MeV (2022 CODATA, MOHR 2025)."
+    },
+    {
+      "id": "D-Budget",
+      "status": "PROVED",
+      "premises": [],
+      "theorems": [
+        "InternalWaveSpeed.cap_iff_remainder",
+        "InternalWaveSpeed.signed_binding",
+        "InternalWaveSpeed.budget_iff",
+        "InternalWaveSpeed.shared_sizes",
+        "InternalWaveSpeed.shared_sizes_with_windows"
+      ],
+      "statement": "Algebraic existence and sharp joint criterion on the stated inventories. Applying it physically uses the store identifications and the chosen sign domain."
+    },
+    {
+      "id": "D-Evidence",
+      "status": "PROVED ON",
+      "premises": [
+        "Row.edition1 forward maps",
+        "SPEED-C",
+        "specified store floors and inventory",
+        "PH travelling branch and WM MS-P3 for the null photon",
+        "stated endpoint hypotheses for neutrinos"
+      ],
+      "theorems": [
+        "InternalWaveSpeed.photon_empty",
+        "InternalWaveSpeed.photon_excludes_internal_spin",
+        "InternalWaveSpeed.seed_agrees",
+        "InternalWaveSpeed.onFile_nonempty",
+        "InternalWaveSpeed.shared_sizes_with_windows",
+        "InternalWaveSpeed.speed_not_forced"
+      ],
+      "statement": "No supplied observation forces a conflict. Every finite positive budget has shared sizes, including the windows. Exact zero on PH is a branch result; external helicity carries no required co-moving spin floor."
+    },
+    {
+      "id": "E",
+      "status": "PROVED",
+      "premises": [],
+      "theorems": [
+        "InternalWaveSpeed.size_partner",
+        "InternalWaveSpeed.twiceSize_agrees",
+        "InternalWaveSpeed.twiceSize_lengths",
+        "InternalWaveSpeed.twiceSize_speed",
+        "InternalWaveSpeed.twiceSize_spacing",
+        "InternalWaveSpeed.spin_energy_partner",
+        "InternalWaveSpeed.indexed_inverses",
+        "InternalWaveSpeed.minimum_energy_inverse",
+        "InternalWaveSpeed.onFile_nonempty"
+      ],
+      "statement": "Strong non-identification in the tested agreement predicate including SPEED-C, any fixed C and all floor bounds. The inverses give identifiable sizes for the stated prospective readings on the named Forms."
+    }
+  ],
+  "premises": [
+    {
+      "id": "SPEED-C",
+      "label": "HINT",
+      "source": "30 November 2026, msg_860 and msg_861, no ruling ID supplied",
+      "used_by": "A–E conditional speed branch"
+    },
+    {
+      "id": "Internal ruler and clock registration",
+      "label": "UNTRACED",
+      "source": "I-in-G, independent internal and external length units; each space's N2",
+      "used_by": "All SI comparisons and physical inverses"
+    },
+    {
+      "id": "RP premise 2 / OPL-0010",
+      "label": "IMPORT",
+      "source": "RP §3; I-in-V local moving-body comparison, I-in law list; Pilot P §6",
+      "used_by": "SI comparisons, optional independent C inverse; WM photon comparison"
+    },
+    {
+      "id": "Q P1–P4",
+      "label": "UNTRACED",
+      "source": "I-q-G; Electric-Charge/Patterns.md M",
+      "used_by": "A, B and applicable C–E branch"
+    },
+    {
+      "id": "CC-P01/02",
+      "label": "UNTRACED",
+      "source": "I-col-G; Color/Patterns.md M",
+      "used_by": "A, B and applicable C–E branch"
+    },
+    {
+      "id": "F P1–P3",
+      "label": "UNTRACED",
+      "source": "I-fl-G/N; Flavor/Patterns.md M",
+      "used_by": "A, B and applicable C–E branch"
+    },
+    {
+      "id": "Spin A1–A3 / OPL-0379",
+      "label": "UNTRACED",
+      "source": "I-sp-G/N; Spin-from-Internal-Geometry/Patterns.md M",
+      "used_by": "A, B and applicable C–E branch"
+    },
+    {
+      "id": "IP1, IP2, IP4",
+      "label": "UNTRACED",
+      "source": "I-in-G; Inertia/Patterns.md M",
+      "used_by": "A, B and applicable C–E branch"
+    },
+    {
+      "id": "GP2–GP4",
+      "label": "UNTRACED",
+      "source": "I-gc-G/N; Gravitational-Coupling/Patterns.md M",
+      "used_by": "A, B and applicable C–E branch"
+    },
+    {
+      "id": "EQP2",
+      "label": "UNTRACED",
+      "source": "I-ec-G/N; Charge-Coupling/Patterns.md M",
+      "used_by": "A, B and applicable C–E branch"
+    },
+    {
+      "id": "SIZE-S",
+      "label": "UNTRACED",
+      "source": "Spin-from-Internal-Geometry/Patterns.md N1; I-sp-G",
+      "used_by": "A, B and applicable C–E branch"
+    },
+    {
+      "id": "SPECTRUM and modal energy",
+      "label": "DERIVED",
+      "source": "InternalWaveSpeed.frequency, InternalWaveSpeed.modal_minimum, InternalWaveSpeed.electric_whole, InternalWaveSpeed.translation_minimum and InternalWaveSpeed.spin_whole",
+      "used_by": "A, B, costs in C–E"
+    },
+    {
+      "id": "CU-P11 / TURN-Q",
+      "label": "UNTRACED",
+      "source": "I-q-N; Electric-Charge/Patterns.md M; TRIP-1 parts A–B",
+      "used_by": "B–D electric"
+    },
+    {
+      "id": "ANCHOR-EXT",
+      "label": "OBSERVED",
+      "source": "TRIP-1 WHOLE_TURN, Part B; AP1 OQ1–OQ4",
+      "used_by": "B alternate TRIP-1 route only"
+    },
+    {
+      "id": "PAP1-1",
+      "label": "IMPORT",
+      "source": "AP1 and TRIP-1 Part B",
+      "used_by": "B alternate TRIP-1 route"
+    },
+    {
+      "id": "ROUTE-TURN / PAP1-2, TRIP-PHASE, TRIP-DOMAIN, EXIST-READING, TRIP-SIGN",
+      "label": "UNTRACED",
+      "source": "TRIP-1 WHOLE_TURN Parts B–C, TripsWholeTurn, TripsCycles, TripsColour",
+      "used_by": "B alternate trip route and candidate cycle comparisons"
+    },
+    {
+      "id": "C-LIFT / C-DOMAIN",
+      "label": "UNTRACED",
+      "source": "I-sp-N, GT G18–G23; spin pattern M",
+      "used_by": "B–D occupied spin family"
+    },
+    {
+      "id": "CAL",
+      "label": "OBSERVED, used as the anchor",
+      "label_source": "The author's decision, 30 November 2026, msg_874: the Planck anchor is labelled \"OBSERVED, used as the anchor\" (Planck's constant is a measured quantity). Labelled IMPORT before that decision.",
+      "source": "Spin pattern N2; manuscript §§2.4, 3.5",
+      "used_by": "Only if the reader sets the displayed ratio s_S/ħ to one"
+    },
+    {
+      "id": "Complete-packet comparisons on C, F, I, G, EC and other spin families",
+      "label": "UNTRACED",
+      "source": "Respective I-space N sections; closing manuscript §3.6/P1; TRIP-1 B–C",
+      "used_by": "B hypothetical branches, their C–E costs"
+    },
+    {
+      "id": "Electric P5, CU-P01/P12",
+      "label": "UNTRACED",
+      "source": "I-q-N/V; manuscript §§2.1 and 3.5; Pilot P §5",
+      "used_by": "B–D charge interpretation and C calibration"
+    },
+    {
+      "id": "Millikan reductions / CU-P02/P13",
+      "label": "IMPORT",
+      "source": "Millikan 1913, Phys. Rev. 2, 109; 1916, Phys. Rev. 7, 355; manuscript §3.5",
+      "used_by": "C electric SI comparisons"
+    },
+    {
+      "id": "Planck anchor s_Q=h/(2π)",
+      "label": "OBSERVED, used as the anchor",
+      "label_source": "The author's decision, 30 November 2026, msg_874. Split out of the Millikan IMPORT row, where the identification with ħ was labelled IMPORT before that decision.",
+      "source": "SI value of Planck's constant h; manuscript §3.5",
+      "used_by": "C–D electric SI comparisons and rate bound at s_Q=ħ"
+    },
+    {
+      "id": "OP02-E3 / counted energy",
+      "label": "DERIVED",
+      "source": "OP-02 energy inventory; I-in-V and Inertia/Patterns.md P,M; Quarks.Core.Evidence.Obs.restEnergy",
+      "used_by": "C,D,E",
+      "conditions": "DERIVED as the single-count identity for identified stores; conditionally constructed on spin G2, FC26 and SC14–SC16 for an actual rest-energy reading (OP-02; review finding R8)."
+    },
+    {
+      "id": "Ownership and signed binding",
+      "label": "UNTRACED",
+      "source": "I-in-V; Inertia/Patterns.md §P and M",
+      "used_by": "C–E"
+    },
+    {
+      "id": "CAP / NONNEG-BIND",
+      "label": "UNTRACED",
+      "source": "SPEED-1 conditional test; inertia pattern P explicitly permits negative binding",
+      "used_by": "C and alternative D test"
+    },
+    {
+      "id": "PH directed travelling branch",
+      "label": "UNTRACED",
+      "source": "Inertia/Patterns.md M, Photon; Spin-from-Internal-Geometry/Patterns.md M, Light and the gluon",
+      "used_by": "D photon"
+    },
+    {
+      "id": "WM MS-P3 and PH-P07",
+      "label": "IMPORT",
+      "source": "I-in-V, WM MS-P3 and spin pattern M; Maxwell transverse restriction PH-P07",
+      "used_by": "D photon"
+    },
+    {
+      "id": "SPIN-TAG",
+      "label": "UNTRACED",
+      "source": "Spin pattern V/M, I-sp-N",
+      "used_by": "C,D spin"
+    },
+    {
+      "id": "Endpoint and oscillation reductions",
+      "label": "IMPORT",
+      "source": "PDG 2026 S066MAE, S066MNE, S066MNM, S066MNT, S067DM3, S067DM1; frozen neutrinos.md",
+      "used_by": "C,D neutrino comparisons"
+    },
+    {
+      "id": "Four windows and MX-P05",
+      "label": "IMPORT",
+      "source": "Manuscript §2.3, WINDOW-K/D/Bd/Bs; Patterns.Finite.Flavour.four_window_set",
+      "used_by": "C flavour, D,E joint evidence"
+    },
+    {
+      "id": "MX-P06",
+      "label": "UNTRACED",
+      "source": "I-fl and flavor pattern, carried clock; Pilot P §5",
+      "used_by": "C flavour, D,E joint evidence"
+    },
+    {
+      "id": "HG scalar inventory",
+      "label": "UNTRACED",
+      "source": "Inertia pattern M, scalar branch; S126M and HG-P02 (evaluated IMPORT)",
+      "used_by": "C optional inertia example"
+    },
+    {
+      "id": "Evaluated catalogue inputs",
+      "label": "IMPORT",
+      "source": "PDG 2026 frozen bundle and quarks/reports/observations.json edition 1",
+      "used_by": "C,D comparison only"
+    },
+    {
+      "id": "Historic torsion reduction",
+      "label": "IMPORT",
+      "source": "Quarks.Core.Evidence.Row.edition1, manuscript §3.5",
+      "used_by": "D,E full ledger witness only"
+    },
+    {
+      "id": "Shared lengths",
+      "label": "UNTRACED",
+      "source": "Test approved in msg_861; seven-space constant register in manuscript §3.5",
+      "used_by": "C,D,E"
+    }
+  ],
+  "observation_rows": {
+    "OBSERVED": [
+      "ROSTER-H01a-Q",
+      "SPIN-H01a",
+      "SPIN-H01b",
+      "AP-up-39",
+      "HIST-1.Millikan1913 instrument series",
+      "HIST-2.Millikan1916 instrument series"
+    ],
+    "IMPORT": [
+      "ANCHOR-oil",
+      "ANCHOR-voltage",
+      "WINDOW-K",
+      "WINDOW-D",
+      "WINDOW-Bd",
+      "WINDOW-Bs",
+      "PDG-S003M",
+      "PDG-S004M",
+      "PDG-S035M",
+      "PDG-S016M",
+      "PDG-S126M",
+      "PDG-S000M",
+      "PDG-S066MAE",
+      "PDG-S066MNE",
+      "PDG-S066MNM",
+      "PDG-S066MNT",
+      "PDG-S067DM3",
+      "PDG-S067DM1",
+      "PDG-G033M"
+    ],
+    "absolute_rest_anchors_in_edition1": 0
+  },
+  "claimed": [
+    "InternalWaveSpeed.anchor_readings",
+    "InternalWaveSpeed.budget_iff",
+    "InternalWaveSpeed.cap_iff_remainder",
+    "InternalWaveSpeed.colour_lowest",
+    "InternalWaveSpeed.colour_signed_size",
+    "InternalWaveSpeed.complete_size",
+    "InternalWaveSpeed.doublet_rest_size",
+    "InternalWaveSpeed.electric_realization",
+    "InternalWaveSpeed.electric_size",
+    "InternalWaveSpeed.electric_whole",
+    "InternalWaveSpeed.factor_nonneg",
+    "InternalWaveSpeed.factor_sq",
+    "InternalWaveSpeed.flavour_window_size",
+    "InternalWaveSpeed.frequency",
+    "InternalWaveSpeed.frequency_speedC",
+    "InternalWaveSpeed.ground_amplitude",
+    "InternalWaveSpeed.historical_electric_numerator",
+    "InternalWaveSpeed.indexed_inverses",
+    "InternalWaveSpeed.lowest_le_factor",
+    "InternalWaveSpeed.minimum_energy_inverse",
+    "InternalWaveSpeed.modal_minimum",
+    "InternalWaveSpeed.neutrino_effective",
+    "InternalWaveSpeed.onFile_nonempty",
+    "InternalWaveSpeed.photon_empty",
+    "InternalWaveSpeed.photon_excludes_internal_spin",
+    "InternalWaveSpeed.published_rates",
+    "InternalWaveSpeed.rate_radius",
+    "InternalWaveSpeed.rest_size",
+    "InternalWaveSpeed.seed_agrees",
+    "InternalWaveSpeed.shared_sizes",
+    "InternalWaveSpeed.shared_sizes_with_windows",
+    "InternalWaveSpeed.signed_binding",
+    "InternalWaveSpeed.size_floor",
+    "InternalWaveSpeed.size_partner",
+    "InternalWaveSpeed.speed_not_forced",
+    "InternalWaveSpeed.spin_energy_partner",
+    "InternalWaveSpeed.spin_lowest",
+    "InternalWaveSpeed.spin_whole",
+    "InternalWaveSpeed.subunit_ground",
+    "InternalWaveSpeed.time_return_energy",
+    "InternalWaveSpeed.translation_minimum",
+    "InternalWaveSpeed.trip_electric_minimum",
+    "InternalWaveSpeed.twiceSize_agrees",
+    "InternalWaveSpeed.twiceSize_lengths",
+    "InternalWaveSpeed.twiceSize_spacing",
+    "InternalWaveSpeed.twiceSize_speed",
+    "InternalWaveSpeed.unit_charge_size",
+    "InternalWaveSpeed.whole_action_minimum"
+  ]
+}

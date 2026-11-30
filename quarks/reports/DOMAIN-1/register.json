@@ -1,0 +1,364 @@
+{
+  "unit": "DOMAIN-1",
+  "date": "2026-11-30",
+  "role": "Producer",
+  "namespace": "CollapseFromObservation.Domain",
+  "claimed": [
+    "CollapseFromObservation.Domain.both_repeats_iff",
+    "CollapseFromObservation.Domain.ce_direct_readout",
+    "CollapseFromObservation.Domain.ce_joint_split",
+    "CollapseFromObservation.Domain.ce_mem",
+    "CollapseFromObservation.Domain.ce_no_full_bin",
+    "CollapseFromObservation.Domain.colour_line_sign",
+    "CollapseFromObservation.Domain.dJoint_all_shares",
+    "CollapseFromObservation.Domain.dJoint_iff_lattice",
+    "CollapseFromObservation.Domain.dJoint_iff_trip_wave",
+    "CollapseFromObservation.Domain.dJoint_photon_iff",
+    "CollapseFromObservation.Domain.dJoint_transfer_one_click",
+    "CollapseFromObservation.Domain.dSpace_collapse_chain",
+    "CollapseFromObservation.Domain.dSpace_iff_lattices",
+    "CollapseFromObservation.Domain.dSpace_iff_trip_waves",
+    "CollapseFromObservation.Domain.dSpace_imp_dJoint",
+    "CollapseFromObservation.Domain.dSpace_one_click",
+    "CollapseFromObservation.Domain.dSpace_one_unit",
+    "CollapseFromObservation.Domain.dSpace_single_iff",
+    "CollapseFromObservation.Domain.dSpace_without_ownership_no_click",
+    "CollapseFromObservation.Domain.electric_colour_joint_only",
+    "CollapseFromObservation.Domain.flavour_domain_difference",
+    "CollapseFromObservation.Domain.flavour_repeats",
+    "CollapseFromObservation.Domain.flavour_time_iff",
+    "CollapseFromObservation.Domain.flavour_wave_lattice",
+    "CollapseFromObservation.Domain.identity_transfer_iff_placement",
+    "CollapseFromObservation.Domain.modes_imply_weighted_turn",
+    "CollapseFromObservation.Domain.one_click_iff_placement",
+    "CollapseFromObservation.Domain.orthTrips_of_tagged_pass",
+    "CollapseFromObservation.Domain.partOwns_dSpace_iff_orthTrips",
+    "CollapseFromObservation.Domain.partOwns_dSpace_iff_taggedPass",
+    "CollapseFromObservation.Domain.phase_joint_only_iff",
+    "CollapseFromObservation.Domain.product_joint_only_iff",
+    "CollapseFromObservation.Domain.product_turnFactors",
+    "CollapseFromObservation.Domain.proton_electric_dSpace",
+    "CollapseFromObservation.Domain.proton_modal_thirds_fail",
+    "CollapseFromObservation.Domain.spot_mem",
+    "CollapseFromObservation.Domain.supported_transfer_example",
+    "CollapseFromObservation.Domain.tagged_pass_iff_orthTrips",
+    "CollapseFromObservation.Domain.tagged_pass_of_dSpace",
+    "CollapseFromObservation.Domain.tagged_placement_count",
+    "CollapseFromObservation.Domain.tagged_placements_iff",
+    "CollapseFromObservation.Domain.terminal_units_iff_one_click",
+    "CollapseFromObservation.Domain.turnFactor_add",
+    "CollapseFromObservation.Domain.two_negative_returns",
+    "CollapseFromObservation.Domain.up_first_step",
+    "CollapseFromObservation.Domain.up_flavour_time",
+    "CollapseFromObservation.Domain.up_modal_lattice",
+    "CollapseFromObservation.Domain.up_modes_at_step",
+    "CollapseFromObservation.Domain.up_shared_period_modes"
+  ],
+  "identification": "All theorems are proved as implications on the stated data. Each part below lists the extra physical identifications needed to apply it to a wave or an apparatus.",
+  "claims": [
+    {
+      "part": 1,
+      "id": "DOMAIN-1.1",
+      "status": "PROVED",
+      "claim": "The seven local whole-turn tests and the single joint test are distinct predicates. The forward and reversed repeats agree on closure. Each pure action phase closes exactly on its own lattice.",
+      "physics_status": "PROVED ON the identified local or joint trip domain for a physical survival statement.",
+      "readings": [
+        "D-SPACE",
+        "D-JOINT"
+      ],
+      "unreviewed_physical_premises": [
+        "ROUTE-TURN",
+        "TRIP-PHASE",
+        "EXIST-READING"
+      ],
+      "imports_for_physical_trip_sum": [
+        "PAP1-1"
+      ],
+      "new_imports_for_mathematics": [],
+      "theorems": [
+        "dSpace_single_iff",
+        "both_repeats_iff",
+        "dSpace_iff_trip_waves",
+        "dJoint_iff_trip_wave",
+        "dSpace_iff_lattices",
+        "dJoint_iff_lattice"
+      ]
+    },
+    {
+      "part": 2,
+      "id": "DOMAIN-1.2",
+      "status": "PROVED ON",
+      "claim": "On the finite free flavour wave's T_F repeat, E_F/ω₁ = Σ nJ_n is tested once. All integer modal actions imply the whole test. The first allowed up wave has fractional actions s_F/2 and s_F/4. The whole passes every step m, the two individual orbits every fourth step, and the two contributions on the common period every second step.",
+      "readings": [
+        "D-SPACE"
+      ],
+      "unreviewed_physical_premises": [
+        "FLAVOUR-FORM",
+        "UP-N1",
+        "FLAVOUR-TIME",
+        "ROUTE-TURN",
+        "TRIP-PHASE",
+        "EXIST-READING"
+      ],
+      "imports_for_physical_trip_sum": [
+        "PAP1-1"
+      ],
+      "new_imports_for_mathematics": [],
+      "theorems": [
+        "flavour_time_iff",
+        "flavour_repeats",
+        "flavour_wave_lattice",
+        "modes_imply_weighted_turn",
+        "flavour_domain_difference",
+        "up_flavour_time",
+        "up_modal_lattice",
+        "up_modes_at_step",
+        "up_shared_period_modes",
+        "up_first_step"
+      ]
+    },
+    {
+      "part": 3,
+      "id": "DOMAIN-1.3",
+      "status": "PROVED ON",
+      "claim": "At every clock reading of the QS-03 proton, the three signed electric circulations 2/3, 2/3, −1/3 total one. The whole electric coordinate passes in s_Q=1 units and none of the three values passes as a complete individual circulation.",
+      "readings": [
+        "D-SPACE"
+      ],
+      "unreviewed_physical_premises": [
+        "ELECTRIC-FORM",
+        "TURN-Q",
+        "ROUTE-TURN",
+        "TRIP-PHASE",
+        "EXIST-READING"
+      ],
+      "imports_for_physical_trip_sum": [
+        "PAP1-1"
+      ],
+      "new_imports_for_mathematics": [],
+      "theorems": [
+        "proton_electric_dSpace",
+        "proton_modal_thirds_fail"
+      ]
+    },
+    {
+      "part": 4,
+      "id": "DOMAIN-1.4",
+      "status": "PROVED ON",
+      "claim": "For a physical product return, exactly the extra waves have product +1 and at least one nonunit return. For phase coordinates the sum of dimensionless turns is integral and an individual turn is fractional. An electric −1 with five unit spectators is rescued exactly by a half-integer colour line on the specified circuit.",
+      "readings": [
+        "D-SPACE",
+        "D-JOINT"
+      ],
+      "unreviewed_physical_premises": [
+        "PRODUCT-RETURN",
+        "CC-P01",
+        "COLOUR-CIRCUIT",
+        "ELECTRIC-FORM",
+        "TURN-Q",
+        "ROUTE-TURN",
+        "TRIP-PHASE",
+        "EXIST-READING"
+      ],
+      "imports_for_physical_trip_sum": [
+        "PAP1-1"
+      ],
+      "new_imports_for_mathematics": [],
+      "theorems": [
+        "dSpace_imp_dJoint",
+        "product_joint_only_iff",
+        "turnFactor_add",
+        "product_turnFactors",
+        "phase_joint_only_iff",
+        "colour_line_sign",
+        "electric_colour_joint_only",
+        "two_negative_returns"
+      ]
+    },
+    {
+      "part": 5,
+      "id": "DOMAIN-1.5",
+      "status": "PROVED ON",
+      "claim": "Part-owned repeats construct ORTH-TRIPS from the occupied parts and give WHOLES-ARE-PARTS, FIBRE-DATA and exactly k one-unit placements. For orthonormal tags and orthogonal parts, some tested domain with PART-OWNS-TRIP and D-SPACE exists exactly when ORTH-TRIPS holds: ORTH-TRIPS splits exactly into ownership and the test, and TRIP-1's TRIP-DOMAIN is carried as the one premise PART-OWNS-TRIP. Under the photon joint return every one-unit split survives, including the concrete CE split for which all three part conditions fail.",
+      "readings": [
+        "D-SPACE",
+        "D-JOINT"
+      ],
+      "unreviewed_physical_premises": [
+        "I03-TIME/SPACE",
+        "GT-TURN",
+        "JOINT",
+        "TAGS",
+        "TAG-KEPT",
+        "PARTS",
+        "Q-KEPT",
+        "ROUTE-TURN",
+        "TRIP-PHASE",
+        "EXIST-READING"
+      ],
+      "space_branch_adds": [
+        "PART-OWNS-TRIP"
+      ],
+      "joint_branch_adds": [
+        "PHOTON-JOINT-RETURN"
+      ],
+      "imports_for_physical_trip_sum": [
+        "PAP1-1"
+      ],
+      "new_imports_for_mathematics": [],
+      "theorems": [
+        "tagged_pass_of_dSpace",
+        "orthTrips_of_tagged_pass",
+        "dSpace_collapse_chain",
+        "dSpace_one_unit",
+        "tagged_pass_iff_orthTrips",
+        "partOwns_dSpace_iff_taggedPass",
+        "partOwns_dSpace_iff_orthTrips",
+        "spot_mem",
+        "tagged_placements_iff",
+        "tagged_placement_count",
+        "dJoint_photon_iff",
+        "dJoint_all_shares",
+        "ce_mem",
+        "ce_no_full_bin",
+        "ce_joint_split"
+      ]
+    },
+    {
+      "part": 6,
+      "id": "DOMAIN-1.6",
+      "status": "PROVED ON",
+      "claim": "For one nonnegative terminal unit under the direct local-unit readout, exactly one click, a whole unit at one place, and whole terminal actions are equivalent. D-SPACE with tagged-part ownership and DIRECT-DELIVERY meets this constraint. D-SPACE without part ownership, like D-JOINT with the unchanged CE split, gives zero direct full-unit bins on CE's split. With an actual terminal whole-unit transfer, D-JOINT gives one localized count for the same incoming split. Neither reading alone implies the constraint; each meets it through one further premise (PART-OWNS-TRIP with DIRECT-DELIVERY, or DETECTOR-TRANSFER), which with its reading's test is equivalent at the terminal recipients to whole terminal actions.",
+      "readings": [
+        "D-SPACE",
+        "D-JOINT"
+      ],
+      "unreviewed_physical_premises": [
+        "LOCAL-UNIT-READOUT",
+        "Q-KEPT",
+        "DIRECT-DELIVERY (the D-SPACE rows and ce_direct_readout)"
+      ],
+      "space_branch_adds": [
+        "I03-TIME/SPACE",
+        "GT-TURN",
+        "JOINT",
+        "TAGS",
+        "TAG-KEPT",
+        "PARTS",
+        "PART-OWNS-TRIP"
+      ],
+      "joint_branch_adds": [
+        "I03-TIME/SPACE",
+        "GT-TURN",
+        "JOINT",
+        "TAGS",
+        "PHOTON-JOINT-RETURN",
+        "DETECTOR-TRANSFER"
+      ],
+      "trip_survival_context": [
+        "ROUTE-TURN",
+        "TRIP-PHASE",
+        "EXIST-READING"
+      ],
+      "imports_for_physical_trip_sum": [
+        "PAP1-1"
+      ],
+      "new_imports_for_mathematics": [],
+      "observed": [
+        "OBS-LOCAL",
+        "OBS-ANTICORRELATION"
+      ],
+      "theorems": [
+        "one_click_iff_placement",
+        "dSpace_one_click",
+        "ce_direct_readout",
+        "dSpace_without_ownership_no_click",
+        "terminal_units_iff_one_click",
+        "identity_transfer_iff_placement",
+        "dJoint_transfer_one_click",
+        "supported_transfer_example"
+      ]
+    }
+  ],
+  "event_inputs": [
+    {
+      "id": "I03-TIME",
+      "edition": "28 November 2026 agreed binding",
+      "source": "work/I-03.md",
+      "domain": "CE common-time complete point laboratory, with the internal wave, spin top, oscillator and pointer.",
+      "end_state": "The plan's binding, word for word: The complete CE point-apparatus update is conditionally constructed on COL-P08–P16, C-LIFT, C-DOMAIN and the CE preparation. What I-03 derives, at full strength: no jump that changes an energy or momentum reading occurs alone; on every closed account it is paired at its own T with compensating jumps of opposite total, wherever these are, unless a continuous exchange carries it. So a changing part of the correlated configuration with no other store at its own place and no continuous exchange changes at the same T as a compensating store elsewhere. The necessity of one T_* for the entire correlated configuration is stopped at [equation (T) admits balanced intermediate physical-store readings and assigns no time to changes invisible to those readings]. The stop rests on (T), from RP’s laws (IMPORT), and on CE’s stores and branch update (C-APP, C-END, UNTRACED); by rule 7 it decides nothing against the author’s setup.",
+      "import_in_source": "RP energy and momentum, OPL-0003–0004."
+    },
+    {
+      "id": "I03-SPACE",
+      "edition": "28 November 2026 agreed binding",
+      "source": "work/I-03.md",
+      "domain": "DY seven typed interfaces and CE spin–top reset on supported correlated outcomes.",
+      "end_state": "The plan's binding, word for word: Separately typed maps with one permitted correlated outcome are conditionally constructed on GEO-E06, LT-P04–P09, FC57 and COL-P17 on their CE/DY domains, with the further initiating premises where used. Equation (S) fixes an equal-total locus. The sector-initiated support and component maps require further construction. Necessity from conservation is stopped at [equation (S) fixes a set of equal-total endpoints and does not supply the sector-initiated support or any component event map]; by rule 7 the stop decides nothing against the author’s setup. The CE spin–top reset is conditional on its CE branch and apparatus premises.",
+      "import_in_source": "RP energy and momentum, OPL-0003–0004."
+    },
+    {
+      "id": "OP02-E2/P2",
+      "source": "work/OP-02.md",
+      "domain": "CE complete branch and its physical recipients",
+      "end_state": "Endpoint balance on the CE event, apparatus and recipient premises. Q-KEPT is a separate local action hypothesis."
+    }
+  ],
+  "evidence": [
+    {
+      "id": "OBS-LOCAL",
+      "row": "AP1 A08 / C205",
+      "label": "OBSERVED",
+      "locator": "wp17_paths/PATH_OBSERVATIONS_ON_FILE_2026-11-13.md; AP1_RESULT_FOR_CHRIS_v0.1.md, What came back",
+      "doi": "10.1119/1.16104",
+      "primary_extract": "Abstract. Single-electron movies from a biprism and a position-sensitive counting system.",
+      "constraint": "Extract: a position-sensitive electron-counting system recorded the buildup of the interference pattern with a series of incoming single electrons. Reading the output as one localized count per electron is the row's reading (UNTRACED). The theorems use the idealized form, exactly one registered place per single-particle preparation.",
+      "units_and_uncertainty": "Qualitative. Spatial resolution, per-bin counts and an uncertainty for the constraint are unavailable in the supplied abstract.",
+      "use": "Whole-count and place constraint. No anchor or odds calibration."
+    },
+    {
+      "id": "OBS-ANTICORRELATION",
+      "row": "AP1 A09 / C203",
+      "label": "OBSERVED",
+      "doi": "10.1209/0295-5075/1/4/004",
+      "primary_extract": "Abstract. Triggered photon detections on the outputs of a beam splitter and a separate interference test with the same source.",
+      "constraint": "Strong triggered output anticorrelation. Interference reported with the same source.",
+      "units_and_uncertainty": "Qualitative here. The supplied extract contains no numerical visibility, coincidence counts, efficiency or confidence limit.",
+      "use": "Companion constraint. No strict zero-coincidence inference."
+    }
+  ],
+  "gr_premise_by_part": [
+    {
+      "part": 1,
+      "premise": "none"
+    },
+    {
+      "part": 2,
+      "premise": "none. The time-repeat reading E_F/ω₁ is an action; QS-05's Lemma.clock_registration shows every flavour action reading the same at every registration of the flavour clock, so it does not rest on general relativity's premise of one proper time for every clock of a body (comparison only), which QS-05 names."
+    },
+    {
+      "part": 3,
+      "premise": "none"
+    },
+    {
+      "part": 4,
+      "premise": "none"
+    },
+    {
+      "part": 5,
+      "premise": "General relativity's premise that a change moves at the speed of light (OPL-0658, comparison only: A4, A9, A10, and A19 at first order; unfounded objection 2). The endpoints are complete configurations at the common time of msg_714 (HINT), carried at I03-TIME's end state; the common-time update stands in the place of that premise, and no equation here gives the update a speed. The burden is on the premise. Deciding observation: branch-resolved onsets of the local physical changes at separated participants on registered clocks, with instrument latencies and clock conversions removed (I-03; COLLAPSE-1 README). Conservation is not written as requiring the common time: I-03 stops that necessity. Integration round, review R3."
+    },
+    {
+      "part": 6,
+      "premise": "The same premise, and with it the light-cone detector response: the detector transfer and readout here carry no propagation time. Same deciding observation. Integration round, review R3."
+    }
+  ],
+  "open_target_names": [
+    "CollapseFromObservation.Domain.Targets.SpaceDomain_goal",
+    "CollapseFromObservation.Domain.Targets.JointDomain_goal",
+    "CollapseFromObservation.Domain.Targets.ProductReturn_goal",
+    "CollapseFromObservation.Domain.Targets.TaggedDomain_goal",
+    "CollapseFromObservation.Domain.Targets.Readout_goal",
+    "CollapseFromObservation.Domain.Targets.DetectorTransfer_goal"
+  ]
+}

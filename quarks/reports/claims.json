@@ -1,0 +1,3977 @@
+{
+ "edition": 1,
+ "date": "2026-11-30",
+ "writer": "QS-02B, a Claude agent (make_claims.py)",
+ "note": "The up claims frozen as Lean statements (QS-01_plan.md section 4, card 02B): the premise atoms Quarks.Core.H.* with their codes and rule-7 labels, the claims with the exact allowed heads per claim, the frozen targets with the sha256 of their canonical statement and body (ReadDeps), the observables of the Fixes role, and the claim-to-source map. A closure may assume only its claim's h_heads; a claim with none is mathematics. Later editions add the other flavours' targets and the reserved atoms with their own hashes.",
+ "conditions_all": [
+  "conditional on the cumulative Part II handover (SW-II-H, U-II), not yet agreed (III-up.md, 'Inputs and their status')",
+  "the gravity paper's premises are held by the author (OP-G1 to OP-G8 do not exist); every step that uses RP premise 1, 2, 3 or 5 is conditional on it by name (atoms RP_P2, RP_P3, RP_P5; HIST_torsion for OP-G1)",
+  "where a claim names II-unification in its conditions, the published SC or BN stands in for II-B and II-U, not yet agreed"
+ ],
+ "conditions_all_note": "Every claim inherits conditions_all (III-up.md, 'Inputs and their status': 'this document is conditional on it in the same way'); it is recorded once here and applies to every claim and every target, whether or not the claim repeats it.",
+ "atoms": [
+  {
+   "name": "Quarks.Core.H.EL_P1",
+   "id": "Electric P1",
+   "code": "EL",
+   "label": "UNTRACED",
+   "source": "I-q.md section 3, OPL-0374; III-up.md section 3"
+  },
+  {
+   "name": "Quarks.Core.H.EL_P2",
+   "id": "Electric P2",
+   "code": "EL",
+   "label": "UNTRACED",
+   "source": "I-q.md section 3, OPL-0375; III-up.md section 3"
+  },
+  {
+   "name": "Quarks.Core.H.EL_P3",
+   "id": "Electric P3",
+   "code": "EL",
+   "label": "UNTRACED",
+   "source": "I-q.md section 3, OPL-0146; III-up.md section 3"
+  },
+  {
+   "name": "Quarks.Core.H.EL_P4",
+   "id": "Electric P4",
+   "code": "EL",
+   "label": "UNTRACED",
+   "source": "I-q.md section 3, OPL-0147; III-up.md section 3"
+  },
+  {
+   "name": "Quarks.Core.H.EL_P5",
+   "id": "Electric P5",
+   "code": "EL",
+   "label": "UNTRACED",
+   "source": "I-q.md section 3, OPL-0148; III-up.md section 3"
+  },
+  {
+   "name": "Quarks.Core.H.EL_P6",
+   "id": "Electric P6",
+   "code": "EL",
+   "label": "UNTRACED",
+   "source": "I-q.md section 3, OPL-0149; III-up.md section 3"
+  },
+  {
+   "name": "Quarks.Core.H.CU_P11",
+   "id": "CU-P11",
+   "code": "EL",
+   "label": "UNTRACED",
+   "source": "I-q.md section 3, OPL-0237/0239; III-up.md sections III-14 and 3"
+  },
+  {
+   "name": "Quarks.Core.H.CU_P02_P13",
+   "id": "CU-P02/CU-P13",
+   "code": "EL",
+   "label": "IMPORT",
+   "source": "I-q.md section 3, OPL-0238/0468; III-up.md section 3"
+  },
+  {
+   "name": "Quarks.Core.H.CC_P01",
+   "id": "CC-P01",
+   "code": "CO",
+   "label": "UNTRACED",
+   "source": "I-col.md section 3, OPL-0376; III-up.md section 3"
+  },
+  {
+   "name": "Quarks.Core.H.CC_P02",
+   "id": "CC-P02",
+   "code": "CO",
+   "label": "UNTRACED",
+   "source": "I-col.md section 3, OPL-0160; III-up.md section 3"
+  },
+  {
+   "name": "Quarks.Core.H.CC_P03",
+   "id": "CC-P03",
+   "code": "CO",
+   "label": "UNTRACED",
+   "source": "I-col.md section 3, OPL-0161; III-up.md section 3"
+  },
+  {
+   "name": "Quarks.Core.H.CC_P04",
+   "id": "CC-P04",
+   "code": "CO",
+   "label": "UNTRACED",
+   "source": "I-col.md section 3, OPL-0162; III-up.md section 3"
+  },
+  {
+   "name": "Quarks.Core.H.CC_P05",
+   "id": "CC-P05",
+   "code": "CO",
+   "label": "UNTRACED",
+   "source": "I-col.md section 3, OPL-0163-0164; III-up.md sections III-14 and 3"
+  },
+  {
+   "name": "Quarks.Core.H.FL_P1",
+   "id": "Flavour P1",
+   "code": "FL",
+   "label": "UNTRACED",
+   "source": "I-fl.md section 3, OPL-0377; III-up.md section 3"
+  },
+  {
+   "name": "Quarks.Core.H.FL_P2",
+   "id": "Flavour P2",
+   "code": "FL",
+   "label": "UNTRACED",
+   "source": "I-fl.md section 3, OPL-0170; III-up.md section 3"
+  },
+  {
+   "name": "Quarks.Core.H.FL_P3",
+   "id": "Flavour P3",
+   "code": "FL",
+   "label": "UNTRACED",
+   "source": "I-fl.md section 3, OPL-0171; III-up.md section 3"
+  },
+  {
+   "name": "Quarks.Core.H.FL_P4",
+   "id": "Flavour P4",
+   "code": "FL",
+   "label": "UNTRACED",
+   "source": "I-fl.md section 3, OPL-0172; III-up.md section 3"
+  },
+  {
+   "name": "Quarks.Core.H.FL_P5",
+   "id": "Flavour P5",
+   "code": "FL",
+   "label": "UNTRACED",
+   "source": "I-fl.md section 3, OPL-0173; III-up.md section 3"
+  },
+  {
+   "name": "Quarks.Core.H.FL_P6",
+   "id": "Flavour P6",
+   "code": "FL",
+   "label": "UNTRACED",
+   "source": "I-fl.md section 3, OPL-0174; III-up.md section 3"
+  },
+  {
+   "name": "Quarks.Core.H.FL_beat",
+   "id": "flavour beat interpretation (P_REPORT MX-P05)",
+   "code": "FL",
+   "label": "IMPORT",
+   "source": "P_REPORT.md section 5 (P5.H_flavour_beat, filed there under MX-P05, Fport); manuscript section 2.3"
+  },
+  {
+   "name": "Quarks.Core.H.FL_carried_clock",
+   "id": "carried flavour clock (P_REPORT MX-P06)",
+   "code": "FL",
+   "label": "UNTRACED",
+   "source": "P_REPORT.md section 5 (P5.H_flavour_clock, filed there under MX-P06, Fcarry)"
+  },
+  {
+   "name": "Quarks.Core.H.SP_A1",
+   "id": "Spin A1",
+   "code": "SP",
+   "label": "UNTRACED",
+   "source": "I-sp.md section 3, OPL-0373/0378 (SU(2), unit round metric, Haar measure); manuscript section 2.4; III-up.md section 3"
+  },
+  {
+   "name": "Quarks.Core.H.SP_A2",
+   "id": "Spin A2",
+   "code": "SP",
+   "label": "UNTRACED",
+   "source": "I-sp.md section 3, OPL-0379; III-up.md section 3"
+  },
+  {
+   "name": "Quarks.Core.H.SP_A3",
+   "id": "Spin A3",
+   "code": "SP",
+   "label": "UNTRACED",
+   "source": "I-sp.md section 3, OPL-0178; III-up.md section 3"
+  },
+  {
+   "name": "Quarks.Core.H.SP_M1",
+   "id": "Spin M1",
+   "code": "SP",
+   "label": "UNTRACED",
+   "source": "I-sp.md section 3, OPL-0177; III-up.md section 3"
+  },
+  {
+   "name": "Quarks.Core.H.C_LIFT",
+   "id": "C-LIFT",
+   "code": "SP",
+   "label": "UNTRACED",
+   "source": "I-sp.md section 3, OPL-0031 (GT); III-up.md section 3"
+  },
+  {
+   "name": "Quarks.Core.H.C_DOMAIN",
+   "id": "C-DOMAIN",
+   "code": "SP",
+   "label": "UNTRACED",
+   "source": "I-sp.md section 3, OPL-0032 (GT); III-up.md section 3"
+  },
+  {
+   "name": "Quarks.Core.H.SP_CAL",
+   "id": "CAL",
+   "code": "SP",
+   "label": "IMPORT",
+   "source": "I-sp.md section 3, OPL-0405/0382; III-up.md section 3"
+  },
+  {
+   "name": "Quarks.Core.H.IP1",
+   "id": "IP1",
+   "code": "IN",
+   "label": "UNTRACED",
+   "source": "I-in.md section 3, OPL-0380; III-up.md section 3"
+  },
+  {
+   "name": "Quarks.Core.H.IP2",
+   "id": "IP2",
+   "code": "IN",
+   "label": "UNTRACED",
+   "source": "I-in.md section 3, OPL-0194; III-up.md section 3"
+  },
+  {
+   "name": "Quarks.Core.H.IP3_clock",
+   "id": "IP3 (clock)",
+   "code": "IN",
+   "label": "IMPORT",
+   "source": "I-in.md section 3, OPL-0195; III-up.md section 3"
+  },
+  {
+   "name": "Quarks.Core.H.IP3_coupling",
+   "id": "IP3 (coupling)",
+   "code": "IN",
+   "label": "UNTRACED",
+   "source": "I-in.md section 3, OPL-0195; III-up.md section 3"
+  },
+  {
+   "name": "Quarks.Core.H.IP4",
+   "id": "IP4",
+   "code": "IN",
+   "label": "UNTRACED",
+   "source": "I-in.md section 3, OPL-0196; III-up.md section 3"
+  },
+  {
+   "name": "Quarks.Core.H.WM_ownership",
+   "id": "WM-ownership",
+   "code": "IN",
+   "label": "UNTRACED",
+   "source": "WM; III-up.md sections III-09, III-10 and 3"
+  },
+  {
+   "name": "Quarks.Core.H.MS_P3",
+   "id": "MS-P3",
+   "code": "IN",
+   "label": "IMPORT",
+   "source": "WM MS-P3; III-up.md section 3; manuscript section 3.3"
+  },
+  {
+   "name": "Quarks.Core.H.RP_P2",
+   "id": "RP-P2",
+   "code": "IN",
+   "label": "IMPORT",
+   "source": "RP premise 2, OPL-0009/0010, held by the author (OP-G2 not written); III-up.md sections III-09, III-13 and 3"
+  },
+  {
+   "name": "Quarks.Core.H.OPL_0190",
+   "id": "OPL-0190",
+   "code": "IN",
+   "label": "UNTRACED",
+   "source": "III-down.md DN-P25; III-top.md section 3"
+  },
+  {
+   "name": "Quarks.Core.H.GP1_interpretation",
+   "id": "GP1 (interpretation)",
+   "code": "GC",
+   "label": "IMPORT",
+   "source": "I-gc.md section 3; III-up.md section 3"
+  },
+  {
+   "name": "Quarks.Core.H.GP2",
+   "id": "GP2",
+   "code": "GC",
+   "label": "UNTRACED",
+   "source": "I-gc.md section 3; III-up.md section 3"
+  },
+  {
+   "name": "Quarks.Core.H.GP3",
+   "id": "GP3",
+   "code": "GC",
+   "label": "UNTRACED",
+   "source": "I-gc.md section 3; III-up.md section 3"
+  },
+  {
+   "name": "Quarks.Core.H.GP4",
+   "id": "GP4",
+   "code": "GC",
+   "label": "UNTRACED",
+   "source": "I-gc.md section 3; III-up.md section 3"
+  },
+  {
+   "name": "Quarks.Core.H.GP5",
+   "id": "GP5",
+   "code": "GC",
+   "label": "UNTRACED",
+   "source": "I-gc.md section 3; III-up.md section 3"
+  },
+  {
+   "name": "Quarks.Core.H.GP6",
+   "id": "GP6",
+   "code": "GC",
+   "label": "UNTRACED",
+   "source": "I-gc.md GP6; III-up.md sections III-10 and 3"
+  },
+  {
+   "name": "Quarks.Core.H.RP_P3",
+   "id": "RP-P3",
+   "code": "GC",
+   "label": "IMPORT",
+   "source": "RP premise 3, OPL-0011, held by the author (OP-G3 not written); OP-02.md section 3; III-up.md sections III-10 and 3"
+  },
+  {
+   "name": "Quarks.Core.H.RP_P5",
+   "id": "RP-P5",
+   "code": "GC",
+   "label": "IMPORT",
+   "source": "RP premise 5, OPL-0011, held by the author (OP-G5 not written); OP-02.md section 3; III-up.md sections III-10 and 3"
+  },
+  {
+   "name": "Quarks.Core.H.OPL_0265",
+   "id": "OPL-0265",
+   "code": "GC",
+   "label": "UNTRACED",
+   "source": "III-top.md section 3"
+  },
+  {
+   "name": "Quarks.Core.H.EQP1",
+   "id": "EQP1",
+   "code": "EC",
+   "label": "UNTRACED",
+   "source": "I-ec.md section 3, OPL-0138; III-up.md section 3"
+  },
+  {
+   "name": "Quarks.Core.H.EQP2",
+   "id": "EQP2",
+   "code": "EC",
+   "label": "UNTRACED",
+   "source": "I-ec.md section 3, OPL-0139; III-up.md section 3"
+  },
+  {
+   "name": "Quarks.Core.H.EQP3",
+   "id": "EQP3",
+   "code": "EC",
+   "label": "UNTRACED",
+   "source": "I-ec.md section 3, OPL-0140; III-up.md section 3"
+  },
+  {
+   "name": "Quarks.Core.H.EQP4",
+   "id": "EQP4",
+   "code": "EC",
+   "label": "UNTRACED",
+   "source": "I-ec.md section 3, OPL-0141; III-up.md section 3"
+  },
+  {
+   "name": "Quarks.Core.H.EQP5",
+   "id": "EQP5",
+   "code": "EC",
+   "label": "UNTRACED",
+   "source": "I-ec.md section 3, OPL-0142; III-up.md section 3"
+  },
+  {
+   "name": "Quarks.Core.H.EQP6",
+   "id": "EQP6",
+   "code": "EC",
+   "label": "UNTRACED",
+   "source": "I-ec.md section 3, OPL-0143; III-up.md sections III-11 and 3"
+  },
+  {
+   "name": "Quarks.Core.H.EC_canonical",
+   "id": "canonical evolution",
+   "code": "EC",
+   "label": "IMPORT",
+   "source": "I-ec.md section 3; III-up.md section 3"
+  },
+  {
+   "name": "Quarks.Core.H.BNC_E01_charges",
+   "id": "BNC-E01 (charges)",
+   "code": "TAB",
+   "label": "OBSERVED",
+   "source": "BN section 9; III-hadrons.md Frozen roster; III-up.md section 3"
+  },
+  {
+   "name": "Quarks.Core.H.BNC_E01_class",
+   "id": "BNC-E01 (classifications)",
+   "code": "TAB",
+   "label": "IMPORT",
+   "source": "BN section 9; III-hadrons.md Frozen roster; III-up.md section 3"
+  },
+  {
+   "name": "Quarks.Core.H.BN_E15",
+   "id": "BN-E15",
+   "code": "TAB",
+   "label": "IMPORT",
+   "source": "BN section 12, OPL-0583/0584; III-up.md sections III-14, III-21, 3"
+  },
+  {
+   "name": "Quarks.Core.H.BN_P05",
+   "id": "BN-P05",
+   "code": "TAB",
+   "label": "OBSERVED",
+   "source": "BN-P05 with L2, the approved anchor (msg_667); III-up.md section 3"
+  },
+  {
+   "name": "Quarks.Core.H.OPL_0102",
+   "id": "OPL-0102",
+   "code": "TAB",
+   "label": "UNTRACED",
+   "source": "BN; III-up.md sections III-17 and 3"
+  },
+  {
+   "name": "Quarks.Core.H.OPL_0100",
+   "id": "OPL-0100",
+   "code": "TAB",
+   "label": "UNTRACED",
+   "source": "III-strange.md, III-bottom.md, III-top.md section 3"
+  },
+  {
+   "name": "Quarks.Core.H.OPL_0104",
+   "id": "OPL-0104",
+   "code": "TAB",
+   "label": "UNTRACED",
+   "source": "III-strange.md section 3"
+  },
+  {
+   "name": "Quarks.Core.H.OPL_0105",
+   "id": "OPL-0105",
+   "code": "TAB",
+   "label": "UNTRACED",
+   "source": "III-strange.md section 3"
+  },
+  {
+   "name": "Quarks.Core.H.OPL_0240",
+   "id": "OPL-0240",
+   "code": "TAB",
+   "label": "IMPORT",
+   "source": "III-up.md section 3, law list"
+  },
+  {
+   "name": "Quarks.Core.H.TAB_ordering",
+   "id": "measured rest-energy ordering",
+   "code": "TAB",
+   "label": "IMPORT",
+   "source": "III-up.md section III-17"
+  },
+  {
+   "name": "Quarks.Core.H.UP_N1",
+   "id": "UP-N1",
+   "code": "UP",
+   "label": "UNTRACED",
+   "source": "III-up.md sections III-09 and 5 (A1)"
+  },
+  {
+   "name": "Quarks.Core.H.UP_N2",
+   "id": "UP-N2",
+   "code": "UP",
+   "label": "UNTRACED",
+   "source": "III-up.md sections III-15 and 5 (A2)"
+  },
+  {
+   "name": "Quarks.Core.H.AS_P02",
+   "id": "AS-P02",
+   "code": "REV",
+   "label": "IMPORT",
+   "source": "AS section 3; III-up.md section 3"
+  },
+  {
+   "name": "Quarks.Core.H.AS_P03",
+   "id": "AS-P03",
+   "code": "REV",
+   "label": "UNTRACED",
+   "source": "AS section 3; III-up.md section 3"
+  },
+  {
+   "name": "Quarks.Core.H.AS_P04",
+   "id": "AS-P04",
+   "code": "REV",
+   "label": "UNTRACED",
+   "source": "AS section 3; III-up.md section 3"
+  },
+  {
+   "name": "Quarks.Core.H.AS_P05",
+   "id": "AS-P05",
+   "code": "REV",
+   "label": "UNTRACED",
+   "source": "AS section 3; III-up.md section 3"
+  },
+  {
+   "name": "Quarks.Core.H.AS_P06",
+   "id": "AS-P06",
+   "code": "REV",
+   "label": "UNTRACED",
+   "source": "AS section 3; III-up.md section 3"
+  },
+  {
+   "name": "Quarks.Core.H.AS_P07",
+   "id": "AS-P07",
+   "code": "REV",
+   "label": "UNTRACED",
+   "source": "AS section 3; III-up.md section 3"
+  },
+  {
+   "name": "Quarks.Core.H.AS_P08",
+   "id": "AS-P08",
+   "code": "REV",
+   "label": "UNTRACED",
+   "source": "AS section 3; III-up.md section 3"
+  },
+  {
+   "name": "Quarks.Core.H.AS_P09",
+   "id": "AS-P09",
+   "code": "REV",
+   "label": "UNTRACED",
+   "source": "AS section 3; III-up.md section 3"
+  },
+  {
+   "name": "Quarks.Core.H.AS_P11_modes",
+   "id": "AS-P11 (modal assignment)",
+   "code": "REV",
+   "label": "UNTRACED",
+   "source": "AS section 11; U-III.md; III-up.md section 3"
+  },
+  {
+   "name": "Quarks.Core.H.AS_P11_partner",
+   "id": "AS-P11 (antiparticle identification)",
+   "code": "REV",
+   "label": "UNTRACED",
+   "source": "AS section 11; III-up.md sections III-32 and 3"
+  },
+  {
+   "name": "Quarks.Core.H.I03_TIME",
+   "id": "I03-TIME",
+   "code": "EV",
+   "label": "UNTRACED",
+   "source": "I-03.md I03-TIME (agreed claim at its end state; OPL-0005 an UNTRACED selection); III-up.md section III-15"
+  },
+  {
+   "name": "Quarks.Core.H.I03_MAPS",
+   "id": "I03-SPACE",
+   "code": "EV",
+   "label": "UNTRACED",
+   "source": "I-03.md I03-SPACE (agreed claim at its end state; OPL-0007 an UNTRACED selection); III-up.md section III-15"
+  },
+  {
+   "name": "Quarks.Core.H.I03_identity",
+   "id": "OPL-0007 (identity on unaffected inputs)",
+   "code": "EV",
+   "label": "UNTRACED",
+   "source": "I-sp.md section 3, row OPL-0005/0007; OP-02.md section 3 (C-TIME, separate maps, identity on unaffected spaces); III-up.md section III-15 ('identity, as uncoupled spectators')"
+  },
+  {
+   "name": "Quarks.Core.H.CE_worked",
+   "id": "COL-P08-P16",
+   "code": "EV",
+   "label": "UNTRACED",
+   "source": "the CE worked preparation; III-up.md sections III-15 and 3"
+  },
+  {
+   "name": "Quarks.Core.H.OPL_0003",
+   "id": "OPL-0003",
+   "code": "EV",
+   "label": "IMPORT",
+   "source": "RP section 2 at OP-02's status; III-up.md section 3"
+  },
+  {
+   "name": "Quarks.Core.H.OPL_0004",
+   "id": "OPL-0004",
+   "code": "EV",
+   "label": "IMPORT",
+   "source": "RP section 2 at OP-02's status; III-up.md section 3"
+  },
+  {
+   "name": "Quarks.Core.H.DY_T3",
+   "id": "DY T3",
+   "code": "EV",
+   "label": "UNTRACED",
+   "source": "II-collapse; III-up.md sections III-20 and 3"
+  },
+  {
+   "name": "Quarks.Core.H.DY_measures",
+   "id": "DY measures",
+   "code": "EV",
+   "label": "UNTRACED",
+   "source": "III-strange.md, III-charm.md, III-top.md section 3"
+  },
+  {
+   "name": "Quarks.Core.H.HIST_oil",
+   "id": "Stokes drag with slip",
+   "code": "HIST",
+   "label": "IMPORT",
+   "source": "P_REPORT.md section 5 (P5.H_oil_reduction)"
+  },
+  {
+   "name": "Quarks.Core.H.HIST_step",
+   "id": "primitive-step identification",
+   "code": "HIST",
+   "label": "UNTRACED",
+   "source": "P_REPORT.md section 5 (P5.H_primitive_step); CU-P01/P12"
+  },
+  {
+   "name": "Quarks.Core.H.HIST_photo",
+   "id": "stopping-potential work relation",
+   "code": "HIST",
+   "label": "IMPORT",
+   "source": "P_REPORT.md section 5 (P5.H_photoelectric); CU-P02/P13"
+  },
+  {
+   "name": "Quarks.Core.H.HIST_torsion",
+   "id": "inverse-square torsion reduction",
+   "code": "HIST",
+   "label": "IMPORT",
+   "source": "P_REPORT.md section 5 (P5.H_torsion_law); OPL-0286"
+  },
+  {
+   "name": "Quarks.Core.H.H_ADD",
+   "id": "DN-P17 H-ADD",
+   "code": "ROW",
+   "label": "UNTRACED",
+   "source": "III-down.md section 3 and Appendix A-P17",
+   "flavour": "Down"
+  },
+  {
+   "name": "Quarks.Core.H.DN_exhaust",
+   "id": "family exhaustiveness",
+   "code": "ROW",
+   "label": "UNTRACED",
+   "source": "III-down.md section III-21 and A-P17",
+   "flavour": "Down"
+  },
+  {
+   "name": "Quarks.Core.H.DN_P20",
+   "id": "DN-P20",
+   "code": "ROW",
+   "label": "UNTRACED",
+   "source": "III-down.md section 3 (labelled 'Preparation' there)",
+   "flavour": "Down"
+  },
+  {
+   "name": "Quarks.Core.H.LT_J",
+   "id": "LT-J",
+   "code": "ROW",
+   "label": "UNTRACED",
+   "source": "III-down.md section 3, law list",
+   "flavour": "Down"
+  },
+  {
+   "name": "Quarks.Core.H.STR_reversal",
+   "id": "strange reversal branch",
+   "code": "ROW",
+   "label": "UNTRACED",
+   "source": "III-antimatter.md III-AM after (16)",
+   "flavour": "Strange"
+  },
+  {
+   "name": "Quarks.Core.H.CH_reversal",
+   "id": "charm reversal branch",
+   "code": "ROW",
+   "label": "UNTRACED",
+   "source": "III-antimatter.md III-AM after (16)",
+   "flavour": "Charm"
+  }
+ ],
+ "reserved_atoms": [
+  {
+   "id": "DN-P19",
+   "flavour": "Down",
+   "label": "UNTRACED",
+   "source": "III-down.md section 3 (F-shares and F-whole flavour preparations; statement at Appendix A-P19)",
+   "unit": "QS-13"
+  },
+  {
+   "id": "MX-P11/MX-P12",
+   "flavour": "Bottom",
+   "label": "UNTRACED",
+   "source": "III-bottom.md section 3 (coherent route amplitudes at a decay filter; statement in MX)",
+   "unit": "QS-16"
+  },
+  {
+   "id": "SC-JOINT and FX",
+   "flavour": "Top",
+   "label": "UNTRACED",
+   "source": "III-top.md section 3 (statements in OP-R[SC] and FX)",
+   "unit": "QS-17"
+  },
+  {
+   "id": "HD source strengths, MX source/detector comparisons",
+   "flavour": "Top",
+   "label": "UNTRACED",
+   "source": "III-top.md section 3",
+   "unit": "QS-17"
+  },
+  {
+   "id": "species preparation choices",
+   "flavour": "Strange, Charm, Bottom, Top",
+   "label": "UNTRACED or EXPLANATION as each section 3 labels them (STR-P is EXPLANATION)",
+   "source": "III-strange.md III-24, III-charm.md III-25, III-bottom.md III-26, III-top.md III-27",
+   "unit": "QS-14 to QS-17"
+  }
+ ],
+ "label_notes": [
+  "RP premises 3 and 5: III-up.md, III-top.md and the plan label them IMPORT (held by the author); III-strange.md (STR-R) and III-bottom.md label the mathematics under them UNTRACED. The atoms RP_P3, RP_P5 carry III-up's label; a strange or bottom claim that uses them records the other label.",
+  "DN-P20 is labelled 'Preparation' in III-down.md, not a rule-7 label; the atom carries UNTRACED, as III-up labels its counterpart UP-N2.",
+  "BN-P05: OBSERVED on the covered events at its approved use (msg_667); its all-outcome extension OPL-0102 is a separate UNTRACED atom.",
+  "The flavour atoms FL_beat and FL_carried_clock carry the pilot's statements under the IDs P_REPORT.md section 5 files them under (MX-P05 Fport, MX-P06 Fcarry); I-fl.md section 3 uses MX-P05 and MX-P06 for the moving-store premises of MX ('flat local special relativity and moving-body energy'; 'moving flavour store obeys H_F = gamma E_F'). The Lean names avoid the clash.",
+  "SP_A1 states only the unit radius of the round SU(2) fibre; Omega > 0 is SP_A3's (OPL-0178), and the spectrum omega_l = Omega sqrt(l(l+2)) is mathematics on A1 and A3 (Quarks.Core.Types.Spin.freq).",
+  "GP5 states the fixed source tide and positional support of the stroke; the actuator work balance is DERIVED on GP2, GP3 and GP5 (target GravCoupling.actuator_work_goal).",
+  "I03-TIME and I03-SPACE are agreed claims at their end states; the atoms state the author's setup (common time, separate maps with one shared label) at the label of the selections OPL-0005/0007, UNTRACED. Their necessity from conservation stops where I-03 says; by rule 7 the stops decide nothing against the setup."
+ ],
+ "qs08_in_atoms": [
+  "IP3 (coupling)",
+  "WM-ownership",
+  "RP-P2"
+ ],
+ "claims": [
+  {
+   "id": "UP-E1",
+   "target": "Quarks.Up.Targets.Electric.signed_cosine_readout_goal",
+   "h_heads": [
+    "Quarks.Core.H.EL_P1",
+    "Quarks.Core.H.EL_P2",
+    "Quarks.Core.H.EL_P3",
+    "Quarks.Core.H.EL_P4",
+    "Quarks.Core.H.EL_P5",
+    "Quarks.Core.H.EL_P6"
+   ],
+   "condition_heads": [],
+   "constructions": [],
+   "unit": "QS-03",
+   "source": "III-up.md III-09 (UP-E1)"
+  },
+  {
+   "id": "UP-E1-FE",
+   "target": "Quarks.Up.Targets.Electric.signed_cosine_readout_finite_energy_goal",
+   "h_heads": [
+    "Quarks.Core.H.EL_P1",
+    "Quarks.Core.H.EL_P2",
+    "Quarks.Core.H.EL_P3",
+    "Quarks.Core.H.EL_P4",
+    "Quarks.Core.H.EL_P5",
+    "Quarks.Core.H.EL_P6"
+   ],
+   "condition_heads": [],
+   "constructions": [],
+   "unit": "QS-03",
+   "source": "III-up.md III-09 (UP-E1)"
+  },
+  {
+   "id": "UP-E1-RS",
+   "target": "Quarks.Up.Targets.Electric.averaged_density_goal",
+   "h_heads": [
+    "Quarks.Core.H.EL_P1",
+    "Quarks.Core.H.EL_P2",
+    "Quarks.Core.H.EL_P3",
+    "Quarks.Core.H.EL_P4",
+    "Quarks.Core.H.EL_P5",
+    "Quarks.Core.H.EL_P6"
+   ],
+   "condition_heads": [],
+   "constructions": [],
+   "unit": "QS-03",
+   "source": "III-up.md III-09 (UP-E1, second identity)"
+  },
+  {
+   "id": "UP-O1-PERSIST",
+   "target": "Quarks.Up.Targets.Electric.modal_persistence_goal",
+   "h_heads": [
+    "Quarks.Core.H.EL_P1",
+    "Quarks.Core.H.EL_P2",
+    "Quarks.Core.H.EL_P3",
+    "Quarks.Core.H.EL_P4",
+    "Quarks.Core.H.EL_P5",
+    "Quarks.Core.H.EL_P6"
+   ],
+   "condition_heads": [],
+   "constructions": [],
+   "unit": "QS-03",
+   "source": "III-up.md III-09, Persistence"
+  },
+  {
+   "id": "UP-O1-CIRCLE",
+   "target": "Quarks.Up.Targets.Electric.circle_readings_goal",
+   "h_heads": [
+    "Quarks.Core.H.EL_P1",
+    "Quarks.Core.H.EL_P2",
+    "Quarks.Core.H.EL_P3",
+    "Quarks.Core.H.EL_P4",
+    "Quarks.Core.H.EL_P5",
+    "Quarks.Core.H.EL_P6"
+   ],
+   "condition_heads": [],
+   "constructions": [],
+   "unit": "QS-03",
+   "source": "III-up.md III-09, III-22"
+  },
+  {
+   "id": "UP-O1-ADD",
+   "target": "Quarks.Up.Targets.Electric.modal_additivity_goal",
+   "h_heads": [
+    "Quarks.Core.H.EL_P1",
+    "Quarks.Core.H.EL_P2",
+    "Quarks.Core.H.EL_P3",
+    "Quarks.Core.H.EL_P4",
+    "Quarks.Core.H.EL_P5",
+    "Quarks.Core.H.EL_P6"
+   ],
+   "condition_heads": [],
+   "constructions": [],
+   "unit": "QS-03",
+   "source": "III-up.md III-09, III-14, III-33 (UP-V1)"
+  },
+  {
+   "id": "UP-V1-LEAST",
+   "target": "Quarks.Up.Targets.Electric.least_energy_whole_goal",
+   "h_heads": [
+    "Quarks.Core.H.EL_P1",
+    "Quarks.Core.H.EL_P2",
+    "Quarks.Core.H.EL_P3",
+    "Quarks.Core.H.EL_P4",
+    "Quarks.Core.H.EL_P5",
+    "Quarks.Core.H.EL_P6",
+    "Quarks.Core.H.CU_P11"
+   ],
+   "condition_heads": [],
+   "constructions": [],
+   "unit": "QS-03",
+   "source": "III-up.md III-09 (the least-energy proton has no fractional share), III-33",
+   "conditions": "a returning whole of nonzero charge: the integer total is CU-P11's (UNTRACED)"
+  },
+  {
+   "id": "UP-O2-WHOLES",
+   "target": "Quarks.Up.Targets.Electric.wholes_spectra_goal",
+   "h_heads": [
+    "Quarks.Core.H.EL_P1",
+    "Quarks.Core.H.EL_P2",
+    "Quarks.Core.H.EL_P3",
+    "Quarks.Core.H.EL_P4",
+    "Quarks.Core.H.EL_P5",
+    "Quarks.Core.H.EL_P6"
+   ],
+   "condition_heads": [],
+   "constructions": [],
+   "unit": "QS-03",
+   "source": "III-up.md III-09, section 7; block 2"
+  },
+  {
+   "id": "III-09-THIRDS",
+   "target": "Quarks.Up.Targets.Electric.thirds_proton_goal",
+   "h_heads": [
+    "Quarks.Core.H.EL_P1",
+    "Quarks.Core.H.EL_P2",
+    "Quarks.Core.H.EL_P3",
+    "Quarks.Core.H.EL_P4",
+    "Quarks.Core.H.EL_P5",
+    "Quarks.Core.H.EL_P6"
+   ],
+   "condition_heads": [],
+   "constructions": [],
+   "unit": "QS-03",
+   "source": "III-up.md III-09, the seven waves"
+  },
+  {
+   "id": "Q-09",
+   "target": "Quarks.Up.Targets.Electric.mode_energy_bound_goal",
+   "h_heads": [
+    "Quarks.Core.H.EL_P1",
+    "Quarks.Core.H.EL_P2",
+    "Quarks.Core.H.EL_P3",
+    "Quarks.Core.H.EL_P4",
+    "Quarks.Core.H.EL_P5",
+    "Quarks.Core.H.EL_P6"
+   ],
+   "condition_heads": [],
+   "constructions": [],
+   "unit": "QS-03",
+   "source": "III-up.md III-09; manuscript 2.1 (1)"
+  },
+  {
+   "id": "UP-O7-LEAST",
+   "target": "Quarks.Up.Targets.Electric.least_energies_goal",
+   "h_heads": [
+    "Quarks.Core.H.EL_P1",
+    "Quarks.Core.H.EL_P2",
+    "Quarks.Core.H.EL_P3",
+    "Quarks.Core.H.EL_P4",
+    "Quarks.Core.H.EL_P5",
+    "Quarks.Core.H.EL_P6"
+   ],
+   "condition_heads": [],
+   "constructions": [],
+   "unit": "QS-03",
+   "source": "III-up.md III-09, III-16a; program block 5"
+  },
+  {
+   "id": "III-09-FAMILY",
+   "target": "Quarks.Up.Targets.Electric.share_family_goal",
+   "h_heads": [
+    "Quarks.Core.H.EL_P1",
+    "Quarks.Core.H.EL_P2",
+    "Quarks.Core.H.EL_P3",
+    "Quarks.Core.H.EL_P4",
+    "Quarks.Core.H.EL_P5",
+    "Quarks.Core.H.EL_P6",
+    "Quarks.Core.H.CU_P11"
+   ],
+   "condition_heads": [],
+   "constructions": [],
+   "unit": "QS-03",
+   "source": "III-up.md III-09",
+   "conditions": "the return multiplier is the CU-P11 closing applied to the whole"
+  },
+  {
+   "id": "III-14-RANGE",
+   "target": "Quarks.Up.Targets.Electric.share_range_goal",
+   "h_heads": [
+    "Quarks.Core.H.EL_P1",
+    "Quarks.Core.H.EL_P2",
+    "Quarks.Core.H.EL_P3",
+    "Quarks.Core.H.EL_P4",
+    "Quarks.Core.H.EL_P5",
+    "Quarks.Core.H.EL_P6"
+   ],
+   "condition_heads": [],
+   "constructions": [],
+   "unit": "QS-03",
+   "source": "III-up.md III-14; manuscript 2.1 (3)"
+  },
+  {
+   "id": "UP-T02-RETURN",
+   "target": "Quarks.Up.Targets.Electric.separated_return_goal",
+   "h_heads": [],
+   "condition_heads": [],
+   "constructions": [],
+   "unit": "QS-03",
+   "source": "III-up.md III-14; program block 1"
+  },
+  {
+   "id": "UP-T02",
+   "target": "Quarks.Up.Targets.Electric.fractional_product_excluded_goal",
+   "h_heads": [
+    "Quarks.Core.H.CU_P11"
+   ],
+   "condition_heads": [],
+   "constructions": [],
+   "unit": "QS-03",
+   "source": "III-up.md III-14",
+   "conditions": "conditional on CU-P11 (UNTRACED)",
+   "closure_type_sha256": "a944d07e258f5a7b82ebaf31457ce001812bce344a6c1115b74cb202b396ff10",
+   "closure_statement": "forall (complete : Prop) (J s : R), Quarks.Core.H.CU_P11 complete J s -> Quarks.Up.Targets.Electric.fractional_product_excluded_goal complete J s"
+  },
+  {
+   "id": "III-09-PROBE",
+   "target": "Quarks.Up.Targets.Electric.probe_inverse_goal",
+   "h_heads": [
+    "Quarks.Core.H.EL_P1",
+    "Quarks.Core.H.EL_P2",
+    "Quarks.Core.H.EL_P3",
+    "Quarks.Core.H.EL_P4",
+    "Quarks.Core.H.EL_P5",
+    "Quarks.Core.H.EL_P6"
+   ],
+   "condition_heads": [],
+   "constructions": [],
+   "unit": "QS-03",
+   "source": "III-up.md III-09, The resolving operation",
+   "stop": "the laboratory probe that addresses the internal sine profiles and value-plane axes (III-up D2)"
+  },
+  {
+   "id": "UP-T03",
+   "target": "Quarks.Up.Targets.Electric.proton_spectra_goal",
+   "h_heads": [
+    "Quarks.Core.H.EL_P1",
+    "Quarks.Core.H.EL_P2",
+    "Quarks.Core.H.EL_P3",
+    "Quarks.Core.H.EL_P4",
+    "Quarks.Core.H.EL_P5",
+    "Quarks.Core.H.EL_P6"
+   ],
+   "condition_heads": [],
+   "constructions": [],
+   "unit": "QS-03",
+   "source": "III-up.md III-09, III-22; program block 2",
+   "stop": "laboratory registration not evaluated (III-up D2)"
+  },
+  {
+   "id": "UP-O3-EL",
+   "target": "Quarks.Up.Targets.Electric.reflection_goal",
+   "h_heads": [
+    "Quarks.Core.H.EL_P1",
+    "Quarks.Core.H.EL_P2",
+    "Quarks.Core.H.EL_P3",
+    "Quarks.Core.H.EL_P4",
+    "Quarks.Core.H.EL_P5",
+    "Quarks.Core.H.EL_P6"
+   ],
+   "condition_heads": [],
+   "constructions": [],
+   "unit": "QS-03",
+   "source": "III-up.md III-22; III-AM (15)"
+  },
+  {
+   "id": "III-29-EL",
+   "target": "Quarks.Up.Targets.Electric.same_mode_goal",
+   "h_heads": [
+    "Quarks.Core.H.EL_P1",
+    "Quarks.Core.H.EL_P2",
+    "Quarks.Core.H.EL_P3",
+    "Quarks.Core.H.EL_P4",
+    "Quarks.Core.H.EL_P5",
+    "Quarks.Core.H.EL_P6"
+   ],
+   "condition_heads": [],
+   "constructions": [],
+   "unit": "QS-03",
+   "source": "III-up.md III-12, III-29; program block 3"
+  },
+  {
+   "id": "III-01-COL",
+   "target": "Quarks.Up.Targets.Colour.twisted_return_goal",
+   "h_heads": [
+    "Quarks.Core.H.CC_P01"
+   ],
+   "condition_heads": [],
+   "constructions": [],
+   "unit": "QS-04",
+   "source": "III-up.md III-01; manuscript 2.2"
+  },
+  {
+   "id": "III-09-COL",
+   "target": "Quarks.Up.Targets.Colour.three_line_goal",
+   "h_heads": [
+    "Quarks.Core.H.CC_P02",
+    "Quarks.Core.H.CC_P05"
+   ],
+   "condition_heads": [],
+   "constructions": [],
+   "unit": "QS-04",
+   "source": "III-up.md III-09; program block 7",
+   "conditions": "trial counts on CC-P05's unit"
+  },
+  {
+   "id": "III-22-COL",
+   "target": "Quarks.Up.Targets.Colour.reflection_goal",
+   "h_heads": [
+    "Quarks.Core.H.CC_P02",
+    "Quarks.Core.H.CC_P04"
+   ],
+   "condition_heads": [],
+   "constructions": [],
+   "unit": "QS-04",
+   "source": "III-up.md III-22; III-AM"
+  },
+  {
+   "id": "III-29-COL",
+   "target": "Quarks.Up.Targets.Colour.occupied_zero_goal",
+   "h_heads": [
+    "Quarks.Core.H.CC_P02"
+   ],
+   "condition_heads": [],
+   "constructions": [],
+   "unit": "QS-04",
+   "source": "III-up.md III-29; program block 7"
+  },
+  {
+   "id": "III-COL-BOUND",
+   "target": "Quarks.Up.Targets.Colour.directional_bound_goal",
+   "h_heads": [
+    "Quarks.Core.H.CC_P02"
+   ],
+   "condition_heads": [],
+   "constructions": [],
+   "unit": "QS-04",
+   "source": "manuscript 2.2"
+  },
+  {
+   "id": "UP-T08-FREE",
+   "target": "Quarks.Up.Targets.Colour.free_separation_goal",
+   "h_heads": [
+    "Quarks.Core.H.CC_P01",
+    "Quarks.Core.H.CC_P02",
+    "Quarks.Core.H.CC_P03"
+   ],
+   "condition_heads": [],
+   "constructions": [],
+   "unit": "QS-04",
+   "source": "III-up.md III-12",
+   "stop": "physical binding: no derived relative-support interaction U_bind(R, ...) (III-up D7)"
+  },
+  {
+   "id": "III-09-FL",
+   "target": "Quarks.Up.Targets.Flavour.example_shares_goal",
+   "h_heads": [
+    "Quarks.Core.H.FL_P1",
+    "Quarks.Core.H.FL_P2",
+    "Quarks.Core.H.FL_P3",
+    "Quarks.Core.H.UP_N1"
+   ],
+   "condition_heads": [],
+   "constructions": [],
+   "unit": "QS-05",
+   "source": "III-up.md III-09, the flavour row",
+   "conditions": "the index labels n_u = 1, n_d = 2 are UP-N1 (UNTRACED)"
+  },
+  {
+   "id": "III-13-FL",
+   "target": "Quarks.Up.Targets.Flavour.transition_energy_goal",
+   "h_heads": [
+    "Quarks.Core.H.FL_P1",
+    "Quarks.Core.H.FL_P2",
+    "Quarks.Core.H.UP_N1"
+   ],
+   "condition_heads": [],
+   "constructions": [],
+   "unit": "QS-05",
+   "source": "III-up.md III-13",
+   "conditions": "the sign depends on UP-N1's n_u < n_d (UNTRACED)",
+   "stop": "G_F and an independently registered flavour tag (III-up D5)"
+  },
+  {
+   "id": "III-13-OVERLAP",
+   "target": "Quarks.Up.Targets.Flavour.neighbour_overlap_goal",
+   "h_heads": [
+    "Quarks.Core.H.FL_P1",
+    "Quarks.Core.H.FL_P6"
+   ],
+   "condition_heads": [],
+   "constructions": [],
+   "unit": "QS-05",
+   "source": "III-up.md III-13, III-29"
+  },
+  {
+   "id": "III-13-PORT",
+   "target": "Quarks.Up.Targets.Flavour.port_transfer_goal",
+   "h_heads": [
+    "Quarks.Core.H.FL_P2",
+    "Quarks.Core.H.FL_P6"
+   ],
+   "condition_heads": [],
+   "constructions": [],
+   "unit": "QS-05",
+   "source": "III-up.md III-13 (I-fl G4)"
+  },
+  {
+   "id": "III-13-PORT-NUM",
+   "target": "Quarks.Up.Targets.Flavour.port_example_goal",
+   "h_heads": [
+    "Quarks.Core.H.FL_P5",
+    "Quarks.Core.H.FL_P6"
+   ],
+   "condition_heads": [],
+   "constructions": [],
+   "unit": "QS-05",
+   "source": "III-up.md III-13; block 11"
+  },
+  {
+   "id": "FL-PURE",
+   "target": "Quarks.Up.Targets.Flavour.pure_mode_goal",
+   "h_heads": [
+    "Quarks.Core.H.FL_P2",
+    "Quarks.Core.H.FL_P3"
+   ],
+   "condition_heads": [],
+   "constructions": [],
+   "unit": "QS-05",
+   "source": "manuscript 2.3"
+  },
+  {
+   "id": "III-30-BIJ",
+   "target": "Quarks.Up.Targets.Flavour.bijection_count_goal",
+   "h_heads": [
+    "Quarks.Core.H.FL_P4"
+   ],
+   "condition_heads": [],
+   "constructions": [],
+   "unit": "QS-05",
+   "source": "III-up.md III-30",
+   "stop": "G_F is missing; the selection of the up index is not derived (III-up D5)"
+  },
+  {
+   "id": "FL-ALIAS",
+   "target": "Quarks.Up.Targets.Flavour.alias_goal",
+   "h_heads": [
+    "Quarks.Core.H.FL_beat",
+    "Quarks.Core.H.FL_carried_clock"
+   ],
+   "condition_heads": [],
+   "constructions": [],
+   "unit": "QS-05",
+   "source": "manuscript 2.3, The match"
+  },
+  {
+   "id": "III-09-SP",
+   "target": "Quarks.Up.Targets.Spin.doublet_goal",
+   "h_heads": [
+    "Quarks.Core.H.SP_A1",
+    "Quarks.Core.H.SP_A2",
+    "Quarks.Core.H.SP_A3",
+    "Quarks.Core.H.SP_M1"
+   ],
+   "condition_heads": [],
+   "constructions": [],
+   "unit": "QS-06",
+   "source": "III-up.md III-09, the spin row"
+  },
+  {
+   "id": "III-22-SP",
+   "target": "Quarks.Up.Targets.Spin.coherent_shares_goal",
+   "h_heads": [
+    "Quarks.Core.H.SP_A1",
+    "Quarks.Core.H.SP_A2",
+    "Quarks.Core.H.SP_A3",
+    "Quarks.Core.H.SP_M1"
+   ],
+   "condition_heads": [],
+   "constructions": [],
+   "unit": "QS-06",
+   "source": "III-up.md III-09, III-22, Appendix C; block 8"
+  },
+  {
+   "id": "SP-TURN",
+   "target": "Quarks.Up.Targets.Spin.turn_goal",
+   "h_heads": [
+    "Quarks.Core.H.SP_M1"
+   ],
+   "condition_heads": [],
+   "constructions": [],
+   "unit": "QS-06",
+   "source": "manuscript 2.4; card QS-06"
+  },
+  {
+   "id": "III-14-SP",
+   "target": "Quarks.Up.Targets.Spin.complete_packet_goal",
+   "h_heads": [
+    "Quarks.Core.H.C_LIFT",
+    "Quarks.Core.H.C_DOMAIN"
+   ],
+   "condition_heads": [],
+   "constructions": [],
+   "unit": "QS-06",
+   "source": "III-up.md III-14; block 8",
+   "conditions": "conditional on C-LIFT and C-DOMAIN (UNTRACED)"
+  },
+  {
+   "id": "III-20-SCALAR",
+   "target": "Quarks.Up.Targets.Spin.scalar_store_goal",
+   "h_heads": [
+    "Quarks.Core.H.SP_A1",
+    "Quarks.Core.H.SP_A3"
+   ],
+   "condition_heads": [],
+   "constructions": [],
+   "unit": "QS-06",
+   "source": "III-up.md III-20"
+  },
+  {
+   "id": "III-19-SP",
+   "target": "Quarks.Up.Targets.Spin.degree_three_goal",
+   "h_heads": [
+    "Quarks.Core.H.SP_A1",
+    "Quarks.Core.H.SP_A2",
+    "Quarks.Core.H.SP_A3"
+   ],
+   "condition_heads": [],
+   "constructions": [],
+   "unit": "QS-06",
+   "source": "III-up.md III-19; manuscript 2.4"
+  },
+  {
+   "id": "UP-T04",
+   "target": "Quarks.Up.Targets.Spin.measured_parity_goal",
+   "h_heads": [
+    "Quarks.Core.H.BNC_E01_class",
+    "Quarks.Core.H.SP_A2"
+   ],
+   "condition_heads": [],
+   "constructions": [],
+   "unit": "QS-06",
+   "source": "III-up.md III-21, III-33",
+   "stop": "the Delta(1232) magnitude needs the absent pi+ p angular data"
+  },
+  {
+   "id": "IN-STANDING",
+   "target": "Quarks.Up.Targets.Inertia.standing_wave_goal",
+   "h_heads": [
+    "Quarks.Core.H.IP1",
+    "Quarks.Core.H.IP2",
+    "Quarks.Core.H.IP4"
+   ],
+   "condition_heads": [],
+   "constructions": [],
+   "unit": "QS-07",
+   "source": "manuscript 2.5"
+  },
+  {
+   "id": "III-09-IN-OWN",
+   "target": "Quarks.Up.Targets.Inertia.own_clock_goal",
+   "h_heads": [
+    "Quarks.Core.H.IP3_coupling"
+   ],
+   "condition_heads": [],
+   "constructions": [],
+   "unit": "QS-07",
+   "source": "III-up.md III-09, Centre"
+  },
+  {
+   "id": "III-09-IN-CENTRE",
+   "target": "Quarks.Up.Targets.Inertia.centre_goal",
+   "h_heads": [
+    "Quarks.Core.H.IP3_clock",
+    "Quarks.Core.H.IP3_coupling",
+    "Quarks.Core.H.RP_P2"
+   ],
+   "condition_heads": [],
+   "constructions": [],
+   "unit": "QS-07",
+   "source": "III-up.md III-09, III-10",
+   "conditions": "RP premise 2 for a moving whole (held by the author)"
+  },
+  {
+   "id": "III-09-IN-SUM",
+   "target": "Quarks.Up.Targets.Inertia.one_sum_goal",
+   "h_heads": [
+    "Quarks.Core.H.WM_ownership"
+   ],
+   "condition_heads": [],
+   "constructions": [],
+   "unit": "QS-07",
+   "source": "III-up.md III-09",
+   "stop": "no ownership map for the stores carried on the centre clock (III-up D6)"
+  },
+  {
+   "id": "III-10-TIDAL",
+   "target": "Quarks.Up.Targets.GravCoupling.tidal_reading_goal",
+   "h_heads": [
+    "Quarks.Core.H.GP2",
+    "Quarks.Core.H.GP3",
+    "Quarks.Core.H.GP4"
+   ],
+   "condition_heads": [],
+   "constructions": [],
+   "unit": "QS-08",
+   "source": "III-up.md III-10"
+  },
+  {
+   "id": "III-10-CHANGED",
+   "target": "Quarks.Up.Targets.GravCoupling.changed_tide_goal",
+   "h_heads": [
+    "Quarks.Core.H.GP2",
+    "Quarks.Core.H.GP3",
+    "Quarks.Core.H.GP4"
+   ],
+   "condition_heads": [],
+   "constructions": [],
+   "unit": "QS-08",
+   "source": "III-up.md III-10"
+  },
+  {
+   "id": "III-10-PASSIVE",
+   "target": "Quarks.Up.Targets.GravCoupling.passive_rotation_goal",
+   "h_heads": [
+    "Quarks.Core.H.GP2"
+   ],
+   "condition_heads": [],
+   "constructions": [],
+   "unit": "QS-08",
+   "source": "III-up.md III-10"
+  },
+  {
+   "id": "III-10-TILT",
+   "target": "Quarks.Up.Targets.GravCoupling.physical_tilt_goal",
+   "h_heads": [
+    "Quarks.Core.H.GP2",
+    "Quarks.Core.H.GP3",
+    "Quarks.Core.H.GP4",
+    "Quarks.Core.H.GP5"
+   ],
+   "condition_heads": [],
+   "constructions": [],
+   "unit": "QS-08",
+   "source": "III-up.md III-10"
+  },
+  {
+   "id": "III-10-WORK",
+   "target": "Quarks.Up.Targets.GravCoupling.actuator_work_goal",
+   "h_heads": [
+    "Quarks.Core.H.GP2",
+    "Quarks.Core.H.GP3",
+    "Quarks.Core.H.GP5"
+   ],
+   "condition_heads": [],
+   "constructions": [],
+   "unit": "QS-08",
+   "source": "III-up.md III-10, Work of a finite stroke (DERIVED on GP2, GP3, GP5)"
+  },
+  {
+   "id": "III-10-STROKE",
+   "target": "Quarks.Up.Targets.GravCoupling.tidal_stroke_goal",
+   "h_heads": [
+    "Quarks.Core.H.GP3",
+    "Quarks.Core.H.GP5",
+    "Quarks.Core.H.GP6"
+   ],
+   "condition_heads": [],
+   "constructions": [],
+   "unit": "QS-08",
+   "source": "III-up.md III-10; block 10"
+  },
+  {
+   "id": "III-10-MOTION",
+   "target": "Quarks.Up.Targets.GravCoupling.own_clock_motion_goal",
+   "h_heads": [
+    "Quarks.Core.H.IP3_coupling",
+    "Quarks.Core.H.WM_ownership",
+    "Quarks.Core.H.RP_P2"
+   ],
+   "condition_heads": [],
+   "constructions": [],
+   "unit": "QS-08",
+   "source": "III-up.md III-10, At every velocity, with no body at rest",
+   "conditions": "the moving clock uses RP premise 2 (OP-G2 held); the clock profile N and ruler h are supplied (with a physical clock and ruler through RP premises 3 and 5, OP-G3 and OP-G5 held); written along one coordinate of the direction of motion. General relativity's premises A2 and A6 (universality of free fall; comparison only) are touched: here the monopole motion is derived for every store on the own-clock coupling"
+  },
+  {
+   "id": "III-10-RATIO",
+   "target": "Quarks.Up.Targets.GravCoupling.frequency_ratio_goal",
+   "h_heads": [
+    "Quarks.Core.H.GP6"
+   ],
+   "condition_heads": [],
+   "constructions": [],
+   "unit": "QS-08",
+   "source": "manuscript 2.6; card QS-08"
+  },
+  {
+   "id": "III-10-RELEASE",
+   "target": "Quarks.Up.Targets.GravCoupling.monopole_release_goal",
+   "h_heads": [
+    "Quarks.Core.H.IP3_coupling",
+    "Quarks.Core.H.WM_ownership",
+    "Quarks.Core.H.RP_P2"
+   ],
+   "condition_heads": [],
+   "constructions": [],
+   "unit": "QS-08",
+   "source": "III-up.md III-10, Release of the whole",
+   "conditions": "WM ownership and RP premise 2 (OP-G2 held); a physical clock and ruler through RP premises 3 and 5 (OP-G3, OP-G5 held)",
+   "stop": "the value of lambda_G and the ownership of the electric store (III-up D6, D12)"
+  },
+  {
+   "id": "III-10-DELTA",
+   "target": "Quarks.Up.Targets.GravCoupling.tidal_release_goal",
+   "h_heads": [
+    "Quarks.Core.H.GP2",
+    "Quarks.Core.H.GP3",
+    "Quarks.Core.H.GP4",
+    "Quarks.Core.H.IP3_coupling",
+    "Quarks.Core.H.WM_ownership"
+   ],
+   "condition_heads": [],
+   "constructions": [],
+   "unit": "QS-08",
+   "source": "III-up.md III-10",
+   "conditions": "general relativity's premise of universal free fall (A2, A6; comparison) corresponds to lambda_G = 0, which no conservation argument supplies",
+   "stop": "no measured lambda_G (III-up D12)"
+  },
+  {
+   "id": "III-10-VELOCITY",
+   "target": "Quarks.Up.Targets.GravCoupling.velocity_cancellation_goal",
+   "h_heads": [
+    "Quarks.Core.H.IP3_coupling",
+    "Quarks.Core.H.RP_P2"
+   ],
+   "condition_heads": [],
+   "constructions": [],
+   "unit": "QS-08",
+   "source": "III-up.md III-10, At every velocity",
+   "conditions": "RP premise 2 for the moving clock (held)"
+  },
+  {
+   "id": "UP-T07-SPLIT",
+   "target": "Quarks.Up.Targets.ChargeCoupling.force_split_goal",
+   "h_heads": [
+    "Quarks.Core.H.EQP1",
+    "Quarks.Core.H.EQP2",
+    "Quarks.Core.H.EQP3",
+    "Quarks.Core.H.EQP4"
+   ],
+   "condition_heads": [],
+   "constructions": [],
+   "unit": "QS-09",
+   "source": "III-up.md III-11"
+  },
+  {
+   "id": "UP-T07-PERSIST",
+   "target": "Quarks.Up.Targets.ChargeCoupling.share_persistence_goal",
+   "h_heads": [
+    "Quarks.Core.H.EQP1",
+    "Quarks.Core.H.EQP2",
+    "Quarks.Core.H.EQP3",
+    "Quarks.Core.H.EQP4",
+    "Quarks.Core.H.EC_canonical"
+   ],
+   "condition_heads": [],
+   "constructions": [],
+   "unit": "QS-09",
+   "source": "III-up.md III-11",
+   "conditions": "canonical evolution IMPORT from classical variational mechanics"
+  },
+  {
+   "id": "UP-T07-NEUTRAL",
+   "target": "Quarks.Up.Targets.ChargeCoupling.neutral_goal",
+   "h_heads": [
+    "Quarks.Core.H.EQP4"
+   ],
+   "condition_heads": [],
+   "constructions": [],
+   "unit": "QS-09",
+   "source": "III-up.md III-11"
+  },
+  {
+   "id": "UP-T08-EL",
+   "target": "Quarks.Up.Targets.ChargeCoupling.no_centre_force_goal",
+   "h_heads": [
+    "Quarks.Core.H.EQP4"
+   ],
+   "condition_heads": [],
+   "constructions": [],
+   "unit": "QS-09",
+   "source": "III-up.md III-12, III-11",
+   "conditions": "the free electric actions (electric P1-P6) contain no centre coordinate either",
+   "stop": "the external electrostatic force: the separation-dependent comparison Omega_s(R) is not supplied (II-eF)"
+  },
+  {
+   "id": "III-11-SIGNS",
+   "target": "Quarks.Up.Targets.ChargeCoupling.signs_goal",
+   "h_heads": [
+    "Quarks.Core.H.EQP4",
+    "Quarks.Core.H.EQP5"
+   ],
+   "condition_heads": [],
+   "constructions": [],
+   "unit": "QS-09",
+   "source": "III-up.md III-11; III-AM (17)"
+  },
+  {
+   "id": "III-11-PULSE",
+   "target": "Quarks.Up.Targets.ChargeCoupling.pulse_endpoint_goal",
+   "h_heads": [
+    "Quarks.Core.H.EQP4",
+    "Quarks.Core.H.EQP5",
+    "Quarks.Core.H.EQP6",
+    "Quarks.Core.H.EC_canonical"
+   ],
+   "condition_heads": [],
+   "constructions": [],
+   "unit": "QS-09",
+   "source": "III-up.md III-11; block 9",
+   "stop": "the digits rest on the open M leaf Pilot.Leaf.MA.pulse_approx (a validated trajectory); a claim about an external force stops at the absent spatial-separation interaction"
+  },
+  {
+   "id": "III-11-WORK",
+   "target": "Quarks.Up.Targets.ChargeCoupling.pulse_work_goal",
+   "h_heads": [
+    "Quarks.Core.H.EQP4",
+    "Quarks.Core.H.EQP5",
+    "Quarks.Core.H.EQP6",
+    "Quarks.Core.H.EC_canonical"
+   ],
+   "condition_heads": [],
+   "constructions": [],
+   "unit": "QS-09",
+   "source": "III-up.md III-11"
+  },
+  {
+   "id": "UP-T01",
+   "target": "Quarks.Up.Targets.Wholes.roster_residual_goal",
+   "h_heads": [
+    "Quarks.Core.H.BNC_E01_charges",
+    "Quarks.Core.H.BNC_E01_class"
+   ],
+   "condition_heads": [],
+   "constructions": [],
+   "unit": "QS-10A",
+   "source": "III-up.md III-21, III-33; III-hadrons.md III-H (1)",
+   "conditions": "conditional on II-unification (BN in place of II-B)"
+  },
+  {
+   "id": "III-21-READBACK",
+   "target": "Quarks.Up.Targets.Wholes.readback_goal",
+   "h_heads": [
+    "Quarks.Core.H.BN_E15",
+    "Quarks.Core.H.BNC_E01_charges",
+    "Quarks.Core.H.BNC_E01_class"
+   ],
+   "condition_heads": [],
+   "constructions": [],
+   "unit": "QS-10A",
+   "source": "III-up.md III-21, Reading the table",
+   "conditions": "the dictionary is IMPORT, comparison only; conditional on II-unification (the published BN in place of II-B and II-U, not yet agreed)"
+  },
+  {
+   "id": "III-21-CMP",
+   "target": "Quarks.Up.Targets.Wholes.comparison_residual_goal",
+   "h_heads": [
+    "Quarks.Core.H.BN_E15"
+   ],
+   "condition_heads": [],
+   "constructions": [],
+   "unit": "QS-10A",
+   "source": "III-up.md III-21",
+   "conditions": "comparison entries BNC-E02, IMPORT, comparison only; conditional on II-unification (the published BN in place of II-B and II-U, not yet agreed)"
+  },
+  {
+   "id": "III-21-NEUTRAL",
+   "target": "Quarks.Up.Targets.Wholes.neutrality_lattice_goal",
+   "h_heads": [
+    "Quarks.Core.H.CU_P11",
+    "Quarks.Core.H.EL_P5"
+   ],
+   "condition_heads": [],
+   "constructions": [],
+   "unit": "QS-10A",
+   "source": "III-up.md III-21, Neutrality (I-q-V, UQ section 11)",
+   "conditions": "the lattice inference conditional on CU-P11; the bounds are OBSERVED in their samples (census rows)"
+  },
+  {
+   "id": "III-21-MULTIPLET",
+   "target": "Quarks.Up.Targets.Wholes.multiplet_goal",
+   "h_heads": [
+    "Quarks.Core.H.BNC_E01_charges",
+    "Quarks.Core.H.BNC_E01_class"
+   ],
+   "condition_heads": [],
+   "constructions": [],
+   "unit": "QS-10A",
+   "source": "III-up.md III-21 (BNC-T11c); III-hadrons.md III-H",
+   "conditions": "conditional on II-unification (the published BN in place of II-B and II-U, not yet agreed)"
+  },
+  {
+   "id": "UP-E2",
+   "target": "Quarks.Up.Targets.Wholes.triality_goal",
+   "h_heads": [
+    "Quarks.Core.H.BN_E15"
+   ],
+   "condition_heads": [],
+   "constructions": [],
+   "unit": "QS-10A",
+   "source": "III-up.md III-14 (UP-E2)",
+   "conditions": "DERIVED finite arithmetic on the IMPORT dictionary; conditional on II-unification (the published BN in place of II-B and II-U, not yet agreed)"
+  },
+  {
+   "id": "UP-E2-256",
+   "target": "Quarks.Up.Targets.Wholes.triality_finite_goal",
+   "h_heads": [
+    "Quarks.Core.H.BN_E15"
+   ],
+   "condition_heads": [],
+   "constructions": [],
+   "unit": "QS-10A",
+   "source": "III-up.md III-14; block 4",
+   "conditions": "conditional on II-unification (the published BN in place of II-B and II-U, not yet agreed)"
+  },
+  {
+   "id": "UP-T10",
+   "target": "Quarks.Up.Targets.Wholes.fractional_collection_excluded_goal",
+   "h_heads": [
+    "Quarks.Core.H.CU_P11",
+    "Quarks.Core.H.BN_E15"
+   ],
+   "condition_heads": [],
+   "constructions": [],
+   "unit": "QS-10A",
+   "source": "III-up.md III-14",
+   "conditions": "conditional on CU-P11 and the IMPORT dictionary; conditional on II-unification",
+   "closure_type_sha256": "0818c4dae28ad50d6b650f5f178995bc830ee957741952e70b3ceb7d8a344157",
+   "closure_statement": "forall (complete : Prop) (nu nd nub ndb : N) (s : R), Quarks.Core.H.CU_P11 complete ((((2 * (nu : Q) - nd - 2 * nub + ndb) / 3 : Q) : R) * s) s -> Quarks.Up.Targets.Wholes.fractional_collection_excluded_goal complete nu nd nub ndb s"
+  },
+  {
+   "id": "III-33-LINES",
+   "target": "Quarks.Up.Targets.Wholes.line_assignment_goal",
+   "h_heads": [
+    "Quarks.Core.H.CC_P05",
+    "Quarks.Core.H.UP_N1",
+    "Quarks.Core.H.BNC_E01_class"
+   ],
+   "condition_heads": [],
+   "constructions": [],
+   "unit": "QS-10A",
+   "source": "III-up.md III-33",
+   "conditions": "conditional on CC-P05 and UP-N1",
+   "stop": "preservation of the signed reading by every admitted event is not supplied (III-up D10)"
+  },
+  {
+   "id": "UP-O7",
+   "target": "Quarks.Up.Targets.Wholes.decisive_predictions_goal",
+   "h_heads": [
+    "Quarks.Core.H.BNC_E01_charges"
+   ],
+   "condition_heads": [],
+   "constructions": [],
+   "unit": "QS-10A",
+   "source": "III-up.md III-22, decisive distinction",
+   "conditions": "three predictions as inputs of the arithmetic: the thirds from the BN-E15 dictionary (IMPORT, comparison only), AS's assignment (1) (AS-P11, UNTRACED), the least-energy single circle; neither the dictionary nor AS-P11 is a hypothesis; conditional on II-unification (the published BN in place of II-B and II-U, not yet agreed)",
+   "stop": "the laboratory-to-mode registration (III-up D2) and the joint preparation map I-orth (4) (III-up D3)"
+  },
+  {
+   "id": "III-15-CE",
+   "target": "Quarks.Up.Targets.Wholes.ce_event_goal",
+   "h_heads": [
+    "Quarks.Core.H.CE_worked",
+    "Quarks.Core.H.UP_N2",
+    "Quarks.Core.H.I03_TIME",
+    "Quarks.Core.H.I03_MAPS"
+   ],
+   "condition_heads": [],
+   "constructions": [],
+   "unit": "QS-10A",
+   "source": "III-up.md III-15, III-20",
+   "conditions": "I03-TIME and I03-SPACE at their end states; UP-N2 (UNTRACED)",
+   "stop": "an event that changes an up share: no initiating count, support set or component map"
+  },
+  {
+   "id": "III-15-SPECTATOR",
+   "target": "Quarks.Up.Targets.Wholes.ce_spectator_goal",
+   "h_heads": [
+    "Quarks.Core.H.I03_identity",
+    "Quarks.Core.H.I03_TIME",
+    "Quarks.Core.H.I03_MAPS",
+    "Quarks.Core.H.CE_worked",
+    "Quarks.Core.H.UP_N2"
+   ],
+   "condition_heads": [],
+   "constructions": [],
+   "unit": "QS-10A",
+   "source": "III-up.md III-15, the electric row",
+   "conditions": "the identity electric map is OPL-0007's clause for an uncoupled spectator (atom I03_identity, UNTRACED); conditional on I03-TIME, I03-SPACE, the CE worked preparation, UP-N2 and uncoupled spectators"
+  },
+  {
+   "id": "III-15-OWNERS",
+   "target": "Quarks.Up.Targets.Wholes.owner_totals_goal",
+   "h_heads": [
+    "Quarks.Core.H.CE_worked"
+   ],
+   "condition_heads": [],
+   "constructions": [],
+   "unit": "QS-10A",
+   "source": "III-up.md III-15; block 12"
+  },
+  {
+   "id": "UP-T09",
+   "target": "Quarks.Up.Targets.Wholes.branch_residual_goal",
+   "h_heads": [
+    "Quarks.Core.H.OPL_0240"
+   ],
+   "condition_heads": [],
+   "constructions": [],
+   "unit": "QS-10A",
+   "source": "III-up.md III-01, III-13; block 9",
+   "conditions": "OPL-0240 as a branch test only",
+   "stop": "the event map: no charge-changing electric map (III-up D8)"
+  },
+  {
+   "id": "III-16b-LABEL",
+   "target": "Quarks.Up.Targets.Wholes.shared_label_goal",
+   "h_heads": [
+    "Quarks.Core.H.I03_MAPS"
+   ],
+   "condition_heads": [],
+   "constructions": [],
+   "unit": "QS-10A",
+   "source": "III-up.md III-16b",
+   "stop": "the transition event, its opportunity and odds (III-up D8, D9)"
+  },
+  {
+   "id": "III-17-CAP",
+   "target": "Quarks.Up.Targets.Wholes.capacity_goal",
+   "h_heads": [
+    "Quarks.Core.H.CU_P11"
+   ],
+   "condition_heads": [],
+   "constructions": [],
+   "unit": "QS-10A",
+   "source": "III-up.md III-17; block 6",
+   "conditions": "conditional on CU-P11",
+   "stop": "the supports: the missing intrinsic event maps"
+  },
+  {
+   "id": "UP-T13",
+   "target": "Quarks.Up.Targets.Wholes.proton_endpoint_goal",
+   "h_heads": [
+    "Quarks.Core.H.BN_P05",
+    "Quarks.Core.H.OPL_0102",
+    "Quarks.Core.H.TAB_ordering",
+    "Quarks.Core.H.OPL_0003"
+   ],
+   "condition_heads": [],
+   "constructions": [],
+   "unit": "QS-10A",
+   "source": "III-up.md III-17, III-33",
+   "conditions": "conditional on BN-P05 with OPL-0102, the measured ordering (IMPORT) and OP-02"
+  },
+  {
+   "id": "III-W2",
+   "target": "Quarks.Up.Targets.Wholes.two_body_goal",
+   "h_heads": [],
+   "condition_heads": [],
+   "constructions": [],
+   "unit": "QS-10A",
+   "source": "III-up.md III-13, III-16a, III-19, III-20",
+   "conditions": "the physical use is on RP premise 2 (held); the numerical receipts use the IMPORT evaluations of HD and DY"
+  },
+  {
+   "id": "UP-T11",
+   "target": "Quarks.Up.Targets.Wholes.encounter_counts_goal",
+   "h_heads": [
+    "Quarks.Core.H.BNC_E01_charges",
+    "Quarks.Core.H.BNC_E01_class"
+   ],
+   "condition_heads": [],
+   "constructions": [],
+   "unit": "QS-10A",
+   "source": "III-up.md III-19",
+   "conditions": "the dictionary counts (1, -1) + (2, 1) = (3, 0) are on the BN-E15 dictionary (IMPORT, comparison only; not a hypothesis); conditional on II-unification (the published BN in place of II-B and II-U, not yet agreed)",
+   "stop": "dynamics, angular distribution and formation: no derived interaction or two-to-one map"
+  },
+  {
+   "id": "UP-T12",
+   "target": "Quarks.Up.Targets.Wholes.survival_goal",
+   "h_heads": [
+    "Quarks.Core.H.DY_T3"
+   ],
+   "condition_heads": [],
+   "constructions": [],
+   "unit": "QS-10A",
+   "source": "III-up.md III-20",
+   "conditions": "conditional on DY T3",
+   "stop": "the trigger, daughter map and branch fractions (III-up D9)"
+  },
+  {
+   "id": "III-31-COUNT",
+   "target": "Quarks.Up.Targets.Wholes.annihilation_count_goal",
+   "h_heads": [],
+   "condition_heads": [],
+   "constructions": [],
+   "unit": "QS-10A",
+   "source": "III-up.md III-31",
+   "conditions": "the quoted rest energies are IMPORT evaluations",
+   "stop": "the outgoing multiplicity and momentum distribution of p pbar annihilation at rest (sample not supplied)"
+  },
+  {
+   "id": "III-16a-ELEC",
+   "target": "Quarks.Up.Targets.Wholes.deuteron_preparations_goal",
+   "h_heads": [
+    "Quarks.Core.H.EL_P1",
+    "Quarks.Core.H.EL_P2",
+    "Quarks.Core.H.EL_P3",
+    "Quarks.Core.H.EL_P4",
+    "Quarks.Core.H.EL_P5",
+    "Quarks.Core.H.EL_P6"
+   ],
+   "condition_heads": [],
+   "constructions": [],
+   "unit": "QS-10A",
+   "source": "III-up.md III-16a",
+   "stop": "no derived U_bind and no supported two-to-one map (III-up D7)"
+  },
+  {
+   "id": "III-16a-BAL",
+   "target": "Quarks.Up.Targets.Wholes.capture_balances_goal",
+   "h_heads": [
+    "Quarks.Core.H.BNC_E01_charges",
+    "Quarks.Core.H.BNC_E01_class",
+    "Quarks.Core.H.SP_A2",
+    "Quarks.Core.H.UP_N1"
+   ],
+   "condition_heads": [],
+   "constructions": [],
+   "unit": "QS-10A",
+   "source": "III-up.md III-16a",
+   "conditions": "the deuteron's j = 1 is an evaluated value (IMPORT); the colour trial count on the line assignment (CC-P05, UP-N1); the dictionary counts on BN-E15 (IMPORT, comparison only); conditional on II-unification (the published BN in place of II-B and II-U, not yet agreed)",
+   "stop": "the capture event: no derived U_bind and no supported two-to-one map"
+  },
+  {
+   "id": "CONST-BASELINE",
+   "target": "Quarks.Up.Targets.Constants.baseline_goal",
+   "h_heads": [
+    "Quarks.Core.H.HIST_oil",
+    "Quarks.Core.H.HIST_step",
+    "Quarks.Core.H.HIST_photo",
+    "Quarks.Core.H.HIST_torsion"
+   ],
+   "condition_heads": [],
+   "constructions": [],
+   "unit": "QS-10B",
+   "source": "manuscript 3.5; P_REPORT.md 1a; QS-01_plan.md section 7 step 3",
+   "conditions": "the forward maps rest on the HIST atoms and, for the windows, MX-P05/MX-P06 and the flavour Form"
+  },
+  {
+   "id": "CONST-FULLRANK",
+   "target": "Quarks.Up.Targets.Constants.full_rank_goal",
+   "h_heads": [],
+   "condition_heads": [],
+   "constructions": [],
+   "unit": "QS-10B",
+   "source": "P_REPORT.md 1a, The full-rank theorem",
+   "conditions": "the candidates' forward equations come from the Forms (UNTRACED)"
+  },
+  {
+   "id": "UP-T05",
+   "target": "Quarks.Up.Targets.Anti.involution_goal",
+   "h_heads": [
+    "Quarks.Core.H.AS_P03",
+    "Quarks.Core.H.AS_P04",
+    "Quarks.Core.H.AS_P05",
+    "Quarks.Core.H.AS_P06",
+    "Quarks.Core.H.AS_P07",
+    "Quarks.Core.H.AS_P08",
+    "Quarks.Core.H.AS_P09"
+   ],
+   "condition_heads": [],
+   "constructions": [],
+   "unit": "QS-11",
+   "source": "III-up.md III-22, Twice"
+  },
+  {
+   "id": "UP-T05-READ",
+   "target": "Quarks.Up.Targets.Anti.reversal_readings_goal",
+   "h_heads": [
+    "Quarks.Core.H.AS_P03",
+    "Quarks.Core.H.AS_P04",
+    "Quarks.Core.H.AS_P05",
+    "Quarks.Core.H.AS_P06",
+    "Quarks.Core.H.AS_P07",
+    "Quarks.Core.H.AS_P08",
+    "Quarks.Core.H.AS_P09"
+   ],
+   "condition_heads": [],
+   "constructions": [],
+   "unit": "QS-11",
+   "source": "III-up.md III-22, III-28"
+  },
+  {
+   "id": "III-22-CHOICE",
+   "target": "Quarks.Up.Targets.Anti.colour_choice_goal",
+   "h_heads": [
+    "Quarks.Core.H.CC_P05",
+    "Quarks.Core.H.UP_N1",
+    "Quarks.Core.H.BNC_E01_class"
+   ],
+   "condition_heads": [],
+   "constructions": [],
+   "unit": "QS-11",
+   "source": "III-up.md III-22, The choice of colour factor",
+   "conditions": "conditional on the colour trial count as the baryon reading (CC-P05 with UP-N1) and on BN-T11b's requirement b_c(s_hbar) = -b_c(s_h); conditional on II-unification (the published BN in place of II-B and II-U, not yet agreed)"
+  },
+  {
+   "id": "III-22-SPIN",
+   "target": "Quarks.Up.Targets.Anti.spin_factor_goal",
+   "h_heads": [
+    "Quarks.Core.H.AS_P06"
+   ],
+   "condition_heads": [],
+   "constructions": [],
+   "unit": "QS-11",
+   "source": "III-up.md III-22, The spin factor"
+  },
+  {
+   "id": "III-22-FAMILY",
+   "target": "Quarks.Up.Targets.Anti.reversed_family_goal",
+   "h_heads": [
+    "Quarks.Core.H.AS_P03"
+   ],
+   "condition_heads": [],
+   "constructions": [],
+   "unit": "QS-11",
+   "source": "III-up.md III-22"
+  },
+  {
+   "id": "III-32",
+   "target": "Quarks.Up.Targets.Anti.antiproton_endpoint_goal",
+   "h_heads": [
+    "Quarks.Core.H.AS_P11_partner",
+    "Quarks.Core.H.BN_P05",
+    "Quarks.Core.H.OPL_0102",
+    "Quarks.Core.H.TAB_ordering",
+    "Quarks.Core.H.OPL_0003"
+   ],
+   "condition_heads": [],
+   "constructions": [],
+   "unit": "QS-11",
+   "source": "III-up.md III-32",
+   "conditions": "conditional on the identification of pbar with C p (AS-P11, UNTRACED)",
+   "stop": "equal survival of pi+ and pi-: the seven exports supply no survival distribution"
+  },
+  {
+   "id": "III-29-SELF",
+   "target": "Quarks.Up.Targets.Anti.self_conjugacy_goal",
+   "h_heads": [
+    "Quarks.Core.H.AS_P03",
+    "Quarks.Core.H.AS_P04"
+   ],
+   "condition_heads": [],
+   "constructions": [],
+   "unit": "QS-11",
+   "source": "III-up.md III-29",
+   "stop": "which neutral mesons are self-conjugate needs a modal and sense-resolving readout (III-up D14)"
+  },
+  {
+   "id": "UP-V1",
+   "target": "Quarks.Up.Targets.Export.up_verdict_goal",
+   "h_heads": [
+    "Quarks.Core.H.EL_P1",
+    "Quarks.Core.H.EL_P2",
+    "Quarks.Core.H.EL_P3",
+    "Quarks.Core.H.EL_P4",
+    "Quarks.Core.H.EL_P5",
+    "Quarks.Core.H.EL_P6",
+    "Quarks.Core.H.CU_P11",
+    "Quarks.Core.H.CC_P01",
+    "Quarks.Core.H.CC_P02",
+    "Quarks.Core.H.CC_P03",
+    "Quarks.Core.H.CC_P04",
+    "Quarks.Core.H.CC_P05",
+    "Quarks.Core.H.FL_P1",
+    "Quarks.Core.H.FL_P2",
+    "Quarks.Core.H.FL_P3",
+    "Quarks.Core.H.FL_P4",
+    "Quarks.Core.H.SP_A1",
+    "Quarks.Core.H.SP_A2",
+    "Quarks.Core.H.SP_A3",
+    "Quarks.Core.H.SP_M1",
+    "Quarks.Core.H.C_LIFT",
+    "Quarks.Core.H.C_DOMAIN",
+    "Quarks.Core.H.IP1",
+    "Quarks.Core.H.IP2",
+    "Quarks.Core.H.IP3_coupling",
+    "Quarks.Core.H.IP4",
+    "Quarks.Core.H.GP2",
+    "Quarks.Core.H.GP3",
+    "Quarks.Core.H.GP4",
+    "Quarks.Core.H.GP5",
+    "Quarks.Core.H.GP6",
+    "Quarks.Core.H.EQP1",
+    "Quarks.Core.H.EQP2",
+    "Quarks.Core.H.EQP3",
+    "Quarks.Core.H.EQP4",
+    "Quarks.Core.H.EQP5",
+    "Quarks.Core.H.EQP6",
+    "Quarks.Core.H.UP_N1",
+    "Quarks.Core.H.I03_TIME",
+    "Quarks.Core.H.I03_MAPS",
+    "Quarks.Core.H.I03_identity",
+    "Quarks.Core.H.CE_worked",
+    "Quarks.Core.H.UP_N2"
+   ],
+   "condition_heads": [],
+   "constructions": [],
+   "unit": "QS-11",
+   "source": "III-up.md III-33, UP-V1",
+   "conditions": "conditionally constructed on [electric P1-P6, CU-P11, CC-P01-P05, flavour P1-P4, spin A1-A3 with M1, C-LIFT and C-DOMAIN, IP1-IP4, GP2-GP6, EQP1-EQP6, UP-N1]; persistence through the CE event also on [I03-TIME, I03-SPACE (with OPL-0007's identity on an unaffected input), the CE worked preparation, UP-N2]; the exclusion of a separated up on [CU-P11] (claim UP-T02); the gravitational-response clause carries III-10's own conditions [WM ownership, RP premise 2] for a moving whole (III-10 Status), which III-33's list for UP-V1 does not repeat; conditional on II-unification (the published BN in place of II-B and II-U, not yet agreed)",
+   "stop": "independent identification stopped at [the missing laboratory-to-mode registration of the modal probe on independently tagged wholes, and the missing joint preparation map I-orth (4)]"
+  },
+  {
+   "id": "UP-V2",
+   "target": "Quarks.Up.Targets.Export.anti_up_verdict_goal",
+   "h_heads": [
+    "Quarks.Core.H.EL_P1",
+    "Quarks.Core.H.EL_P2",
+    "Quarks.Core.H.EL_P3",
+    "Quarks.Core.H.EL_P4",
+    "Quarks.Core.H.EL_P5",
+    "Quarks.Core.H.EL_P6",
+    "Quarks.Core.H.CU_P11",
+    "Quarks.Core.H.CC_P01",
+    "Quarks.Core.H.CC_P02",
+    "Quarks.Core.H.CC_P03",
+    "Quarks.Core.H.CC_P04",
+    "Quarks.Core.H.CC_P05",
+    "Quarks.Core.H.FL_P1",
+    "Quarks.Core.H.FL_P2",
+    "Quarks.Core.H.FL_P3",
+    "Quarks.Core.H.FL_P4",
+    "Quarks.Core.H.SP_A1",
+    "Quarks.Core.H.SP_A2",
+    "Quarks.Core.H.SP_A3",
+    "Quarks.Core.H.SP_M1",
+    "Quarks.Core.H.C_LIFT",
+    "Quarks.Core.H.C_DOMAIN",
+    "Quarks.Core.H.IP1",
+    "Quarks.Core.H.IP2",
+    "Quarks.Core.H.IP3_coupling",
+    "Quarks.Core.H.IP4",
+    "Quarks.Core.H.GP2",
+    "Quarks.Core.H.GP3",
+    "Quarks.Core.H.GP4",
+    "Quarks.Core.H.GP5",
+    "Quarks.Core.H.GP6",
+    "Quarks.Core.H.EQP1",
+    "Quarks.Core.H.EQP2",
+    "Quarks.Core.H.EQP3",
+    "Quarks.Core.H.EQP4",
+    "Quarks.Core.H.EQP5",
+    "Quarks.Core.H.EQP6",
+    "Quarks.Core.H.UP_N1",
+    "Quarks.Core.H.I03_TIME",
+    "Quarks.Core.H.I03_MAPS",
+    "Quarks.Core.H.I03_identity",
+    "Quarks.Core.H.CE_worked",
+    "Quarks.Core.H.UP_N2",
+    "Quarks.Core.H.AS_P03",
+    "Quarks.Core.H.AS_P04",
+    "Quarks.Core.H.AS_P05",
+    "Quarks.Core.H.AS_P06",
+    "Quarks.Core.H.AS_P07",
+    "Quarks.Core.H.AS_P08",
+    "Quarks.Core.H.AS_P09",
+    "Quarks.Core.H.WM_ownership",
+    "Quarks.Core.H.RP_P2"
+   ],
+   "condition_heads": [],
+   "constructions": [],
+   "unit": "QS-11",
+   "source": "III-up.md III-33, UP-V2",
+   "conditions": "the premises of UP-V1 with [AS-P03-P09] for the product C and, for the equal gravitational and inertial responses, [WM ownership, RP premise 2]; C selected over C' conditional on [the colour trial count as the baryon reading] (claim III-22-CHOICE); the identification of the physical antiparticle with C is UNTRACED (AS-P11)",
+   "stop": "independent identification stopped where UP-V1's stops"
+  }
+ ],
+ "targets": [
+  {
+   "name": "Quarks.Up.Targets.Anti.antiproton_endpoint_goal",
+   "type_sha256": "048a8b535bece7ab7e09b01f12a6d92498fba80efbc13a78bd157309229a5f1c",
+   "value_sha256": "a99962e8e047a363ff011371c402890a7dff74350d0a8a4034f31c96fa2f4ead",
+   "source_ids": [
+    "III-32"
+   ]
+  },
+  {
+   "name": "Quarks.Up.Targets.Anti.colour_choice_goal",
+   "type_sha256": "048a8b535bece7ab7e09b01f12a6d92498fba80efbc13a78bd157309229a5f1c",
+   "value_sha256": "5d34501c552178f6942d1d234ed0c97f48a8a31144812936bc3465f9ba1468f4",
+   "source_ids": [
+    "III-22-CHOICE"
+   ]
+  },
+  {
+   "name": "Quarks.Up.Targets.Anti.involution_goal",
+   "type_sha256": "048a8b535bece7ab7e09b01f12a6d92498fba80efbc13a78bd157309229a5f1c",
+   "value_sha256": "d5f1fdeeb898904942ebbc89d78f68917e2dc4496e38ceabd03273dc8b23e0e5",
+   "source_ids": [
+    "UP-T05"
+   ]
+  },
+  {
+   "name": "Quarks.Up.Targets.Anti.reversal_readings_goal",
+   "type_sha256": "048a8b535bece7ab7e09b01f12a6d92498fba80efbc13a78bd157309229a5f1c",
+   "value_sha256": "3be76997238128ad62367ba2c21b25b93f1616bdfe7c63ba58ef3f2e70e46be1",
+   "source_ids": [
+    "UP-T05-READ"
+   ]
+  },
+  {
+   "name": "Quarks.Up.Targets.Anti.reversed_family_goal",
+   "type_sha256": "048a8b535bece7ab7e09b01f12a6d92498fba80efbc13a78bd157309229a5f1c",
+   "value_sha256": "5c268b6ca7f593e32b0ed70acdf664808fb917b9915ebc3bd254d435f1e0d871",
+   "source_ids": [
+    "III-22-FAMILY"
+   ]
+  },
+  {
+   "name": "Quarks.Up.Targets.Anti.self_conjugacy_goal",
+   "type_sha256": "048a8b535bece7ab7e09b01f12a6d92498fba80efbc13a78bd157309229a5f1c",
+   "value_sha256": "8a3a894cdb55dfdc6992db6bbbe04cbb3d3d6d269d298f68759f15c9c7d46078",
+   "source_ids": [
+    "III-29-SELF"
+   ]
+  },
+  {
+   "name": "Quarks.Up.Targets.Anti.spin_factor_goal",
+   "type_sha256": "048a8b535bece7ab7e09b01f12a6d92498fba80efbc13a78bd157309229a5f1c",
+   "value_sha256": "6ba1aa893ec239541ad440b55c029231087d6b88a54b87d1470720d97fd515c2",
+   "source_ids": [
+    "III-22-SPIN"
+   ]
+  },
+  {
+   "name": "Quarks.Up.Targets.ChargeCoupling.force_split_goal",
+   "type_sha256": "048a8b535bece7ab7e09b01f12a6d92498fba80efbc13a78bd157309229a5f1c",
+   "value_sha256": "92b376462273c3d37579fccbf6dd1c9abafe65b40165c347206e08bddee01edc",
+   "source_ids": [
+    "UP-T07-SPLIT"
+   ]
+  },
+  {
+   "name": "Quarks.Up.Targets.ChargeCoupling.neutral_goal",
+   "type_sha256": "048a8b535bece7ab7e09b01f12a6d92498fba80efbc13a78bd157309229a5f1c",
+   "value_sha256": "d8759c688ae5c0b825ddd12da9bf2a55563f415728344cd637bc2d41609df086",
+   "source_ids": [
+    "UP-T07-NEUTRAL"
+   ]
+  },
+  {
+   "name": "Quarks.Up.Targets.ChargeCoupling.no_centre_force_goal",
+   "type_sha256": "048a8b535bece7ab7e09b01f12a6d92498fba80efbc13a78bd157309229a5f1c",
+   "value_sha256": "6061c263bad72fd328299ca8bc4973f4d4fe80d867f1376be3276bd64b3bb32d",
+   "source_ids": [
+    "UP-T08-EL"
+   ]
+  },
+  {
+   "name": "Quarks.Up.Targets.ChargeCoupling.pulse_endpoint_goal",
+   "type_sha256": "048a8b535bece7ab7e09b01f12a6d92498fba80efbc13a78bd157309229a5f1c",
+   "value_sha256": "aa201812c8d627baeed5b9e0f45bd1aa33b1f69cf568fd5d44737e0a2d7393b3",
+   "source_ids": [
+    "III-11-PULSE"
+   ]
+  },
+  {
+   "name": "Quarks.Up.Targets.ChargeCoupling.pulse_work_goal",
+   "type_sha256": "048a8b535bece7ab7e09b01f12a6d92498fba80efbc13a78bd157309229a5f1c",
+   "value_sha256": "3dcb26b4f94a0a8233748ff015aee9bc6a0b4442c8c3241ba447b9642089e0e2",
+   "source_ids": [
+    "III-11-WORK"
+   ]
+  },
+  {
+   "name": "Quarks.Up.Targets.ChargeCoupling.share_persistence_goal",
+   "type_sha256": "048a8b535bece7ab7e09b01f12a6d92498fba80efbc13a78bd157309229a5f1c",
+   "value_sha256": "ff35dab0115df4c3aea8f1ad445c08388051f7a316849e174283c91799c5c92d",
+   "source_ids": [
+    "UP-T07-PERSIST"
+   ]
+  },
+  {
+   "name": "Quarks.Up.Targets.ChargeCoupling.signs_goal",
+   "type_sha256": "048a8b535bece7ab7e09b01f12a6d92498fba80efbc13a78bd157309229a5f1c",
+   "value_sha256": "0ce89b638dfd1e3158b461d68c324b2d7947c69527d0ef7b6d5bd40ab1c6c54a",
+   "source_ids": [
+    "III-11-SIGNS"
+   ]
+  },
+  {
+   "name": "Quarks.Up.Targets.Colour.directional_bound_goal",
+   "type_sha256": "048a8b535bece7ab7e09b01f12a6d92498fba80efbc13a78bd157309229a5f1c",
+   "value_sha256": "ac3791376847510f06c050b9b33aee7a3d2886396c2fd65969525e013ee111c3",
+   "source_ids": [
+    "III-COL-BOUND"
+   ]
+  },
+  {
+   "name": "Quarks.Up.Targets.Colour.free_separation_goal",
+   "type_sha256": "048a8b535bece7ab7e09b01f12a6d92498fba80efbc13a78bd157309229a5f1c",
+   "value_sha256": "dba1827feb2f3fb79db0482ebfd74d7a72d5083c8f433f7f696bfbf8200bce3d",
+   "source_ids": [
+    "UP-T08-FREE"
+   ]
+  },
+  {
+   "name": "Quarks.Up.Targets.Colour.occupied_zero_goal",
+   "type_sha256": "048a8b535bece7ab7e09b01f12a6d92498fba80efbc13a78bd157309229a5f1c",
+   "value_sha256": "606290eb20eb02659b97bf3540eb9372e5ad74553bce714edf72570665d15ac4",
+   "source_ids": [
+    "III-29-COL"
+   ]
+  },
+  {
+   "name": "Quarks.Up.Targets.Colour.reflection_goal",
+   "type_sha256": "048a8b535bece7ab7e09b01f12a6d92498fba80efbc13a78bd157309229a5f1c",
+   "value_sha256": "e00661a01003924f16d0c28f8fb1df9cc24e16e1b2795ac2f2a87d9f34c31196",
+   "source_ids": [
+    "III-22-COL"
+   ]
+  },
+  {
+   "name": "Quarks.Up.Targets.Colour.three_line_goal",
+   "type_sha256": "048a8b535bece7ab7e09b01f12a6d92498fba80efbc13a78bd157309229a5f1c",
+   "value_sha256": "f8c64b2af82766133fe0379979d169dfa2d25e122d30e04a38cf45ab79cd717e",
+   "source_ids": [
+    "III-09-COL"
+   ]
+  },
+  {
+   "name": "Quarks.Up.Targets.Colour.twisted_return_goal",
+   "type_sha256": "048a8b535bece7ab7e09b01f12a6d92498fba80efbc13a78bd157309229a5f1c",
+   "value_sha256": "d7638da2a84a6e7312c89cd64f9bc89028c79cef35da64407e48c29ddffb404f",
+   "source_ids": [
+    "III-01-COL"
+   ]
+  },
+  {
+   "name": "Quarks.Up.Targets.Constants.baseline_goal",
+   "type_sha256": "048a8b535bece7ab7e09b01f12a6d92498fba80efbc13a78bd157309229a5f1c",
+   "value_sha256": "1614116f0fb5d257965582e4c826d1c3d6fc2b795321e0324066d49e7e611060",
+   "source_ids": [
+    "CONST-BASELINE"
+   ]
+  },
+  {
+   "name": "Quarks.Up.Targets.Constants.fixed_by_goal",
+   "type_sha256": "3020749eed77b852650b6230abb8e1618bbb7eacccd6e448c684550350bf71ce",
+   "value_sha256": "eee6af02baa4d61637d76c3d3ea88d47f505ab0cd9c9fa24d8b803d12d8ed215",
+   "source_ids": [
+    "helper: schema of identification (role Fixes)"
+   ]
+  },
+  {
+   "name": "Quarks.Up.Targets.Constants.full_rank_goal",
+   "type_sha256": "f6cf28a5ae00db2d918c46c2cb159a841b13446f974079d71c4eab67bd3201bf",
+   "value_sha256": "3da981c0c739f8974c052453a457d3dc7eb5b570093723fee0c40110f93a72d3",
+   "source_ids": [
+    "CONST-FULLRANK"
+   ]
+  },
+  {
+   "name": "Quarks.Up.Targets.Constants.needed_goal",
+   "type_sha256": "efba2683c95ee44166f52fecbb3c2e9c9c2af6e8361dc21f17fabe7e4e77ba4f",
+   "value_sha256": "ddfcfe1ec2d8e9b727384a833845d186406eb1962c4ddd723bf1b545314b246e",
+   "source_ids": [
+    "helper: schema of indispensability (roles Needed, Minimal)"
+   ]
+  },
+  {
+   "name": "Quarks.Up.Targets.Constants.nonempty_goal",
+   "type_sha256": "f6cf28a5ae00db2d918c46c2cb159a841b13446f974079d71c4eab67bd3201bf",
+   "value_sha256": "db718d8957844404b418194f20e6627c99d92aacde9243c0f81d5ad57cb2cf84",
+   "source_ids": [
+    "helper: schema of nonemptiness (role Nonempty)"
+   ]
+  },
+  {
+   "name": "Quarks.Up.Targets.Constants.unfixed_goal",
+   "type_sha256": "d5b3fb6da7272c66cd00737ebdcef22dd982767f3f6f3bbeedc30ab3a6e1474a",
+   "value_sha256": "a22f05a9eca903744361d38e603b12580464912fe9d35c2f48c5e45303a12ece",
+   "source_ids": [
+    "helper: schema of freedom in the strong form (role Unfixed)"
+   ]
+  },
+  {
+   "name": "Quarks.Up.Targets.Electric.averaged_density_goal",
+   "type_sha256": "048a8b535bece7ab7e09b01f12a6d92498fba80efbc13a78bd157309229a5f1c",
+   "value_sha256": "f98fc9cc134f59cccc3451abd7d988f408c4f3b2f1a6a3ae44c4b3c9882df4df",
+   "source_ids": [
+    "UP-E1-RS"
+   ]
+  },
+  {
+   "name": "Quarks.Up.Targets.Electric.circle_readings_goal",
+   "type_sha256": "048a8b535bece7ab7e09b01f12a6d92498fba80efbc13a78bd157309229a5f1c",
+   "value_sha256": "ef8728c59eecda78cadda4d372f0a353bed94fd23102dd03bcd40b9a5ebcd7e4",
+   "source_ids": [
+    "UP-O1-CIRCLE"
+   ]
+  },
+  {
+   "name": "Quarks.Up.Targets.Electric.fractional_product_excluded_goal",
+   "type_sha256": "73a90c1c89fb8660456417702944fa71eece8d28662a6c11a46b9154f69c656d",
+   "value_sha256": "e30630a0542ec9f58960b4e842b5ae87573bb1abff1207a582b8b92eaffa602c",
+   "source_ids": [
+    "UP-T02"
+   ]
+  },
+  {
+   "name": "Quarks.Up.Targets.Electric.least_energies_goal",
+   "type_sha256": "048a8b535bece7ab7e09b01f12a6d92498fba80efbc13a78bd157309229a5f1c",
+   "value_sha256": "f95a1e967e3a19c889a8af985b3389b2f84b71397c1effd91b52169a642a822a",
+   "source_ids": [
+    "UP-O7-LEAST"
+   ]
+  },
+  {
+   "name": "Quarks.Up.Targets.Electric.least_energy_goal",
+   "type_sha256": "81719cbacce17683e3a661ce2a4e720f0dfa7b200d7c59b57f0e582114c90c5a",
+   "value_sha256": "1bc712177a102320c918a383eb348e96b2269cadf18e60275cf44f2f77dcdc7b",
+   "source_ids": [
+    "helper: the least-placement predicate, used by least_energies_goal and deuteron_preparations_goal"
+   ]
+  },
+  {
+   "name": "Quarks.Up.Targets.Electric.least_energy_whole_goal",
+   "type_sha256": "048a8b535bece7ab7e09b01f12a6d92498fba80efbc13a78bd157309229a5f1c",
+   "value_sha256": "846c5a94e0916048bfa447d835758852e0fedd820925562cae2572ca0936fbeb",
+   "source_ids": [
+    "UP-V1-LEAST"
+   ]
+  },
+  {
+   "name": "Quarks.Up.Targets.Electric.modal_additivity_goal",
+   "type_sha256": "048a8b535bece7ab7e09b01f12a6d92498fba80efbc13a78bd157309229a5f1c",
+   "value_sha256": "cc35ceae49273e19bf26617523e644ddfbf6a0e952c0eac30fd4b92e890ae67b",
+   "source_ids": [
+    "UP-O1-ADD"
+   ]
+  },
+  {
+   "name": "Quarks.Up.Targets.Electric.modal_persistence_goal",
+   "type_sha256": "048a8b535bece7ab7e09b01f12a6d92498fba80efbc13a78bd157309229a5f1c",
+   "value_sha256": "13807d8cb0e6c1468cdae2b8ee715a52aa182ef0b57c1407ad1a7607d6d4e631",
+   "source_ids": [
+    "UP-O1-PERSIST"
+   ]
+  },
+  {
+   "name": "Quarks.Up.Targets.Electric.mode_energy_bound_goal",
+   "type_sha256": "048a8b535bece7ab7e09b01f12a6d92498fba80efbc13a78bd157309229a5f1c",
+   "value_sha256": "6f938b8f72999786ffa1c1d9b5de30146979222aeddd68bed73629ee203df89b",
+   "source_ids": [
+    "Q-09"
+   ]
+  },
+  {
+   "name": "Quarks.Up.Targets.Electric.probe_inverse_goal",
+   "type_sha256": "048a8b535bece7ab7e09b01f12a6d92498fba80efbc13a78bd157309229a5f1c",
+   "value_sha256": "97b807598718447cf3708a82336d4d5714f24850986c2fedacf9b7f7b529841c",
+   "source_ids": [
+    "III-09-PROBE"
+   ]
+  },
+  {
+   "name": "Quarks.Up.Targets.Electric.proton_spectra_goal",
+   "type_sha256": "048a8b535bece7ab7e09b01f12a6d92498fba80efbc13a78bd157309229a5f1c",
+   "value_sha256": "170ef5fd67a801dde2443e33f6bfb72a659b940fca9ac865dc127f2553a14a2c",
+   "source_ids": [
+    "UP-T03"
+   ]
+  },
+  {
+   "name": "Quarks.Up.Targets.Electric.reflection_goal",
+   "type_sha256": "048a8b535bece7ab7e09b01f12a6d92498fba80efbc13a78bd157309229a5f1c",
+   "value_sha256": "362ca93a6283e908e74b1ecdf4a849eabf3f9a8fc0a40c1ef564b62cb924e8ae",
+   "source_ids": [
+    "UP-O3-EL"
+   ]
+  },
+  {
+   "name": "Quarks.Up.Targets.Electric.same_mode_goal",
+   "type_sha256": "048a8b535bece7ab7e09b01f12a6d92498fba80efbc13a78bd157309229a5f1c",
+   "value_sha256": "6289c1cb50e96233a08ff95ad86cde476688c485756d7752685ae5f7ac606163",
+   "source_ids": [
+    "III-29-EL"
+   ]
+  },
+  {
+   "name": "Quarks.Up.Targets.Electric.separated_return_goal",
+   "type_sha256": "048a8b535bece7ab7e09b01f12a6d92498fba80efbc13a78bd157309229a5f1c",
+   "value_sha256": "a67776911956c0e7a660db9132691fd90df80964790718342cc41180bd765772",
+   "source_ids": [
+    "UP-T02-RETURN"
+   ]
+  },
+  {
+   "name": "Quarks.Up.Targets.Electric.share_family_goal",
+   "type_sha256": "048a8b535bece7ab7e09b01f12a6d92498fba80efbc13a78bd157309229a5f1c",
+   "value_sha256": "e1c1246d043af8e1215a5baaaa630e806d44d00edcf2c62992d5a32f72a8a63e",
+   "source_ids": [
+    "III-09-FAMILY"
+   ]
+  },
+  {
+   "name": "Quarks.Up.Targets.Electric.share_range_goal",
+   "type_sha256": "048a8b535bece7ab7e09b01f12a6d92498fba80efbc13a78bd157309229a5f1c",
+   "value_sha256": "4720b19f33e9561b508d0d542dffd1b3076be8b9536b01a8d89e5dbe043cf8fe",
+   "source_ids": [
+    "III-14-RANGE"
+   ]
+  },
+  {
+   "name": "Quarks.Up.Targets.Electric.signed_cosine_readout_finite_energy_goal",
+   "type_sha256": "048a8b535bece7ab7e09b01f12a6d92498fba80efbc13a78bd157309229a5f1c",
+   "value_sha256": "1d7c2d764eb9e3d370fe7494d1a2b62d4fc9a08fb54caa1eca7bd7f391b5af55",
+   "source_ids": [
+    "UP-E1-FE"
+   ]
+  },
+  {
+   "name": "Quarks.Up.Targets.Electric.signed_cosine_readout_goal",
+   "type_sha256": "048a8b535bece7ab7e09b01f12a6d92498fba80efbc13a78bd157309229a5f1c",
+   "value_sha256": "e34d28b0a2f3e34a29000b5644a092c4b8f98387adb4d8a74f53acff3a75176b",
+   "source_ids": [
+    "UP-E1"
+   ]
+  },
+  {
+   "name": "Quarks.Up.Targets.Electric.thirds_proton_goal",
+   "type_sha256": "048a8b535bece7ab7e09b01f12a6d92498fba80efbc13a78bd157309229a5f1c",
+   "value_sha256": "bf2a7689d1c827bf9f2be07c7e0f799a6c3a03411332a65eb4282552347b69fd",
+   "source_ids": [
+    "III-09-THIRDS"
+   ]
+  },
+  {
+   "name": "Quarks.Up.Targets.Electric.wholes_spectra_goal",
+   "type_sha256": "048a8b535bece7ab7e09b01f12a6d92498fba80efbc13a78bd157309229a5f1c",
+   "value_sha256": "a410c74a86b1ab995cd48a4427f0c5cead8e474aedb087b62d2e79fd00863d53",
+   "source_ids": [
+    "UP-O2-WHOLES"
+   ]
+  },
+  {
+   "name": "Quarks.Up.Targets.Export.anti_up_verdict_goal",
+   "type_sha256": "048a8b535bece7ab7e09b01f12a6d92498fba80efbc13a78bd157309229a5f1c",
+   "value_sha256": "6c3d9ee3b8cbc2965e2173bd487be5fd1905631f0da6ffac7d45965a0f85c49a",
+   "source_ids": [
+    "UP-V2"
+   ]
+  },
+  {
+   "name": "Quarks.Up.Targets.Export.up_verdict_goal",
+   "type_sha256": "048a8b535bece7ab7e09b01f12a6d92498fba80efbc13a78bd157309229a5f1c",
+   "value_sha256": "b5825e8f0b38dc3fe8b7c664f79b808506806a899763c0514bcc4e19171131c6",
+   "source_ids": [
+    "UP-V1"
+   ]
+  },
+  {
+   "name": "Quarks.Up.Targets.Flavour.alias_goal",
+   "type_sha256": "048a8b535bece7ab7e09b01f12a6d92498fba80efbc13a78bd157309229a5f1c",
+   "value_sha256": "a314b5c3877812b2f6545ed6612b0e6df88c2c233da4c4dee789ddbcdb84d535",
+   "source_ids": [
+    "FL-ALIAS"
+   ]
+  },
+  {
+   "name": "Quarks.Up.Targets.Flavour.bijection_count_goal",
+   "type_sha256": "048a8b535bece7ab7e09b01f12a6d92498fba80efbc13a78bd157309229a5f1c",
+   "value_sha256": "08e84362fb073d1cb7bd5a18d46e6f7775fcccd37ac0f568b85f52faf598b7fa",
+   "source_ids": [
+    "III-30-BIJ"
+   ]
+  },
+  {
+   "name": "Quarks.Up.Targets.Flavour.example_shares_goal",
+   "type_sha256": "048a8b535bece7ab7e09b01f12a6d92498fba80efbc13a78bd157309229a5f1c",
+   "value_sha256": "6490d86e42e7ea3d78547b78e88620b9dd905eb5f2f67de07e6bd0119540b039",
+   "source_ids": [
+    "III-09-FL"
+   ]
+  },
+  {
+   "name": "Quarks.Up.Targets.Flavour.neighbour_overlap_goal",
+   "type_sha256": "048a8b535bece7ab7e09b01f12a6d92498fba80efbc13a78bd157309229a5f1c",
+   "value_sha256": "d0f309f532771d38d3862f6bba3669f327af22831310858d6e9b97130c1240bb",
+   "source_ids": [
+    "III-13-OVERLAP"
+   ]
+  },
+  {
+   "name": "Quarks.Up.Targets.Flavour.port_example_goal",
+   "type_sha256": "048a8b535bece7ab7e09b01f12a6d92498fba80efbc13a78bd157309229a5f1c",
+   "value_sha256": "b1ceab35921675245e33fe85bdc3ba076cc9f60c092ee7186a27ee178e8f9f55",
+   "source_ids": [
+    "III-13-PORT-NUM"
+   ]
+  },
+  {
+   "name": "Quarks.Up.Targets.Flavour.port_transfer_goal",
+   "type_sha256": "048a8b535bece7ab7e09b01f12a6d92498fba80efbc13a78bd157309229a5f1c",
+   "value_sha256": "40672ec2a8c2eb141e9cc13d7b3b9f65f45282f8020605c973c35c49464ab0c6",
+   "source_ids": [
+    "III-13-PORT"
+   ]
+  },
+  {
+   "name": "Quarks.Up.Targets.Flavour.pure_mode_goal",
+   "type_sha256": "048a8b535bece7ab7e09b01f12a6d92498fba80efbc13a78bd157309229a5f1c",
+   "value_sha256": "53ce32f12a0f0c5250c44e6dae0edb0d42e265ca3281485f5596aa9a8e0bc9da",
+   "source_ids": [
+    "FL-PURE"
+   ]
+  },
+  {
+   "name": "Quarks.Up.Targets.Flavour.transition_energy_goal",
+   "type_sha256": "048a8b535bece7ab7e09b01f12a6d92498fba80efbc13a78bd157309229a5f1c",
+   "value_sha256": "e94d81a871509b086f3eebc5ec5874ced6b63699b7c0f36bb8eaab816fcf09f8",
+   "source_ids": [
+    "III-13-FL"
+   ]
+  },
+  {
+   "name": "Quarks.Up.Targets.GravCoupling.actuator_work_goal",
+   "type_sha256": "048a8b535bece7ab7e09b01f12a6d92498fba80efbc13a78bd157309229a5f1c",
+   "value_sha256": "d89e743768462e72e7a4180e293a185ee5087023f58b9aaa1d5bde1098c37c88",
+   "source_ids": [
+    "III-10-WORK"
+   ]
+  },
+  {
+   "name": "Quarks.Up.Targets.GravCoupling.changed_tide_goal",
+   "type_sha256": "048a8b535bece7ab7e09b01f12a6d92498fba80efbc13a78bd157309229a5f1c",
+   "value_sha256": "4a7c7111886f826987c74211c041522aebc26aabeb1429727d95133540ff0ab0",
+   "source_ids": [
+    "III-10-CHANGED"
+   ]
+  },
+  {
+   "name": "Quarks.Up.Targets.GravCoupling.frequency_ratio_goal",
+   "type_sha256": "048a8b535bece7ab7e09b01f12a6d92498fba80efbc13a78bd157309229a5f1c",
+   "value_sha256": "2bc2f13facd7f8320c65354403862b3e30eb554d2b7f87dc44ca6c84629928aa",
+   "source_ids": [
+    "III-10-RATIO"
+   ]
+  },
+  {
+   "name": "Quarks.Up.Targets.GravCoupling.monopole_release_goal",
+   "type_sha256": "048a8b535bece7ab7e09b01f12a6d92498fba80efbc13a78bd157309229a5f1c",
+   "value_sha256": "c9bd9a5fa6befb026be261c38ce674b1913e624ab133475f08b24458dffbf25b",
+   "source_ids": [
+    "III-10-RELEASE"
+   ]
+  },
+  {
+   "name": "Quarks.Up.Targets.GravCoupling.own_clock_motion_goal",
+   "type_sha256": "048a8b535bece7ab7e09b01f12a6d92498fba80efbc13a78bd157309229a5f1c",
+   "value_sha256": "80a8fbf194ac983312f0666ee37e7bb8ae1b77cd389f39853e103a7e6dcb1b78",
+   "source_ids": [
+    "III-10-MOTION"
+   ]
+  },
+  {
+   "name": "Quarks.Up.Targets.GravCoupling.passive_rotation_goal",
+   "type_sha256": "048a8b535bece7ab7e09b01f12a6d92498fba80efbc13a78bd157309229a5f1c",
+   "value_sha256": "6df75d2045a56bfd2c09cb4f13b37bbdc5e35432d0f448ce900f7f938df10175",
+   "source_ids": [
+    "III-10-PASSIVE"
+   ]
+  },
+  {
+   "name": "Quarks.Up.Targets.GravCoupling.physical_tilt_goal",
+   "type_sha256": "048a8b535bece7ab7e09b01f12a6d92498fba80efbc13a78bd157309229a5f1c",
+   "value_sha256": "5d66f40cb0d24ab5f78b72dcde32c8c5be045f38c35da4aad5779dc25a41e84d",
+   "source_ids": [
+    "III-10-TILT"
+   ]
+  },
+  {
+   "name": "Quarks.Up.Targets.GravCoupling.tidal_reading_goal",
+   "type_sha256": "048a8b535bece7ab7e09b01f12a6d92498fba80efbc13a78bd157309229a5f1c",
+   "value_sha256": "6276562af4e93b168ce0f75e1604c3f41e4bddb7521a094f97a2af4bf007d0fe",
+   "source_ids": [
+    "III-10-TIDAL"
+   ]
+  },
+  {
+   "name": "Quarks.Up.Targets.GravCoupling.tidal_release_goal",
+   "type_sha256": "048a8b535bece7ab7e09b01f12a6d92498fba80efbc13a78bd157309229a5f1c",
+   "value_sha256": "5644e64c3558e9d32180d48d275528ade129ce6617ac1a3d57ee4445d7255262",
+   "source_ids": [
+    "III-10-DELTA"
+   ]
+  },
+  {
+   "name": "Quarks.Up.Targets.GravCoupling.tidal_stroke_goal",
+   "type_sha256": "048a8b535bece7ab7e09b01f12a6d92498fba80efbc13a78bd157309229a5f1c",
+   "value_sha256": "d93f2ee63e124fd350acbf43368a43f33370fe530b721a3b7ec3a7d07b68b80c",
+   "source_ids": [
+    "III-10-STROKE"
+   ]
+  },
+  {
+   "name": "Quarks.Up.Targets.GravCoupling.velocity_cancellation_goal",
+   "type_sha256": "048a8b535bece7ab7e09b01f12a6d92498fba80efbc13a78bd157309229a5f1c",
+   "value_sha256": "e89e0e2f644e952ddd5ce838a15c2bd90e30b28e995b52fdfe3fd03635bee1d6",
+   "source_ids": [
+    "III-10-VELOCITY"
+   ]
+  },
+  {
+   "name": "Quarks.Up.Targets.Inertia.centre_goal",
+   "type_sha256": "048a8b535bece7ab7e09b01f12a6d92498fba80efbc13a78bd157309229a5f1c",
+   "value_sha256": "dc2866a5ffd87b078c2dad17e95390c010d4574ec31187a7d231c1c0d07e9329",
+   "source_ids": [
+    "III-09-IN-CENTRE"
+   ]
+  },
+  {
+   "name": "Quarks.Up.Targets.Inertia.one_sum_goal",
+   "type_sha256": "048a8b535bece7ab7e09b01f12a6d92498fba80efbc13a78bd157309229a5f1c",
+   "value_sha256": "dc41a81a2b8211ba98ff2df924ab60f134d7a982fa5d392de897f2181f883214",
+   "source_ids": [
+    "III-09-IN-SUM"
+   ]
+  },
+  {
+   "name": "Quarks.Up.Targets.Inertia.own_clock_goal",
+   "type_sha256": "048a8b535bece7ab7e09b01f12a6d92498fba80efbc13a78bd157309229a5f1c",
+   "value_sha256": "9cd8c0f55f2b68c2324fec2fea65a8d5bfc691ca1d0fc5f33f796adb60841f3e",
+   "source_ids": [
+    "III-09-IN-OWN"
+   ]
+  },
+  {
+   "name": "Quarks.Up.Targets.Inertia.standing_wave_goal",
+   "type_sha256": "048a8b535bece7ab7e09b01f12a6d92498fba80efbc13a78bd157309229a5f1c",
+   "value_sha256": "1126b87aab37d676f06f3be459c7ef1915cdbfd4fd921da6bd5be234bf098c47",
+   "source_ids": [
+    "IN-STANDING"
+   ]
+  },
+  {
+   "name": "Quarks.Up.Targets.Spin.coherent_shares_goal",
+   "type_sha256": "048a8b535bece7ab7e09b01f12a6d92498fba80efbc13a78bd157309229a5f1c",
+   "value_sha256": "e92a79d24be137df4c9d68790b85158a3ccbb3ce0fb44f9ddc1db68a56321ab8",
+   "source_ids": [
+    "III-22-SP"
+   ]
+  },
+  {
+   "name": "Quarks.Up.Targets.Spin.complete_packet_goal",
+   "type_sha256": "048a8b535bece7ab7e09b01f12a6d92498fba80efbc13a78bd157309229a5f1c",
+   "value_sha256": "621a02d667f340faddfa5c18c3453182f5850e5e86fb9675db7f7c7fa1f11203",
+   "source_ids": [
+    "III-14-SP"
+   ]
+  },
+  {
+   "name": "Quarks.Up.Targets.Spin.degree_three_goal",
+   "type_sha256": "048a8b535bece7ab7e09b01f12a6d92498fba80efbc13a78bd157309229a5f1c",
+   "value_sha256": "66083e354f617e715bac3946f57d8ec02a337d5a746d3313c3597508d1426230",
+   "source_ids": [
+    "III-19-SP"
+   ]
+  },
+  {
+   "name": "Quarks.Up.Targets.Spin.doublet_goal",
+   "type_sha256": "048a8b535bece7ab7e09b01f12a6d92498fba80efbc13a78bd157309229a5f1c",
+   "value_sha256": "c348e3f11070853b3810b9bf5732b84e55dbc45c7ad816ee2e4ac4ab95cd8042",
+   "source_ids": [
+    "III-09-SP"
+   ]
+  },
+  {
+   "name": "Quarks.Up.Targets.Spin.measured_parity_goal",
+   "type_sha256": "048a8b535bece7ab7e09b01f12a6d92498fba80efbc13a78bd157309229a5f1c",
+   "value_sha256": "2d8c5fd4c65d2dbcf6bd6b999469a7587d543b484dfca0a60a192cef848f67bc",
+   "source_ids": [
+    "UP-T04"
+   ]
+  },
+  {
+   "name": "Quarks.Up.Targets.Spin.scalar_store_goal",
+   "type_sha256": "048a8b535bece7ab7e09b01f12a6d92498fba80efbc13a78bd157309229a5f1c",
+   "value_sha256": "e74003ef777e27515ec58686cccc2ba8ad04232d0f68a5ee61413d7e9cf73f42",
+   "source_ids": [
+    "III-20-SCALAR"
+   ]
+  },
+  {
+   "name": "Quarks.Up.Targets.Spin.turn_goal",
+   "type_sha256": "048a8b535bece7ab7e09b01f12a6d92498fba80efbc13a78bd157309229a5f1c",
+   "value_sha256": "d73058fd1ba10ba1a841101bfed06eae1cbd5f8b74cce4f0859afb2a137b74b9",
+   "source_ids": [
+    "SP-TURN"
+   ]
+  },
+  {
+   "name": "Quarks.Up.Targets.Wholes.annihilation_count_goal",
+   "type_sha256": "048a8b535bece7ab7e09b01f12a6d92498fba80efbc13a78bd157309229a5f1c",
+   "value_sha256": "b123214b826ee6c6dc85871c377d8c16a81209970cc5cbe4e2e57cd1bde6d4b7",
+   "source_ids": [
+    "III-31-COUNT"
+   ]
+  },
+  {
+   "name": "Quarks.Up.Targets.Wholes.branch_residual_goal",
+   "type_sha256": "048a8b535bece7ab7e09b01f12a6d92498fba80efbc13a78bd157309229a5f1c",
+   "value_sha256": "dc4dd37920cd15d3d625dda3871423a316a2973b48730bdb1fa9454913adb110",
+   "source_ids": [
+    "UP-T09"
+   ]
+  },
+  {
+   "name": "Quarks.Up.Targets.Wholes.capacity_goal",
+   "type_sha256": "048a8b535bece7ab7e09b01f12a6d92498fba80efbc13a78bd157309229a5f1c",
+   "value_sha256": "63194b4c43a30a9975b0cb059842586816af774ba99b27a2028c1a803d3583c0",
+   "source_ids": [
+    "III-17-CAP"
+   ]
+  },
+  {
+   "name": "Quarks.Up.Targets.Wholes.capture_balances_goal",
+   "type_sha256": "048a8b535bece7ab7e09b01f12a6d92498fba80efbc13a78bd157309229a5f1c",
+   "value_sha256": "559dc84301af55f05f18663bc433936d3412de64cf2db7f88893c51c37c42ad0",
+   "source_ids": [
+    "III-16a-BAL"
+   ]
+  },
+  {
+   "name": "Quarks.Up.Targets.Wholes.ce_event_goal",
+   "type_sha256": "048a8b535bece7ab7e09b01f12a6d92498fba80efbc13a78bd157309229a5f1c",
+   "value_sha256": "646c32749a7eb2ab4af511309c593e68c2defd3aa12714dbcb40ce5979a8fecd",
+   "source_ids": [
+    "III-15-CE"
+   ]
+  },
+  {
+   "name": "Quarks.Up.Targets.Wholes.ce_spectator_goal",
+   "type_sha256": "048a8b535bece7ab7e09b01f12a6d92498fba80efbc13a78bd157309229a5f1c",
+   "value_sha256": "1cc3d5e37147cfaff611bb2afef380de4bd4f5298e6c2f1e66cd87a2050a30d5",
+   "source_ids": [
+    "III-15-SPECTATOR"
+   ]
+  },
+  {
+   "name": "Quarks.Up.Targets.Wholes.comparison_residual_goal",
+   "type_sha256": "048a8b535bece7ab7e09b01f12a6d92498fba80efbc13a78bd157309229a5f1c",
+   "value_sha256": "c5fde67295689438d41652ebc1564de191a57f241ab91f1504c54380f63f017b",
+   "source_ids": [
+    "III-21-CMP"
+   ]
+  },
+  {
+   "name": "Quarks.Up.Targets.Wholes.decisive_predictions_goal",
+   "type_sha256": "048a8b535bece7ab7e09b01f12a6d92498fba80efbc13a78bd157309229a5f1c",
+   "value_sha256": "4a0567b6c0dc8551902b45c6fa45c4998c55e6f8a0bd068e5af83b154cd4da98",
+   "source_ids": [
+    "UP-O7"
+   ]
+  },
+  {
+   "name": "Quarks.Up.Targets.Wholes.deuteron_preparations_goal",
+   "type_sha256": "048a8b535bece7ab7e09b01f12a6d92498fba80efbc13a78bd157309229a5f1c",
+   "value_sha256": "966ca0ed5c0cc4d98317e4ef1bd3ea5ee9d9d85b7b438986835bdd572df70055",
+   "source_ids": [
+    "III-16a-ELEC"
+   ]
+  },
+  {
+   "name": "Quarks.Up.Targets.Wholes.encounter_counts_goal",
+   "type_sha256": "048a8b535bece7ab7e09b01f12a6d92498fba80efbc13a78bd157309229a5f1c",
+   "value_sha256": "bd018f3d1dde96fd4bdc188784ec8110217fb305c1d896936dd5afc3a4e8b384",
+   "source_ids": [
+    "UP-T11"
+   ]
+  },
+  {
+   "name": "Quarks.Up.Targets.Wholes.fractional_collection_excluded_goal",
+   "type_sha256": "ee82e6d66c9c2e068534efd88e20e42c9ab9954637f117f01b14bd77c7a7db63",
+   "value_sha256": "883540add3b7d78e361f25043632d2225fb3ce769a7de94f07b00c9f08b9b759",
+   "source_ids": [
+    "UP-T10"
+   ]
+  },
+  {
+   "name": "Quarks.Up.Targets.Wholes.line_assignment_goal",
+   "type_sha256": "048a8b535bece7ab7e09b01f12a6d92498fba80efbc13a78bd157309229a5f1c",
+   "value_sha256": "5b534bc44db59bdd3620a445c9051dd76c5ec855f5fd8e3f2c10d7a61b1fe6e4",
+   "source_ids": [
+    "III-33-LINES"
+   ]
+  },
+  {
+   "name": "Quarks.Up.Targets.Wholes.multiplet_goal",
+   "type_sha256": "048a8b535bece7ab7e09b01f12a6d92498fba80efbc13a78bd157309229a5f1c",
+   "value_sha256": "4b090f7546cfa536f185d9af13c5199d987f4b629df467253e80f5ec842737de",
+   "source_ids": [
+    "III-21-MULTIPLET"
+   ]
+  },
+  {
+   "name": "Quarks.Up.Targets.Wholes.neutrality_lattice_goal",
+   "type_sha256": "048a8b535bece7ab7e09b01f12a6d92498fba80efbc13a78bd157309229a5f1c",
+   "value_sha256": "cd90c50d1eaa7a2adf152ba7ea6aaa619de52301c2b949e30d6180edc0aad33a",
+   "source_ids": [
+    "III-21-NEUTRAL"
+   ]
+  },
+  {
+   "name": "Quarks.Up.Targets.Wholes.owner_totals_goal",
+   "type_sha256": "048a8b535bece7ab7e09b01f12a6d92498fba80efbc13a78bd157309229a5f1c",
+   "value_sha256": "400a18315694faef377341d696bfc0f64922476b62391c8d38d726b97839c4a5",
+   "source_ids": [
+    "III-15-OWNERS"
+   ]
+  },
+  {
+   "name": "Quarks.Up.Targets.Wholes.proton_endpoint_goal",
+   "type_sha256": "048a8b535bece7ab7e09b01f12a6d92498fba80efbc13a78bd157309229a5f1c",
+   "value_sha256": "f378ae3c91199fa0bf4ded62090a0aff9ed63ba82a80cb83ae6b5ad66113f339",
+   "source_ids": [
+    "UP-T13"
+   ]
+  },
+  {
+   "name": "Quarks.Up.Targets.Wholes.readback_goal",
+   "type_sha256": "048a8b535bece7ab7e09b01f12a6d92498fba80efbc13a78bd157309229a5f1c",
+   "value_sha256": "2a77d14152fe292fa59e50f0ac40b22320e3350da9b14392066aab6a5bc35ced",
+   "source_ids": [
+    "III-21-READBACK"
+   ]
+  },
+  {
+   "name": "Quarks.Up.Targets.Wholes.roster_residual_goal",
+   "type_sha256": "048a8b535bece7ab7e09b01f12a6d92498fba80efbc13a78bd157309229a5f1c",
+   "value_sha256": "8635b19f85d28fb10c098764ceb51c55d65cc7890b6d77c79b0d62e29f8bcdc4",
+   "source_ids": [
+    "UP-T01"
+   ]
+  },
+  {
+   "name": "Quarks.Up.Targets.Wholes.shared_label_goal",
+   "type_sha256": "048a8b535bece7ab7e09b01f12a6d92498fba80efbc13a78bd157309229a5f1c",
+   "value_sha256": "8c3e3a9e2328cad6fee95ce218970ddcf63f36816e8ffa6722a4b6735fbdafbc",
+   "source_ids": [
+    "III-16b-LABEL"
+   ]
+  },
+  {
+   "name": "Quarks.Up.Targets.Wholes.survival_goal",
+   "type_sha256": "048a8b535bece7ab7e09b01f12a6d92498fba80efbc13a78bd157309229a5f1c",
+   "value_sha256": "c8e512c6aa8f27cedb2912c8bca9611dc26352b047afb39248293d0cb3fd5fbe",
+   "source_ids": [
+    "UP-T12"
+   ]
+  },
+  {
+   "name": "Quarks.Up.Targets.Wholes.triality_finite_goal",
+   "type_sha256": "048a8b535bece7ab7e09b01f12a6d92498fba80efbc13a78bd157309229a5f1c",
+   "value_sha256": "709aec94a8762084cc878ec018a70e29fcb032c274dd1b5d581b468486a1d6a2",
+   "source_ids": [
+    "UP-E2-256"
+   ]
+  },
+  {
+   "name": "Quarks.Up.Targets.Wholes.triality_goal",
+   "type_sha256": "048a8b535bece7ab7e09b01f12a6d92498fba80efbc13a78bd157309229a5f1c",
+   "value_sha256": "7cea32ebbc719a8181093ffc74baff7bdd9ed3b5aa51ace4cd6cefe97ef68253",
+   "source_ids": [
+    "UP-E2"
+   ]
+  },
+  {
+   "name": "Quarks.Up.Targets.Wholes.two_body_goal",
+   "type_sha256": "048a8b535bece7ab7e09b01f12a6d92498fba80efbc13a78bd157309229a5f1c",
+   "value_sha256": "158e43ea557b8202b7688b6f46fb9b1cf07c509e382572a0cf2f4939d57fe05c",
+   "source_ids": [
+    "III-W2"
+   ]
+  }
+ ],
+ "observables": [
+  "Quarks.Core.Evidence.Obs.anchor",
+  "Quarks.Core.Evidence.Obs.anchorRow",
+  "Quarks.Core.Evidence.Obs.candidate",
+  "Quarks.Core.Evidence.Obs.candidateRow",
+  "Quarks.Core.Evidence.Obs.constant",
+  "Quarks.Core.Evidence.Obs.restEnergy",
+  "Quarks.Core.Evidence.Obs.spacing"
+ ],
+ "domains": {
+  "Electric": {
+   "domain": "fixed-end interval K_Q = [0, L_Q], values in an oriented plane",
+   "measure": "d xi",
+   "clock": "tau_Q",
+   "units": "L_Q, v_Q, alpha_Q; action s_Q (CU-P13 calibration IMPORT)",
+   "types": "Quarks.Core.Types.Electric"
+  },
+  "Colour": {
+   "domain": "marked circle of radius a_C with sign return, half-integral bands",
+   "measure": "d theta/(2 pi)",
+   "clock": "tau_C",
+   "units": "M_C, nu_C; trial unit J_* = M nu/8 (CC-P05)",
+   "types": "Quarks.Core.Types.Colour"
+  },
+  "Flavour": {
+   "domain": "real fixed-end scalar interval K_F = [0, L_F]",
+   "measure": "d xi/L_F",
+   "clock": "tau_F",
+   "units": "L_F, v_F, I_F; no supplied action unit",
+   "types": "Quarks.Core.Types.Flavour"
+  },
+  "Spin": {
+   "domain": "round unit three-sphere, winding k = 1",
+   "measure": "normalized d mu on S^3",
+   "clock": "the spin clock",
+   "units": "Omega_S, s_S (CAL IMPORT)",
+   "types": "Quarks.Core.Types.Spin"
+  },
+  "Inertia": {
+   "domain": "circle of radius a_I, real mean-zero wave",
+   "measure": "d theta/(2 pi)",
+   "clock": "the centre's own clock",
+   "units": "a_I, v_I, kappa_I, C; no supplied action unit",
+   "types": "Quarks.Core.Types.Inertia"
+  },
+  "GravCoupling": {
+   "domain": "held receiver circle with registered axis e, metric factor 1 + lambda T_ee",
+   "measure": "normalized",
+   "clock": "receiver clock",
+   "units": "a_G, v_G, kappa_G, lambda_G",
+   "types": "Quarks.Core.Types.GravCoupling"
+  },
+  "ChargeCoupling": {
+   "domain": "receiver circle of radius R_E, registered projection z",
+   "measure": "normalized",
+   "clock": "the common apparatus clock (EQP1)",
+   "units": "R_E, c_E, kappa_E, g, eta",
+   "types": "Quarks.Core.Types.ChargeCoupling"
+  }
+ },
+ "map": [
+  {
+   "source_id": "UP-T01",
+   "kind": "target",
+   "refs": [
+    "UP-T01",
+    "III-21-MULTIPLET"
+   ]
+  },
+  {
+   "source_id": "UP-T02",
+   "kind": "target",
+   "refs": [
+    "UP-T02",
+    "UP-T02-RETURN"
+   ]
+  },
+  {
+   "source_id": "UP-T03",
+   "kind": "target",
+   "refs": [
+    "UP-T03",
+    "III-09-PROBE",
+    "UP-O2-WHOLES"
+   ]
+  },
+  {
+   "source_id": "UP-T04",
+   "kind": "target",
+   "refs": [
+    "UP-T04"
+   ]
+  },
+  {
+   "source_id": "UP-T05",
+   "kind": "target",
+   "refs": [
+    "UP-T05",
+    "UP-T05-READ"
+   ]
+  },
+  {
+   "source_id": "UP-T06",
+   "kind": "target",
+   "refs": [
+    "III-10-MOTION",
+    "III-10-RELEASE",
+    "III-10-DELTA",
+    "UP-T05"
+   ]
+  },
+  {
+   "source_id": "UP-T07",
+   "kind": "target",
+   "refs": [
+    "UP-T07-SPLIT",
+    "UP-T07-PERSIST",
+    "UP-T07-NEUTRAL"
+   ]
+  },
+  {
+   "source_id": "UP-T08",
+   "kind": "target",
+   "refs": [
+    "UP-T08-FREE",
+    "UP-T08-EL"
+   ]
+  },
+  {
+   "source_id": "UP-T09",
+   "kind": "target",
+   "refs": [
+    "UP-T09",
+    "III-W2"
+   ]
+  },
+  {
+   "source_id": "UP-T10",
+   "kind": "target",
+   "refs": [
+    "UP-T10",
+    "UP-E2"
+   ]
+  },
+  {
+   "source_id": "UP-T11",
+   "kind": "target",
+   "refs": [
+    "UP-T11",
+    "III-W2",
+    "III-16a-BAL"
+   ]
+  },
+  {
+   "source_id": "UP-T12",
+   "kind": "target",
+   "refs": [
+    "UP-T12"
+   ]
+  },
+  {
+   "source_id": "UP-T13",
+   "kind": "target",
+   "refs": [
+    "UP-T13"
+   ]
+  },
+  {
+   "source_id": "UP-T14",
+   "kind": "target",
+   "refs": [
+    "UP-T02"
+   ]
+  },
+  {
+   "source_id": "UP-T06",
+   "kind": "stop",
+   "refs": [
+    "III-10-DELTA"
+   ],
+   "note": "deciding observation named: differential release of two bodies with different s_G at the same orientation in an independently measured varying tide; antihydrogen against hydrogen"
+  },
+  {
+   "source_id": "UP-T08",
+   "kind": "stop",
+   "refs": [
+    "UP-T08-FREE"
+   ],
+   "note": "binding stopped at the missing relative-support interaction"
+  },
+  {
+   "source_id": "UP-T14",
+   "kind": "row",
+   "refs": [
+    "observations.json AP rows of the free fractional-charge searches"
+   ],
+   "note": "zero yield on CU-P11 (empty support); a named search's number is not evaluated (absent exposures)"
+  },
+  {
+   "source_id": "UP-O1",
+   "kind": "target",
+   "refs": [
+    "UP-O1-PERSIST",
+    "UP-O1-CIRCLE",
+    "UP-O1-ADD",
+    "III-09-THIRDS",
+    "UP-T07-PERSIST"
+   ]
+  },
+  {
+   "source_id": "UP-O2",
+   "kind": "target",
+   "refs": [
+    "UP-E1",
+    "UP-E1-FE",
+    "UP-E1-RS",
+    "UP-T03",
+    "UP-O2-WHOLES"
+   ]
+  },
+  {
+   "source_id": "UP-O3",
+   "kind": "target",
+   "refs": [
+    "UP-T05",
+    "UP-T05-READ",
+    "UP-O3-EL"
+   ]
+  },
+  {
+   "source_id": "UP-O4",
+   "kind": "target",
+   "refs": [
+    "UP-T02",
+    "UP-T10",
+    "UP-E2"
+   ]
+  },
+  {
+   "source_id": "UP-O5",
+   "kind": "target",
+   "refs": [
+    "UP-T09",
+    "III-15-OWNERS",
+    "III-W2",
+    "UP-T11",
+    "UP-T13",
+    "III-16b-LABEL"
+   ]
+  },
+  {
+   "source_id": "UP-O6",
+   "kind": "target",
+   "refs": [
+    "III-09-IN-SUM",
+    "III-10-RELEASE",
+    "III-10-MOTION",
+    "III-10-WORK",
+    "III-11-WORK"
+   ]
+  },
+  {
+   "source_id": "UP-O7",
+   "kind": "target",
+   "refs": [
+    "UP-O7",
+    "UP-T03",
+    "III-09-PROBE",
+    "UP-O7-LEAST",
+    "UP-V1-LEAST"
+   ]
+  },
+  {
+   "source_id": "UP-O8",
+   "kind": "target",
+   "refs": [
+    "UP-T01",
+    "III-33-LINES",
+    "UP-T04",
+    "UP-T13"
+   ]
+  },
+  {
+   "source_id": "UP-E1",
+   "kind": "target",
+   "refs": [
+    "UP-E1",
+    "UP-E1-FE",
+    "UP-E1-RS"
+   ]
+  },
+  {
+   "source_id": "UP-E2",
+   "kind": "target",
+   "refs": [
+    "UP-E2",
+    "UP-E2-256",
+    "UP-T10"
+   ]
+  },
+  {
+   "source_id": "UP-V1",
+   "kind": "target",
+   "refs": [
+    "UP-V1",
+    "UP-T02",
+    "UP-O1-ADD",
+    "UP-V1-LEAST",
+    "III-15-SPECTATOR",
+    "III-10-MOTION",
+    "III-09-IN-SUM"
+   ]
+  },
+  {
+   "source_id": "UP-V2",
+   "kind": "target",
+   "refs": [
+    "UP-V2",
+    "III-22-CHOICE",
+    "III-32"
+   ]
+  },
+  {
+   "source_id": "III-21",
+   "kind": "target",
+   "refs": [
+    "UP-T01",
+    "III-21-READBACK",
+    "III-21-CMP",
+    "III-21-NEUTRAL",
+    "III-21-MULTIPLET"
+   ],
+   "note": "the evidence census: observations.json edition 1; numerical reductions from primary data are QS-10B's"
+  },
+  {
+   "source_id": "III-01",
+   "kind": "target",
+   "refs": [
+    "UP-T09"
+   ],
+   "note": "the program of section III-18 is rerun as numeric.json; the adapter is the Core types"
+  },
+  {
+   "source_id": "III-09",
+   "kind": "target",
+   "refs": [
+    "III-09-THIRDS",
+    "UP-O1-CIRCLE",
+    "UP-O7-LEAST",
+    "III-09-FAMILY",
+    "III-09-PROBE",
+    "III-09-FL",
+    "III-09-SP",
+    "III-09-COL",
+    "III-09-IN-OWN",
+    "III-09-IN-CENTRE",
+    "III-09-IN-SUM"
+   ],
+   "note": "stop: allocation of the rest energy among the stores (no ownership map)"
+  },
+  {
+   "source_id": "III-10",
+   "kind": "target",
+   "refs": [
+    "III-10-TIDAL",
+    "III-10-CHANGED",
+    "III-10-PASSIVE",
+    "III-10-TILT",
+    "III-10-WORK",
+    "III-10-STROKE",
+    "III-10-MOTION",
+    "III-10-RELEASE",
+    "III-10-DELTA",
+    "III-10-VELOCITY"
+   ],
+   "note": "stop: lambda_G and ownership; general relativity's A2 and A6 (comparison): the burden is on that premise, lambda_G = 0, which no conservation argument supplies"
+  },
+  {
+   "source_id": "III-11",
+   "kind": "target",
+   "refs": [
+    "UP-T07-SPLIT",
+    "UP-T07-PERSIST",
+    "UP-T07-NEUTRAL",
+    "III-11-SIGNS",
+    "III-11-PULSE",
+    "III-11-WORK"
+   ],
+   "note": "stop: no modal sampling profile in the supplied receiver"
+  },
+  {
+   "source_id": "III-12",
+   "kind": "target",
+   "refs": [
+    "UP-T08-FREE",
+    "UP-T08-EL",
+    "III-29-EL"
+   ],
+   "note": "stop: no derived U_bind(R, ...)"
+  },
+  {
+   "source_id": "III-13",
+   "kind": "target",
+   "refs": [
+    "III-13-FL",
+    "III-13-PORT",
+    "III-13-PORT-NUM",
+    "UP-T09",
+    "III-W2"
+   ],
+   "note": "stop: no two-particle coupling and no charge-changing electric map; the receipts T_e,max = 0.781249 MeV and E_nu^th = 1.805732 MeV are rows on IMPORT evaluations (numeric.json)"
+  },
+  {
+   "source_id": "III-14",
+   "kind": "target",
+   "refs": [
+    "UP-T02",
+    "UP-T10",
+    "III-14-SP",
+    "III-14-RANGE",
+    "UP-E2"
+   ],
+   "note": "stop: the colour, flavour, inertia and coupling admissions (D4, D5, D15)"
+  },
+  {
+   "source_id": "III-15",
+   "kind": "target",
+   "refs": [
+    "III-15-CE",
+    "III-15-OWNERS",
+    "III-15-SPECTATOR"
+   ],
+   "note": "stop: an event that changes an up share"
+  },
+  {
+   "source_id": "III-16a",
+   "kind": "target",
+   "refs": [
+    "III-16a-ELEC",
+    "III-16a-BAL",
+    "III-W2"
+   ],
+   "note": "stop: U_bind and the two-to-one map; the receipt E_gamma = 2.223682 MeV is a row on IMPORT evaluations (numeric.json)"
+  },
+  {
+   "source_id": "III-16b",
+   "kind": "target",
+   "refs": [
+    "III-16b-LABEL",
+    "UP-T09"
+   ],
+   "note": "stop: the charge-changing map and the one-to-three map"
+  },
+  {
+   "source_id": "III-17",
+   "kind": "target",
+   "refs": [
+    "III-17-CAP",
+    "UP-T13"
+   ],
+   "note": "stop: the supports (intrinsic event maps)"
+  },
+  {
+   "source_id": "III-18",
+   "kind": "target",
+   "refs": [
+    "III-09-THIRDS",
+    "III-11-PULSE",
+    "III-15-OWNERS"
+   ],
+   "note": "the 414 checks rerun in numeric.json"
+  },
+  {
+   "source_id": "III-19",
+   "kind": "target",
+   "refs": [
+    "UP-T11",
+    "III-19-SP",
+    "III-W2"
+   ],
+   "note": "stop: dynamics; the proposed spin-sector anchor (UNTRACED) goes to the author and nothing rests on it; the pi+ p kinematics table is a row on IMPORT evaluations (numeric.json)"
+  },
+  {
+   "source_id": "III-20",
+   "kind": "target",
+   "refs": [
+    "III-20-SCALAR",
+    "UP-T12",
+    "III-15-CE",
+    "III-W2"
+   ],
+   "note": "stop: trigger, daughter map, branch fractions; p = 29.792141 MeV/c and lambda = rp = 3.841278e7 /s are rows on IMPORT evaluations (numeric.json)"
+  },
+  {
+   "source_id": "III-22",
+   "kind": "target",
+   "refs": [
+    "UP-T05",
+    "UP-T05-READ",
+    "III-22-CHOICE",
+    "III-22-SPIN",
+    "III-22-FAMILY",
+    "UP-O7",
+    "III-22-SP",
+    "III-22-COL"
+   ],
+   "note": "stop: laboratory-to-mode registration and I-orth (4)"
+  },
+  {
+   "source_id": "III-28",
+   "kind": "target",
+   "refs": [
+    "III-10-RELEASE",
+    "UP-T05-READ",
+    "III-11-SIGNS"
+   ],
+   "note": "deciding observation: antihydrogen against hydrogen in one apparatus"
+  },
+  {
+   "source_id": "III-29",
+   "kind": "target",
+   "refs": [
+    "III-29-EL",
+    "III-29-COL",
+    "III-29-SELF",
+    "III-13-OVERLAP"
+   ],
+   "note": "stop: binding as in III-12"
+  },
+  {
+   "source_id": "III-30",
+   "kind": "target",
+   "refs": [
+    "UP-T10",
+    "III-30-BIJ",
+    "III-15-CE"
+   ],
+   "note": "stop: intrinsic branches that change a share"
+  },
+  {
+   "source_id": "III-31",
+   "kind": "target",
+   "refs": [
+    "III-31-COUNT",
+    "UP-T11"
+   ],
+   "note": "uncovered observable: p pbar annihilation at rest"
+  },
+  {
+   "source_id": "III-32",
+   "kind": "target",
+   "refs": [
+    "UP-T13",
+    "III-32",
+    "UP-T12"
+   ],
+   "note": "stop: equal survival of the reversed pair is not supplied"
+  },
+  {
+   "source_id": "III-33",
+   "kind": "target",
+   "refs": [
+    "UP-T01",
+    "III-33-LINES",
+    "UP-T04",
+    "UP-T13",
+    "UP-V1",
+    "UP-V2"
+   ]
+  },
+  {
+   "source_id": "III-up D1",
+   "kind": "stop",
+   "refs": [],
+   "note": "CU-P11 (atom CU_P11, UNTRACED); claims UP-T02, UP-T10"
+  },
+  {
+   "source_id": "III-up D2",
+   "kind": "stop",
+   "refs": [],
+   "note": "R: the laboratory-to-mode registration; claims III-09-PROBE, UP-T03, UP-O7, UP-V1"
+  },
+  {
+   "source_id": "III-up D3",
+   "kind": "stop",
+   "refs": [],
+   "note": "R: the joint preparation map I-orth (4); UP-N1 (atom UP_N1); claims UP-O7, UP-V1"
+  },
+  {
+   "source_id": "III-up D4",
+   "kind": "stop",
+   "refs": [],
+   "note": "R: the colour whole-packet closing; claim III-22-CHOICE is conditional on CC-P05"
+  },
+  {
+   "source_id": "III-up D5",
+   "kind": "stop",
+   "refs": [],
+   "note": "R: G_F and the species identification P4; claims III-13-FL, III-30-BIJ"
+  },
+  {
+   "source_id": "III-up D6",
+   "kind": "stop",
+   "refs": [],
+   "note": "R: the ownership map; claims III-09-IN-SUM, III-10-RELEASE"
+  },
+  {
+   "source_id": "III-up D7",
+   "kind": "stop",
+   "refs": [],
+   "note": "R: U_bind(R, ...); claims UP-T08-FREE, III-16a-ELEC"
+  },
+  {
+   "source_id": "III-up D8",
+   "kind": "stop",
+   "refs": [],
+   "note": "R: the charge-changing electric map and weak source coupling; claims UP-T09, III-16b-LABEL"
+  },
+  {
+   "source_id": "III-up D9",
+   "kind": "stop",
+   "refs": [],
+   "note": "R: the opportunity distribution and daughter map; claim UP-T12"
+  },
+  {
+   "source_id": "III-up D10",
+   "kind": "stop",
+   "refs": [],
+   "note": "R: a signed whole-state readout preserved by every admitted event; claim III-33-LINES"
+  },
+  {
+   "source_id": "III-up D11",
+   "kind": "stop",
+   "refs": [],
+   "note": "UP-N2 (atom UP_N2, UNTRACED); claim III-15-CE"
+  },
+  {
+   "source_id": "III-up D12",
+   "kind": "stop",
+   "refs": [],
+   "note": "the value of lambda_G and OP-G2, OP-G3, OP-G5 (held); claims III-10-DELTA, III-10-RELEASE"
+  },
+  {
+   "source_id": "III-up D13",
+   "kind": "stop",
+   "refs": [],
+   "note": "the primary evidence: observations.json edition 1 (the III-pat bundle now on file); reductions in QS-10B"
+  },
+  {
+   "source_id": "III-up D14",
+   "kind": "stop",
+   "refs": [],
+   "note": "R: a modal and sense-resolving readout of a tagged neutral meson; claim III-29-SELF"
+  },
+  {
+   "source_id": "III-up D15",
+   "kind": "stop",
+   "refs": [],
+   "note": "R: the complete-packet admission on inertia, GC and EC; III-14 table"
+  },
+  {
+   "source_id": "OPL-0006",
+   "kind": "hint",
+   "refs": [],
+   "note": "the author's Collapse setup (msg_714), quoted in every event target's source; atoms I03_TIME, I03_MAPS state it at their label"
+  },
+  {
+   "source_id": "OPL-0108",
+   "kind": "hint",
+   "refs": [],
+   "note": "the proton setup (msg_112)"
+  },
+  {
+   "source_id": "OPL-0109",
+   "kind": "hint",
+   "refs": [],
+   "note": "the colour question (msg_113)"
+  },
+  {
+   "source_id": "OPL-0110",
+   "kind": "hint",
+   "refs": [],
+   "note": "charge cancellation (msg_114)"
+  },
+  {
+   "source_id": "OPL-0021",
+   "kind": "hint",
+   "refs": [],
+   "note": "decoupling (msg_660)"
+  },
+  {
+   "source_id": "OPL-0025",
+   "kind": "hint",
+   "refs": [],
+   "note": "the weak force (msg_660)"
+  },
+  {
+   "source_id": "Electric P1-P6",
+   "kind": "condition",
+   "refs": [],
+   "note": "atoms EL_P1 to EL_P6"
+  },
+  {
+   "source_id": "CU-P11",
+   "kind": "condition",
+   "refs": [],
+   "note": "atom CU_P11"
+  },
+  {
+   "source_id": "CU-P02/CU-P13",
+   "kind": "condition",
+   "refs": [],
+   "note": "atom CU_P02_P13"
+  },
+  {
+   "source_id": "CC-P01-P05",
+   "kind": "condition",
+   "refs": [],
+   "note": "atoms CC_P01 to CC_P05"
+  },
+  {
+   "source_id": "Flavour P1-P6",
+   "kind": "condition",
+   "refs": [],
+   "note": "atoms FL_P1 to FL_P6"
+  },
+  {
+   "source_id": "Spin A1-A3, M1, C-LIFT, C-DOMAIN, CAL",
+   "kind": "condition",
+   "refs": [],
+   "note": "atoms SP_A1, SP_A2, SP_A3, SP_M1, C_LIFT, C_DOMAIN, SP_CAL"
+  },
+  {
+   "source_id": "IP1-IP4 and the IP3 clock",
+   "kind": "condition",
+   "refs": [],
+   "note": "atoms IP1, IP2, IP3_coupling, IP4, IP3_clock"
+  },
+  {
+   "source_id": "GP2-GP6 and GP1's interpretation",
+   "kind": "condition",
+   "refs": [],
+   "note": "atoms GP2 to GP6, GP1_interpretation"
+  },
+  {
+   "source_id": "EQP1-EQP6 and canonical evolution",
+   "kind": "condition",
+   "refs": [],
+   "note": "atoms EQP1 to EQP6, EC_canonical"
+  },
+  {
+   "source_id": "AS-P03-P09, AS-P11, AS-P02",
+   "kind": "condition",
+   "refs": [],
+   "note": "atoms AS_P03 to AS_P09, AS_P11_modes, AS_P11_partner, AS_P02"
+  },
+  {
+   "source_id": "BNC-E01",
+   "kind": "condition",
+   "refs": [],
+   "note": "atoms BNC_E01_charges (OBSERVED as reported), BNC_E01_class (IMPORT); rows ROSTER-*"
+  },
+  {
+   "source_id": "BN-E15",
+   "kind": "comparison",
+   "refs": [],
+   "note": "atom BN_E15 (IMPORT, comparison only); Evidence.Comparison"
+  },
+  {
+   "source_id": "BN-P05 with L2, OPL-0102",
+   "kind": "condition",
+   "refs": [],
+   "note": "atoms BN_P05, OPL_0102"
+  },
+  {
+   "source_id": "BN-E03 searches and bounds",
+   "kind": "row",
+   "refs": [],
+   "note": "observations.json AP rows and PDG2026-searches rows"
+  },
+  {
+   "source_id": "I03-TIME, I03-SPACE, OPL-0005, OPL-0007",
+   "kind": "condition",
+   "refs": [],
+   "note": "atoms I03_TIME, I03_MAPS, I03_identity (OPL-0007's identity on unaffected inputs)"
+  },
+  {
+   "source_id": "COL-P08-P16, the CE worked preparation",
+   "kind": "condition",
+   "refs": [],
+   "note": "atom CE_worked"
+  },
+  {
+   "source_id": "OPL-0003/0004",
+   "kind": "condition",
+   "refs": [],
+   "note": "atoms OPL_0003, OPL_0004"
+  },
+  {
+   "source_id": "DY T3",
+   "kind": "condition",
+   "refs": [],
+   "note": "atom DY_T3"
+  },
+  {
+   "source_id": "RP premise 2; RP premises 3 and 5",
+   "kind": "condition",
+   "refs": [],
+   "note": "atoms RP_P2, RP_P3, RP_P5 (held by the author)"
+  },
+  {
+   "source_id": "WM ownership and MS-P3",
+   "kind": "condition",
+   "refs": [],
+   "note": "atoms WM_ownership, MS_P3"
+  },
+  {
+   "source_id": "Quoted rest energies, lifetimes, release and binding values (HD, DY)",
+   "kind": "row",
+   "refs": [],
+   "note": "IMPORT evaluations; numeric.json; claim III-31-COUNT"
+  },
+  {
+   "source_id": "UP-N1",
+   "kind": "condition",
+   "refs": [],
+   "note": "atom UP_N1"
+  },
+  {
+   "source_id": "UP-N2",
+   "kind": "condition",
+   "refs": [],
+   "note": "atom UP_N2"
+  },
+  {
+   "source_id": "law: persistence of J_n, E_n",
+   "kind": "target",
+   "refs": [
+    "UP-O1-PERSIST",
+    "UP-T07-PERSIST"
+   ]
+  },
+  {
+   "source_id": "law: the Fourier readout (UP-E1)",
+   "kind": "target",
+   "refs": [
+    "UP-E1"
+   ]
+  },
+  {
+   "source_id": "law: least-energy placement and share families",
+   "kind": "target",
+   "refs": [
+    "UP-O7-LEAST",
+    "III-09-FAMILY"
+   ]
+  },
+  {
+   "source_id": "law: (UP-E2)",
+   "kind": "target",
+   "refs": [
+    "UP-E2"
+   ]
+  },
+  {
+   "source_id": "law: CU-P11",
+   "kind": "target",
+   "refs": [
+    "UP-T02"
+   ]
+  },
+  {
+   "source_id": "law: C and C^2 = 1",
+   "kind": "target",
+   "refs": [
+    "UP-T05"
+   ]
+  },
+  {
+   "source_id": "law: the physical antiparticle as C",
+   "kind": "target",
+   "refs": [
+    "III-32"
+   ]
+  },
+  {
+   "source_id": "law: OPL-0240",
+   "kind": "target",
+   "refs": [
+    "UP-T09"
+   ]
+  },
+  {
+   "source_id": "law: closed energy and momentum",
+   "kind": "target",
+   "refs": [
+    "UP-T13"
+   ]
+  },
+  {
+   "source_id": "law: OPL-0102",
+   "kind": "target",
+   "refs": [
+    "UP-T13"
+   ]
+  },
+  {
+   "source_id": "law: S(u) = exp(-rpu)",
+   "kind": "target",
+   "refs": [
+    "UP-T12"
+   ]
+  },
+  {
+   "source_id": "law: monopole universality and delta a",
+   "kind": "target",
+   "refs": [
+    "III-10-RELEASE",
+    "III-10-DELTA"
+   ]
+  },
+  {
+   "source_id": "law: (W2)",
+   "kind": "target",
+   "refs": [
+    "III-W2"
+   ]
+  },
+  {
+   "source_id": "law: UP-N1 and UP-N2",
+   "kind": "target",
+   "refs": [
+    "III-09-FL",
+    "III-15-CE"
+   ]
+  },
+  {
+   "source_id": "law: the proposed spin-sector anchor",
+   "kind": "explanation",
+   "refs": [],
+   "note": "IMPORT comparison only or UNTRACED with nothing resting on it; criterion 2"
+  },
+  {
+   "source_id": "law: comparison premises",
+   "kind": "explanation",
+   "refs": [],
+   "note": "IMPORT comparison only or UNTRACED with nothing resting on it; criterion 2"
+  },
+  {
+   "source_id": "code EL",
+   "kind": "condition",
+   "refs": [],
+   "note": "atoms of code EL in claims.json atoms"
+  },
+  {
+   "source_id": "code CO",
+   "kind": "condition",
+   "refs": [],
+   "note": "atoms of code CO in claims.json atoms"
+  },
+  {
+   "source_id": "code FL",
+   "kind": "condition",
+   "refs": [],
+   "note": "atoms of code FL in claims.json atoms"
+  },
+  {
+   "source_id": "code SP",
+   "kind": "condition",
+   "refs": [],
+   "note": "atoms of code SP in claims.json atoms"
+  },
+  {
+   "source_id": "code IN",
+   "kind": "condition",
+   "refs": [],
+   "note": "atoms of code IN in claims.json atoms"
+  },
+  {
+   "source_id": "code GC",
+   "kind": "condition",
+   "refs": [],
+   "note": "atoms of code GC in claims.json atoms"
+  },
+  {
+   "source_id": "code EC",
+   "kind": "condition",
+   "refs": [],
+   "note": "atoms of code EC in claims.json atoms"
+  },
+  {
+   "source_id": "code TAB",
+   "kind": "condition",
+   "refs": [],
+   "note": "atoms of code TAB in claims.json atoms"
+  },
+  {
+   "source_id": "code UP",
+   "kind": "condition",
+   "refs": [],
+   "note": "atoms of code UP in claims.json atoms"
+  },
+  {
+   "source_id": "code REV",
+   "kind": "condition",
+   "refs": [],
+   "note": "atoms of code REV in claims.json atoms"
+  },
+  {
+   "source_id": "code EV",
+   "kind": "condition",
+   "refs": [],
+   "note": "atoms of code EV in claims.json atoms"
+  },
+  {
+   "source_id": "code HIST",
+   "kind": "condition",
+   "refs": [],
+   "note": "atoms of code HIST in claims.json atoms"
+  },
+  {
+   "source_id": "code ROW",
+   "kind": "condition",
+   "refs": [],
+   "note": "atoms of code ROW in claims.json atoms"
+  },
+  {
+   "source_id": "code COND",
+   "kind": "condition",
+   "refs": [],
+   "note": "COND conditions are carried by name in each claim's conditions field and in the target docstrings; they add no mathematical content, so no atom"
+  }
+ ]
+}

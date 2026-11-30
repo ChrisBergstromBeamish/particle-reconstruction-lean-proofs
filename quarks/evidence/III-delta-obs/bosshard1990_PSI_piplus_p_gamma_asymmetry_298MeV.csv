@@ -1,0 +1,9 @@
+# source: A. Bosshard et al., Phys. Rev. Lett. 64 (1990) 2619; HEPData ins303404 Table 2 (reaction PI+ P --> PI+ P GAMMA, polarized target; POL(NAME=ANALYSING POWER) against photon energy E(P=5) [MEV]). Data abstract: 'Numerical values supplied by A Bosshard.'
+T_pi_MeV,E_gamma_MeV,analysing_power,uncertainty
+298.0,27.5,0.21,0.13
+298.0,42.5,-0.09,0.13
+298.0,57.5,-0.24,0.14
+298.0,72.5,-0.39,0.17
+298.0,87.5,-0.78,0.21
+298.0,102.5,-0.86,0.22
+298.0,117.5,-1.11,0.44

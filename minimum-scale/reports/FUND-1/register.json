@@ -1,0 +1,250 @@
+{
+  "unit": "FUND-1",
+  "edition": 1,
+  "date": "2026-11-30",
+  "author_setup": [
+    {
+      "id": "msg_75 (first passage)",
+      "date": "2026-11-13",
+      "label": "HINT",
+      "words": "It's not going to be derived. Instead, it will be anchored on observations and it can be used to help contruct Geometry, Granularity and Collapse.",
+      "ruling_id": null
+    },
+    {
+      "id": "msg_75",
+      "date": "2026-11-13",
+      "label": "HINT",
+      "words": "It should also be noted that all derivations need to be anchored to an anchanor. Otherwise, we get into an infinite derivation loop.",
+      "ruling_id": null
+    },
+    {
+      "id": "msg_876",
+      "date": "2026-11-30",
+      "label": "HINT",
+      "words": "Sure, but I think we need to explain this anchors are anchors, not proofs\nLet's explain why all proofs and derivations needs to fundamentally rest on an observed quantity. Let's prove that these are fundamental quantities.",
+      "ruling_id": null
+    },
+    {
+      "id": "msg_876 (second passage)",
+      "date": "2026-11-30",
+      "label": "HINT",
+      "words": "internal waves at C are allowed by every observation on file, but not forced;\nWe can also prove that some things cannot be force, and this is one of them.",
+      "ruling_id": null
+    },
+    {
+      "id": "msg_864",
+      "date": "2026-11-30",
+      "label": "HINT",
+      "words": "Any measurement is reall relative. There's nothing fundamental about what small is.",
+      "ruling_id": null
+    },
+    {
+      "id": "msg_872",
+      "date": "2026-11-30",
+      "label": "HINT",
+      "words": "C can be the units that all speed is expressed as. It defines speed as a measure between \"stopped\" and \"the fastest possible speed\".",
+      "ruling_id": null
+    },
+    {
+      "id": "msg_860",
+      "date": "2026-11-30",
+      "label": "HINT",
+      "words": "My intuition is that the wave is vibrating at a speed of C, but this is just a guess.",
+      "ruling_id": null
+    },
+    {
+      "id": "msg_874",
+      "date": "2026-11-30",
+      "decision": true,
+      "note": "The words field is the brief's instruction line recording the decision. The brief states the decision itself as: the Planck anchor is labelled OBSERVED, used as the anchor.",
+      "words": "So: label the Planck anchor \"OBSERVED, used as the anchor\" wherever it appears.",
+      "ruling_id": null
+    }
+  ],
+  "setup": "One observer, fixed external reference units, seven individually indexed free Forms. For the empirical comparison use the specified edition of the entire agreement predicate. This unit compares numerical configurations and uses no event map.",
+  "premises": [
+    {
+      "id": "WF",
+      "label": "DERIVED",
+      "reference": "Mathlib.Order.WellFounded, reaches_underived and derivation_terminates",
+      "statement": "For any prerequisite relation, accessibility of a starting point suffices for a reachable leaf. Well-foundedness applies to each starting point. No bound on branching or depth is assumed."
+    },
+    {
+      "id": "SOUND",
+      "label": "DERIVED",
+      "reference": "dimensional_derivation_has_anchor",
+      "statement": "At every agreeing point each non-leaf follows from its actual immediate prerequisites. The terminal conclusion entails its stated dimensional value. These are the explicit mathematical hypotheses defining the sound derivations covered here: hypotheses of the theorem, not a derived physical statement."
+    },
+    {
+      "id": "UNIT",
+      "label": "DERIVED",
+      "reference": "MinimumScale.Units.Triple, Triple.Agrees, classify, scale_orbit, unfixed_length, three_anchors",
+      "statement": "Positive L,T,E in a single fixed system of external reference units. The forward coordinates are s=ET, C=L/T, y=fU. Every free multiplier is positive and f is known. The objects of uniqueness are the base units."
+    },
+    {
+      "id": "RATIO",
+      "label": "DERIVED",
+      "reference": "Ratio, Ratio.read, AgreesRatios, ratios_force_iff_constant",
+      "statement": "Numerator and denominator acquire the same positive multiplier. Cancellation proves invariance. A zero denominator yields none at both points. The allowed subset of the joint ratio vector is arbitrary, including correlated constraints and infinite families. Non-forcing uses an agreeing point."
+    },
+    {
+      "id": "KINDS",
+      "label": "HINT",
+      "reference": "The author's rule 7 of 12 November 2026 (PHYSICS_RULES.md; PREMISE_RULE.md item 1). Explicit hypothesis `kinds` of distinguishing_input_is_observation; the README step to an observation.",
+      "statement": "Scope premise of the step from a distinguishing input to an observation: every underived input of a physical derivation is mathematics, one of the selected Forms, or an observation. Mathematics, the Forms and every ratio reading keep their truth under the rescaling (proved), so the distinguishing input is an observation whose reading changes under the rescaling. A number assigned to a unit by convention is none of these kinds."
+    },
+    {
+      "id": "FORMS",
+      "label": "UNTRACED",
+      "reference": "MIN-1 Forms.dispersion_iff and shape_symmetry, SPEED-1 Mode.domain, Mode.factor and Dispersion. Q P1–P4, CC-P01/02, flavour P1–P3, spin A1–A3, IP1/2/4, GP2–4, EQP2.",
+      "statement": "The seven selected free mode equations are ω²=v²λ/r² at the same index, clock, seam and dimensionless shape. The frozen gravity factor is positive. Spin has the effective ruler C/Ω on the common-speed branch. SIZE-S is the identification with a physical spin radius."
+    },
+    {
+      "id": "AMPL",
+      "label": "UNTRACED",
+      "reference": "MIN-1 MS.Packet.Q and MS.Packet.E in Pairing.lean, Forms.amplitude_symmetry, Patterns.Analysis.Colour.no_least_action",
+      "statement": "For a registered free mode in the action-normalized basis, b carries action |b|² and its wave carries energy ω|b|². The quadratic scaling of these expressions is DERIVED algebra. Treating an actual mode as this b is a physical identification. FUND-1 never sums modes across spaces."
+    },
+    {
+      "id": "TURN",
+      "label": "UNTRACED",
+      "reference": "MIN-1 Action.trip_scale, TRIP-1 TripPhase and MIN-1 Action.calibrated_packet",
+      "statement": "The mathematical turn predicate uses 2πJ/s. Identifying the routes, phase, unit and J with a physical complete packet requires the corresponding registered cycle. FUND-1 transports the predicate on the same routes."
+    },
+    {
+      "id": "PLANCK",
+      "label": "OBSERVED, used as the anchor (msg_874; the author's 7 November 2026 standing ruling). Value: OBSERVED (Millikan 1913, 1916) with the HIST-RED reductions IMPORT and the HIST-STEP identification UNTRACED; the SI value is IMPORT (SI definition of h). The agreed appendices file CAL as IMPORT (II-collapse) and the identification s*=ℏ as UNTRACED (II-granularity OPL-0381).",
+      "reference": "Author's decision msg_874, 30 November 2026. MIN-1 Units.millikan_inverse, millikan_training, millikan_action. Millikan 1913 Table XX and 1916 sodium and lithium series.",
+      "statement": "Planck's action ℏ is OBSERVED, used as the anchor. It fixes the action scale. Identifying a particular sector or electric reading with this anchor takes its separately named calibration."
+    },
+    {
+      "id": "C-UNIT",
+      "label": "HINT",
+      "reference": "msg_872, 30 November 2026, exact words in author_setup",
+      "statement": "The author's choice of C as speed unit. The proof ranges over every C>0."
+    },
+    {
+      "id": "SPEED-HINT",
+      "label": "HINT",
+      "reference": "msg_860 and msg_876, 30 November 2026, exact words in author_setup",
+      "statement": "Common internal speed C is the tested hypothesis. One agreeing solution uses it. The negative forcing result follows from two agreeing solutions."
+    },
+    {
+      "id": "VIB",
+      "label": "UNTRACED",
+      "reference": "MIN-1 Units.Reading.value, reading_inverse and indexed_vibration, FUND-1 Registered and indexed_registration",
+      "statement": "Identification of a physical radius, period or pure-mode energy with the indexed reading and known positive factor. Period and pure-mode energy factors use the registered ruler and clock, the given dispersion and v=C. Known action n s and wave energy ownership enter the energy factor. An identified y would be OBSERVED with its own instrument provenance."
+    },
+    {
+      "id": "ROSTER",
+      "label": "OBSERVED",
+      "reference": "quarks/reports/observations.json edition 1, ROSTER and SPIN rows, Evidence.Row.edition1",
+      "statement": "41 whole charge readings and five reported spins at the source's frozen scope. Each resolved charge and spin predicate is preserved separately."
+    },
+    {
+      "id": "HIST-RAW",
+      "label": "OBSERVED",
+      "reference": "III-pat/evidence bundle, primary_calibrations.md, 29 November 2026. Millikan 1913 and 1916, Cavendish 1798, as transcribed in Patterns.Finite.Historical.",
+      "statement": "Instrument readings underlying the three historical rows. A reduced value retains the label of its reduction."
+    },
+    {
+      "id": "HIST-RED",
+      "label": "IMPORT",
+      "reference": "Historical CU-P01/P12 drag and slip, CU-P02/P13 stopping work and historical units. Cavendish apparatus and inverse-square torsion reduction OPL-0286. III-patterns T389–391 and T441–471.",
+      "statement": "The three frozen historical rows use the published reductions, including the log scaling conventions. The external torsion inverse is a comparison input to these rows, with its overlap normalization left to OP-G1."
+    },
+    {
+      "id": "HIST-STEP",
+      "label": "UNTRACED",
+      "reference": "III-patterns T389, T441–443, electric P5, reports/pilot/P/tables/Constants.json",
+      "statement": "Identification of the measured oil-drop spacing with the primitive κQ sQ. Pairing oil and voltage can fix this electric action coordinate on that identification."
+    },
+    {
+      "id": "WINDOWS",
+      "label": "IMPORT",
+      "reference": "quarks/reports/observations.json WINDOWS, Evidence.Row.mesonWindow, III-patterns §2.3, MX-P05",
+      "statement": "The four evaluated intervals in rad/ns and the gap-times-spacing forward reading. They enter as constraints on this edition's domain. No evaluated window is used as a dimensional anchor."
+    },
+    {
+      "id": "MAPS",
+      "label": "UNTRACED",
+      "reference": "Evidence.Agrees, InternalWaveSpeed.CommonSpeed, Identification.lean and OnFile.lean. MX-P06, same internal reference and roster readouts.",
+      "statement": "Physical identifications of the carried flavour clock, electric mode shares and spin degrees with the ledger's rows. Edition 1 has no tagged rest-energy value. The partner proof also retains ownership, store energy, binding and gap indices."
+    },
+    {
+      "id": "CAND",
+      "label": "UNTRACED",
+      "reference": "III-patterns T506–T512 and reports/pilot/P/tables/Constants.json, named per row. Pilot.Fixes.Constants.<key>_by_candidates, Pilot.Split.P5.constants.",
+      "statement": "The seven Forms and stated instrument/preparation registrations turn the 24 candidate observations into forward rows. The tide row also uses the external-moment subtraction on the distributed clock-energy premise. Readings and preparation data are explicit hypotheses of the inverses."
+    },
+    {
+      "id": "IP3",
+      "label": "IMPORT",
+      "reference": "Inertia §M and T510 / I475, OPL-0195. InternalWaveSpeed.SpeedUnit.clock_speed_inverse.",
+      "statement": "Local special relativity supplies q²=1−V²/C² on the regular moving-clock branch. Used to interpret the T510 clock candidate."
+    },
+    {
+      "id": "IP3-ENERGY",
+      "label": "UNTRACED",
+      "reference": "SPEED-2 register IP3-COUPLING, Inertia §M (2), WM MS-P4.",
+      "statement": "Hq=E for the tagged energy carried by the centre clock. The comparison statement about finite positive-rest-energy speeds uses this coupling with IP3."
+    },
+    {
+      "id": "RP2",
+      "label": "IMPORT",
+      "reference": "RP premise 2 / OPL-0010. SPEED-2 register RP2 and GR-LOCAL.",
+      "statement": "Matches the independently timed optical c to the clock-comparison C. It enters only the physical optical comparison."
+    },
+    {
+      "id": "ECAN",
+      "label": "IMPORT",
+      "reference": "T512 / E474, EQP4 and Ecan, Constants.json candidate cE_force.",
+      "statement": "The classical stationary-action force interpretation enters the proposed signed force measurement for g."
+    },
+    {
+      "id": "GR-LOCAL",
+      "label": "IMPORT",
+      "reference": "SPEED-1 and SPEED-2 Appendix C",
+      "statement": "The GR comparison premise is one locally invariant optical speed in local inertial frames. An internal mode's phase speed is the separate quantity ωr/g. No FUND-1 theorem assumes a cross-frame horizon identification."
+    }
+  ],
+  "anchors": [
+    {
+      "id": "PLANCK",
+      "status": "OBSERVED, used as the anchor",
+      "quantity": "ℏ in action units",
+      "forward": "s=E T. For the historical electric route Δ=κQ sQ and S=600π/κQ.",
+      "inverse": "κQ=600π/S, sQ=Δ S/(600π) in the stated historical units. The observed action unit fixes E T. Identification with the electric primitive is HIST-STEP.",
+      "uncertainty": "MIN-1, 57 training drops and sodium: 1.04587872 ± 0.00568 in units of 10⁻²⁷ erg s on the named apparatus reductions. The modern SI assignment h/(2π) uses an exact SI defining number.",
+      "remaining": "Arbitrary positive L and T at fixed E T. Even giving C leaves every d>0 in the joint length/time orbit.",
+      "separate_test": "Reserved drop 58 and the independent lithium series. MIN-1 gives the published-charge comparison and the training calculation separately.",
+      "sources": [
+        "https://doi.org/10.1103/PhysRev.2.109",
+        "https://doi.org/10.1103/PhysRev.7.355",
+        "minimum-scale/reports/sources_found.md"
+      ]
+    },
+    {
+      "id": "C-UNIT",
+      "status": "HINT",
+      "quantity": "C>0 in length/time",
+      "forward": "C=L/T. At T510, q²=1−V²/C² on IP3.",
+      "inverse": "Set L/T by an externally registered speed. On the IP3 candidate, C=|V|/√(1−q²), V≠0, 0<q<1.",
+      "uncertainty": "No T510 numerical reading is supplied. For small errors δlog C=δlog|V|+q δq/(1−q²), retaining covariance.",
+      "remaining": "At fixed C and action, d scales both L and T and divides E.",
+      "separate_test": "Second speed and clock ratio in the same registration. An independent optical transit tests RP premise 2."
+    },
+    {
+      "id": "VIB",
+      "status": "Conditional registration, no tagged measurement supplied",
+      "quantity": "One positive measured length, period or pure-mode energy y with known positive f",
+      "forward": "y=fL, y=fT or y=fE. On the identified pure mode f=2π/g for period and n g for energy, g>0.",
+      "inverse": "L=y/f, Cy/f or fsC/y, respectively. T=L/C, E=s/T.",
+      "uncertainty": "At fixed s,C,f a positive interval [lo,hi] gives [lo/f,hi/f], [C lo/f,C hi/f] or [fsC/hi,fsC/lo]. For uncertain calibration constants propagate their joint range/covariance.",
+      "remaining": "With all three exact readings the unit triple is unique. Other modes and their physical preparation can vary.",
+      "separate_test": "Predict and measure a different indexed harmonic or independently prepared pure-mode energy, with a calibrated probe and known ownership."
+    }
+  ],
+  "source_scope": "The mathematical claims concern the stated domains. The empirical ledger is edition 1 only at rows with registered forward maps. Additional census entries and their missing forward maps are listed in quarks/reports/observations.json.",
+  "named_observation_reference": "III-patterns.md T506–T512, exact candidate tables and preparation data in reports/pilot/P/tables/Constants.json. Per-constant source, inverse and separate test in reports/pilot/P/REPORT.md §1a and §7. FUND-1 README lists all 24 by name."
+}

@@ -1,0 +1,104 @@
+MIN-1 producer verification. Commands run from the copy's package root.
+Build output lists job totals and unit warning headers. Repeated dependency lint output is summarized. Kernel, dependency, guard and numerical outputs follow.
+
+$ .\lakec.cmd build MinimumScale
+Build completed successfully (18366 jobs).
+18062 warning headers in dependency replays and the unit, 12 unit lint headers.
+warning: minimum-scale/MinimumScale/Pairing.lean:127:100: This line exceeds the 100 character limit, please shorten it!
+warning: minimum-scale/MinimumScale/Pairing.lean:199:100: This line exceeds the 100 character limit, please shorten it!
+warning: minimum-scale/MinimumScale/Geometric.lean:1:1: * `-/`:
+warning: minimum-scale/MinimumScale/Geometric.lean:79:100: This line exceeds the 100 character limit, please shorten it!
+warning: minimum-scale/MinimumScale/Geometric.lean:110:100: This line exceeds the 100 character limit, please shorten it!
+warning: minimum-scale/MinimumScale/Geometric.lean:216:100: This line exceeds the 100 character limit, please shorten it!
+warning: minimum-scale/MinimumScale/Action.lean:1:1: * `-/`:
+warning: minimum-scale/MinimumScale/Bridge.lean:1:1: * `-/`:
+warning: minimum-scale/MinimumScale/Forms.lean:1:1: * `-/`:
+warning: minimum-scale/MinimumScale/Forms.lean:93:100: This line exceeds the 100 character limit, please shorten it!
+warning: minimum-scale/MinimumScale/Units.lean:1:1: * `-/`:
+warning: minimum-scale/MinimumScale/Units.lean:59:100: This line exceeds the 100 character limit, please shorten it!
+exit 0
+
+$ .\lakec.cmd build MinimumScale.Targets
+Build completed successfully (18323 jobs).
+741 warning headers in dependency replays and the unit, 10 unit lint headers.
+warning: minimum-scale/MinimumScale/Pairing.lean:127:100: This line exceeds the 100 character limit, please shorten it!
+warning: minimum-scale/MinimumScale/Pairing.lean:199:100: This line exceeds the 100 character limit, please shorten it!
+warning: minimum-scale/MinimumScale/Geometric.lean:1:1: * `-/`:
+warning: minimum-scale/MinimumScale/Geometric.lean:79:100: This line exceeds the 100 character limit, please shorten it!
+warning: minimum-scale/MinimumScale/Geometric.lean:110:100: This line exceeds the 100 character limit, please shorten it!
+warning: minimum-scale/MinimumScale/Geometric.lean:216:100: This line exceeds the 100 character limit, please shorten it!
+warning: minimum-scale/MinimumScale/Action.lean:1:1: * `-/`:
+warning: minimum-scale/MinimumScale/Bridge.lean:1:1: * `-/`:
+warning: minimum-scale/MinimumScale/Units.lean:1:1: * `-/`:
+warning: minimum-scale/MinimumScale/Units.lean:59:100: This line exceeds the 100 character limit, please shorten it!
+exit 0
+
+$ .\lakec.cmd build Quarks
+Build completed successfully (18357 jobs).
+13830 warning headers in dependency replays and the unit, 0 unit lint headers.
+exit 0
+
+$ .\lakec.cmd env lean minimum-scale\reports\Axioms.lean
+Complete stdout in axioms.txt.
+'MinimumScale.Units.Triple.ext' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MinimumScale.Units.Triple.ext_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+
+70 individual axiom printouts. Union ['Classical.choice', 'Quot.sound', 'propext'].
+
+$ .\lakec.cmd env leanchecker --verbose MinimumScale
+replaying MinimumScale
+replaying MinimumScale.Units
+replaying MinimumScale.Targets
+replaying MinimumScale.Pairing
+replaying MinimumScale.Geometric
+replaying MinimumScale.Forms
+replaying MinimumScale.Bridge
+replaying MinimumScale.Action
+
+exit 0
+
+$ .\lakec.cmd env lean --run quarks/tools/ReadDeps.lean minimum-scale\reports\deps.json MinimumScale -- MinimumScale MinimumScale.Targets
+274 declarations of 7 modules written to minimum-scale\reports\deps.json
+
+exit 0
+
+$ <python> -I -B quarks/tools/guard_quarks.py audit --unit MIN-1 --deps minimum-scale\reports\deps.json --register minimum-scale\reports\register.json --claims quarks/reports/claims.json --observations quarks/reports/observations.json --axioms minimum-scale\reports\axioms.txt --kernel --json minimum-scale\reports\guard.json
+G5 unknown unit MIN-1
+guard_quarks audit MIN-1: 1 problems (codes G5)
+
+exit 1
+
+$ <python> -I -B quarks/tools/guard_quarks.py check quarks/reports/freeze.json
+G1 frozen files: 194 checked, 0 changed or missing
+
+exit 0
+
+$ <python> -I -B minimum-scale\reports\check_numeric.py
+PASS: 10,000 modal families, 1,000 geometric displacements, 121 overlaps, the Millikan inverses, 256 exact scale cases and two trip sums.
+
+exit 0
+
+== Receiving Claude agent, real project, 30 November 2026 ==
+Absolute local paths above were redacted to <python> by the receiving agent (review M8).
+The staged folder was copied unchanged into minimum-scale\. No Lean file needed a fix; no mechanical fix was made.
+
+$ lake build MinimumScale MinimumScale.Targets
+Build completed successfully (18368 jobs). Unit warnings are lint only (line length, module-doc header).
+exit 0   (run before the review and again after the edit round)
+
+$ lake env lean minimum-scale\reports\Axioms.lean
+70 printouts, all [propext, Classical.choice, Quot.sound]; byte-identical to axioms.txt.
+exit 0   (run before the review and again after the edit round)
+
+$ lake env leanchecker --verbose MinimumScale MinimumScale.Targets
+replaying MinimumScale, .Units, .Targets, .Pairing, .Geometric, .Forms, .Bridge, .Action
+exit 0
+
+Scan of MinimumScale.lean and MinimumScale\*.lean: no sorry, admit, axiom declaration or native_decide.
+
+$ <python> -I -B (imports check_numeric.py and prints its result without rewriting numeric.json)
+Identical to numeric.json: example_exact_minimum 0.8, example_guaranteed_bound 0.3601265264628425, all maxima of excess 0.0, status PASS.
+exit 0   (run before the review and again after the edit round)
+
+The Quarks guard was not rerun: it does not apply to this side unit (G5 expected).

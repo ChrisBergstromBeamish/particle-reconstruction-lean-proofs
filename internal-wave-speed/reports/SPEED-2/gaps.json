@@ -1,0 +1,42 @@
+{
+  "unit": "SPEED-2",
+  "title": "Appendix D. Open Gaps and What Is Required to Close Each",
+  "gaps": [
+    {
+      "id": "OP-G2",
+      "where": "S2-INERTIA, S2-BOUNDARY and S2-CLOCK. Inertia §M (2) and §3.",
+      "exact_gap": "The derivation of the centre clock q(V) of a physical positive-rest-energy centre from the conservation laws and the objects, deciding whether it has the IP3 form q>0, q²=1−(V/C)².",
+      "why_it_matters": "It would ground the strict finite-energy ceiling and its sharp limiting scale in the objects.",
+      "current_status": "IP3-CLOCK is IMPORT. The finite-energy domain, least upper bound C, unbounded H at fixed E, and clock inverse are proved on the named premises.",
+      "required_to_close": "Identify the clock readings q, tracked V and a common C independently. Starting from the Geometry, Granularity, Collapse and the named conservation balances for the tagged centres, derive the centre clock q(V) on that domain and decide whether it is the IP3 form q>0, q²=1−(V/C)². If it is, the finite-energy domain, the least upper bound C and the growth of H become DERIVED. If it is not, any ceiling is wherever the derived centre equations leave no finite H at positive carried energy, and the burden is on the IP3 clock, the local premise of general relativity.",
+      "target": "InternalWaveSpeed.Targets.clock_from_conservation"
+    },
+    {
+      "id": "C-MATCH",
+      "where": "S2-PHOTON and S2-MATCH. Inertia §N1/§N5 and PH-E3.",
+      "exact_gap": "Independent identification of the optically timed speed and the C fixed by the centre-clock measurement.",
+      "why_it_matters": "Places the observed directed optical speed at 1 on the same scale as the inertia ceiling.",
+      "current_status": "RP premise 2, IMPORT, supplies c=C. PH-P08, IMPORT, supplies the optical dispersion on the directed branch. Its nonzero-wavenumber derivative is proved.",
+      "required_to_close": "Compare an independent optical path and travel time with |V|/√(1−q²) for a tracked centre with 0<q<1. Register both on commensurable rulers and ticks with uncertainties and test another clock pair. For an intrinsic optical derivation, obtain ω(k) on the directed travelling mode and identify its slope in those units.",
+      "target": "InternalWaveSpeed.Targets.optical_clock_match"
+    },
+    {
+      "id": "WHOLE-CARRIAGE",
+      "where": "Use of S2-INERTIA for a measured whole. Inertia §M, Which energy belongs to the wave.",
+      "exact_gap": "Which owned contributions and signed interactions in a named measured total share the centre clock?",
+      "why_it_matters": "Identifies the E in Hq=E when applying the sharp speed and energy results to that whole.",
+      "current_status": "Equation (2) is certified for its specified uniformly carried E. WM MS-P3 supplies the complete-whole boost as an IMPORT if used.",
+      "required_to_close": "Identify the counted energies of the tagged preparation, the signed interaction and which terms run on q. Derive Hq=E for their total or measure H, V and the energy independently as the tag varies.",
+      "target": "InternalWaveSpeed.Targets.tagged_inventory (inventory part)"
+    },
+    {
+      "id": "VIB-READING",
+      "where": "S2-UNITS. MIN-1 Units and Targets.vibrationRegistration.",
+      "exact_gap": "No tagged numerical reading y and independently identified factor f for a particular internal vibration are supplied here.",
+      "why_it_matters": "They select numerical units of length, time and energy for that registration.",
+      "current_status": "The three inverse maps exist uniquely for every positive y and f at fixed ħ,C. The two-anchor orbit remains free at every positive multiplier.",
+      "required_to_close": "Identify the indexed mode and clock. Measure size, period or pure-mode energy with known action count and ownership as applicable. Use its forward factor and uncertainty, then test another indexed line or independent energy preparation.",
+      "target": "MinimumScale.Targets.vibrationRegistration"
+    }
+  ]
+}

@@ -1,0 +1,410 @@
+{
+  "unit": "SPEED-2",
+  "date": "2026-11-30",
+  "edition": 1,
+  "producer": "Codex",
+  "library": "InternalWaveSpeed",
+  "toolchain": "leanprover/lean4:v4.37.0-rc1",
+  "setup": [
+    {
+      "date": "2026-11-30",
+      "locator": "msg_872",
+      "ruling_id": null,
+      "label": "HINT",
+      "words": "do you remember how we needed something to define \"what small is\". Velocity needs the same thing. C can be the units that all speed is expressed as. It defines speed as a measure between \"stopped\" and \"the fastest possible speed\". Let's update the LEAN to show this."
+    },
+    {
+      "date": "2026-11-28",
+      "locator": "msgs_723–725",
+      "ruling_id": null,
+      "label": "HINT",
+      "words": "There's no requirement to have frames of rest for the math to work."
+    }
+  ],
+  "result": "Each choice C>0 gives every signed reading V exactly one coordinate β=V/C. The finite positive-rest-energy inertia branch fills [0,C) in speed magnitude, with supremum C and energy diverging at fixed positive rest energy. The matched directed photon attains C. One registered vibration fixes the base units together with the action and speed anchors.",
+  "claims": [
+    {
+      "id": "S2-UNIT",
+      "status": "PROVED",
+      "statement": "For each C>0 every signed velocity has exactly one coordinate V/C. Scaling ruler and tick together preserves it. Every MIN-1 unit triple has an agreeing partner at every positive scale.",
+      "premises": [],
+      "gr_premise": "none"
+    },
+    {
+      "id": "S2-ZERO",
+      "status": "PROVED",
+      "statement": "The scale contains 0 and 1. In any family of frames, including an empty family, a given frame reads β=0 exactly when it reads V=0. None of the module's hypotheses supplies a body or a frame held at rest.",
+      "premises": [],
+      "gr_premise": "none"
+    },
+    {
+      "id": "S2-FORMS",
+      "status": "PROVED ON",
+      "statement": "The seven indexed dispersion equations are equivalent under change of ruler and tick. Their normalized product is f v/(L/T). Each radius has the correct unit change, including spin's effective radius.",
+      "premises": [
+        "FORMS",
+        "SIZE-S"
+      ],
+      "gr_premise": "none"
+    },
+    {
+      "id": "S2-ROWS",
+      "status": "PROVED ON",
+      "statement": "The original historical values, individual beat rates and totals read back exactly. Every row and the entire agreement predicate are equivalent in the new units. At fixed archive units there is an agreeing common-speed witness for every positive C.",
+      "premises": [
+        "HIST",
+        "WINDOWS",
+        "MAPS",
+        "ROSTER",
+        "SPEED-C"
+      ],
+      "gr_premise": "The frozen readings do not identify an absolute C or force universal internal speed equality."
+    },
+    {
+      "id": "S2-INERTIA",
+      "status": "PROVED ON",
+      "statement": "At fixed E>0 a finite solution of the centre equations exists exactly for |V/C|<1. The set of nonnegative speed magnitudes is [0,C), with least upper bound C. Along every approach |V/C|→1 through those solutions H→+∞.",
+      "premises": [
+        "FORMS",
+        "IP3-CLOCK",
+        "IP3-COUPLING"
+      ],
+      "gr_premise": "GR-LOCAL is comparison only. IP3-CLOCK supplies the clock equation. To replace the specified uniformly carried E by a measured whole energy, identify its carriage or use WM-P3 on the complete whole."
+    },
+    {
+      "id": "S2-BOUNDARY",
+      "status": "PROVED ON",
+      "statement": "Eliminating positive q gives H=√(E²+(Cp)²) and V=C²p/H. At fixed signed p≠0 the limit E→0 through E>0 has β→p/|p|. On the same clock and energy relation at H>0, E=0 holds exactly when |β|=1; this uses the clock's boundary q=0 (IP3-BOUNDARY, UNTRACED).",
+      "premises": [
+        "FORMS",
+        "IP3-CLOCK",
+        "IP3-COUPLING",
+        "IP3-BOUNDARY"
+      ],
+      "gr_premise": "GR-LOCAL's universality is comparison only; its local clock enters as IP3-CLOCK (IMPORT). This is the boundary of the stated inertia equations."
+    },
+    {
+      "id": "S2-PHOTON",
+      "status": "PROVED ON",
+      "statement": "Differentiating the occupied directed dispersion at k≠0 gives |β|=1 at either sign. The positive travelling energy is H=C|p|. Each nonnegative co-moving free store has e=0 on its WM invariant inequality.",
+      "premises": [
+        "PH-RAY",
+        "PH-P08",
+        "RP2",
+        "WM-P3"
+      ],
+      "gr_premise": "GR-LOCAL is comparison only. RP2 matches optical and clock speeds. WM-P3 enters only the store statement."
+    },
+    {
+      "id": "S2-UNITS",
+      "status": "PROVED ON",
+      "statement": "Action, speed and one positive registered vibration reading with known factor give one and only one length, time and energy triple. Choosing size as length gives T=size/C and E₀=ħC/size. The speed of either whole is b C with 0≤b≤1.",
+      "premises": [
+        "CAL",
+        "VIB",
+        "UNIT-C",
+        "IP3-CLOCK",
+        "IP3-COUPLING",
+        "PH-RAY",
+        "PH-P08",
+        "RP2"
+      ],
+      "gr_premise": "None for unit fixing. The interval uses the appropriate branch from S2-INERTIA or S2-PHOTON. Using a MIN-1 common-speed period or energy factor also uses its Form and SPEED-C."
+    },
+    {
+      "id": "S2-CLOCK",
+      "status": "PROVED ON",
+      "statement": "On the imported clock, independent V and 0<q<1 give C=|V|/√(1−q²). This is an inverse for a candidate reading.",
+      "premises": [
+        "IP3-CLOCK"
+      ],
+      "gr_premise": "The inverse permits comparison with an independently timed optical speed. No empirical equality is assumed in the inverse."
+    },
+    {
+      "id": "S2-OP-G2",
+      "status": "STOPPED AT",
+      "statement": "Derivation of the centre clock q(V) from the conservation laws and the objects on independently identified positive-rest-energy preparations, deciding whether it has the IP3 form q>0, q²=1−(V/C)².",
+      "premises": [],
+      "gr_premise": "GR-LOCAL and IP3-CLOCK supply no derivation from conservation. The strict-bound theorem makes a resolved finite-H, positive-E, |V|≥C a discriminator."
+    },
+    {
+      "id": "S2-MATCH",
+      "status": "STOPPED AT",
+      "statement": "Independent physical identification of the optical speed with the centre-clock speed. RP2 supplies this equality in the endpoint theorem.",
+      "premises": [],
+      "gr_premise": "GR-LOCAL is comparison only. Independently calibrated optical timing and a separate centre clock and tracking pair in matched units test the identification."
+    }
+  ],
+  "source_qualification": "The clock equation alone gives the strict inequality on its q>0 domain. Hq=E>0 excludes the zero clock even if the algebraic boundary is included. The energy growth also uses the uniform coupling. The photon group-speed proof uses the PH dispersion and speed match; WM-P3 adds the co-moving store conclusion.",
+  "counts": {
+    "certified_new_theorems": 22,
+    "certified_new_definitions": 4,
+    "earlier_theorems_reprinted": 48,
+    "all_authored_library_theorems": 70,
+    "new_uncertified_target_definitions": 2,
+    "claims_including_stops": 11,
+    "premise_rows": 18,
+    "law_list_rows": 23,
+    "gap_rows": 4,
+    "files_written": 15,
+    "read_declarations": 105,
+    "read_modules": [
+      {
+        "name": "InternalWaveSpeed.SpeedUnit",
+        "declarations": 97
+      },
+      {
+        "name": "InternalWaveSpeed.Targets",
+        "declarations": 8
+      }
+    ]
+  },
+  "checks": {
+    "build": {
+      "InternalWaveSpeed": "PASS",
+      "Quarks": "PASS",
+      "InternalWaveSpeed.Targets": "PASS",
+      "notes": "Lake replayed existing module and style diagnostics. The new file has the repository-wide mathlib copyright-header style diagnostic."
+    },
+    "axioms": {
+      "authored_theorems_checked": 70,
+      "unit_theorems_checked": 22,
+      "union": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "kernel": {
+      "result": "PASS",
+      "modules": [
+        "InternalWaveSpeed",
+        "InternalWaveSpeed.WholeEnergy",
+        "InternalWaveSpeed.Targets",
+        "InternalWaveSpeed.SpeedUnit",
+        "InternalWaveSpeed.RestEnergy",
+        "InternalWaveSpeed.OnFile",
+        "InternalWaveSpeed.Identification",
+        "InternalWaveSpeed.Dispersion",
+        "InternalWaveSpeed.Branches"
+      ]
+    },
+    "quarks_audit": {
+      "result": "STOPPED AT unit registration",
+      "exit": 1,
+      "code": "G5",
+      "message": "unknown unit SPEED-2",
+      "scope": "The frozen Quarks contract registers QS units. Its registration check exits before its audit and kernel stages. Direct kernel replay is reported separately."
+    },
+    "freeze": {
+      "result": "PASS",
+      "checked": 194,
+      "changed_or_missing": 0
+    },
+    "numeric": {
+      "unit": "SPEED-2",
+      "status": "PASS",
+      "modes": {
+        "indices": [
+          "electric n=2",
+          "colour k=-2",
+          "flavour n=3",
+          "spin degree=0",
+          "spin degree=1",
+          "inertia n=4",
+          "gravity n=2 F=9/4",
+          "charge coupling n=2"
+        ],
+        "ruler_tick_changes": 32,
+        "internal_speed_in_C_units": 2
+      },
+      "frozen_observations": {
+        "edition": 1,
+        "frozen_beat_rates_rad_per_ns_exact": {
+          "K": "529/100",
+          "D": "529/50",
+          "Bd": "12696/25",
+          "Bs": "888191/50"
+        },
+        "window_comparisons": 48,
+        "synthetic_total_readbacks": 4
+      },
+      "finite_energy": {
+        "exact_signed_clock_energy_momentum_cases": 128,
+        "excluded_boundary_or_exterior": 4,
+        "approaches_exceeding_each_energy_ratio": {
+          "1": {
+            "abs_beta": "15/17",
+            "H_over_E": "17/8"
+          },
+          "10": {
+            "abs_beta": "483/485",
+            "H_over_E": "485/44"
+          },
+          "100": {
+            "abs_beta": "40803/40805",
+            "H_over_E": "40805/404"
+          },
+          "1000": {
+            "abs_beta": "4008003/4008005",
+            "H_over_E": "4008005/4004"
+          }
+        }
+      },
+      "photon": {
+        "exact_directed_secants": 64,
+        "fixed_nonzero_momentum_limits": 2,
+        "abs_beta_errors_at_E_over_C_abs_p_one_thousandth": [
+          4.999996250365513e-07,
+          4.999996250365513e-07
+        ]
+      },
+      "units": {
+        "exact_vibration_inverses": 216,
+        "channels": [
+          "size",
+          "time",
+          "energy"
+        ]
+      },
+      "interpretation": "Dimensionless examples and frozen evaluated windows. No new physical anchor or GR input."
+    },
+    "source_checks": {
+      "certified_root_imports_unit": true,
+      "printed_theorems_equal_registered_and_elaborated": true,
+      "new_declarations_using_target_modules": 0,
+      "forbidden_source_tokens": 0,
+      "files_scanned": [
+        "internal-wave-speed/InternalWaveSpeed/SpeedUnit.lean",
+        "internal-wave-speed/InternalWaveSpeed.lean",
+        "internal-wave-speed/InternalWaveSpeed/Targets.lean"
+      ],
+      "zero_in_frame_proposition_binders": [
+        "hC : 0 < C"
+      ],
+      "reading_family": "Frame is any type and read is a function on it. There is no frame inhabitance premise."
+    }
+  },
+  "stops": [
+    {
+      "id": "OP-G2",
+      "missing": "The derivation of the centre clock q(V) of a physical positive-rest-energy centre from the conservation laws and the objects, deciding whether it has the IP3 form q>0, q²=1−(V/C)²."
+    },
+    {
+      "id": "C-MATCH",
+      "missing": "Independent identification of the optically timed speed and the C fixed by the centre-clock measurement."
+    },
+    {
+      "id": "WHOLE-CARRIAGE",
+      "missing": "Which owned contributions and signed interactions in a named measured total share the centre clock?"
+    },
+    {
+      "id": "VIB-READING",
+      "missing": "No tagged numerical reading y and independently identified factor f for a particular internal vibration are supplied here."
+    }
+  ],
+  "gr_premise": "One universal local invariant speed in every local inertial frame. Its universality over every local process is comparison only. Its local clock enters as the IP3 clock (IMPORT, local special relativity), load-bearing for the finite-energy ceiling, the centre equations and the clock inverse. RP premise 2 (IMPORT) matches C to optical c. No horizon premise enters.",
+  "targets": [
+    "InternalWaveSpeed.Targets.clock_from_conservation",
+    "InternalWaveSpeed.Targets.optical_clock_match"
+  ],
+  "staging": "Side-unit reports are under internal-wave-speed/reports/SPEED-2 to preserve the reviewed SPEED-1 reports. Only the InternalWaveSpeed root imports the new module.",
+  "independent_review": "Done in the real project by one independent Claude reviewer under the Iron Man protocol: PASS WITH FINDINGS (0 blocking, 3 major, 13 minor). See reports/SPEED-2/review.json and review_disposition.json.",
+  "integration_2026_11_30": {
+    "by": "Claude integrator, real project",
+    "merge": "SpeedUnit.lean and the SPEED-2 reports copied byte for byte; the root, Targets.lean and README.md merged into the reviewed SPEED-1 versions by adding Codex's text (the SPEED-1 text unchanged).",
+    "label_decision": "The author's decision, 30 November 2026, msg_874: the Planck anchor (CAL; s_Q=ħ; s_S=ħ) is labelled \"OBSERVED, used as the anchor\" in the README and the reports. Places listed in review_disposition.json.",
+    "review_round": "All sixteen findings applied in one round; none weakens a result. One theorem added (zero_store_iff_endpoint) with its boundary premise IP3-BOUNDARY (UNTRACED).",
+    "counts_after_review_round": {
+      "certified_new_theorems": 23,
+      "certified_new_definitions": 4,
+      "earlier_theorems_reprinted": 48,
+      "all_authored_library_theorems": 71,
+      "new_uncertified_target_definitions": 2,
+      "read_declarations": 106,
+      "premise_rows": 19,
+      "law_list_rows": 24,
+      "gap_rows": 4
+    },
+    "checks_after_review_round": {
+      "build_InternalWaveSpeed": "PASS",
+      "build_Targets": "PASS",
+      "print_axioms": "71 printouts (23 SPEED-2, 48 SPEED-1), union propext, Classical.choice, Quot.sound",
+      "source_scan": "no sorry, admit, axiom declaration or native_decide; no certified module imports InternalWaveSpeed.Targets",
+      "kernel_replay": "PASS, nine modules",
+      "numeric": "PASS, numeric.json byte-identical",
+      "quarks_guard": "G5 unknown unit SPEED-2 (expected for a side proof)",
+      "freeze": "PASS, 194 files"
+    },
+    "input_note": "The real project's quarks/reports/freeze.json has sha256 a36ff9c87fc47604c8be45c97dc8bd7a7211dc67455ab988bd21382753ab38a7, not the copy's hash listed under input_sha256. The Lean does not read it; every Lean input listed matches the real project.",
+    "artifact_sha256_except_self": {
+      "internal-wave-speed/InternalWaveSpeed.lean": "1233ab164e5634ba0c23a5f61ea8fd3feb247cf79b758f242c602d316a25026c",
+      "internal-wave-speed/InternalWaveSpeed/SpeedUnit.lean": "a34529e09a6886c818c4ac32cd9a2eab8a23b0f9f5fa965650ef6d5d1649482d",
+      "internal-wave-speed/InternalWaveSpeed/Targets.lean": "e6307879ace698c78ca08f218d770efe01f9ec2ec1e212eabf973b3e2ef85d88",
+      "internal-wave-speed/README.md": "c60c655fef58a33ffba6279e217410b03887d83f1e32bd781da18f4b6b307fac",
+      "internal-wave-speed/reports/SPEED-2/Axioms.lean": "223f7a3bf6840ae701de4cc72df6087c8b9cbb70e2f08ab52a30eb1d406749d6",
+      "internal-wave-speed/reports/SPEED-2/axioms.txt": "c9113e7afdbd861f39c7af97c099fba1420f2229c324c4d1738d07718f82334b",
+      "internal-wave-speed/reports/SPEED-2/build.log": "1ba915008c1d40783c8c28aaf09d1aede7da9483f94066b3a50148c0fa448094",
+      "internal-wave-speed/reports/SPEED-2/check_numeric.py": "6d7a9ed4c362bc13cb7b69c17d4b42cb0e5027047ba048cf3f1d018eb870a5be",
+      "internal-wave-speed/reports/SPEED-2/deps.json": "15268d58024bb315ae4888808d97c3fda70ce0eaa9da0088024bd2e6ad2ab3b5",
+      "internal-wave-speed/reports/SPEED-2/gaps.json": "c115f6949d4531088c325fd8d7d0109bf1c943f83d029e6ab1d7efb6ef96425d",
+      "internal-wave-speed/reports/SPEED-2/guard.json": "e18ebbcc8511056ad9dcd852d0f94c8b0e34cb3d8d949b9f1fce715887a123cc",
+      "internal-wave-speed/reports/SPEED-2/laws.json": "c6a8e344c032a334a8301d68a5cffd1fb1b957abb2badc7fe38691ce27f26892",
+      "internal-wave-speed/reports/SPEED-2/numeric.json": "16a4e89944ef44b06908752ec01336e167822d9590e578aa325891bfe11c3be5",
+      "internal-wave-speed/reports/SPEED-2/register.json": "805f1a057debdd5f8f0988642999133aa719ef04dd7b0ade85587206d76b4b5a",
+      "internal-wave-speed/reports/SPEED-2/review.json": "bfb70f7b5455ee325f66cfd22792b7d5efb3933f1dd959b783fc4f1511839dd8",
+      "internal-wave-speed/reports/SPEED-2/review_disposition.json": "4f827a310ee800c29b00c0cfa47139291803283e8d4e55bc6b002619177315dc"
+    }
+  },
+  "files_relative_to_copy": [
+    "internal-wave-speed/InternalWaveSpeed.lean",
+    "internal-wave-speed/InternalWaveSpeed/SpeedUnit.lean",
+    "internal-wave-speed/InternalWaveSpeed/Targets.lean",
+    "internal-wave-speed/README.md",
+    "internal-wave-speed/reports/SPEED-2/Axioms.lean",
+    "internal-wave-speed/reports/SPEED-2/axioms.txt",
+    "internal-wave-speed/reports/SPEED-2/build.log",
+    "internal-wave-speed/reports/SPEED-2/check_numeric.py",
+    "internal-wave-speed/reports/SPEED-2/deps.json",
+    "internal-wave-speed/reports/SPEED-2/gaps.json",
+    "internal-wave-speed/reports/SPEED-2/guard.json",
+    "internal-wave-speed/reports/SPEED-2/laws.json",
+    "internal-wave-speed/reports/SPEED-2/numeric.json",
+    "internal-wave-speed/reports/SPEED-2/register.json",
+    "internal-wave-speed/reports/SPEED-2/receipt.json"
+  ],
+  "input_sha256": {
+    "minimum-scale/MinimumScale/Units.lean": "db19f2ef5f6a90a4b14aae42c45f37447d40c56f53b10aedb1b10c3e20512370",
+    "minimum-scale/MinimumScale/Targets.lean": "ae3dbd57fdb3e9675a2ba96005ea1ebfaef91e2862a1b7ac2073a21587222eec",
+    "internal-wave-speed/InternalWaveSpeed/Dispersion.lean": "a526a175501ea3c4db3c41140b38e235a6c0c9af84f76e92cb2c8835a464ffab",
+    "internal-wave-speed/InternalWaveSpeed/Identification.lean": "7e6a767fcb19affca7ca69684a17d958c6b45bf7136fbfa5932da6a6cdb7cddf",
+    "internal-wave-speed/InternalWaveSpeed/OnFile.lean": "b79e6ec2f67b9f8bf8dfb0531cb365e8b190ae6f92f64bfcdda5409ca12f9b4d",
+    "internal-wave-speed/InternalWaveSpeed/RestEnergy.lean": "a22a035ed350db7aa8555c1208aee013c037ecb0bde727b9e08e74d5182ee415",
+    "Pilot/P/ManualLeaves.lean": "bc641061803ffb97f8d96852830a6f0d5c2597828d3a6c6d30fe0a16c7d59070",
+    "quarks/Quarks/Core/Evidence.lean": "3110fb1c8781c64a1f11a8c4937988776742425ba49cada33ac67abc52815e4f",
+    "quarks/reports/observations.json": "07452bac0d9a9c22165f6f115790aae24e5dbfbb3f765f6b049edd6720f793ff",
+    "quarks/reports/contract.json": "cde0fb391e2a13ea9aece4e3d6762be97b1c0007f26f1ef0d5347247a7762bef",
+    "quarks/reports/freeze.json": "b3d66baaacef30befb984b0334710ea5d0db86aeb6adb26583c2e0776d902e6d",
+    "site/Internal-Spaces/Inertia/Patterns.md": "913527c1e2a9a12df3d78d6d7c21fb67d067e0fe1e1b965b39ac2a908bf9f70f",
+    "site/Attributes/The-Photon/The-Photon.md": "180d3fe3471683b8d2d20d67d2786efdf99aaaae2607804850849ccc53ac54bf",
+    "site/Attributes/What-Mass-Is-Made-Of/What-Mass-Is-Made-Of.md": "79feab16fa28a7b9d30a59901a5caa586235e2221d60251a4220c892a9e45b28",
+    "PREMISE_RULE.md": "44bd85d5016f7a7ae77d033dfc7eb8f1867c8943ecd6a674ac69dfe367188c8a"
+  },
+  "later_edit_note": "Added by the SPEED-2 integrator, 30 November 2026: SpeedUnit.lean, Targets.lean, README.md, Axioms.lean, axioms.txt, build.log, deps.json, gaps.json, guard.json, laws.json and register.json were edited after this receipt (the author's msg_874 label for the Planck anchor, then the review round). The hashes in this block are those of Codex's staged files; the current hashes are under integration_2026_11_30.",
+  "artifact_sha256_except_self": {
+    "internal-wave-speed/InternalWaveSpeed.lean": "1233ab164e5634ba0c23a5f61ea8fd3feb247cf79b758f242c602d316a25026c",
+    "internal-wave-speed/InternalWaveSpeed/SpeedUnit.lean": "ce9aa8d170c589c93320a0be440db9f5067171b22505076d2302c9f1a15f1f94",
+    "internal-wave-speed/InternalWaveSpeed/Targets.lean": "164b1343bcb5e3c78461a9758fcf3d7ff7883c81ece91626d6b53eac72c59417",
+    "internal-wave-speed/README.md": "5b67dd009ccbabcc682bcc143a83656a0059345fc5ba8d62964eb7a139fc7753",
+    "internal-wave-speed/reports/SPEED-2/Axioms.lean": "9b9108d35f88b5977eb5b0a24d3dc1c1e05d49bbd54cd8c30e3de4720bd3ccb2",
+    "internal-wave-speed/reports/SPEED-2/axioms.txt": "f006bcccd6d1c4d380a38b5666adc7c4062667ed8526a788bd9b2e7d13761e95",
+    "internal-wave-speed/reports/SPEED-2/build.log": "3f00d08ccd97a290e320fba6d1cb3d6c6fb97c99cf81744a191ca65c9ab488bb",
+    "internal-wave-speed/reports/SPEED-2/check_numeric.py": "6d7a9ed4c362bc13cb7b69c17d4b42cb0e5027047ba048cf3f1d018eb870a5be",
+    "internal-wave-speed/reports/SPEED-2/deps.json": "f777c9736dbf7db4dd8da7a7c187c22ef2fb6875b930e4c068dc26cce5e1ad6c",
+    "internal-wave-speed/reports/SPEED-2/gaps.json": "69b2a1e00224b55ff951100d1df0237ad282564d4ea90d46c608c65ec88901c3",
+    "internal-wave-speed/reports/SPEED-2/guard.json": "cecf61586fc18cdddb072c32bed630925dd78841746d4d9b600a83e6ae83469f",
+    "internal-wave-speed/reports/SPEED-2/laws.json": "530550581ed563e8cab2d1cfb9f26b01b9accdeb3253f1513929d9391cb8e69c",
+    "internal-wave-speed/reports/SPEED-2/numeric.json": "16a4e89944ef44b06908752ec01336e167822d9590e578aa325891bfe11c3be5",
+    "internal-wave-speed/reports/SPEED-2/register.json": "2e6b4eff9edddf600076a43a97004e21ae4bf354e53f21f34362cdcd0fe07778"
+  }
+}

@@ -1,0 +1,1437 @@
+⚠ [18293/18318] Replayed Quarks.Core.Types
+warning: quarks\Quarks\Core\Types.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: quarks/Quarks/Core/Types.lean:10:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Types.lean:13:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Types.lean:23:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Types.lean:35:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Types.lean:36:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Types.lean:37:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Types.lean:47:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Types.lean:53:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Types.lean:60:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Types.lean:81:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Types.lean:93:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Types.lean:106:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Types.lean:115:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Types.lean:127:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Types.lean:129:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Types.lean:131:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Types.lean:132:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Types.lean:137:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Types.lean:184:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Types.lean:218:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Types.lean:254:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Types.lean:258:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Types.lean:264:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Types.lean:265:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Types.lean:273:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Types.lean:277:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Types.lean:294:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Types.lean:297:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Types.lean:351:100: This line exceeds the 100 character limit, please shorten it!
+You can use "string gaps" to format long strings: within a string quotation, using a '\' at the end of a line allows you to continue the string on the following line, removing all intervening whitespace.
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Types.lean:352:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Types.lean:353:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+⚠ [18294/18318] Ran Quarks.Core.Types:irArts
+warning: quarks\Quarks\Core\Types.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18295/18318] Replayed Quarks.Core.Premises
+warning: quarks\Quarks\Core\Premises.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: quarks\Quarks\Core\Types.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: quarks\Quarks\Core\Types.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: quarks/Quarks/Core/Premises.lean:7:100: This line exceeds the 100 character limit, please shorten it!
+You can use "string gaps" to format long strings: within a string quotation, using a '\' at the end of a line allows you to continue the string on the following line, removing all intervening whitespace.
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:8:100: This line exceeds the 100 character limit, please shorten it!
+You can use "string gaps" to format long strings: within a string quotation, using a '\' at the end of a line allows you to continue the string on the following line, removing all intervening whitespace.
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:9:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:10:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:11:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:15:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:17:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:18:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:19:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:21:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:22:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:23:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:26:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:28:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:40:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:41:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:45:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:46:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:49:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:50:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:54:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:58:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:62:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:63:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:69:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:74:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:80:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:85:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:86:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:90:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:91:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:92:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:95:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:97:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:108:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:112:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:116:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:120:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:124:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:128:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:134:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:135:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:139:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:140:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:146:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:148:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:152:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:156:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:161:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:166:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:172:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:177:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:183:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:187:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:195:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:198:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:200:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:204:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:210:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:214:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:215:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:216:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:221:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:229:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:234:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:238:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:242:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:246:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:247:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:248:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:253:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:262:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:266:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:272:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:276:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:284:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:288:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:296:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:303:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:307:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:311:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:312:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:316:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:323:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:325:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:327:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:331:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:335:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:339:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:340:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:346:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:347:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:348:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:351:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:354:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:355:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:363:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:367:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:371:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:375:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:379:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:383:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:387:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:391:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:397:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:403:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:408:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:409:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:413:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:415:100: This line exceeds the 100 character limit, please shorten it!
+You can use "string gaps" to format long strings: within a string quotation, using a '\' at the end of a line allows you to continue the string on the following line, removing all intervening whitespace.
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:419:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:420:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:424:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:428:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:431:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:437:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:445:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:449:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:458:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:463:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:469:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:473:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:477:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:481:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:482:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Core/Premises.lean:486:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+⚠ [18296/18318] Ran Quarks.Core.Premises:irArts
+warning: quarks\Quarks\Core\Premises.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: quarks\Quarks\Core\Types.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: quarks\Quarks\Core\Types.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18297/18318] Replayed Quarks.Up.Targets.Colour
+warning: quarks\Quarks\Up\Targets\Colour.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: quarks\Quarks\Core\Types.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: quarks\Quarks\Core\Types.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: quarks/Quarks/Up/Targets/Colour.lean:7:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Up/Targets/Colour.lean:8:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Up/Targets/Colour.lean:9:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Up/Targets/Colour.lean:17:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Up/Targets/Colour.lean:22:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Up/Targets/Colour.lean:23:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Up/Targets/Colour.lean:24:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Up/Targets/Colour.lean:37:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Up/Targets/Colour.lean:38:100: This line exceeds the 100 character limit, please shorten it!
+You can use "string gaps" to format long strings: within a string quotation, using a '\' at the end of a line allows you to continue the string on the following line, removing all intervening whitespace.
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Up/Targets/Colour.lean:47:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Up/Targets/Colour.lean:53:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Up/Targets/Colour.lean:57:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: quarks/Quarks/Up/Targets/Colour.lean:59:100: This line exceeds the 100 character limit, please shorten it!
+You can use "string gaps" to format long strings: within a string quotation, using a '\' at the end of a line allows you to continue the string on the following line, removing all intervening whitespace.
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+⚠ [18298/18318] Ran Quarks.Up.Targets.Colour:irArts
+warning: quarks\Quarks\Up\Targets\Colour.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: quarks\Quarks\Core\Types.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: quarks\Quarks\Core\Types.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18299/18318] Replayed Patterns.Analysis.Colour
+warning: Patterns\Analysis\Colour.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns/Analysis/Colour.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: Patterns/Analysis/Colour.lean:555:6: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: Patterns/Analysis/Colour.lean:559:6: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: Patterns/Analysis/Colour.lean:568:6: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: Patterns/Analysis/Colour.lean:538:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Patterns/Analysis/Colour.lean:591:6: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: Patterns/Analysis/Colour.lean:612:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Patterns/Analysis/Colour.lean:665:4: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+info: Patterns/Analysis/Colour.lean:710:0: 'Patterns.Analysis.Colour.twisted_to_periodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Analysis/Colour.lean:711:0: 'Patterns.Analysis.Colour.harmonic_twisted_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Analysis/Colour.lean:712:0: 'Patterns.Analysis.Colour.harmonic_frequency' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Analysis/Colour.lean:713:0: 'Patterns.Analysis.Colour.twisted_reconstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Analysis/Colour.lean:714:0: 'Patterns.Analysis.Colour.directional_sums' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Analysis/Colour.lean:715:0: 'Patterns.Analysis.Colour.free_evolution_isometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Analysis/Colour.lean:716:0: 'Patterns.Analysis.Colour.direction_vector' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Analysis/Colour.lean:717:0: 'Patterns.Analysis.Colour.colour_fibre' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Analysis/Colour.lean:718:0: 'Patterns.Analysis.Colour.colour_fixed_action' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Analysis/Colour.lean:719:0: 'Patterns.Analysis.Colour.chart_forms' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Analysis/Colour.lean:720:0: 'Patterns.Analysis.Colour.chart_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Analysis/Colour.lean:721:0: 'Patterns.Analysis.Colour.leaf_reading' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Analysis/Colour.lean:722:0: 'Patterns.Analysis.Colour.leaf_reading_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Analysis/Colour.lean:723:0: 'Patterns.Analysis.Colour.chart_return_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Analysis/Colour.lean:724:0: 'Patterns.Analysis.Colour.no_least_action' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Analysis/Colour.lean:725:0: 'Patterns.Analysis.Colour.registered_overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Analysis/Colour.lean:726:0: 'Patterns.Analysis.Colour.opposite_drives_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [18300/18318] Ran Patterns.Analysis.Colour:irArts
+warning: Patterns\Analysis\Colour.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18301/18318] Replayed Patterns.Finite.Algebra
+warning: Patterns\Finite\Algebra.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns/Finite/Algebra.lean:74:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Patterns/Finite/Algebra.lean:126:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Patterns/Finite/Algebra.lean:252:25: missing space in the source
+
+This part of the code
+  '(N+1)).image'
+should be written as
+  '(N + 1)).image'
+
+
+Note: This linter can be disabled with `set_option linter.style.whitespace false`
+warning: Patterns/Finite/Algebra.lean:293:46: missing space in the source
+
+This part of the code
+  '2*u+d = 1)'
+should be written as
+  '2 * u'
+
+
+Note: This linter can be disabled with `set_option linter.style.whitespace false`
+warning: Patterns/Finite/Algebra.lean:338:53: Variable name `hn` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hn
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Patterns/Finite/Algebra.lean:346:33: missing space in the source
+
+This part of the code
+  '1/2 ≤ |m'
+should be written as
+  '1 / 2'
+
+
+Note: This linter can be disabled with `set_option linter.style.whitespace false`
+warning: Patterns/Finite/Algebra.lean:442:29: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Patterns/Finite/Algebra.lean:442:29: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Patterns/Finite/Algebra.lean:474:30: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Patterns/Finite/Algebra.lean:502:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Patterns/Finite/Algebra.lean:605:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Patterns/Finite/Algebra.lean:601:53: missing space in the source
+
+This part of the code
+  'a^2+b^2+c^2+d^2 = 1)'
+should be written as
+  'a ^ 2'
+
+
+Note: This linter can be disabled with `set_option linter.style.whitespace false`
+warning: Patterns/Finite/Algebra.lean:619:22: This simp argument is unused:
+  Matrix.mul_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [sx, sy, sz, Fin.sum_univ_succ, Matrix.smul_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Patterns/Finite/Algebra.lean:619:40: This simp argument is unused:
+  Fin.sum_univ_succ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [sx, sy, sz, Matrix.mul_apply, Matrix.smul_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Patterns/Finite/Algebra.lean:690:26: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: Patterns/Finite/Algebra.lean:690:22: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Patterns/Finite/Algebra.lean:690:26: Unused tactic linter: `ring` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Patterns/Finite/Algebra.lean:699:19: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: Patterns/Finite/Algebra.lean:699:15: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Patterns/Finite/Algebra.lean:699:19: Unused tactic linter: `ring` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Patterns/Finite/Algebra.lean:732:70: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Patterns/Finite/Algebra.lean:732:70: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Patterns/Finite/Algebra.lean:897:41: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: Patterns/Finite/Algebra.lean:892:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Patterns/Finite/Algebra.lean:897:37: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Patterns/Finite/Algebra.lean:897:41: Unused tactic linter: `ring` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Patterns/Finite/Algebra.lean:950:17: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: Patterns/Finite/Algebra.lean:950:13: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Patterns/Finite/Algebra.lean:950:17: Unused tactic linter: `ring` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+info: Patterns/Finite/Algebra.lean:956:0: 'Patterns.Finite.Algebra.modeX_hasDerivAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Finite/Algebra.lean:957:0: 'Patterns.Finite.Algebra.single_mode_readings' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Finite/Algebra.lean:958:0: 'Patterns.Finite.Algebra.ellipse_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Finite/Algebra.lean:959:0: 'Patterns.Finite.Algebra.three_senses' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Finite/Algebra.lean:960:0: 'Patterns.Finite.Algebra.circular_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Finite/Algebra.lean:961:0: 'Patterns.Finite.Algebra.sector_scaling' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Finite/Algebra.lean:962:0: 'Patterns.Finite.Algebra.sector_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Finite/Algebra.lean:963:0: 'Patterns.Finite.Algebra.single_mode_realizable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Finite/Algebra.lean:964:0: 'Patterns.Finite.Algebra.signed_shares' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Finite/Algebra.lean:965:0: 'Patterns.Finite.Algebra.share_realization' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Finite/Algebra.lean:966:0: 'Patterns.Finite.Algebra.three_mode_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Finite/Algebra.lean:967:0: 'Patterns.Finite.Algebra.reflection_reverses' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Finite/Algebra.lean:968:0: 'Patterns.Finite.Algebra.ordinary_action_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Finite/Algebra.lean:969:0: 'Patterns.Finite.Algebra.eps_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Finite/Algebra.lean:970:0: 'Patterns.Finite.Algebra.delta_share_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Finite/Algebra.lean:971:0: 'Patterns.Finite.Algebra.delta_exhaustion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Finite/Algebra.lean:972:0: 'Patterns.Finite.Algebra.nucleon_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Finite/Algebra.lean:973:0: 'Patterns.Finite.Algebra.pion_relations' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Finite/Algebra.lean:974:0: 'Patterns.Finite.Algebra.reversed_proton' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Finite/Algebra.lean:975:0: 'Patterns.Finite.Algebra.reversed_proton_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Finite/Algebra.lean:976:0: 'Patterns.Finite.Algebra.difference_alone_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Finite/Algebra.lean:977:0: 'Patterns.Finite.Algebra.difference_alone_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Finite/Algebra.lean:978:0: 'Patterns.Finite.Algebra.antiproton_closure' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Finite/Algebra.lean:979:0: 'Patterns.Finite.Algebra.signed_circle_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Finite/Algebra.lean:980:0: 'Patterns.Finite.Algebra.colour_cone' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Finite/Algebra.lean:981:0: 'Patterns.Finite.Algebra.colour_directional_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Finite/Algebra.lean:982:0: 'Patterns.Finite.Algebra.colour_fixed_action_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Finite/Algebra.lean:983:0: 'Patterns.Finite.Algebra.colour_two_band_realization' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Finite/Algebra.lean:984:0: 'Patterns.Finite.Algebra.colour_examples' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Finite/Algebra.lean:985:0: 'Patterns.Finite.Algebra.three_harmonics' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Finite/Algebra.lean:986:0: 'Patterns.Finite.Algebra.k_harmonics' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Finite/Algebra.lean:987:0: 'Patterns.Finite.Algebra.band_signed_action' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Finite/Algebra.lean:988:0: 'Patterns.Finite.Algebra.sixth_compensates' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Finite/Algebra.lean:989:0: 'Patterns.Finite.Algebra.factors_on_fibres' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Finite/Algebra.lean:990:0: 'Patterns.Finite.Algebra.common_neutral_no_function' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Finite/Algebra.lean:991:0: 'Patterns.Finite.Algebra.f_prep_counts' does not depend on any axioms
+info: Patterns/Finite/Algebra.lean:992:0: 'Patterns.Finite.Algebra.f_neutrino_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Finite/Algebra.lean:993:0: 'Patterns.Finite.Algebra.f_matched_ceiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Finite/Algebra.lean:994:0: 'Patterns.Finite.Algebra.alternating_three_count' depends on axioms: [propext]
+info: Patterns/Finite/Algebra.lean:995:0: 'Patterns.Finite.Algebra.det_swap_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Finite/Algebra.lean:996:0: 'Patterns.Finite.Algebra.spin_bidegree_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Finite/Algebra.lean:997:0: 'Patterns.Finite.Algebra.spin_character_parity' depends on axioms: [propext]
+info: Patterns/Finite/Algebra.lean:998:0: 'Patterns.Finite.Algebra.spin_degree_lattice' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Finite/Algebra.lean:999:0: 'Patterns.Finite.Algebra.spin_weight_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Finite/Algebra.lean:1000:0: 'Patterns.Finite.Algebra.spin_witness_rows' does not depend on any axioms
+info: Patterns/Finite/Algebra.lean:1001:0: 'Patterns.Finite.Algebra.spin_three_halves_normalization' does not depend on any axioms
+info: Patterns/Finite/Algebra.lean:1002:0: 'Patterns.Finite.Algebra.bloch_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Finite/Algebra.lean:1003:0: 'Patterns.Finite.Algebra.doublet_vector_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Finite/Algebra.lean:1004:0: 'Patterns.Finite.Algebra.doublet_operator_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Finite/Algebra.lean:1005:0: 'Patterns.Finite.Algebra.spin_event_numbers' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Finite/Algebra.lean:1006:0: 'Patterns.Finite.Algebra.doublet_allocations' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Finite/Algebra.lean:1007:0: 'Patterns.Finite.Algebra.spin_event_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Finite/Algebra.lean:1008:0: 'Patterns.Finite.Algebra.spin_owner_differences' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Finite/Algebra.lean:1009:0: 'Patterns.Finite.Algebra.spin_store_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Finite/Algebra.lean:1010:0: 'Patterns.Finite.Algebra.whole_difference_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Finite/Algebra.lean:1011:0: 'Patterns.Finite.Algebra.inertia_positive_amplitude' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Finite/Algebra.lean:1012:0: 'Patterns.Finite.Algebra.inertia_doubling' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Finite/Algebra.lean:1013:0: 'Patterns.Finite.Algebra.inertia_two_cycle_actions' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Finite/Algebra.lean:1014:0: 'Patterns.Finite.Algebra.inertia_coherent_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Finite/Algebra.lean:1015:0: 'Patterns.Finite.Algebra.inertia_two_carriage' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Finite/Algebra.lean:1016:0: 'Patterns.Finite.Algebra.inertia_two_carriage_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Finite/Algebra.lean:1017:0: 'Patterns.Finite.Algebra.inertia_difference_freedom' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Finite/Algebra.lean:1018:0: 'Patterns.Finite.Algebra.higgs_preparation_combination' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Finite/Algebra.lean:1019:0: 'Patterns.Finite.Algebra.gc_ratio_30_60' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Finite/Algebra.lean:1020:0: 'Patterns.Finite.Algebra.gc_cos_squares' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Finite/Algebra.lean:1021:0: 'Patterns.Finite.Algebra.gc_orientation_ratios' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Finite/Algebra.lean:1022:0: 'Patterns.Finite.Algebra.gc_tide_reading_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Finite/Algebra.lean:1023:0: 'Patterns.Finite.Algebra.gc_frequency_families' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Finite/Algebra.lean:1024:0: 'Patterns.Finite.Algebra.gc_torque_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Finite/Algebra.lean:1025:0: 'Patterns.Finite.Algebra.ec_force_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Finite/Algebra.lean:1026:0: 'Patterns.Finite.Algebra.ec_joint_unit_circle' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Finite/Algebra.lean:1027:0: 'Patterns.Finite.Algebra.ec_zero_coupling' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Finite/Algebra.lean:1028:0: 'Patterns.Finite.Algebra.ec_three_phases' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Finite/Algebra.lean:1029:0: 'Patterns.Finite.Algebra.ec_two_mode_samples' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Finite/Algebra.lean:1030:0: 'Patterns.Finite.Algebra.ec_moment_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Finite/Algebra.lean:1031:0: 'Patterns.Finite.Algebra.ec_regraduation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Finite/Algebra.lean:1032:0: 'Patterns.Finite.Algebra.product_image' depends on axioms: [Classical.choice]
+info: Patterns/Finite/Algebra.lean:1033:0: 'Patterns.Finite.Algebra.common_history_subset' does not depend on any axioms
+info: Patterns/Finite/Algebra.lean:1034:0: 'Patterns.Finite.Algebra.charge_shear' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Finite/Algebra.lean:1035:0: 'Patterns.Finite.Algebra.oil_voltage_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Finite/Algebra.lean:1036:0: 'Patterns.Finite.Algebra.torsion_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [18302/18318] Ran Patterns.Finite.Algebra:irArts
+warning: Patterns\Finite\Algebra.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18303/18318] Replayed Patterns.Analysis.Targets
+warning: Patterns\Analysis\Targets.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns/Analysis/Targets.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: Patterns/Analysis/Targets.lean:43:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Patterns/Analysis/Targets.lean:45:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Patterns/Analysis/Targets.lean:119:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Patterns/Analysis/Targets.lean:152:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Patterns/Analysis/Targets.lean:187:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+⚠ [18304/18318] Ran Patterns.Analysis.Targets:irArts
+warning: Patterns\Analysis\Targets.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18305/18318] Replayed Patterns.Analysis.Spectra
+warning: Patterns\Analysis\Spectra.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns/Analysis/Spectra.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: Patterns/Analysis/Spectra.lean:246:56: missing space in the source
+
+This part of the code
+  '(0:ℝ)..(2'
+should be written as
+  '(0 : ℝ)..(2'
+
+
+Note: This linter can be disabled with `set_option linter.style.whitespace false`
+warning: Patterns/Analysis/Spectra.lean:825:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Patterns/Analysis/Spectra.lean:894:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+info: Patterns/Analysis/Spectra.lean:993:0: 'Patterns.Analysis.Spectra.harmonic_classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Analysis/Spectra.lean:994:0: 'Patterns.Analysis.Spectra.harmonic_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Analysis/Spectra.lean:995:0: 'Patterns.Analysis.Spectra.eigen_integral_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Analysis/Spectra.lean:996:0: 'Patterns.Analysis.Spectra.dirichlet_spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Analysis/Spectra.lean:997:0: 'Patterns.Analysis.Spectra.periodic_spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Analysis/Spectra.lean:998:0: 'Patterns.Analysis.Spectra.twisted_spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Analysis/Spectra.lean:999:0: 'Patterns.Analysis.Spectra.sine_mode_props' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Analysis/Spectra.lean:1000:0: 'Patterns.Analysis.Spectra.sine_orthogonality' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Analysis/Spectra.lean:1001:0: 'Patterns.Analysis.Spectra.sine_derivative_orthogonality' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Analysis/Spectra.lean:1002:0: 'Patterns.Analysis.Spectra.flavour_modes_orthonormal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Analysis/Spectra.lean:1003:0: 'Patterns.Analysis.Spectra.profile_overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Analysis/Spectra.lean:1004:0: 'Patterns.Analysis.Spectra.profile_normalization' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Analysis/Spectra.lean:1005:0: 'Patterns.Analysis.Spectra.profiles_orthogonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Analysis/Spectra.lean:1006:0: 'Patterns.Analysis.Spectra.cosine_moment_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Analysis/Spectra.lean:1007:0: 'Patterns.Analysis.Spectra.flavour_multiplication' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Analysis/Spectra.lean:1008:0: 'Patterns.Analysis.Spectra.flavour_multiplication_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Analysis/Spectra.lean:1009:0: 'Patterns.Analysis.Spectra.hasDerivAt_wave' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Analysis/Spectra.lean:1010:0: 'Patterns.Analysis.Spectra.periodAverage_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Analysis/Spectra.lean:1011:0: 'Patterns.Analysis.Spectra.circulation_expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Analysis/Spectra.lean:1012:0: 'Patterns.Analysis.Spectra.signed_cosine_readout' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [18306/18318] Ran Patterns.Analysis.Spectra:irArts
+warning: Patterns\Analysis\Spectra.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18307/18318] Replayed Patterns.Analysis.IVP
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns/Analysis/IVP.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: Patterns/Analysis/IVP.lean:32:100: This line exceeds the 100 character limit, please shorten it!
+You can use "string gaps" to format long strings: within a string quotation, using a '\' at the end of a line allows you to continue the string on the following line, removing all intervening whitespace.
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Patterns/Analysis/IVP.lean:77:6: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: Patterns/Analysis/IVP.lean:79:6: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: Patterns/Analysis/IVP.lean:221:39: missing space in the source
+
+This part of the code
+  '(0:ℝ) 1)'
+should be written as
+  '(0 : ℝ)'
+
+
+Note: This linter can be disabled with `set_option linter.style.whitespace false`
+info: Patterns/Analysis/IVP.lean:408:0: 'Patterns.Analysis.IVP.step_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Analysis/IVP.lean:409:0: 'Patterns.Analysis.IVP.glue_solutions' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Analysis/IVP.lean:410:0: 'Patterns.Analysis.IVP.exists_solution_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Analysis/IVP.lean:411:0: 'Patterns.Analysis.IVP.exists_solution_Icc' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Analysis/IVP.lean:412:0: 'Patterns.Analysis.IVP.solution_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Analysis/IVP.lean:413:0: 'Patterns.Analysis.IVP.gc_stroke_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Analysis/IVP.lean:414:0: 'Patterns.Analysis.IVP.gc_stroke_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Analysis/IVP.lean:415:0: 'Patterns.Analysis.IVP.stroke_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Analysis/IVP.lean:416:0: 'Patterns.Analysis.IVP.ec_pulse_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Analysis/IVP.lean:417:0: 'Patterns.Analysis.IVP.ec_pulse_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Analysis/IVP.lean:418:0: 'Patterns.Analysis.IVP.ec_pulse_work' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [18308/18318] Ran Patterns.Analysis.IVP:irArts
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18309/18318] Replayed Patterns.Analysis.Spin
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns/Analysis/Spin.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: Patterns/Analysis/Spin.lean:19:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Patterns/Analysis/Spin.lean:38:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Patterns/Analysis/Spin.lean:63:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+info: Patterns/Analysis/Spin.lean:366:0: 'Patterns.Analysis.Spin.hopfIntegral_radial' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Analysis/Spin.lean:367:0: 'Patterns.Analysis.Spin.hopf_normalization' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Analysis/Spin.lean:368:0: 'Patterns.Analysis.Spin.beta_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Analysis/Spin.lean:369:0: 'Patterns.Analysis.Spin.spin_highest_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Analysis/Spin.lean:370:0: 'Patterns.Analysis.Spin.doublet_fringe' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Analysis/Spin.lean:371:0: 'Patterns.Analysis.Spin.doublet_fringe_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Analysis/Spin.lean:372:0: 'Patterns.Analysis.Spin.invariant_is_constant' depends on axioms: [propext]
+info: Patterns/Analysis/Spin.lean:373:0: 'Patterns.Analysis.Spin.bounded_scalar_velocity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Analysis/Spin.lean:374:0: 'Patterns.Analysis.Spin.bounded_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Analysis/Spin.lean:375:0: 'Patterns.Analysis.Spin.chart_connection_forms' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Analysis/Spin.lean:376:0: 'Patterns.Analysis.Spin.chart_curvature_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Analysis/Spin.lean:377:0: 'Patterns.Analysis.Spin.complete_action_return' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Analysis/Spin.lean:378:0: 'Patterns.Analysis.Spin.three_halves_orbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Analysis/Spin.lean:379:0: 'Patterns.Analysis.Spin.three_halves_weaker' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Analysis/Spin.lean:380:0: 'Patterns.Analysis.Spin.spin_witness_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Patterns/Analysis/Spin.lean:381:0: 'Patterns.Analysis.Spin.spin_clock_energy_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [18310/18318] Ran Patterns.Analysis.Spin:irArts
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18311/18318] Replayed Pilot.MA.Shared
+warning: Pilot\MA\Shared.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Pilot/MA/Shared.lean:12:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Pilot/MA/Shared.lean:158:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+⚠ [18312/18318] Ran Pilot.MA.Shared:irArts
+warning: Pilot\MA\Shared.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18313/18318] Replayed Pilot.MA.Leaves
+warning: Pilot\MA\Leaves.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Targets.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Targets.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spectra.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spectra.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Pilot\MA\Shared.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Pilot\MA\Shared.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Pilot/MA/Leaves.lean:69:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Pilot/MA/Leaves.lean:104:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Pilot/MA/Leaves.lean:113:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+⚠ [18314/18318] Ran Pilot.MA.Leaves:irArts
+warning: Pilot\MA\Leaves.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Targets.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Targets.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spectra.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spectra.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Pilot\MA\Shared.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Pilot\MA\Shared.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18315/18318] Replayed Pilot.MA.Closures
+warning: Pilot\MA\Closures.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Targets.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Targets.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spectra.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spectra.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Pilot\MA\Shared.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Pilot\MA\Shared.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Pilot\MA\Leaves.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Targets.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Targets.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spectra.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spectra.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Pilot\MA\Shared.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Pilot\MA\Shared.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Pilot\MA\Leaves.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Targets.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Targets.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spectra.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spectra.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Pilot\MA\Shared.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Pilot\MA\Shared.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Pilot/MA/Closures.lean:76:31: `simp` is a flexible tactic modifying `⊢`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: Pilot/MA/Closures.lean:76:31: Try this:
+  [apply] simp only [zero_div, sub_zero, sqrt_one, mul_one, ne_eq, OfNat.ofNat_ne_zero, not_false_eq_true,
+    pow_eq_zero_iff]
+info: Pilot/MA/Closures.lean:76:37: `exact hC.ne'`
+modifies the current goal, which was modified by the flexible tactic `simp` on line 76!
+warning: Pilot/MA/Closures.lean:92:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+⚠ [18316/18318] Ran Pilot.MA.Closures:irArts
+warning: Pilot\MA\Closures.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Targets.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Targets.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spectra.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spectra.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Pilot\MA\Shared.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Pilot\MA\Shared.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Pilot\MA\Leaves.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Targets.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Targets.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spectra.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spectra.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Pilot\MA\Shared.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Pilot\MA\Shared.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Pilot\MA\Leaves.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Targets.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Targets.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spectra.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spectra.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Pilot\MA\Shared.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Pilot\MA\Shared.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18317/18318] Built Quarks.Up.Colour (7.4s)
+warning: quarks\Quarks\Up\Colour.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: quarks\Quarks\Core\Types.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: quarks\Quarks\Core\Types.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: quarks\Quarks\Core\Premises.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: quarks\Quarks\Core\Types.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: quarks\Quarks\Core\Types.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: quarks\Quarks\Core\Premises.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: quarks\Quarks\Core\Types.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: quarks\Quarks\Core\Types.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: quarks\Quarks\Up\Targets\Colour.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: quarks\Quarks\Core\Types.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: quarks\Quarks\Core\Types.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: quarks\Quarks\Up\Targets\Colour.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: quarks\Quarks\Core\Types.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: quarks\Quarks\Core\Types.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Colour.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Colour.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Finite\Algebra.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Finite\Algebra.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Pilot\MA\Closures.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Targets.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Targets.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spectra.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spectra.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Pilot\MA\Shared.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Pilot\MA\Shared.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Pilot\MA\Leaves.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Targets.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Targets.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spectra.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spectra.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Pilot\MA\Shared.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Pilot\MA\Shared.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Pilot\MA\Leaves.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Targets.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Targets.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spectra.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spectra.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Pilot\MA\Shared.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Pilot\MA\Shared.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Pilot\MA\Closures.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Targets.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Targets.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spectra.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spectra.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Pilot\MA\Shared.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Pilot\MA\Shared.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Pilot\MA\Leaves.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Targets.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Targets.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spectra.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spectra.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Pilot\MA\Shared.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Pilot\MA\Shared.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Pilot\MA\Leaves.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Targets.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Targets.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spectra.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spectra.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Pilot\MA\Shared.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Pilot\MA\Shared.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Targets.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Targets.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spectra.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spectra.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Pilot\MA\Shared.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Pilot\MA\Shared.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Pilot\MA\Leaves.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Targets.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Targets.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spectra.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spectra.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Pilot\MA\Shared.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Pilot\MA\Shared.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Pilot\MA\Leaves.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Targets.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Targets.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spectra.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spectra.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Pilot\MA\Shared.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Pilot\MA\Shared.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: quarks/Quarks/Up/Colour.lean:9:0: The module doc-string for a file should be the first command after the imports
+and any necessary `set_option` commands.
+Please, add a module doc-string (`/-! ... -/`) before `set_option linter.style.longLine false`.
+
+Hint: Type `m(odule docstring) + [tab]` to insert a template via snippet.
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: quarks/Quarks/Up/Colour.lean:1372:2: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: quarks/Quarks/Up/Colour.lean:1404:2: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+⚠ [18318/18318] Ran Quarks.Up.Colour:irArts
+warning: quarks\Quarks\Up\Colour.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: quarks\Quarks\Core\Types.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: quarks\Quarks\Core\Types.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: quarks\Quarks\Core\Premises.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: quarks\Quarks\Core\Types.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: quarks\Quarks\Core\Types.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: quarks\Quarks\Core\Premises.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: quarks\Quarks\Core\Types.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: quarks\Quarks\Core\Types.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: quarks\Quarks\Up\Targets\Colour.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: quarks\Quarks\Core\Types.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: quarks\Quarks\Core\Types.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: quarks\Quarks\Up\Targets\Colour.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: quarks\Quarks\Core\Types.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: quarks\Quarks\Core\Types.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Colour.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Colour.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Finite\Algebra.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Finite\Algebra.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Pilot\MA\Closures.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Targets.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Targets.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spectra.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spectra.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Pilot\MA\Shared.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Pilot\MA\Shared.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Pilot\MA\Leaves.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Targets.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Targets.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spectra.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spectra.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Pilot\MA\Shared.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Pilot\MA\Shared.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Pilot\MA\Leaves.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Targets.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Targets.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spectra.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spectra.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Pilot\MA\Shared.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Pilot\MA\Shared.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Pilot\MA\Closures.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Targets.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Targets.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spectra.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spectra.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Pilot\MA\Shared.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Pilot\MA\Shared.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Pilot\MA\Leaves.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Targets.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Targets.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spectra.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spectra.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Pilot\MA\Shared.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Pilot\MA\Shared.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Pilot\MA\Leaves.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Targets.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Targets.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spectra.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spectra.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Pilot\MA\Shared.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Pilot\MA\Shared.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\IVP.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Patterns\Analysis\Spin.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+Build completed successfully (18318 jobs).
+
+real	0m16.102s
+user	0m0.000s
+sys	0m0.015s

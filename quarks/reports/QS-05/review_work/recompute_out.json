@@ -1,0 +1,1369 @@
+{
+ "summary": {
+  "count": 170,
+  "passed": 170,
+  "failed": []
+ },
+ "checks": [
+  {
+   "name": "J_1 = 2QF/3, J_2 = QF/3 (I=1 w1=1 QF=1)",
+   "route": "exact",
+   "value": "(Fraction(2, 3), Fraction(1, 3))",
+   "target": "(Fraction(2, 3), Fraction(1, 3))",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "E_1 = E_2 = 2 w1 QF/3 (I=1 w1=1 QF=1)",
+   "route": "exact",
+   "value": "(Fraction(2, 3), Fraction(2, 3))",
+   "target": "2/3",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "E_F = 4 w1 QF/3 (I=1 w1=1 QF=1)",
+   "route": "exact",
+   "value": "4/3",
+   "target": "4/3",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "E_F - w1 QF = w1 QF/3 (least energy at the same action) (I=1 w1=1 QF=1)",
+   "route": "exact",
+   "value": "1/3",
+   "target": "1/3",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "candidate cycles sum J = QF, sum nJ = 4QF/3 = E_F/w1 (I=1 w1=1 QF=1)",
+   "route": "exact",
+   "value": "(Fraction(1, 1), Fraction(4, 3))",
+   "target": "(Fraction(1, 1), Fraction(4, 3))",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "J_1 = 2QF/3, J_2 = QF/3 (I=7/3 w1=5/2 QF=11/4)",
+   "route": "exact",
+   "value": "(Fraction(11, 6), Fraction(11, 12))",
+   "target": "(Fraction(11, 6), Fraction(11, 12))",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "E_1 = E_2 = 2 w1 QF/3 (I=7/3 w1=5/2 QF=11/4)",
+   "route": "exact",
+   "value": "(Fraction(55, 12), Fraction(55, 12))",
+   "target": "55/12",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "E_F = 4 w1 QF/3 (I=7/3 w1=5/2 QF=11/4)",
+   "route": "exact",
+   "value": "55/6",
+   "target": "55/6",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "E_F - w1 QF = w1 QF/3 (least energy at the same action) (I=7/3 w1=5/2 QF=11/4)",
+   "route": "exact",
+   "value": "55/24",
+   "target": "55/24",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "candidate cycles sum J = QF, sum nJ = 4QF/3 = E_F/w1 (I=7/3 w1=5/2 QF=11/4)",
+   "route": "exact",
+   "value": "(Fraction(11, 4), Fraction(11, 3))",
+   "target": "(Fraction(11, 4), Fraction(11, 3))",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "J_1 = 2QF/3, J_2 = QF/3 (I=3/7 w1=2/9 QF=13/5)",
+   "route": "exact",
+   "value": "(Fraction(26, 15), Fraction(13, 15))",
+   "target": "(Fraction(26, 15), Fraction(13, 15))",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "E_1 = E_2 = 2 w1 QF/3 (I=3/7 w1=2/9 QF=13/5)",
+   "route": "exact",
+   "value": "(Fraction(52, 135), Fraction(52, 135))",
+   "target": "52/135",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "E_F = 4 w1 QF/3 (I=3/7 w1=2/9 QF=13/5)",
+   "route": "exact",
+   "value": "104/135",
+   "target": "104/135",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "E_F - w1 QF = w1 QF/3 (least energy at the same action) (I=3/7 w1=2/9 QF=13/5)",
+   "route": "exact",
+   "value": "26/135",
+   "target": "26/135",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "candidate cycles sum J = QF, sum nJ = 4QF/3 = E_F/w1 (I=3/7 w1=2/9 QF=13/5)",
+   "route": "exact",
+   "value": "(Fraction(13, 5), Fraction(52, 15))",
+   "target": "(Fraction(13, 5), Fraction(52, 15))",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "E_F by GL quadrature, I=1 v=1 L=3.14159 QF=1 tau=0",
+   "route": "GL64x8+complex-step",
+   "value": "1.333333333333332",
+   "target": "1.3333333333333333",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "transform q_1 (L=3.14159 tau=0)",
+   "route": "GL64x8",
+   "value": "0.8547236241754648",
+   "target": "0.8547236241754639",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "transform q_2 (L=3.14159 tau=0)",
+   "route": "GL64x8",
+   "value": "0.06915851584159373",
+   "target": "0.06915851584159351",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "transform q_3 (L=3.14159 tau=0)",
+   "route": "GL64x8",
+   "value": "2.0726580162976906e-16",
+   "target": "0.0",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "transform q_4 (L=3.14159 tau=0)",
+   "route": "GL64x8",
+   "value": "-3.476143340824791e-17",
+   "target": "0.0",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "transform q_5 (L=3.14159 tau=0)",
+   "route": "GL64x8",
+   "value": "-3.1966024020242866e-17",
+   "target": "0.0",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "fixed ends and return at T_F (L=3.14159 tau=0)",
+   "route": "direct",
+   "value": "(0.0, 1.2407532549914404e-16, 4.440892098500626e-16)",
+   "target": "(0, 0, 0)",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "free equation u_tt = v^2 u_xixi (L=3.14159 tau=0)",
+   "route": "complex-step+central",
+   "value": "-1.3499807828720733",
+   "target": "-1.3499807828332155",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "E_F by GL quadrature, I=1 v=1 L=3.14159 QF=1 tau=0.37",
+   "route": "GL64x8+complex-step",
+   "value": "1.333333333333334",
+   "target": "1.3333333333333333",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "transform q_1 (L=3.14159 tau=0.37)",
+   "route": "GL64x8",
+   "value": "-0.6234682727945882",
+   "target": "-0.6234682727945879",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "transform q_2 (L=3.14159 tau=0.37)",
+   "route": "GL64x8",
+   "value": "-0.5589550519124391",
+   "target": "-0.5589550519124387",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "transform q_3 (L=3.14159 tau=0.37)",
+   "route": "GL64x8",
+   "value": "-1.4908850069360235e-16",
+   "target": "0.0",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "transform q_4 (L=3.14159 tau=0.37)",
+   "route": "GL64x8",
+   "value": "-5.766826033773369e-17",
+   "target": "0.0",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "transform q_5 (L=3.14159 tau=0.37)",
+   "route": "GL64x8",
+   "value": "4.3436693098491957e-17",
+   "target": "0.0",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "fixed ends and return at T_F (L=3.14159 tau=0.37)",
+   "route": "direct",
+   "value": "(0.0, 8.563297960736912e-17, 4.440892098500626e-16)",
+   "target": "(0, 0, 0)",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "free equation u_tt = v^2 u_xixi (L=3.14159 tau=0.37)",
+   "route": "complex-step+central",
+   "value": "3.720495794590217",
+   "target": "3.7204957945936865",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "E_F by GL quadrature, I=1 v=1 L=3.14159 QF=1 tau=2.9",
+   "route": "GL64x8+complex-step",
+   "value": "1.3333333333333321",
+   "target": "1.3333333333333333",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "transform q_1 (L=3.14159 tau=2.9)",
+   "route": "GL64x8",
+   "value": "-0.4207826728838337",
+   "target": "-0.4207826728838335",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "transform q_2 (L=3.14159 tau=2.9)",
+   "route": "GL64x8",
+   "value": "-0.2665921209534015",
+   "target": "-0.26659212095340157",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "transform q_3 (L=3.14159 tau=2.9)",
+   "route": "GL64x8",
+   "value": "1.4021372297219282e-16",
+   "target": "0.0",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "transform q_4 (L=3.14159 tau=2.9)",
+   "route": "GL64x8",
+   "value": "1.112685097913798e-16",
+   "target": "0.0",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "transform q_5 (L=3.14159 tau=2.9)",
+   "route": "GL64x8",
+   "value": "-4.42520208366601e-17",
+   "target": "0.0",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "fixed ends and return at T_F (L=3.14159 tau=2.9)",
+   "route": "direct",
+   "value": "(0.0, 1.9466963885162482e-17, -1.1102230246251565e-15)",
+   "target": "(0, 0, 0)",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "free equation u_tt = v^2 u_xixi (L=3.14159 tau=2.9)",
+   "route": "complex-step+central",
+   "value": "1.9156894893915253",
+   "target": "1.9156894892881358",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "E_F by GL quadrature, I=1 v=1 L=3.14159 QF=1 tau=11.3",
+   "route": "GL64x8+complex-step",
+   "value": "1.3333333333333324",
+   "target": "1.3333333333333333",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "transform q_1 (L=3.14159 tau=11.3)",
+   "route": "GL64x8",
+   "value": "-0.670968352794632",
+   "target": "-0.6709683527946312",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "transform q_2 (L=3.14159 tau=11.3)",
+   "route": "GL64x8",
+   "value": "-0.5311913173374784",
+   "target": "-0.531191317337479",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "transform q_3 (L=3.14159 tau=11.3)",
+   "route": "GL64x8",
+   "value": "-1.35987176139017e-16",
+   "target": "0.0",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "transform q_4 (L=3.14159 tau=11.3)",
+   "route": "GL64x8",
+   "value": "1.230023269755985e-16",
+   "target": "0.0",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "transform q_5 (L=3.14159 tau=11.3)",
+   "route": "GL64x8",
+   "value": "-7.249514624293945e-17",
+   "target": "0.0",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "fixed ends and return at T_F (L=3.14159 tau=11.3)",
+   "route": "direct",
+   "value": "(0.0, 6.778951357826713e-17, 0.0)",
+   "target": "(0, 0, 0)",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "free equation u_tt = v^2 u_xixi (L=3.14159 tau=11.3)",
+   "route": "complex-step+central",
+   "value": "3.625473157778391",
+   "target": "3.6254731578914954",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "E_F by GL quadrature, I=1.7 v=0.9 L=2.3 QF=1.1 tau=0",
+   "route": "GL64x8+complex-step",
+   "value": "1.8030010011906639",
+   "target": "1.8030010011906643",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "transform q_1 (L=2.3 tau=0)",
+   "route": "GL64x8",
+   "value": "-0.7425080289672056",
+   "target": "-0.7425080289672058",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "transform q_2 (L=2.3 tau=0)",
+   "route": "GL64x8",
+   "value": "0.2623874294879433",
+   "target": "0.2623874294879431",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "transform q_3 (L=2.3 tau=0)",
+   "route": "GL64x8",
+   "value": "-1.8637671041150277e-16",
+   "target": "0.0",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "transform q_4 (L=2.3 tau=0)",
+   "route": "GL64x8",
+   "value": "-2.0682334920783265e-17",
+   "target": "0.0",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "transform q_5 (L=2.3 tau=0)",
+   "route": "GL64x8",
+   "value": "1.4271400335651588e-17",
+   "target": "0.0",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "fixed ends and return at T_F (L=2.3 tau=0)",
+   "route": "direct",
+   "value": "(0.0, -2.194822583555853e-16, -1.6653345369377348e-16)",
+   "target": "(0, 0, 0)",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "free equation u_tt = v^2 u_xixi (L=2.3 tau=0)",
+   "route": "complex-step+central",
+   "value": "-0.8494910505918439",
+   "target": "-0.8494910505210119",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "E_F by GL quadrature, I=1.7 v=0.9 L=2.3 QF=1.1 tau=0.37",
+   "route": "GL64x8+complex-step",
+   "value": "1.8030010011906672",
+   "target": "1.8030010011906643",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "transform q_1 (L=2.3 tau=0.37)",
+   "route": "GL64x8",
+   "value": "-0.8048027202020376",
+   "target": "-0.804802720202037",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "transform q_2 (L=2.3 tau=0.37)",
+   "route": "GL64x8",
+   "value": "0.06662112586759973",
+   "target": "0.06662112586759972",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "transform q_3 (L=2.3 tau=0.37)",
+   "route": "GL64x8",
+   "value": "-1.0169109289540672e-16",
+   "target": "0.0",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "transform q_4 (L=2.3 tau=0.37)",
+   "route": "GL64x8",
+   "value": "1.627717435474977e-16",
+   "target": "0.0",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "transform q_5 (L=2.3 tau=0.37)",
+   "route": "GL64x8",
+   "value": "1.0054796669180788e-16",
+   "target": "0.0",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "fixed ends and return at T_F (L=2.3 tau=0.37)",
+   "route": "direct",
+   "value": "(0.0, -1.6246114489406066e-16, -2.220446049250313e-16)",
+   "target": "(0, 0, 0)",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "free equation u_tt = v^2 u_xixi (L=2.3 tau=0.37)",
+   "route": "complex-step+central",
+   "value": "0.8498709792692515",
+   "target": "0.8498709792529869",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "E_F by GL quadrature, I=1.7 v=0.9 L=2.3 QF=1.1 tau=2.9",
+   "route": "GL64x8+complex-step",
+   "value": "1.803001001190664",
+   "target": "1.8030010011906643",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "transform q_1 (L=2.3 tau=2.9)",
+   "route": "GL64x8",
+   "value": "-0.8141551362945803",
+   "target": "-0.8141551362945804",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "transform q_2 (L=2.3 tau=2.9)",
+   "route": "GL64x8",
+   "value": "0.32735480073013556",
+   "target": "0.32735480073013573",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "transform q_3 (L=2.3 tau=2.9)",
+   "route": "GL64x8",
+   "value": "-2.121265120080335e-16",
+   "target": "0.0",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "transform q_4 (L=2.3 tau=2.9)",
+   "route": "GL64x8",
+   "value": "1.7500437240662762e-16",
+   "target": "0.0",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "transform q_5 (L=2.3 tau=2.9)",
+   "route": "GL64x8",
+   "value": "4.504152938303911e-17",
+   "target": "0.0",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "fixed ends and return at T_F (L=2.3 tau=2.9)",
+   "route": "direct",
+   "value": "(0.0, -2.5439446308991473e-16, -6.106226635438361e-16)",
+   "target": "(0, 0, 0)",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "free equation u_tt = v^2 u_xixi (L=2.3 tau=2.9)",
+   "route": "complex-step+central",
+   "value": "-1.2538201629497259",
+   "target": "-1.2538201628872203",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "E_F by GL quadrature, I=1.7 v=0.9 L=2.3 QF=1.1 tau=11.3",
+   "route": "GL64x8+complex-step",
+   "value": "1.8030010011906639",
+   "target": "1.8030010011906643",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "transform q_1 (L=2.3 tau=11.3)",
+   "route": "GL64x8",
+   "value": "-0.013990756886149395",
+   "target": "-0.013990756886149312",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "transform q_2 (L=2.3 tau=11.3)",
+   "route": "GL64x8",
+   "value": "-0.4183856716008898",
+   "target": "-0.41838567160088974",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "transform q_3 (L=2.3 tau=11.3)",
+   "route": "GL64x8",
+   "value": "2.6103345783210788e-17",
+   "target": "0.0",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "transform q_4 (L=2.3 tau=11.3)",
+   "route": "GL64x8",
+   "value": "-1.471922297211299e-17",
+   "target": "0.0",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "transform q_5 (L=2.3 tau=11.3)",
+   "route": "GL64x8",
+   "value": "-7.660124044734543e-18",
+   "target": "0.0",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "fixed ends and return at T_F (L=2.3 tau=11.3)",
+   "route": "direct",
+   "value": "(0.0, 1.42498366334602e-16, 2.220446049250313e-16)",
+   "target": "(0, 0, 0)",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "free equation u_tt = v^2 u_xixi (L=2.3 tau=11.3)",
+   "route": "complex-step+central",
+   "value": "3.425821464841938",
+   "target": "3.4258214651353707",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "E_F by GL quadrature, I=0.4 v=2.6 L=0.7 QF=3.2 tau=0",
+   "route": "GL64x8+complex-step",
+   "value": "49.786763576889705",
+   "target": "49.786763576889676",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "transform q_1 (L=0.7 tau=0)",
+   "route": "GL64x8",
+   "value": "-0.9329942315501405",
+   "target": "-0.9329942315501409",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "transform q_2 (L=0.7 tau=0)",
+   "route": "GL64x8",
+   "value": "-0.06141431007996002",
+   "target": "-0.061414310079960004",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "transform q_3 (L=0.7 tau=0)",
+   "route": "GL64x8",
+   "value": "-1.4944565302527872e-16",
+   "target": "0.0",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "transform q_4 (L=0.7 tau=0)",
+   "route": "GL64x8",
+   "value": "1.1468342086996224e-16",
+   "target": "0.0",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "transform q_5 (L=0.7 tau=0)",
+   "route": "GL64x8",
+   "value": "1.39455504435948e-16",
+   "target": "0.0",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "fixed ends and return at T_F (L=0.7 tau=0)",
+   "route": "direct",
+   "value": "(0.0, -1.403135635474186e-16, -6.661338147750939e-16)",
+   "target": "(0, 0, 0)",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "free equation u_tt = v^2 u_xixi (L=0.7 tau=0)",
+   "route": "complex-step+central",
+   "value": "190.3340968789635",
+   "target": "190.33409750863316",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "E_F by GL quadrature, I=0.4 v=2.6 L=0.7 QF=3.2 tau=0.37",
+   "route": "GL64x8+complex-step",
+   "value": "49.786763576889754",
+   "target": "49.786763576889676",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "transform q_1 (L=0.7 tau=0.37)",
+   "route": "GL64x8",
+   "value": "-0.945749639948179",
+   "target": "-0.9457496399481791",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "transform q_2 (L=0.7 tau=0.37)",
+   "route": "GL64x8",
+   "value": "0.06547250623253759",
+   "target": "0.06547250623253764",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "transform q_3 (L=0.7 tau=0.37)",
+   "route": "GL64x8",
+   "value": "-3.9932521265356735e-16",
+   "target": "0.0",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "transform q_4 (L=0.7 tau=0.37)",
+   "route": "GL64x8",
+   "value": "4.660133266379659e-17",
+   "target": "0.0",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "transform q_5 (L=0.7 tau=0.37)",
+   "route": "GL64x8",
+   "value": "2.0270708474862913e-16",
+   "target": "0.0",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "fixed ends and return at T_F (L=0.7 tau=0.37)",
+   "route": "direct",
+   "value": "(0.0, -1.864740509947254e-16, -3.3306690738754696e-16)",
+   "target": "(0, 0, 0)",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "free equation u_tt = v^2 u_xixi (L=0.7 tau=0.37)",
+   "route": "complex-step+central",
+   "value": "99.37144750589154",
+   "target": "99.37144742001891",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "E_F by GL quadrature, I=0.4 v=2.6 L=0.7 QF=3.2 tau=2.9",
+   "route": "GL64x8+complex-step",
+   "value": "49.78676357688967",
+   "target": "49.786763576889676",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "transform q_1 (L=0.7 tau=2.9)",
+   "route": "GL64x8",
+   "value": "-0.6119192111364772",
+   "target": "-0.6119192111364774",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "transform q_2 (L=0.7 tau=2.9)",
+   "route": "GL64x8",
+   "value": "-0.45116818945062054",
+   "target": "-0.45116818945062004",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "transform q_3 (L=0.7 tau=2.9)",
+   "route": "GL64x8",
+   "value": "-1.698422063951623e-17",
+   "target": "0.0",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "transform q_4 (L=0.7 tau=2.9)",
+   "route": "GL64x8",
+   "value": "1.7899984260204878e-16",
+   "target": "0.0",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "transform q_5 (L=0.7 tau=2.9)",
+   "route": "GL64x8",
+   "value": "9.24354954867943e-17",
+   "target": "0.0",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "fixed ends and return at T_F (L=0.7 tau=2.9)",
+   "route": "direct",
+   "value": "(0.0, 5.029770105213111e-17, 0.0)",
+   "target": "(0, 0, 0)",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "free equation u_tt = v^2 u_xixi (L=0.7 tau=2.9)",
+   "route": "complex-step+central",
+   "value": "425.82625079159436",
+   "target": "425.8262535365569",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "E_F by GL quadrature, I=0.4 v=2.6 L=0.7 QF=3.2 tau=11.3",
+   "route": "GL64x8+complex-step",
+   "value": "49.786763576889705",
+   "target": "49.786763576889676",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "transform q_1 (L=0.7 tau=11.3)",
+   "route": "GL64x8",
+   "value": "-0.11666385037161746",
+   "target": "-0.11666385037161735",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "transform q_2 (L=0.7 tau=11.3)",
+   "route": "GL64x8",
+   "value": "-0.33487995090791894",
+   "target": "-0.33487995090791867",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "transform q_3 (L=0.7 tau=11.3)",
+   "route": "GL64x8",
+   "value": "1.7878687431816769e-16",
+   "target": "0.0",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "transform q_4 (L=0.7 tau=11.3)",
+   "route": "GL64x8",
+   "value": "3.4084605797513046e-17",
+   "target": "0.0",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "transform q_5 (L=0.7 tau=11.3)",
+   "route": "GL64x8",
+   "value": "-4.443292831882558e-17",
+   "target": "0.0",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "fixed ends and return at T_F (L=0.7 tau=11.3)",
+   "route": "direct",
+   "value": "(0.0, 9.579137508561206e-17, -1.1102230246251565e-15)",
+   "target": "(0, 0, 0)",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "free equation u_tt = v^2 u_xixi (L=0.7 tau=11.3)",
+   "route": "complex-step+central",
+   "value": "263.48751209225304",
+   "target": "263.4875140353041",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "d->u flavour energy change (nu-nd) w1 QF/3 < 0 iff nu < nd, all pairs 1..12",
+   "route": "exact",
+   "value": "True",
+   "target": "True",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "d->u on (1,2): Delta E_F = -w1 QF/3 (release)",
+   "route": "exact",
+   "value": "-1/3",
+   "target": "-1/3",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "swapped (2,1): the same change costs +w1 QF/3",
+   "route": "exact",
+   "value": "1/3",
+   "target": "1/3",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "equal modal energies iff nd = 2 nu (1..39 x 1..79)",
+   "route": "exact",
+   "value": "True",
+   "target": "True",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "F_mn = (delta_{m,n+1}+delta_{m,n-1})/2, m,n in 1..8, three L (exact product-to-sum and GL)",
+   "route": "exact+GL",
+   "value": "True",
+   "target": "True",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "F_12 = F_21 = 1/2",
+   "route": "exact",
+   "value": "(Fraction(1, 2), Fraction(1, 2))",
+   "target": "1/2",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "translations (1+s, 2+s): F = 1/2, s = 0..199",
+   "route": "exact",
+   "value": "True",
+   "target": "True",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "dilations (k, 2k), k = 2..199: F = 0",
+   "route": "exact",
+   "value": "True",
+   "target": "True",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "constant profile C_mn = delta_mn (GL)",
+   "route": "GL",
+   "value": "True",
+   "target": "True",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "w q1 phi_1 projects to (0, q1/2, 0, 0, 0)",
+   "route": "GL",
+   "value": "[0.0, 0.415, -0.0, 0.0, 0.0]",
+   "target": "[0, 0.415, 0, 0, 0]",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "I-fl G3: q2''(0) = -eps q1/2 from the modal equations",
+   "route": "direct",
+   "value": "-0.08714999999999999",
+   "target": "-0.08714999999999999",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "I-fl G3: q3''(0) = 0 (no direct 1 -> 3 drive)",
+   "route": "direct",
+   "value": "-0.0",
+   "target": "0.0",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "Verlet: q2(t)/(t^2/2) -> q2''(0) = -eps q1/2 at t = 2e-3",
+   "route": "verlet",
+   "value": "-0.08714978050026105",
+   "target": "-0.08714999999999999",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "port Duhamel endpoint q(T) = a + h (I=1 a=1.41421 h=-1.41421 j=1)",
+   "route": "Duhamel+GL",
+   "value": "4.440892098500626e-16",
+   "target": "0.0",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "port Duhamel endpoint r(T) = 0 (I=1 a=1.41421 h=-1.41421 j=1)",
+   "route": "Duhamel+GL",
+   "value": "-4.7487897979052294e-17",
+   "target": "0.0",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "port Verlet endpoint x(T) = a + h, v(T) = 0 (I=1 a=1.41421 h=-1.41421 j=1)",
+   "route": "verlet",
+   "value": "(-1.4542598631917956e-10, -1.826876012751459e-10)",
+   "target": "(0.0, 0.0)",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "port Verlet work = I w^2 (a h + h^2/2) (I=1 a=1.41421 h=-1.41421 j=1)",
+   "route": "verlet",
+   "value": "-0.9999999997532206",
+   "target": "-1.0000000000000002",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "port work = change of the mode energy (I=1 a=1.41421 h=-1.41421 j=1)",
+   "route": "exact-float",
+   "value": "-1.0000000000000002",
+   "target": "-1.0000000000000002",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "port Duhamel endpoint q(T) = a + h (I=1 a=0 h=1 j=2)",
+   "route": "Duhamel+GL",
+   "value": "1.0000000000000009",
+   "target": "1.0",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "port Duhamel endpoint r(T) = 0 (I=1 a=0 h=1 j=2)",
+   "route": "Duhamel+GL",
+   "value": "1.5743970797205131e-15",
+   "target": "0.0",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "port Verlet endpoint x(T) = a + h, v(T) = 0 (I=1 a=0 h=1 j=2)",
+   "route": "verlet",
+   "value": "(1.0000000004112242, -2.0670770863078424e-09)",
+   "target": "(1.0, 0.0)",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "port Verlet work = I w^2 (a h + h^2/2) (I=1 a=0 h=1 j=2)",
+   "route": "verlet",
+   "value": "1.999999999670988",
+   "target": "2.0",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "port work = change of the mode energy (I=1 a=0 h=1 j=2)",
+   "route": "exact-float",
+   "value": "2.0",
+   "target": "2.0",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "port Duhamel endpoint q(T) = a + h (I=1.7 a=0.4 h=-0.9 j=3)",
+   "route": "Duhamel+GL",
+   "value": "-0.499999999999999",
+   "target": "-0.5",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "port Duhamel endpoint r(T) = 0 (I=1.7 a=0.4 h=-0.9 j=3)",
+   "route": "Duhamel+GL",
+   "value": "-9.8361058984806e-16",
+   "target": "0.0",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "port Verlet endpoint x(T) = a + h, v(T) = 0 (I=1.7 a=0.4 h=-0.9 j=3)",
+   "route": "verlet",
+   "value": "(-0.5000000008327534, 1.0464560097633597e-09)",
+   "target": "(-0.5, 0.0)",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "port Verlet work = I w^2 (a h + h^2/2) (I=1.7 a=0.4 h=-0.9 j=3)",
+   "route": "verlet",
+   "value": "0.6885000048415896",
+   "target": "0.6884999999999997",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "port work = change of the mode energy (I=1.7 a=0.4 h=-0.9 j=3)",
+   "route": "exact-float",
+   "value": "0.6884999999999997",
+   "target": "0.6884999999999997",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "port Duhamel endpoint q(T) = a + h (I=0.6 a=-1.2 h=0.5 j=5)",
+   "route": "Duhamel+GL",
+   "value": "-0.6999999999999997",
+   "target": "-0.7",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "port Duhamel endpoint r(T) = 0 (I=0.6 a=-1.2 h=0.5 j=5)",
+   "route": "Duhamel+GL",
+   "value": "-4.146909405892229e-15",
+   "target": "0.0",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "port Verlet endpoint x(T) = a + h, v(T) = 0 (I=0.6 a=-1.2 h=0.5 j=5)",
+   "route": "verlet",
+   "value": "(-0.6999999987148628, 1.5341641890497014e-07)",
+   "target": "(-0.7, 0.0)",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "port Verlet work = I w^2 (a h + h^2/2) (I=0.6 a=-1.2 h=0.5 j=5)",
+   "route": "verlet",
+   "value": "-7.124999969543004",
+   "target": "-7.125",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "port work = change of the mode energy (I=0.6 a=-1.2 h=0.5 j=5)",
+   "route": "exact-float",
+   "value": "-7.125",
+   "target": "-7.125",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "worked port: W_1 = -1, W_2 = +2, net 1",
+   "route": "exact",
+   "value": "(Fraction(-1, 1), Fraction(2, 1), Fraction(1, 1))",
+   "target": "(-1, 2, 1)",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "worked port: energies (1,0) -> (0,2), matched action 1 -> 1",
+   "route": "exact",
+   "value": "(Fraction(1, 1), Fraction(2, 1), Fraction(1, 1), Fraction(1, 1))",
+   "target": "(1, 2, 1, 1)",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "extra: d->u by ports, W_1 + W_2 = -w1 QF/3 (the release, returned to the source)",
+   "route": "exact-float",
+   "value": "(0.33333333333333326, -0.6666666666666667, -0.3333333333333335)",
+   "target": "(0.3333333333333333, -0.6666666666666666, -0.3333333333333333)",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "6! bijections of six names onto six indices",
+   "route": "enumerate",
+   "value": "720",
+   "target": "720",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "720 distinct assignments, each with the same index set",
+   "route": "enumerate",
+   "value": "(720, True)",
+   "target": "(720, True)",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "within independent electric signs (3+3): 3!3! = 36",
+   "route": "enumerate",
+   "value": "36",
+   "target": "36",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "exact surviving set on [0.1, 6] by interval intersection equals the closed form",
+   "route": "exact-intervals",
+   "value": "53",
+   "target": "53",
+   "pass": true,
+   "note": "components: 53"
+  },
+  {
+   "name": "its maximum is 5087/960 = 508.7/96",
+   "route": "exact-intervals",
+   "value": "5087/960",
+   "target": "5087/960",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "witness gaps (1, 2, 96, 3358): shared interval [5.2888624, 5.2924360]",
+   "route": "exact",
+   "value": "(5.2888624181060155, 5.292435973793925)",
+   "target": "(5.2888624, 5.292436)",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "witness at 5.290 lies in every window",
+   "route": "exact",
+   "value": "[5.29, 10.58, 507.84, 17763.82]",
+   "target": "windows",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "dilation (Omega/k, k d) keeps the rate; translation keeps the gap (500 exact samples)",
+   "route": "exact",
+   "value": "True",
+   "target": "True",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "half-action mode J_1 = s/2, phase = -1 (I=1 w=1 s=1)",
+   "route": "direct",
+   "value": "(0.5, (-1+1.2246467991473532e-16j))",
+   "target": "(0.5, -1)",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "half-action mode J_1 = s/2, phase = -1 (I=2.3 w=0.7 s=0.31)",
+   "route": "direct",
+   "value": "(0.155, (-1+1.2246467991473532e-16j))",
+   "target": "(0.155, -1)",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "half-action mode J_1 = s/2, phase = -1 (I=0.2 w=5 s=7)",
+   "route": "direct",
+   "value": "(3.5000000000000004, (-1-3.216245299353273e-16j))",
+   "target": "(3.5, -1)",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "A -> A/sqrt2 halves J (no least positive action)",
+   "route": "exact-float",
+   "value": "0.18427499999999997",
+   "target": "0.184275",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "w1 sum J <= sum n w1 J, equality iff only index 1 occupied (exhaustive 4^4)",
+   "route": "exact",
+   "value": "True",
+   "target": "True",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "onset power <F0 phi_j, u_dot> = F0 r_j",
+   "route": "GL+complex-step",
+   "value": "-0.40796621156372725",
+   "target": "-0.40796621156372737",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "quarter-cycle reading r_j = -w_j q_j(0)",
+   "route": "direct",
+   "value": "-0.5576142689089895",
+   "target": "-0.5576142689089895",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "port held on for t = 0.6: power differs from the free-wave value by F0^2 sin(w t)/(I w)",
+   "route": "direct",
+   "value": "0.03260406855668188",
+   "target": "0.03260406855668189",
+   "pass": true,
+   "note": "the free-wave formula of Leaf.independent_tag holds at onset on a fresh copy, not for a port held on"
+  },
+  {
+   "name": "clock registration: action unchanged, energy times f (exact)",
+   "route": "exact",
+   "value": "True",
+   "target": "True",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "reference flavour energy p",
+   "route": "exact",
+   "value": "4/3",
+   "target": "4/3",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "reference flavour energy n",
+   "route": "exact",
+   "value": "5/3",
+   "target": "5/3",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "reference flavour energy pi+",
+   "route": "exact",
+   "value": "3/2",
+   "target": "3/2",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "reference flavour energy Delta++",
+   "route": "exact",
+   "value": "1",
+   "target": "1",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "reference flavour energy pbar",
+   "route": "exact",
+   "value": "4/3",
+   "target": "4/3",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "name": "fixed-end spectrum by shooting on [-5, 55]: roots = (n pi/L)^2, none <= 0",
+   "route": "shooting+bisection",
+   "value": "[1.86570972, 7.46283887, 16.79138745, 29.85135547, 46.64274292]",
+   "target": "[1.86570972, 7.46283887, 16.79138745, 29.85135547, 46.64274292]",
+   "pass": true,
+   "note": ""
+  }
+ ]
+}

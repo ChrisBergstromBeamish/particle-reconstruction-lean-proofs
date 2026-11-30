@@ -1,0 +1,44 @@
+{
+ "unit": "QS-07",
+ "root": ".",
+ "srcDir": "quarks",
+ "freeze_sha256": "a36ff9c87fc47604c8be45c97dc8bd7a7211dc67455ab988bd21382753ab38a7",
+ "frozen_files_checked": 194,
+ "modules_on_disk": [
+  "Quarks",
+  "Quarks.Core.Evidence",
+  "Quarks.Core.Premises",
+  "Quarks.Core.Types",
+  "Quarks.Up.Colour",
+  "Quarks.Up.Electric",
+  "Quarks.Up.Flavour",
+  "Quarks.Up.Inertia",
+  "Quarks.Up.Spin",
+  "Quarks.Up.Targets.Anti",
+  "Quarks.Up.Targets.ChargeCoupling",
+  "Quarks.Up.Targets.Colour",
+  "Quarks.Up.Targets.Constants",
+  "Quarks.Up.Targets.Electric",
+  "Quarks.Up.Targets.Export",
+  "Quarks.Up.Targets.Flavour",
+  "Quarks.Up.Targets.GravCoupling",
+  "Quarks.Up.Targets.Inertia",
+  "Quarks.Up.Targets.Spin",
+  "Quarks.Up.Targets.Wholes"
+ ],
+ "unit_modules": [
+  "Quarks.Up.Inertia"
+ ],
+ "declarations_read": 1821,
+ "unit_declarations": 140,
+ "problems": [
+  {
+   "code": "G13",
+   "message": "the kernel replay did not run (give --kernel for a producing unit)"
+  }
+ ],
+ "codes": [
+  "G13"
+ ],
+ "passed": false
+}

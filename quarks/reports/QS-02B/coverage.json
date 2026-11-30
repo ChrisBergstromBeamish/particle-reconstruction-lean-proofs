@@ -1,0 +1,12 @@
+{
+ "unit": "QS-02B",
+ "atoms": 93,
+ "claims": 96,
+ "targets": 101,
+ "helpers": 5,
+ "map_entries": 125,
+ "required_source_ids": 108,
+ "domains": 7,
+ "problems": [],
+ "passed": true
+}

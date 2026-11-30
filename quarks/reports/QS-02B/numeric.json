@@ -1,0 +1,37 @@
+{"unit": "QS-02B",
+ "note": "Statement phase: no Lean proof is written. The numbers frozen in the targets were checked here against two routes: the III-up program (section III-18) rerun from its own source, and direct evaluation of the few frozen numbers the program does not assert. Exact rational or integer arithmetic where the program uses it (fractions); floating point with the stated tolerance otherwise. These checks support the faithfulness of the frozen statements; they certify nothing in Lean.",
+ "program": {
+  "source": "<working folder>\\PHYSICS_SPRINT_ONE_v0.1\\wp47_four_part_sequence\\appendices\\III-up.md, lines 714-1194 (the code block of section III-18), copied byte for byte",
+  "copy": "quarks/reports/QS-02B/iii_up_prototype.py",
+  "copy_sha256": "4ff8e131d845c70ee89f6f53d75094166dbef5b3d87422bbcac453e2c856240c",
+  "run": "python -I -B iii_up_prototype.py (Python 3.12, standard library only), 30 November 2026",
+  "result": "414 assertions passed",
+  "output": "quarks/reports/QS-02B/iii_up_output.txt",
+  "output_sha256": "49824371bfbc4f879be0d38d0a66d3a9cc64ea17b33b615480f819a6ae989c68",
+  "comparison_with_printed_output": "identical, line for line (blank lines removed on both sides), to the executed output printed in III-up.md lines 1202-1339"
+ },
+ "frozen_numbers": [
+  {"target": "Quarks.Up.Targets.Electric.thirds_proton_goal", "values": "J_n = (2/3, 2/3, -1/3), E_n = (2/3, 4/3, 1), J_Q = 1, I = 5/3, E_Q = 3", "route": "program block 1 (modal formulas and quadrature on 2049 points, agreement < 1e-8)", "status": "pass"},
+  {"target": "Quarks.Up.Targets.Electric.proton_spectra_goal", "values": "(2/3, 2/3, -1/3, 0), (1/2, 1/2, 0, 0), (1, 0, 0, 0)", "route": "program block 2 (quadrature at 64 epochs, < 1e-7)", "status": "pass"},
+  {"target": "Quarks.Up.Targets.Electric.least_energies_goal", "values": "3, 3/2, 1, 7/3, 4/3, 4, 9", "route": "program block 5 (enumeration of all placements; the single circle 1 by inspection)", "status": "pass"},
+  {"target": "Quarks.Up.Targets.Electric.separated_return_goal", "values": "e^{4 pi i/3} = -1/2 - (sqrt3/2) i, e^{-4 pi i/3} = -1/2 + (sqrt3/2) i", "route": "program block 1", "status": "pass"},
+  {"target": "Quarks.Up.Targets.Electric.same_mode_goal", "values": "factors 4, 2, 0, 3 at phi = 0, pi/2, pi, pi/3; u + Du: J = 0, E = 4/3; u + (-u): 0, 0; linear 4/3: J = 0, E = 4/3", "route": "program block 3", "status": "pass"},
+  {"target": "Quarks.Up.Targets.Colour.three_line_goal", "values": "E_m = 1/6, J_m = 1/12, E_C = 1/2, J_C = 1/4 = J_*", "route": "program block 7 (modal and quadrature, < 1e-10)", "status": "pass"},
+  {"target": "Quarks.Up.Targets.Colour.occupied_zero_goal", "values": "J_C = 0, E_C = 1/3", "route": "program block 7", "status": "pass"},
+  {"target": "Quarks.Up.Targets.Spin.coherent_shares_goal", "values": "sum of share actions 1/3, sum of share S_z 1/6, three phased unit packets sum to Q = 0", "route": "program block 8", "status": "pass"},
+  {"target": "Quarks.Up.Targets.Spin.complete_packet_goal", "values": "1/3 and 1/2 fail, 1 and 2 pass", "route": "program block 8", "status": "pass"},
+  {"target": "Quarks.Up.Targets.Spin.degree_three_goal", "values": "sqrt15 - sqrt3 = 2.14093253863854; |difference from 2.140932| = 5.39e-7 < 1e-6; sqrt15/sqrt3 = sqrt5 = 2.23606797749979", "route": "program block 13 (tolerance 1e-6) and direct evaluation", "status": "pass"},
+  {"target": "Quarks.Up.Targets.Flavour.port_example_goal", "values": "port works -1 and +2, net 1; endpoints (0, 1) at rest", "route": "program block 11 (fourth-order integration, 40000 steps, < 1e-9) and the closed form I omega^2 (a h + h^2/2)", "status": "pass"},
+  {"target": "Quarks.Up.Targets.GravCoupling.tidal_stroke_goal", "values": "(z, z')_1 = (0.374772244260, -1.153976177487), W_act = 0.163727964788", "route": "program block 10 (20000 steps, < 1e-10); the Lean digits are the pilot's open validated-enclosure step (Patterns.Analysis.Targets.tidal_stroke_goal)", "status": "pass (numerical)"},
+  {"target": "Quarks.Up.Targets.GravCoupling.frequency_ratio_goal", "values": "(5/4 + 1/2)/(5/4) = 7/5", "route": "direct evaluation, exact", "status": "pass"},
+  {"target": "Quarks.Up.Targets.ChargeCoupling.pulse_endpoint_goal", "values": "z(pi) = -0.286967010141, z'(pi) = 0.001316359474, W = 0.041175898856", "route": "program block 9 (20000 steps, < 1e-9); work = final energy to 4.6e-14; the Lean digits rest on the open M leaf Pilot.Leaf.MA.pulse_approx", "status": "pass (numerical)"},
+  {"target": "Quarks.Up.Targets.Wholes.triality_finite_goal", "values": "256 collections: exp(2 pi i Q) = exp(-2 pi i B), Q integral iff B integral, Q + B = N_U", "route": "program block 4 (exact fractions)", "status": "pass"},
+  {"target": "Quarks.Up.Targets.Wholes.capacity_goal", "values": "budget 1 and 2: {1}; budget 3: {1}, {2, -1}, {1, 1, -1}", "route": "program block 6", "status": "pass"},
+  {"target": "Quarks.Up.Targets.Wholes.owner_totals_goal", "values": "27/4 before and on both branches", "route": "program block 12 (exact fractions)", "status": "pass"},
+  {"target": "Quarks.Up.Targets.Wholes.branch_residual_goal", "values": "0 and +1", "route": "program block 9", "status": "pass"},
+  {"target": "Quarks.Up.Targets.Wholes.roster_residual_goal", "values": "D_h = 0 on the 19 rows of III-up's table", "route": "program block 14 (exact fractions); the 41-member form is decidable in Lean and rechecked by QS-10A", "status": "pass on the rows of the program"},
+  {"target": "Quarks.Up.Targets.Wholes.annihilation_count_goal", "values": "2 x 938.2724 / 139.57039 = 13.4451; floor 13; even bound 12", "route": "direct evaluation", "status": "pass"},
+  {"target": "Quarks.Up.Targets.Wholes.two_body_goal", "values": "pi+ -> mu+ nu: p = 29.792141 MeV/c (closed form agrees to 1e-12); n -> p e: T_e,max = 0.781249 MeV", "route": "program block 13 on the IMPORT evaluations of HD and DY", "status": "pass"}
+ ],
+ "not_numeric": "The stated tolerances are those of the program; a source's rounded number is kept approximate (QS-01_plan.md section 7, Build and review tests, item 3)."
+}

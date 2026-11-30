@@ -1,0 +1,133 @@
+{
+  "title": "DELTA-OBS: what is inferred, not observed, for pi+ p at beam kinetic energy about 100 to 350 MeV",
+  "compiled": "2026-11-30",
+  "how_to_read": "Each item is a statement often written as if it were seen. None is a reading. Each needs the models listed, every one labelled IMPORT (a model or a standard law, source named) or UNTRACED. 'needs_observations' lists which entries of observed.json the inference starts from. No item here is judged true or false; this file only separates it from the readings.",
+  "inferences": [
+    {
+      "id": "INF-01",
+      "statement": "a Delta++ was formed",
+      "needs_observations": ["TOT-01", "TOT-02", "TOT-06", "EL-01", "POL-01", "POL-02"],
+      "models_needed": [
+        "IMPORT: a partial-wave expansion of the pi N scattering amplitude (quantum scattering theory; rotational invariance; spin 1/2 for the proton)",
+        "IMPORT: a partial-wave analysis solution (for example GWU SAID WI08, Karlsruhe-Helsinki KH80) chosen from the data with unitarity, analyticity or dispersion constraints and Coulomb corrections",
+        "IMPORT: the reading of a peaked partial wave as an intermediate object (Breit-Wigner or pole parametrization)",
+        "IMPORT: charge conservation applied to an intermediate state that no detector reads (a law; red flag under rule 7)",
+        "IMPORT: local special relativity (c.m. energy W from the beam energy)"
+      ],
+      "what_is_read_instead": "a peak in the transmission total cross section against beam energy, angular distributions of the outgoing pion, and asymmetries with polarized targets; no track, vertex or timing of an intermediate object (see not_observed.json)"
+    },
+    {
+      "id": "INF-02",
+      "statement": "spin 3/2",
+      "needs_observations": ["EL-01", "EL-12", "POL-01", "POL-02", "POL-09"],
+      "models_needed": [
+        "IMPORT: partial-wave expansion with orbital angular momentum L and total J = L +- 1/2 (angular-momentum coupling)",
+        "IMPORT: a PWA solution in which the J = 3/2, L = 1 wave dominates near the peak",
+        "IMPORT: isospin symmetry for the I = 3/2 label (pi+ p is assigned pure I = 3/2)"
+      ],
+      "what_is_read_instead": "angular shapes of dsigma/dOmega (for example a backward excess below about 170 MeV and a forward excess above about 200 MeV, OTH-02), analysing powers up to about 0.47, and spin-rotation values at 310 and 352 MeV"
+    },
+    {
+      "id": "INF-03",
+      "statement": "the resonance has rest energy 1232 MeV and width 117 MeV",
+      "needs_observations": ["TOT-01", "TOT-02", "EL-01", "POL-01", "POL-02"],
+      "models_needed": [
+        "IMPORT: Particle Data Group 2025 listing, Delta(1232) 3/2+: 'BREIT-WIGNER MASSES ... 1230 to 1234 (~1232) OUR ESTIMATE' and 'BREIT-WIGNER WIDTHS ... 114 to 120 (~117) OUR ESTIMATE', from DPWA/IPWA analyses (Hunt 19, Anisovich 12A, Arndt 06, Cutkosky 80, Hoehler 79)",
+        "IMPORT: the Breit-Wigner parametrization of the P33 amplitude",
+        "IMPORT: local special relativity (c.m. energy W)",
+        "Note: the same listing gives the pole position 'REAL PART, MIXED CHARGES ... 1209 to 1211 (~1210) OUR ESTIMATE' and '-2xIMAGINARY PART, MIXED CHARGES ... 98 to 102 (~100) OUR ESTIMATE'. Delta++-only values, listed under 'We do not use the following data for averages, fits, limits, etc.' (PDG wording): 1230.55+-0.20 (Gridnev 06, DPWA), 1231.88+-0.29 (Bernicha 96, 'Fit to PEDRONI 78'), 1230.5+-0.2 (Abaev 95, IPWA), 1230.9+-0.3 (Koch 80B, IPWA), 1231.1+-0.2 MeV (Pedroni 78, 70-370 MeV); widths 112.2+-0.7, 109.07+-0.48, 111.0+-1.0, 111.3+-0.5 MeV (same order without Abaev). The numbers differ by model: they are parameters of models, not readings. Checked against the PDF text in raw order (pdftotext -raw)."
+      ],
+      "what_is_read_instead": "laboratory beam energies at which the total cross section readings are highest: 204.24+-0.65 mb at T 168.0 MeV (Carter) and 204.7+-1.6 mb at 175.9 MeV (Pedroni); half-maximum crossings at about 121-122 and 252-253 MeV in laboratory T (computed, TOT-06)"
+    },
+    {
+      "id": "INF-04",
+      "statement": "the P33 partial wave",
+      "needs_observations": ["EL-01 to EL-13", "POL-01 to POL-09", "TOT-01 to TOT-05"],
+      "models_needed": ["IMPORT: partial-wave expansion and a PWA solution (as INF-01)", "IMPORT: spectroscopic labelling convention L(2I)(2J)"],
+      "what_is_read_instead": "the observables listed"
+    },
+    {
+      "id": "INF-05",
+      "statement": "the phase shift passes 90 deg",
+      "needs_observations": ["as INF-04"],
+      "models_needed": ["IMPORT: a PWA solution (energy-dependent or single-energy)", "IMPORT: elastic unitarity below the pion-production threshold (inelasticity set to 1), although pi+ p gamma has no threshold and is read (RAD-01 to RAD-04)", "IMPORT: Coulomb corrections to separate a 'nuclear' amplitude (for example Roper-Wright-Feld with nuclear amplitudes from a phase-shift solution, Bussey/Kelly, EL-03)"],
+      "what_is_read_instead": "no phase is read by any detector"
+    },
+    {
+      "id": "INF-06",
+      "statement": "a time delay (or a lifetime of the intermediate object)",
+      "needs_observations": ["as INF-04"],
+      "models_needed": ["IMPORT: Wigner time delay, hbar times the energy derivative of the phase shift, or hbar divided by a width", "IMPORT: a PWA phase or a Breit-Wigner width (INF-03, INF-05)", "IMPORT: Planck's constant as the conversion"],
+      "what_is_read_instead": "no time interval between the incoming pion and the outgoing pair is read; the shortest timing scale in the reached readings is the about 300 ps width of Pavan's time-of-flight difference peaks (EL-01, PS-01)"
+    },
+    {
+      "id": "INF-07",
+      "statement": "the Delta++ magnetic moment",
+      "needs_observations": ["RAD-01", "RAD-02", "RAD-03"],
+      "models_needed": ["IMPORT: isobar models, soft-photon (Low) expansions, external-emission dominance, Pascual-Tarrach model", "PDG 2025: 'The values are extracted from UCLA and SIN data on pi+ p bremsstrahlung using a variety of different theoretical approximations and methods. Our estimate is only a rough guess of the range we expect the moment to lie within.'"],
+      "values_from_models": "Bosshard 1991: (1.62+-0.18) mu_p; Bosshard 1990: 1.64(+-0.19 exp, +-0.14 theor) mu_p; Meyer 1988: '2.3 mu_p <= mu_Delta <= 3.3 mu_p' at forward pion angles, with 'at more backward pion angles where no data existed, the predictions fail'; Nefkens 1978: '+4.7 mu_N < mu_Delta++ < 6.7 mu_N'. These spread by model.",
+      "what_is_read_instead": "photon spectra falling monotonically with photon energy (RAD-03), fivefold cross sections of about 0.6 to 1.9 nb/(sr^2 MeV) (RAD-01), polarized-target asymmetries from +0.21 to -1.11 (RAD-02)"
+    },
+    {
+      "id": "INF-08",
+      "statement": "the cos theta (degree-one) term comes from interference of an S wave with the P33 wave",
+      "needs_observations": ["OTH-02", "EL-12"],
+      "models_needed": ["IMPORT: partial-wave expansion; a PWA solution with S31 and P33 phases", "mathematics: a Legendre expansion is a description; its L=1 coefficient is published by Sadler (263-352 MeV) as 'Legendre polynomials of fit to corrected data' (source wording)"],
+      "what_is_read_instead": "dsigma/dOmega at many angles; the forward/backward readings change from backward-larger to forward-larger between about 170 and 200 MeV (OTH-02)"
+    },
+    {
+      "id": "INF-09",
+      "statement": "the outgoing pair has total charge +2 (and the elastic final state is pi+ p)",
+      "needs_observations": ["OTH-01", "PS-01"],
+      "models_needed": ["IMPORT: charge conservation (a law; red flag under rule 7)", "IMPORT: identification of the two hits as a pion and a proton from times of flight at known geometry and beam momentum (local special relativity)", "OBSERVED part: beam polarity of the channel"],
+      "what_is_read_instead": "two charged hits at conjugate angles with a narrow time-difference peak; signs of the outgoing charges not read in Pavan"
+    },
+    {
+      "id": "INF-10",
+      "statement": "the beam particles are pions of rest energy 139.57 MeV",
+      "needs_observations": ["EL-01"],
+      "models_needed": ["IMPORT: local special relativity (time of flight at fixed momentum to separate pions, muons, positrons, protons)", "IMPORT: PDG rest energies"],
+      "what_is_read_instead": "momentum per charge selected by the channel (NMR reading), time-of-flight peaks of the beam components, pulse heights"
+    },
+    {
+      "id": "INF-11",
+      "statement": "Coulomb-corrected ('nuclear' or 'hadronic') cross sections",
+      "needs_observations": ["EL-03", "EL-04", "TOT-02", "TOT-03"],
+      "models_needed": ["IMPORT: Coulomb amplitudes with form factors (Roper, Wright, Feld 1965 for Bussey/Kelly) and nuclear amplitudes from a phase-shift solution (Carter 1973), which makes the correction depend on a PWA", "UNTRACED: the Coulomb models of Davidson 1972 and Pedroni 1978"],
+      "what_is_read_instead": "the measured (physical) cross sections, for example Pavan 2001, which applies no Coulomb correction"
+    },
+    {
+      "id": "INF-12",
+      "statement": "pi+ p is a pure isospin-3/2 system",
+      "needs_observations": ["none directly"],
+      "models_needed": ["IMPORT: isospin symmetry and the assignment of isospin projections to pi+ and p"],
+      "what_is_read_instead": "nothing specific"
+    },
+    {
+      "id": "INF-13",
+      "statement": "below about 165 MeV the total cross section is purely elastic",
+      "needs_observations": ["TOT-01", "TOT-02", "INEL-05"],
+      "models_needed": ["IMPORT: threshold kinematics (local special relativity) with PDG rest energies (pi+ pi0 p at 164.76 MeV, pi+ pi+ n at 172.39 MeV, computed)", "the radiative channel pi+ p gamma has no threshold and is part of the total at every energy (RAD-04: 'known to be very small (<<0.1 mb/sr)', cited by Pavan)"],
+      "what_is_read_instead": "transmission totals and the absence of production readings below 180 MeV in the reached sources"
+    },
+    {
+      "id": "INF-14",
+      "statement": "chiral-symmetry-breaking parameter xi and pi-pi scattering lengths from the production data",
+      "needs_observations": ["INEL-01", "INEL-02", "INEL-04"],
+      "models_needed": ["IMPORT: chiral perturbation theory or soft-pion models, extrapolation to threshold", "Kernel 1990: xi = 1.56+-0.26+-0.39 'where the first error is experimental, while the latter reflects the uncertainty in the ansatz used in the extrapolation to the reaction threshold'; Pocanic 1994: xi = -0.25+-0.10 'in a global constrained fit' (source wording)"],
+      "what_is_read_instead": "total production cross sections of 0.11 to 94 microbarn"
+    },
+    {
+      "id": "INF-15",
+      "statement": "the Delta++ decays to pi+ p (branching fraction near 100 %)",
+      "needs_observations": ["none directly"],
+      "models_needed": ["IMPORT: PDG decay listing; the existence of the intermediate object (INF-01)"],
+      "what_is_read_instead": "an outgoing pion and proton"
+    }
+  ],
+  "sources_for_models": {
+    "PDG": "S. Navas et al. (Particle Data Group), Phys. Rev. D 110, 030001 (2024) and 2025 update; raw/pdg2025_listing_Delta1232.pdf, raw/pdg2025_listing_pi-plus-minus.pdf, raw/pdg2025_listing_pi-zero.pdf, raw/pdg2025_listing_p.pdf, raw/pdg2025_listing_n.pdf",
+    "abstracts": "raw/inspire_*.json and raw/hepdata_ins*_record.json"
+  },
+  "rule_8": "None of these inferences uses a premise of general relativity in any reached source. INF-01, INF-03, INF-06, INF-09, INF-10 and INF-13 use local special relativity (IMPORT)."
+}

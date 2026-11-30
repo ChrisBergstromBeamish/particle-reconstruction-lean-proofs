@@ -1,0 +1,15 @@
+{
+ "unit": "SPEED-3",
+ "root": "<producer copy root>",
+ "srcDir": "<producer copy root>\\quarks",
+ "problems": [
+  {
+   "code": "G5",
+   "message": "unknown unit SPEED-3"
+  }
+ ],
+ "codes": [
+  "G5"
+ ],
+ "passed": false
+}

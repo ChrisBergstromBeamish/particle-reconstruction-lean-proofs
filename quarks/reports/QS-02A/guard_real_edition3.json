@@ -1,0 +1,18 @@
+{
+ "unit": "QS-02A",
+ "root": ".",
+ "srcDir": "quarks",
+ "freeze_sha256": "3a1552ec08b88311d90b21ea858f8ae279b376fa2e874aed78b2ae5296b84ee2",
+ "frozen_files_checked": 178,
+ "modules_on_disk": [
+  "Quarks"
+ ],
+ "unit_modules": [
+  "Quarks"
+ ],
+ "declarations_read": 0,
+ "unit_declarations": 0,
+ "problems": [],
+ "codes": [],
+ "passed": true
+}

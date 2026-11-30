@@ -1,0 +1,3 @@
+'DeltaSpin.Review.degree_one_no_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DeltaSpin.Review.reflected_quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DeltaSpin.Review.scalar_coherent_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]

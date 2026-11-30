@@ -1,0 +1,450 @@
+{
+  "unit": "SPEED-2",
+  "role": "independent Claude reviewer, Iron Man protocol",
+  "date": "2026-11-30",
+  "verdict": "PASS WITH FINDINGS",
+  "summary": "The 22 theorems and 4 definitions of InternalWaveSpeed.SpeedUnit are sound. In the real project the reviewer reran #print axioms on 8 key theorems: propext, Classical.choice and Quot.sound only. The sources hold no sorry, admit, axiom declaration or native_decide, and no module imports InternalWaveSpeed.Targets. Every number the brief names was recomputed independently and agrees. The msg_874 label (Planck anchor: OBSERVED, used as the anchor) is applied at every place the integrator lists, and no IMPORT label on the Planck anchor remains in the README or the reports. No theorem hypothesis and no sentence needs a body or a frame held at rest. Paper 1 is not used, and no entry of PHYSICS_KNOWN_FALSE.md is stated. Findings: 0 blocking, 3 major, 13 minor. The three major findings: (R1) the README never states the author's two endpoints, \u201cstopped\u201d and \u201cthe fastest possible speed\u201d, as results with their status (PROVED ON the IP3 clock, IMPORT; STOPPED AT OP-G2 for a ceiling from the conservation laws alone); (R2) the sentence \u201cGR supplies no equation to the proofs or the checks\u201d hides that the IP3 clock, the local special-relativistic clock that GR assumes, carries the ceiling; (R3) the heading \u201cAll units together \u2014 PROVED ON the three registrations\u201d puts the interval 0\u2264b\u22641 under premises that do not carry it. The minor findings cover labels, OP-G2 wording that steers toward the IP3 form, the burden sentence, one missing one-line result (E=0 \u21d4 |\u03b2|=1 at H>0, checked in Lean by the reviewer), the obligations list and the receipt's stale hashes. No fix weakens a result. The author's audit text returns FAIL on two violations as the text stands (R2 and R6, with their JSON twins R7, R9 and R10), and PASS once those fixes are applied.",
+  "checks": [
+    {
+      "id": "C1",
+      "name": "Every statement at its source's strength",
+      "result": "PASS WITH FINDINGS",
+      "notes": "Each README sentence in \u201cSpeed in units of C\u201d and each receipt and register claim was read against the Lean statement that carries it. Matches: speed_coordinate (unique coordinate, V=\u03b2C); zero_in_frame (\u03b2(0)=0, \u03b2(C)=1, a frame reads \u03b2=0 iff it reads V=0, for any Frame type including an empty one); rescale_reading; unit_orbit; form_in_units ((\u03c9T)(r/L)=f\u00b7\u03b2(v,L/T) for all seven Modes, \u03c9\u22650 so the zero spin frequency is included); dispersion_rescale; sizes_in_units; spacing_in_units; archive_readbacks (anchors, beats divided by k, totals divided by k); frozen_row_in_units and frozen_agrees_in_units (every row, charge and spin by rfl); frozen_allows_C; finite_energy_domain (both directions, so the README's \u201cfill [0,C) exactly\u201d is carried by it, not only by the IsLUB statement of finite_speed_supremum); finite_speed_supremum; energy_tendsto_at_edge (every filter, both signs); clock_speed_inverse; centre_from_momentum; inertia_null_limit; photon_group_speed; photon_endpoint (speed from the slope, store energies from the WM bound, two independent hypotheses, as the README says); units_from_vibration (\u2203! over MIN-1's three channels); whole_speed_in_units. Stronger than the Lean: the status line of \u201cAll units together\u201d (R3); \u201cq\u21920 through positive values\u201d is proved inside energy_tendsto_at_edge but is not in its stated conclusion (folded into R1). Weaker than the derivation: no place calls a derived result not shown, open or untested. One result the equations give in one line is absent: on ClockEnergy at H>0, E=0 \u21d4 |\u03b2|=1 (R4; the reviewer proved it in Lean, standard axioms only)."
+    },
+    {
+      "id": "C2",
+      "name": "Labels",
+      "result": "PASS WITH FINDINGS",
+      "notes": "C as the speed unit: HINT, msg_872 (README table row 1; UNIT-C). IP3 clock: IMPORT (IP3-CLOCK; README row \u201cIP3 clock and RP premise 2\u201d; ClockEnergy docstring). RP premise 2: IMPORT (RP2). Inertia Form: UNTRACED (FORMS; README row \u201cInertia IP1/IP2/IP4 and uniform IP3 coupling\u201d). IP3 coupling: UNTRACED (IP3-COUPLING). PH-P08 and WM MS-P3: IMPORT. PH-RAY, MAPS, SIZE-S, VIB: UNTRACED. ROSTER: OBSERVED. HIST, WINDOWS: IMPORT. The Planck anchor is OBSERVED, used as the anchor at every listed place: README lines 34, 86, 120, 137, 172, 176, 223 and 239; SPEED-1 register.json and laws.json (CAL relabelled, new row \u201cPlanck anchor s_Q=h/(2\u03c0)\u201d split from the Millikan IMPORT row); SPEED-1 receipt.json part C; SPEED-1 review.json later_label_note (dated; the review's own text left as written); SPEED-2 register.json and laws.json (CAL). MIN-1's own register and law list already carry the same label. Diffs against Codex's staged output in reports/quarks/codex_out/SPEED-2 confirm that the Lean files, the root and every SPEED-2 report except register.json and laws.json are byte-identical, and that the only README changes are the msg_874 edits. Gaps: \u201cC is the fastest possible speed\u201d is never written as PROVED ON the IP3 clock (IMPORT) and STOPPED AT OP-G2 (R1); the interval 0\u2264b\u22641 sits under the wrong status line (R3); S2-UNITS lists CAL, VIB and UNIT-C only (R11); the README table omits VIB's label (R12); two HINT rows carry Codex's restatements rather than the author's words (R13, R14)."
+    },
+    {
+      "id": "C3",
+      "name": "\u201cStopped\u201d needs no body or frame at rest (msg_723 to msg_725)",
+      "result": "PASS",
+      "notes": "Every hypothesis of the 22 theorems was read. None asks for a body or a frame at rest. zero_in_frame takes an arbitrary type Frame and a function read on it, with no inhabitance premise, so \u03b2=0 is the reading V=0 in whichever frame takes the reading, even with no frames at all. ClockEnergy is 0<C, 0\u2264q, the IP3 clock and Hq=E. Here q=d\u03c4/dt compares the centre's own time with the reading frame's time, and E=Hq is fixed by the reading frame's own H and q, so the rest energy needs no frame in which the whole is at rest (R1 makes this explicit). The vibration registration, the clock inverse (\u201cindependent tracking |V| and clock ratio 0<q<1 in one registered frame\u201d) and the frozen rows take readings only. The obligations list in laws.json correctly lists \u201cSupply a body or a frame held at rest to define stopped\u201d as not required. The \u201cinitial centre at rest\u201d of inertia \u00a7A is not used by this unit."
+    },
+    {
+      "id": "C4",
+      "name": "No rule of physics offered, imposed or attributed (rule 10)",
+      "result": "PASS WITH FINDINGS",
+      "notes": "No rule of physics is offered, imposed or attributed to the author. The only decisions attributed to him are a unit (msg_872, HINT) and a label (msg_874). The Targets docstring's \u201cmust be identified from the objects and the balances\u201d describes what the target asks for; it is not a law (R8 rewords it for another reason). Where derivations stop, the README section does not say what is not yet understood. At OP-G2 it says only that the ceiling \u201crests on the IP3 clock until OP-G2 derives that clock\u201d; at the optical match it says only that RP premise 2 is carried. R1 and R2 add the missing statements. The receipt and gaps.json state both stops (S2-OP-G2, S2-MATCH, OP-G2, C-MATCH)."
+    },
+    {
+      "id": "C5",
+      "name": "No GR mathematics as a premise or a check; rule 8",
+      "result": "PASS WITH FINDINGS",
+      "notes": "No equation of GR's field theory, no metric continuation and no horizon premise enters any proof or check. The local special-relativistic clock does enter: the IP3 clock q\u00b2=1\u2212V\u00b2/C\u00b2 is IMPORT and load-bearing for S2-INERTIA, S2-BOUNDARY, S2-CLOCK and the positive-energy half of S2-UNITS, as are RP premise 2 for the photon endpoint and PH-P08 (flat Maxwell) for the optical slope. GR assumes this clock and this speed in every local inertial frame, so the ceiling rests on GR's local premise, imported. The labels say so. Three statements still describe the proofs as free of GR (README \u201cGR supplies no equation to the proofs or the checks\u201d, laws.json GR-LOCAL \u201cNo proof or numerical check uses GR\u201d, receipt gr_premise \u201cComparison only\u201d): R2, R9, R10. The OP-G2 wording presumes that the conservation derivation will return the IP3 form (R6, R7, R8). The decisive-observation sentence puts the conflict on \u201cthe finite-energy equations\u201d, not on the imported premise (R5). The GR premises touched, with the burden and the deciding observations, are listed under gr_premises_touched."
+    },
+    {
+      "id": "C6",
+      "name": "Obligation test",
+      "result": "PASS WITH FINDINGS",
+      "notes": "laws.json lists two obligations as not required: a rest frame for \u201cstopped\u201d, and an internal-speed bound \u201cbecause C is a unit\u201d. Both are correctly not applied: no claim is narrowed by either. The second names only GR's light-speed premise as its origin. It omits that the author's hints (msg_860, msg_872) point the same way as a search direction, and it omits that the bound is not yet understood and needs an internal-to-external ruler registration (R15). Three more obligations that the conservation laws do not give are listed under obligations_not_required: that every whole with positive rest energy must move slower than c; that the clock speed C must equal the optical c; that readings must be taken in a local inertial frame. None of them narrows a claim in the unit. The first two stand only as conditional results or IMPORTs."
+    },
+    {
+      "id": "C7",
+      "name": "Word rules",
+      "result": "PASS",
+      "notes": "Scanned the README section, SpeedUnit.lean, Targets.lean and every SPEED-2 report. Found no \u201cmass\u201d (the only hit is the exact source title What-Mass-Is-Made-Of in receipt.json's input hashes), no field as a thing (\u201cField\u201d appears only in mathlib algebra names in deps.json, which is mathematics), no pull, fit, tune, parameter, the forbidden word for observation, flux, bookkeeping or stage. The text says \u201cconstants\u201d and \u201cfix\u201d where they arise."
+    },
+    {
+      "id": "C8",
+      "name": "Independent recomputation",
+      "result": "PASS",
+      "notes": "The reviewer's own script (scratchpad recompute_speed2.py, run with python -I, using exact rationals and 50-digit decimals, and reading quarks/reports/observations.json read only) reproduced: the |\u03b2|=3/5 example; the four approach examples; the photon limit error; the clock inverse on four samples including SI C and |\u03b2|=0.999; the three vibration inverses on an SI sample; the 32/48/128/64/216 counts; the four frozen beat rates inside their windows; and all centre equations on the 128 cases. One note on wording, not a finding: the 128 signed cases contain the \u03b2=0 state twice (n=1 in both directions), so there are 127 distinct states. The console line \u201c128 finite-energy states\u201d counts cases, and numeric.json correctly says \u201ccases\u201d. See recomputation."
+    },
+    {
+      "id": "C9",
+      "name": "Lean hygiene",
+      "result": "PASS",
+      "notes": "SpeedUnit.lean, Targets.lean, the root, Pilot/P/ManualLeaves.lean and its eight project imports, MinimumScale/Units.lean and Quarks/Core/Evidence.lean contain no sorry, no admit, no axiom declaration and no native_decide. The only hit is the English word \u201cadmit\u201d in a comment in Patterns/Finite/Algebra.lean. No .lean or .toml file imports InternalWaveSpeed.Targets; the root imports Branches, OnFile and SpeedUnit. One Lean process at a time, from . with lake env lean (no build), on a reviewer scratch file: #print axioms on zero_in_frame, finite_energy_domain, finite_speed_supremum, energy_tendsto_at_edge, photon_endpoint, units_from_vibration, whole_speed_in_units and frozen_agrees_in_units gave [propext, Classical.choice, Quot.sound], and the #check signatures of zero_in_frame and energy_tendsto_at_edge match the README. The reviewer's candidate theorem for R4 also gave only those three axioms, both in a separate namespace and in SpeedUnit's own namespace with its open lines. G5 \u201cunknown unit SPEED-2\u201d is the expected return for a side proof. Note: reports/SPEED-2/build.log is Codex's log from the writable copy, byte-identical to the staged one. The real-project build is not yet recorded in the unit's reports, and the receipt's input hash for quarks/reports/freeze.json differs from the real project's file. Record both after the edit round."
+    },
+    {
+      "id": "C10",
+      "name": "Paper 1 and statements known to be false",
+      "result": "PASS",
+      "notes": "Paper 1 is not used. No mention of \u201cWhy Is It Impossible to Escape from a Black Hole?\u201d, its Appendix A or the Photon Thought Experiment, and no formula, table or axiom from them, appears in the module, the targets, the README section or the SPEED-2 reports. No entry of PHYSICS_KNOWN_FALSE.md is stated or set out to be proved: U-1 (Einstein's equations from conservation alone) and U-2 (the hidden static constant) are not touched, and no Einstein or Schwarzschild calculation appears."
+    },
+    {
+      "id": "C11",
+      "name": "The author's audit text (PHYSICS_FINAL_REVIEW_PROMPT.md) on the README section and the SPEED-2 reports",
+      "result": "FAIL as the text stands; PASS after R2, R6, R7, R9 and R10",
+      "notes": "Two violations, both fixable without weakening a result. The full output is in audit_text_output."
+    }
+  ],
+  "findings": [
+    {
+      "id": "R1",
+      "severity": "major",
+      "kind": "result-not-stated-at-status / labels / rule-10 statement",
+      "where": "internal-wave-speed/README.md, line 219 (section “Speed in units of C”, paragraph “Positive rest energy”)",
+      "quote": "**Positive rest energy — PROVED ON the inertia clock and carried-energy relation.** Take the whole whose rest energy $E>0$ runs on the centre clock in inertia §M (2). The clock gives $q^2=1-\\beta^2$ on the nonnegative branch. The energy relation gives $Hq=E$. For finite $H$, this forces $q>0$, hence $|\\beta|<1$. Conversely every $|\\beta|<1$ gives the finite solution $q=\\sqrt{1-\\beta^2}$, $H=E/q$. The speed magnitudes of these solutions fill $[0,C)$ exactly. **$C$ is their least upper bound.** At fixed $E>0$, along every approach $|\\beta|\\to1$, $q\\to0$ through positive values and $H\\to+\\infty$. For example $|\\beta|=3/5$ gives $q=4/5$ and $H=5E/4$.",
+      "issue": "The author asked (msg_872) to show that C defines speed as a measure between “stopped” and “the fastest possible speed”. The README never says this as a result in his terms. It never maps “stopped” to β=0 read in the frame taking the reading, and it never says “C is the fastest possible speed” with its status. The status line names “the inertia clock and carried-energy relation” but not their labels (IP3 clock IMPORT; coupling and Form UNTRACED). Nowhere in the README is the claim written as STOPPED AT OP-G2 for a ceiling from the conservation laws alone, and nowhere does it say what is not yet understood there. Also, “q→0 through positive values” is a step inside the proof of energy_tendsto_at_edge, not part of its stated conclusion. Finally, the paragraph does not say that the rest energy E=Hq is read from the reading frame's own H and q, which is the point of msg_723 to msg_725 for this paragraph.",
+      "rule": "Brief check 2 (the fastest-speed claim stated as PROVED ON the IP3 clock, IMPORT, and STOPPED AT OP-G2); rule 7 (each premise labelled at the claim); rule 10 (say what is not yet understood where a derivation stops); rule 9 (leaving the headline result unstated in the author's terms).",
+      "evidence": "finite_energy_domain: (∃ H q, ClockEnergy C V E H q) ↔ |β|<1 at E>0. finite_speed_supremum: IsLUB of the admitted magnitudes is C. energy_tendsto_at_edge: conclusion Tendsto H l atTop only. zero_in_frame: β=0 iff the frame's own V=0, for any Frame type. receipt.json S2-OP-G2 status STOPPED AT. Inertia/Patterns.md §3: IP3 clock IMPORT, IP3 coupling UNTRACED, IP1, IP2, IP4 UNTRACED.",
+      "fix": "**Positive rest energy, and $C$ as “the fastest possible speed” — PROVED ON the IP3 clock (IMPORT), the uniform IP3 coupling $Hq=E$ (UNTRACED) and the inertia Form IP1, IP2, IP4 (UNTRACED); STOPPED AT OP-G2 for a ceiling from the conservation laws alone.** Take the whole whose rest energy $E>0$ runs on the centre clock in inertia §M (2). Here $E=Hq$ is read through the reading frame's own $H$ and clock ratio $q$, so no frame in which the whole is at rest is needed. The clock gives $q^2=1-\\beta^2$ on the nonnegative branch. The energy relation gives $Hq=E$. For finite $H$, this forces $q>0$, hence $|\\beta|<1$. Conversely every $|\\beta|<1$ gives the finite solution $q=\\sqrt{1-\\beta^2}$, $H=E/q$. The speed magnitudes of these solutions fill $[0,C)$ exactly. **$C$ is their least upper bound.** At fixed $E>0$, along every approach $|\\beta|\\to1$, $H\\to+\\infty$; the proof passes through $q\\to0$ with $q>0$. For example $|\\beta|=3/5$ gives $q=4/5$ and $H=5E/4$. In the author's words (msg_872) this is speed as a measure between “stopped” and “the fastest possible speed”. “Stopped” is $\\beta=0$, read in the frame taking the reading, with no body or frame held at rest (`zero_in_frame`). On these premises $C$ is the fastest possible speed for every whole with $E>0$ and finite $H$: no such whole reaches it, and every lower speed is reached. What is not yet understood is how the centre clock of a whole with positive rest energy follows from the Geometry, Granularity, Collapse and the conservation laws (OP-G2). Until that derivation exists, this ceiling rests on the imported clock.",
+      "fix_weakens_a_result": false,
+      "if_weakens_why": ""
+    },
+    {
+      "id": "R2",
+      "severity": "major",
+      "kind": "provenance / GR premise hidden (audit Rule 2)",
+      "where": "internal-wave-speed/README.md, line 241 (paragraph “GR comparison and OP-G2”)",
+      "quote": "GR supplies no equation to the proofs or the checks.",
+      "issue": "The finite-energy ceiling, the centre equations and the clock inverse rest on the IP3 clock q²=1−V²/C², which is local special relativity: the clock GR assumes in every local inertial frame. The photon endpoint in units of C rests on RP premise 2, GR's one local speed applied to light. Both are labelled IMPORT elsewhere. This sentence, however, tells the reader that GR is absent from the proofs, when GR's local premise is what carries the “fastest possible speed”. The sharp divergence from GR is also left unstated. GR takes the centre-clock speed, the optical speed and every internal characteristic speed to be one c. This unit registers the three separately, equal only on RP premise 2 (IMPORT) and SPEED-C (HINT), and SPEED-1's speed_not_forced shows that the archive admits v_Q=2C at the same C.",
+      "rule": "Rule 8 (name the GR premise a result touches; the burden on GR's premise); Iron Man 1(c) and G.1 (keep the divergence sharp); author's audit text Rule 2.",
+      "evidence": "SpeedUnit.lean ClockEnergy uses Pilot.Leaf.P5.H_ip3_clock, whose docstring reads “The IP3 local clock q² = 1 - V²/C² (local special relativity as received)”. Inertia/Patterns.md §3: “IP3 clock / OPL-0195 | IMPORT from local special relativity”. README Appendix C (SPEED-1): “one local speed c for every local process, with special-relativistic clocks, rulers and moving bodies in every local frame”. Identification.lean speed_not_forced.",
+      "fix": "No equation of GR's field theory enters the proofs or the checks. GR's local premise does enter, labelled IMPORT: the IP3 clock $q^2=1-(V/C)^2$ is the local special-relativistic clock that GR assumes in every local inertial frame, and it carries the finite-energy ceiling, the centre equations and the clock inverse. RP premise 2 carries the photon endpoint in units of $C$. Three speeds are registered separately here: the centre-clock speed $C$ (IP3); the optically timed $c$, equal to $C$ only on RP premise 2 (IMPORT); and each internal characteristic speed, equal to $C$ only on SPEED-C (HINT), where SPEED-1's `speed_not_forced` shows that the archive also admits $v_Q=2C$ at the same $C$. GR takes all three to be one $c$. That premise is not derived from the conservation laws here, and the burden is on it.",
+      "fix_weakens_a_result": false,
+      "if_weakens_why": ""
+    },
+    {
+      "id": "R3",
+      "severity": "major",
+      "kind": "status line stronger than its premises",
+      "where": "internal-wave-speed/README.md, line 223 (paragraph “All units together”)",
+      "quote": "**All units together — PROVED ON the three registrations.**",
+      "issue": "The display under this heading ends with “speed=bC, 0≤b≤1”. The unit and the reconstruction V=βC rest on the three registrations (Planck anchor, speed anchor, vibration). The upper end b≤1 does not: for wholes with E>0 it rests on the IP3 clock (IMPORT) and the coupling (UNTRACED), and for the directed photon it rests on PH-P08 and RP premise 2 (IMPORT). The status line therefore presents the fastest-speed bound as following from the choice of units. The words “for the two classes of whole above” under the display point back to the premises but do not state them. The register makes the same omission (R11).",
+      "rule": "Rule 7 (every claim names the IMPORT it rests on); brief check 1 (a claim stronger than its Lean premises); brief check 2.",
+      "evidence": "whole_speed_in_units hypothesis: (∃ E H q, 0<E ∧ ClockEnergy C V E H q) ∨ (photon branch with c=C). units_from_vibration has no clock or optical hypothesis. laws.json IP3-CLOCK what_rests_on_it lists “the positive-energy interval in S2-UNITS”.",
+      "fix": "**All units together — PROVED ON the three registrations; the interval $0\\le b\\le1$ in the display below is PROVED ON the IP3 clock (IMPORT) and the IP3 coupling (UNTRACED) for wholes with $E>0$, and on PH-P08 and RP premise 2 (IMPORT) for the directed photon.**",
+      "fix_weakens_a_result": false,
+      "if_weakens_why": ""
+    },
+    {
+      "id": "R4",
+      "severity": "minor",
+      "kind": "missing result (one line from the unit's own equations)",
+      "where": "internal-wave-speed/README.md, line 221 (paragraph “The directed photon”); internal-wave-speed/InternalWaveSpeed/SpeedUnit.lean before line 279",
+      "quote": "At fixed $p\\ne0$, taking $E\\to0^+$ gives $\\beta\\to p/|p|$.",
+      "issue": "The brief's part 2 asks that a whole with zero co-moving store energy have |β|=1. On the inertia equations the module gives only the limit E→0⁺ at fixed p. Yet ClockEnergy's own nonnegative branch gives the endpoint exactly: at H>0, Hq=0 forces q=0, and the clock then gives β²=1; conversely |β|=1 forces q=0 and E=Hq=0. This ties zero rest energy to the fastest possible speed on the same equations as the ceiling, independently of the optical branch. The reviewer proved it in Lean in SpeedUnit's own namespace and open lines: standard axioms only. One label point applies. The boundary q=0 is outside IP3 as its source states it (q>0); ClockEnergy's 0≤q is an extension written for this unit, so the new statement carries it as UNTRACED.",
+      "rule": "Rule 9 (a result the derivation carries should not be left out); rule 7 (label the boundary extension).",
+      "evidence": "Reviewer scratch files ReviewSpeed2.lean and ReviewSpeed2Ctx.lean: “'InternalWaveSpeed.SpeedUnit.zero_store_iff_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]”. register.json IP3-CLOCK: “The source takes q>0 on the regular branch.” PH-E3: dτ/dt→0 on the null boundary.",
+      "fix": "At fixed $p\\ne0$, taking $E\\to0^+$ gives $\\beta\\to p/|p|$. On the same clock and energy relation at $H>0$, $E=0$ holds exactly when $|\\beta|=1$ (`zero_store_iff_endpoint`): $Hq=0$ forces $q=0$, and the clock then gives $\\beta^2=1$. This uses the clock's boundary $q=0$, which the nonnegative branch of `ClockEnergy` includes. The IP3 source is stated for $q>0$, so the boundary is an extension written for this unit (UNTRACED) of the IMPORT.",
+      "additional_edits": [
+        {
+          "where": "internal-wave-speed/InternalWaveSpeed/SpeedUnit.lean, line 279 (insert the new theorem before the photon_group_speed docstring)",
+          "quote": "/-- PH-E3 on a directed ray. PH-P08 gives the branch dispersion, group velocity",
+          "fix": "/-- On the clock and energy relation at positive H, zero carried energy holds exactly at\nthe endpoint |β| = 1. It uses the clock's boundary q = 0, which ClockEnergy includes and\nthe IP3 source, stated for q > 0, does not. -/\ntheorem zero_store_iff_endpoint {C V E H q : ℝ} (hH : 0 < H)\n    (hb : ClockEnergy C V E H q) : E = 0 ↔ |beta V C| = 1 := by\n  obtain ⟨_, _, hc, he⟩ := hb\n  change q ^ 2 = 1 - V ^ 2 / C ^ 2 at hc\n  change E = 0 ↔ |V / C| = 1\n  constructor\n  · intro hE\n    have hq : q = 0 := by\n      rcases mul_eq_zero.mp (he.trans hE) with h | h\n      · exact absurd h hH.ne'\n      · exact h\n    rw [hq] at hc\n    have h1 : (V / C) ^ 2 = 1 := by rw [div_pow]; linarith\n    rw [← Real.sqrt_sq_eq_abs, h1, Real.sqrt_one]\n  · intro h1\n    have h2 : (V / C) ^ 2 = 1 := by rw [← sq_abs, h1]; norm_num\n    have hq2 : q ^ 2 = 0 := by rw [div_pow] at h2; linarith\n    have hq : q = 0 := (pow_eq_zero_iff two_ne_zero).mp hq2\n    rw [← he, hq, mul_zero]\n\n/-- PH-E3 on a directed ray. PH-P08 gives the branch dispersion, group velocity"
+        },
+        {
+          "where": "internal-wave-speed/README.md, line 221 (Lean names of the photon paragraph)",
+          "quote": "See `centre_from_momentum`, `inertia_null_limit`, `photon_group_speed`",
+          "fix": "See `centre_from_momentum`, `inertia_null_limit`, `zero_store_iff_endpoint`, `photon_group_speed`"
+        },
+        {
+          "where": "internal-wave-speed/reports/SPEED-2/Axioms.lean",
+          "quote": "#print axioms InternalWaveSpeed.SpeedUnit.photon_group_speed",
+          "fix": "#print axioms InternalWaveSpeed.SpeedUnit.zero_store_iff_endpoint\n#print axioms InternalWaveSpeed.SpeedUnit.photon_group_speed"
+        },
+        {
+          "where": "internal-wave-speed/reports/SPEED-2/register.json, claim S2-BOUNDARY, theorems",
+          "quote": "\"InternalWaveSpeed.SpeedUnit.inertia_null_limit\"",
+          "fix": "\"InternalWaveSpeed.SpeedUnit.inertia_null_limit\",\n        \"InternalWaveSpeed.SpeedUnit.zero_store_iff_endpoint\""
+        }
+      ],
+      "count_note": "If applied: 23 new certified theorems and 71 authored theorems in receipt.json counts and the README; regenerate axioms.txt and the kernel replay.",
+      "fix_weakens_a_result": false,
+      "if_weakens_why": ""
+    },
+    {
+      "id": "R5",
+      "severity": "minor",
+      "kind": "burden placed on the document's equations instead of the imported premise",
+      "where": "internal-wave-speed/README.md, line 241 (paragraph “GR comparison and OP-G2”)",
+      "quote": "An independently tracked positive-rest-energy whole with finite $H$ and a resolved $|V|\\ge C$ would conflict with the finite-energy equations.",
+      "issue": "“The finite-energy equations” are the IP3 clock (IMPORT, GR's local clock) and the coupling Hq=E (UNTRACED). Such an observation would decide against those premises, not against the mathematics drawn from them. As written, the sentence puts the conflict on the document.",
+      "rule": "Rule 8 (where the two disagree, the burden is on GR's premise; name the premise and the observation); rule 9 (the burden is not to be moved onto the document).",
+      "evidence": "finite_energy_domain needs exactly ClockEnergy (IP3 clock and Hq=E) and E>0.",
+      "fix": "An independently tracked positive-rest-energy whole with finite $H$ and a resolved $|V|\\ge C$ would show that the IP3 clock (IMPORT, the local clock of general relativity's premise) or the uniform coupling $Hq=E$ (UNTRACED) does not hold for that whole; the burden would be on those premises, not on the mathematics drawn from them.",
+      "fix_weakens_a_result": false,
+      "if_weakens_why": ""
+    },
+    {
+      "id": "R6",
+      "severity": "minor",
+      "kind": "steering toward the standard form (audit Rule 1)",
+      "where": "internal-wave-speed/README.md, line 241 (paragraph “GR comparison and OP-G2”)",
+      "quote": "The finite-energy ceiling rests on the IP3 clock (**IMPORT**) until OP-G2 derives that clock from the conservation laws.",
+      "issue": "“Derives that clock” presumes that the derivation from the conservation laws will return the IP3 form q²=1−(V/C)², GR's local clock. OP-G2 is open. Its outcome is the derived centre clock, whatever its form, and the ceiling then sits wherever that clock leaves no finite H at positive carried energy.",
+      "rule": "Rule 7 (never steer a result toward the standard one); author's audit text Rule 1 (no phrasing treats a GR-specific requirement as settled by, or as coming from, the conservation laws).",
+      "evidence": "receipt.json S2-OP-G2 STOPPED AT; gaps.json OP-G2.",
+      "fix": "The finite-energy ceiling rests on the IP3 clock (**IMPORT**) until OP-G2 derives the centre clock from the conservation laws and decides whether it has the IP3 form.",
+      "fix_weakens_a_result": false,
+      "if_weakens_why": ""
+    },
+    {
+      "id": "R7",
+      "severity": "minor",
+      "kind": "steering toward the standard form (Iron Man Appendix D item 4)",
+      "where": "internal-wave-speed/reports/SPEED-2/gaps.json, gap OP-G2, required_to_close",
+      "quote": "derive q>0 and q²=1−(V/C)² on that domain.",
+      "issue": "What closes the gap is stated as producing GR's local clock. Iron Man Appendix D asks for what is required “stated strictly in the model's own variables without smuggling in GR premises as conservation necessities”. The required derivation is the centre clock itself; whether it has the IP3 form is what that derivation decides.",
+      "rule": "Iron Man protocol, Appendix D item 4; rule 7; author's audit text Rule 1.",
+      "evidence": "gaps.json OP-G2 current_status: “IP3-CLOCK is IMPORT.”",
+      "fix": "derive the centre clock q(V) on that domain and decide whether it is the IP3 form q>0, q²=1−(V/C)². If it is, the finite-energy domain, the least upper bound C and the growth of H become DERIVED. If it is not, any ceiling is wherever the derived centre equations leave no finite H at positive carried energy, and the burden is on the IP3 clock, the local premise of general relativity.",
+      "fix_weakens_a_result": false,
+      "if_weakens_why": ""
+    },
+    {
+      "id": "R8",
+      "severity": "minor",
+      "kind": "target framing (uncertified)",
+      "where": "internal-wave-speed/InternalWaveSpeed/Targets.lean, lines 45-47 (docstring of clock_from_conservation)",
+      "quote": "/-- SPEED-2, OP-G2. The prepared centres and their clock and velocity readings\nmust be identified from the objects and the balances independently of the IP3 clock.\nOnly the positive carried-energy domain is asked for here. -/",
+      "issue": "The predicate states the IP3 form, and its name reads as “the clock from conservation”. The docstring should say that the predicate is the candidate to be proved or refuted, and that a refutation is as much a result as a proof. Otherwise the target steers toward GR's local clock. The predicate itself can stay as written.",
+      "rule": "Rule 7 (never steer toward the standard result); rule 8.",
+      "evidence": "Targets.lean clock_from_conservation: 0 < clockRate x ∧ (clockRate x)^2 = 1 - (velocity x / C)^2.",
+      "fix": "/-- SPEED-2, OP-G2. The prepared centres and their clock and velocity readings\nare identified from the objects and the balances independently of the IP3 clock.\nThe predicate states the IP3 form as the candidate. A proof makes the finite-energy\nceiling DERIVED; a refutation (a different derived clock) moves any ceiling to where\nthe derived centre equations leave no finite energy. Only the positive carried-energy\ndomain is asked for here. -/",
+      "fix_weakens_a_result": false,
+      "if_weakens_why": ""
+    },
+    {
+      "id": "R9",
+      "severity": "minor",
+      "kind": "law list: load-bearing content of GR-LOCAL not stated",
+      "where": "internal-wave-speed/reports/SPEED-2/laws.json, law GR-LOCAL, what_rests_on_it (line 146)",
+      "quote": "Comparison of S2-INERTIA, S2-PHOTON and S2-OP-G2. No proof or numerical check uses GR.",
+      "issue": "This is the law-list form of R2. GR-LOCAL's universality is comparison only, but its local clock enters every proof of S2-INERTIA, S2-BOUNDARY and S2-CLOCK as IP3-CLOCK, and its light-speed identification enters S2-PHOTON as RP2. “No proof uses GR” hides that.",
+      "rule": "Rule 7 (the law list says what rests on each law); author's audit text Rule 2.",
+      "evidence": "laws.json IP3-CLOCK: “Local special relativity”, what_rests_on_it “S2-INERTIA, S2-BOUNDARY, S2-CLOCK and the positive-energy interval in S2-UNITS”.",
+      "fix": "Comparison of S2-INERTIA, S2-PHOTON and S2-OP-G2. Its universality over every local process, internal characteristic speeds included, is not used. Its local clock enters the proofs as IP3-CLOCK (IMPORT, local special relativity), load-bearing for S2-INERTIA, S2-BOUNDARY, S2-CLOCK and the positive-energy interval in S2-UNITS, and its light-speed identification enters as RP2 (IMPORT). No equation of GR's field theory enters a proof or a numerical check.",
+      "fix_weakens_a_result": false,
+      "if_weakens_why": ""
+    },
+    {
+      "id": "R10",
+      "severity": "minor",
+      "kind": "receipt: load-bearing content of GR's local premise called comparison only",
+      "where": "internal-wave-speed/reports/SPEED-2/receipt.json, gr_premise (line 300)",
+      "quote": "One universal local invariant speed in every local inertial frame. Comparison only. IP3 is local special relativity (IMPORT). RP premise 2 (IMPORT) matches C to optical c. No horizon premise enters.",
+      "issue": "The receipt form of R2 and R9. “Comparison only” is true of the premise's universality but not of its local clock, which carries the ceiling.",
+      "rule": "Rule 8; author's audit text Rule 2.",
+      "evidence": "As R2.",
+      "fix": "One universal local invariant speed in every local inertial frame. Its universality over every local process is comparison only. Its local clock enters as the IP3 clock (IMPORT, local special relativity), load-bearing for the finite-energy ceiling, the centre equations and the clock inverse. RP premise 2 (IMPORT) matches C to optical c. No horizon premise enters.",
+      "fix_weakens_a_result": false,
+      "if_weakens_why": ""
+    },
+    {
+      "id": "R11",
+      "severity": "minor",
+      "kind": "claim premises incomplete",
+      "where": "internal-wave-speed/reports/SPEED-2/register.json lines 259-261 and internal-wave-speed/reports/SPEED-2/receipt.json lines 102-104 (claim S2-UNITS, premises; the same text in both files)",
+      "quote": "\"CAL\",\n        \"VIB\",\n        \"UNIT-C\"",
+      "issue": "S2-UNITS includes “The speed of either whole is b C with 0≤b≤1”. That rests on IP3-CLOCK and IP3-COUPLING for wholes with E>0, and on PH-RAY, PH-P08 and RP2 for the photon. The premise list names only CAL, VIB and UNIT-C. The gr_premise field points to the branches but does not list them, so a reader of the premises sees no IMPORT behind the interval. SPEED-C, used only for a MIN-1 common-speed factor, is already named in gr_premise.",
+      "rule": "Rule 7 (a claim never leans on an IMPORT without saying so; a check audits the premise table first).",
+      "evidence": "laws.json IP3-CLOCK and RP2 what_rests_on_it both name S2-UNITS; whole_speed_in_units hypotheses.",
+      "fix": "\"CAL\",\n        \"VIB\",\n        \"UNIT-C\",\n        \"IP3-CLOCK\",\n        \"IP3-COUPLING\",\n        \"PH-RAY\",\n        \"PH-P08\",\n        \"RP2\"",
+      "fix_weakens_a_result": false,
+      "if_weakens_why": ""
+    },
+    {
+      "id": "R12",
+      "severity": "minor",
+      "kind": "label missing on the page",
+      "where": "internal-wave-speed/README.md, line 239 (SPEED-2 premise table, row “Planck and vibration registration”)",
+      "quote": "Physical use of the indexed factor requires the identified mode",
+      "issue": "The row labels the Planck anchor but not the vibration registration. In register.json VIB is UNTRACED, and every numerical unit rests on it.",
+      "rule": "Rule 7 (every premise carries its label).",
+      "evidence": "register.json VIB: label UNTRACED.",
+      "fix": "The physical assignment of the registered reading to one mode with known factor (VIB) is **UNTRACED**. Physical use of the indexed factor requires the identified mode",
+      "fix_weakens_a_result": false,
+      "if_weakens_why": ""
+    },
+    {
+      "id": "R13",
+      "severity": "minor",
+      "kind": "HINT label on an assistant's restatement",
+      "where": "internal-wave-speed/reports/SPEED-2/register.json line 45 and internal-wave-speed/reports/SPEED-2/laws.json line 16 (premise ZERO, statement; the same text in both files)",
+      "quote": "The zero of a reading is relative to the reader. The statement quantifies over any family of readings.",
+      "issue": "The row is labelled HINT, but its statement is Codex's reading, not the author's words, which are “There's no requirement to have frames of rest for the math to work.” The premise rule quotes the author exactly under HINT; an assistant's restatement is the assistant's. Nothing rests on the row, so this is a label point only.",
+      "rule": "PREMISE_RULE items 2 and 5.",
+      "evidence": "register.json author_setup msgs_723–725; msg_723 archive file.",
+      "fix": "The author's words (msgs_723–725): “There's no requirement to have frames of rest for the math to work.” The rest of this row is Codex's reading for this unit (its wording, UNTRACED, and nothing rests on it): the zero of a reading is relative to the reader, and S2-ZERO quantifies over any family of readings.",
+      "fix_weakens_a_result": false,
+      "if_weakens_why": ""
+    },
+    {
+      "id": "R14",
+      "severity": "minor",
+      "kind": "HINT label on an assistant's restatement",
+      "where": "internal-wave-speed/reports/SPEED-2/register.json line 39 and internal-wave-speed/reports/SPEED-2/laws.json line 8 (premise UNIT-C, statement; the same text in both files)",
+      "quote": "Use C as the unit of speed. The mathematical coordinate is defined for every positive C.",
+      "issue": "Same point as R13. The HINT row paraphrases msg_872. The author's words are “C can be the units that all speed is expressed as.”",
+      "rule": "PREMISE_RULE item 2.",
+      "evidence": "msg_872 archive file.",
+      "fix": "The author's words (msg_872): “C can be the units that all speed is expressed as.” The mathematical coordinate is defined for every positive C.",
+      "fix_weakens_a_result": false,
+      "if_weakens_why": ""
+    },
+    {
+      "id": "R15",
+      "severity": "minor",
+      "kind": "obligation origin incomplete; hint not named; not-yet-understood missing",
+      "where": "internal-wave-speed/reports/SPEED-2/laws.json line 199 (obligations_not_required, second item, origin)",
+      "quote": "Extending a local light-speed premise to independent internal Forms.",
+      "issue": "The obligation (internal speeds equal to or bounded by the optical speed “because C is a unit”) is correctly not applied: a unit choice forces no physics. The origin, however, names only GR's light-speed premise. The author's own hints point the same way as a search direction: msg_860 has the internal wave “vibrating at a speed of C”, and msg_872 has C as the unit of all speed between “stopped” and “the fastest possible speed”. On the obligations list, without that pointer, his hint reads as a GR inheritance. The row also does not say what is not yet understood. Comparing an internal speed with C needs a registered map between internal and external rulers and clocks, and the archive admits both v=C and v_Q=2C at the same C. There is no conflict with the hint: speed_not_forced shows only that the archive does not decide.",
+      "rule": "Rule 7 (a conflict with a hint is an alarm; never give the author's words another meaning); rule 10 (say what is not yet understood); the obligation test (name the origin).",
+      "evidence": "msg_860 and msg_872 archive files; inertia Patterns.md §N1 (C in external length L_x/T, v_I in internal length L_I/T); Identification.lean speed_not_forced.",
+      "fix": "GR's one universal local speed (GR-LOCAL, IMPORT) extended to independent internal Forms, together with the reading that a unit choice forces the bound. The author's hints point toward C as a search direction, not as a demand: msg_860 (HINT), “My intuition is that the wave is vibrating at a speed of C, but this is just a guess.”, and msg_872 (HINT, words in author_setup), C as the unit of all speed between stopped and the fastest possible speed. Whether every internal characteristic speed lies on [0, C] is not yet understood: comparing an internal speed with C needs a registered map between internal and external rulers and clocks, and the archive admits both v=C and v_Q=2C at the same C (SPEED-1 speed_not_forced).",
+      "fix_weakens_a_result": false,
+      "if_weakens_why": ""
+    },
+    {
+      "id": "R16",
+      "severity": "minor",
+      "kind": "receipt hashes stale after the integrator's edits",
+      "where": "internal-wave-speed/reports/SPEED-2/receipt.json, artifact_sha256_except_self",
+      "quote": "  \"artifact_sha256_except_self\": {",
+      "issue": "After the msg_874 relabel, the current sha256 of README.md, reports/SPEED-2/register.json and reports/SPEED-2/laws.json no longer match the receipt (the reviewer recomputed all 14). The other 11 match. The receipt is Codex's record and should stay as written, with a dated note like the one added to SPEED-1's review.json.",
+      "rule": "Integrity of the producer receipt (the unit's own verification record).",
+      "evidence": "Reviewer's hash check: DIFF for README.md, register.json and laws.json; OK for SpeedUnit.lean, Targets.lean, the root, Axioms.lean, axioms.txt, build.log, check_numeric.py, deps.json, gaps.json, guard.json and numeric.json.",
+      "fix": "  \"later_edit_note\": \"Added by the SPEED-2 integrator, 30 November 2026: README.md, reports/SPEED-2/register.json and reports/SPEED-2/laws.json were edited after this receipt (the author's msg_874 label for the Planck anchor, then the review round). Their hashes below are those of Codex's staged files.\",\n  \"artifact_sha256_except_self\": {",
+      "fix_weakens_a_result": false,
+      "if_weakens_why": ""
+    }
+  ],
+  "recomputation": [
+    {
+      "quantity": "|β|=3/5 example: clock ratio q and H/E",
+      "your_value": "q=4/5 (q²=16/25=1−9/25), H/E=5/4, exact rationals",
+      "document_value": "q=4/5 and H=5E/4 (README, Positive rest energy)",
+      "agrees": true,
+      "premises": "IP3 clock (IMPORT) on its nonnegative branch; Hq=E (IP3 coupling, UNTRACED)"
+    },
+    {
+      "quantity": "Approach example exceeding H/E>1",
+      "your_value": "n=4: |β|=15/17, q=8/17, H/E=17/8=2.125; q²+β²=1 exactly",
+      "document_value": "abs_beta 15/17, H_over_E 17/8",
+      "agrees": true,
+      "premises": "As above; pure rational arithmetic"
+    },
+    {
+      "quantity": "Approach example exceeding H/E>10",
+      "your_value": "n=22: |β|=483/485, H/E=485/44=11.0227",
+      "document_value": "abs_beta 483/485, H_over_E 485/44",
+      "agrees": true,
+      "premises": "As above"
+    },
+    {
+      "quantity": "Approach example exceeding H/E>100",
+      "your_value": "n=202: |β|=40803/40805, H/E=40805/404=101.0025",
+      "document_value": "abs_beta 40803/40805, H_over_E 40805/404",
+      "agrees": true,
+      "premises": "As above"
+    },
+    {
+      "quantity": "Approach example exceeding H/E>1000",
+      "your_value": "n=2002: |β|=4008003/4008005, H/E=4008005/4004=1001.0002",
+      "document_value": "abs_beta 4008003/4008005, H_over_E 4008005/4004",
+      "agrees": true,
+      "premises": "As above"
+    },
+    {
+      "quantity": "Photon limit error 1−|β| at E/(C|p|)=1/1000, both signs of p",
+      "your_value": "4.99999625000312499726562746e-7 (50-digit decimal of 1−1/√(1+10⁻⁶)); 4.999996250365513e-07 in binary floating point with the document's inputs C=11/3, p=±5/7",
+      "document_value": "4.999996250365513e-07 for both signs",
+      "agrees": true,
+      "premises": "β=Cp/√(E²+(Cp)²) from the centre equations (IP3 clock IMPORT, coupling UNTRACED); the float differs from the exact value by 3.6e-17, rounding only"
+    },
+    {
+      "quantity": "Clock inverse C=|V|/√(1−q²) on samples",
+      "your_value": "C=2.5, V=±1.5 → q=0.8 → C=2.5000000000000004; C=299792458, V=0.6C → q=0.8 → C recovered to 2e-16; C=11/3, V=−0.999C → q=0.0447102 → C recovered exactly",
+      "document_value": "C=|V|/√(1−q²), 0<q<1 (clock_speed_inverse; register clock_candidate; inertia §N5)",
+      "agrees": true,
+      "premises": "IP3 clock (IMPORT); independent tracking V and clock ratio q in one reading frame"
+    },
+    {
+      "quantity": "Vibration inverses L0=y/f, Cy/f, fħC/y",
+      "your_value": "ħ=1.054571817e-34 J s, C=299792458 m/s, size 1 fm, f=3/2, exact rationals: T0=3.33564095e-24 s, E0=3.16152677e-11 J=197.32698 MeV; all three inverses return exactly 1 fm; E0·T0=ħ and size/T0=C exactly",
+      "document_value": "L0=size, T0=size/C, E0=ħC/size; length inverses y/f, Cy/f, fħC/y (README All units together; register vibration)",
+      "agrees": true,
+      "premises": "MIN-1 Units (DERIVED algebra); ħ OBSERVED, used as the anchor (msg_874); C the speed anchor (HINT, msg_872); VIB (UNTRACED) for the physical reading"
+    },
+    {
+      "quantity": "Counts as check_numeric.py defines them",
+      "your_value": "modes 8×4=32; windows 4 systems × 4 scales × 3 gaps (0, d, 2d)=48; finite-energy 64 n × 2 signs=128 cases (127 distinct states, since n=1 gives β=0 twice); secants 2 × 32=64; vibration 2 actions × 3 C × 4 sizes × 3 factors × 3 channels=216",
+      "document_value": "32, 48, 128, 64, 216",
+      "agrees": true,
+      "premises": "Enumeration only"
+    },
+    {
+      "quantity": "Frozen beat rates against the IMPORT windows (observations.json, read only)",
+      "your_value": "K 529/100 in [1321/250, 2651/500]; D 529/50 in [881/100, 1113/100]; Bd 12696/25 in [5049/10, 5087/10]; Bs 888191/50 in [17760, 17772]; all rad/ns, all label IMPORT",
+      "document_value": "K 529/100, D 529/50, Bd 12696/25, Bs 888191/50",
+      "agrees": true,
+      "premises": "WINDOWS (IMPORT, evaluated), gaps 1, 2, 96, 3358 on MX-P06 (UNTRACED)"
+    },
+    {
+      "quantity": "Centre equations on all 128 cases (C=11/3, E=7/5)",
+      "your_value": "q²=1−β², Hq=E, H²=E²+(Cp)², V=C²p/H all hold exactly",
+      "document_value": "exact_signed_clock_energy_momentum_cases 128, PASS",
+      "agrees": true,
+      "premises": "IP3 clock (IMPORT), coupling (UNTRACED)"
+    }
+  ],
+  "gr_premises_touched": [
+    {
+      "premise": "One universal local invariant speed c in every local inertial frame, the same for every local process (GR's local Lorentz structure).",
+      "where": "README section “Speed in units of C”, paragraph “GR comparison and OP-G2”; register GR-LOCAL, IP3-CLOCK, RP2; SPEED-1 Appendix C.",
+      "label": "IMPORT. Its universality is comparison only; its local clock is load-bearing here as IP3-CLOCK, and its light identification as RP2.",
+      "burden_and_test": "Not derived from the conservation laws here (S2-OP-G2 and S2-MATCH STOPPED AT). On the unit's own mathematics it is unproven on the evidence: frozen_allows_C (every C>0 agrees with frozen edition 1) and SPEED-1's speed_not_forced (v_Q=2C agrees with every frozen row at the same C). The burden is on the premise. Observations that would decide: two or more independent moving clock-and-tracking pairs (q, V) testing q²+(V/C)²=1 with one C; an internally registered indexed wavelength and angular frequency on one tag, with a registered map between internal and external rulers, compared with C; independent optical time of flight compared with C=|V|/√(1−q²). None is on file (inertia §N5: zero moving clock-and-velocity pairs). The Galileo clock comparisons are ineligible because their reduction integrates GR's coordinate-time to proper-time relation (inertia §N2, §N7)."
+    },
+    {
+      "premise": "Every body with positive rest energy moves slower than c (matter stays inside the light cone).",
+      "where": "README “Positive rest energy”; S2-INERTIA; finite_energy_domain, finite_speed_supremum, energy_tendsto_at_edge.",
+      "label": "PROVED ON IP3-CLOCK (IMPORT) and IP3-COUPLING (UNTRACED); STOPPED AT OP-G2 for a derivation from the conservation laws.",
+      "burden_and_test": "The conservation of the centre's energy and momentum used here, with Hq=E, does not fix the clock q(V). The bound is GR's local premise, imported. Test: a tagged whole with E>0 and finite H, tracked at a resolved |V|≥C, with C registered by an independent clock pair and not by optical timing alone (which would assume RP premise 2). It would show that the IP3 clock or the coupling fails for that whole."
+    },
+    {
+      "premise": "Light travels at that invariant speed: the optically timed c equals the clock-comparison speed C.",
+      "where": "RP premise 2, OPL-0010; PH-A06; S2-PHOTON; S2-UNITS (photon branch).",
+      "label": "IMPORT (S2-MATCH STOPPED AT).",
+      "burden_and_test": "Independent optical path and travel time compared with |V|/√(1−q²) for a tracked centre with 0<q<1, on commensurable rulers and ticks with uncertainties, then a second clock pair. Until then the photon's |β|=1 in units of the inertia C rests on this IMPORT."
+    },
+    {
+      "premise": "Light's dispersion is ω=c|k|, with a group speed independent of frequency (flat Maxwell).",
+      "where": "PH-P08; photon_group_speed; photon_endpoint.",
+      "label": "IMPORT.",
+      "burden_and_test": "PH-E3 itself notes that a zero gap alone also admits ω=D|K|² with speed 2D|K|. Raw arrival-time differences across frequencies from one source decide the slope. The photon endpoint rests on this IMPORT and on RP premise 2."
+    },
+    {
+      "premise": "A change moves at the speed of light; one event horizon is merged across frames (the step under attack).",
+      "where": "Not used.",
+      "label": "Not touched: no Collapse propagation, no horizon and no cross-frame merging enters this unit.",
+      "burden_and_test": "None in this unit. The README says so (“This calculation concerns local speeds and has no horizon premise.”)."
+    }
+  ],
+  "obligations_not_required": [
+    {
+      "obligation": "A body or a frame held at rest must exist to define “stopped” (β=0).",
+      "source": "The inherited rest-frame reading of a zero of speed, in its GR form the objection that no observer can be held at rest inside a horizon (context of msg_723 to msg_725).",
+      "why_not_from_conservation": "zero_in_frame holds for every family of reading frames, even an empty one: β=0 is the reading V=0 in the frame taking the reading. Closed-surface invariance of the enclosed count and energy, and closed-system total momentum, contain no rest frame. Already listed in laws.json."
+    },
+    {
+      "obligation": "Every whole with positive rest energy must move slower than c.",
+      "source": "Local special relativity, GR's local light cone for matter.",
+      "why_not_from_conservation": "Not derived from the conservation laws (OP-G2 open). Energy and momentum conservation of the centre with Hq=E leave q(V) open. The unit proves the bound only on IP3-CLOCK (IMPORT) and the coupling (UNTRACED), as a conditional result. No claim may be narrowed by it as a demand of the conservation laws."
+    },
+    {
+      "obligation": "The clock-comparison speed C must equal the optically timed c.",
+      "source": "RP premise 2 (OPL-0010), GR's one local speed.",
+      "why_not_from_conservation": "Not derived (S2-MATCH STOPPED AT). frozen_allows_C shows that the archive fixes no C. It is used only as an IMPORT for the photon endpoint and the SI numbers."
+    },
+    {
+      "obligation": "Every internal characteristic speed must equal, or be bounded by, c.",
+      "source": "GR's universal local speed extended to the internal Forms. The author's hints msg_860 and msg_872 point toward C as a search direction, not as a demand (R15).",
+      "why_not_from_conservation": "No conservation statement relates an internal Form's characteristic speed to the centre clock. SPEED-1's speed_not_forced admits v_Q=2C at the same C, and the comparison needs a registered internal-to-external ruler map. Already listed in laws.json, with its origin to be completed by R15."
+    },
+    {
+      "obligation": "Speeds must be read in a local inertial frame.",
+      "source": "GR's and special relativity's local inertial frames.",
+      "why_not_from_conservation": "β, its zero, the ratio identities and the unit orbit are defined for any reading frame. Only the imported IP3 clock carries its own domain, and that stays inside the IMPORT."
+    }
+  ],
+  "audit_text_output": "Overall Verdict: FAIL as the text stands (two violations, both fixable without weakening a result); PASS after R2, R6, R7, R9 and R10.\n\nViolations Found:\n1. “GR supplies no equation to the proofs or the checks.” Heading: Speed in units of C, “GR comparison and OP-G2” (README line 241). Rule 2. The IP3 clock, the local special-relativistic clock that GR assumes, is load-bearing for the finite-energy speed ceiling, the centre equations and the clock inverse. It is labelled IMPORT elsewhere, but this sentence presents the proofs as free of GR's premise instead of marking where that premise enters. Clean fix: R2. The same violation stands in laws.json GR-LOCAL (“No proof or numerical check uses GR.”, fix R9) and in receipt.json gr_premise (“Comparison only.”, fix R10).\n2. “The finite-energy ceiling rests on the IP3 clock (**IMPORT**) until OP-G2 derives that clock from the conservation laws.” Same heading. Rule 1. The phrasing presumes that the conservation laws will deliver GR's local clock, treating a GR-specific requirement as a coming consequence of conservation. Clean fix: R6. The same violation stands in gaps.json OP-G2 required_to_close (“derive q>0 and q²=1−(V/C)² on that domain.”, fix R7), and in the framing of the Targets docstring (R8).\n\nChangelog check: the only edits after Codex's output are the msg_874 relabels of the Planck anchor (README lines 34, 86, 120, 137, 172, 176, 223, 239; the SPEED-1 and SPEED-2 register and law lists; the SPEED-1 receipt; a dated note in the SPEED-1 review). They change a label at the author's decision and introduce no GR requirement.\n\nBoundary Check:\n- (i) Layer 1: no claim in this unit says it rests on conservation alone. The DERIVED content is mathematics (the speed coordinate and its zero, the ratio and rescaling identities, the frozen-row equivalences, the finite-energy algebra, the limits, the unit triple) on stated premises.\n- (ii) Layer 2: the model's premises are labelled: Forms, IP3 coupling, PH-RAY, MAPS, SIZE-S and VIB UNTRACED; UNIT-C, ZERO and SPEED-C HINT; CAL OBSERVED, used as the anchor (msg_874); ROSTER OBSERVED. The README table omits VIB's label (R12), and two HINT rows carry restatements (R13, R14).\n- (iii) Layer 3: GR's one local invariant speed is isolated as GR-LOCAL, comparison only. Its local clock and its light identification enter as IP3-CLOCK and RP2, both IMPORT. Until R2, R9 and R10 are applied, the README, the law list and the receipt describe those imports as free of GR rather than as GR's local premise imported.",
+  "paper1_used": false,
+  "known_false_entries_stated": [],
+  "rule_of_physics_offered": false
+}

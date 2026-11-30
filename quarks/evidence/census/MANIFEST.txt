@@ -1,0 +1,12 @@
+Evidence edition census: every particle entry of the Particle Data Group's 2026 database, one row per charge state
+Built 2026-11-30 (msg_880) by build_census.py. SHA-256 of every file in this folder except this manifest.
+Source database (read only, not in this folder): pdgall-2026.0.sqlite | 67457024 bytes | sha256 c82dab0c0a7c5264f23508066cabb8df9eacc1dbfc83c8d20fade6053394ba8a
+edition 2026 | data release 2026-05-30 13:41:24 PDT | schema 0.3 | licence CC BY 4.0
+Rebuild: python -I -B -X utf8 build_census.py <pdgall-2026.0.sqlite> <output folder>   (deterministic: byte-identical census.json and census.csv)
+summary.md: written by the session from the building agent's hand-back text, verbatim (the harness refused the agent's own Write of a .md file).
+Check with: sha256sum -c MANIFEST.txt (lines below are in sha256sum format)
+
+b839fac3ff72b231e535ff358263dd4b922d5f9a01c296b77d43cb4f2d42c2d9  build_census.py
+e69ca0f92003cfdfac080328f6901336b546ab20d264e8a3fc415cb156c98759  census.csv
+0a211c202b215619a4dd5e405a302b049713399e9b9e9a5d410774afa9c2a236  census.json
+50960742f2232a8ca683b65e157a899a70a4ef0edda2ef665f236479e23f67fd *summary.md

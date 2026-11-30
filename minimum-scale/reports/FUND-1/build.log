@@ -1,0 +1,85 @@
+FUND-1 producer checks in the writable copy. Build summaries retain the final Lake result and unit diagnostics.
+
+$ .\lakec.cmd build MinimumScale
+⚠ [18374/18378] Built MinimumScale.Fundamental (5.8s)
+warning: minimum-scale\MinimumScale\Fundamental.lean: imports `Mathlib.Order.WellFounded` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: minimum-scale/MinimumScale/Fundamental.lean:1:1: * `-/`:
+⚠ [18375/18378] Ran MinimumScale.Fundamental:irArts
+warning: minimum-scale\MinimumScale\Fundamental.lean: imports `Mathlib.Order.WellFounded` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18376/18378] Built MinimumScale (4.4s)
+warning: minimum-scale\MinimumScale\Fundamental.lean: imports `Mathlib.Order.WellFounded` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: minimum-scale\MinimumScale\Fundamental.lean: imports `Mathlib.Order.WellFounded` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: minimum-scale\MinimumScale\Fundamental.lean: imports `Mathlib.Order.WellFounded` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: minimum-scale\MinimumScale\Fundamental.lean: imports `Mathlib.Order.WellFounded` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+Build completed successfully (18378 jobs).
+65150 warning headers including dependency replay.
+exit 0
+
+$ .\lakec.cmd build Quarks
+Build completed successfully (18371 jobs).
+15286 warning headers including dependency replay.
+exit 0
+
+$ .\lakec.cmd env lean minimum-scale\reports\FUND-1\Axioms.lean
+69 theorem reports in axioms.txt. Union: propext, Classical.choice, Quot.sound.
+exit 0
+
+$ .\lakec.cmd env lean --run quarks\tools\ReadDeps.lean minimum-scale\reports\FUND-1\deps.json MinimumScale.Fundamental -- MinimumScale
+403 declarations in MinimumScale.Fundamental. All declaration axiom sets are subsets of the allowed three.
+exit 0
+
+$ LEAN_NUM_THREADS=1 .\lakec.cmd env leanchecker --verbose MinimumScale
+replaying MinimumScale
+replaying MinimumScale.Units
+replaying MinimumScale.Targets
+replaying MinimumScale.Pairing
+replaying MinimumScale.Geometric
+replaying MinimumScale.Fundamental
+replaying MinimumScale.Forms
+replaying MinimumScale.Bridge
+replaying MinimumScale.Action
+exit 0
+
+$ python -I -B quarks/tools/guard_quarks.py audit --unit FUND-1 --deps minimum-scale\reports\FUND-1\deps.json --register minimum-scale\reports\FUND-1\register.json --claims quarks/reports/claims.json --observations quarks/reports/observations.json --axioms minimum-scale\reports\FUND-1\axioms.txt --kernel --json minimum-scale\reports\FUND-1\guard.json
+G5 unknown unit FUND-1
+guard_quarks audit FUND-1: 1 problems (codes G5)
+exit 1
+
+$ python -I -B quarks/tools/guard_quarks.py check quarks/reports/freeze.json
+G1 frozen files: 194 checked, 0 changed or missing
+exit 0
+
+$ python -I -B minimum-scale\reports\FUND-1\check_numeric.py
+FUND-1 numeric PASS.
+Numeric JSON is byte-identical on recomputation.
+exit 0
+
+Source scan of the new module, the library root and axiom driver found no proof placeholders, new axiom declarations, native_decide or kernel bypasses. Printed names matched all 69 source theorems. All 403 dependency entries passed the axiom allowlist.
+
+== Receiving Claude agent, real project, 30 November 2026 ==
+Fundamental.lean and the reports were copied byte-exact from the staged folder; the import and the README section were merged into the reviewed MIN-1 files with the Edit tool (byte-identical to the staged files before the edit round). guard.json paths redacted. The checks below ran once before the review and again after the one consolidated edit round; the "after" results are given. One Lean process at a time.
+
+$ lake build MinimumScale
+Build completed successfully (18378 jobs). MinimumScale.Fundamental warnings are lint only (module-system import note, copyright header).
+exit 0   (before the review and after the edit round)
+
+$ lake env lean minimum-scale\reports\FUND-1\Axioms.lean
+Before: 69 printouts, byte-identical to the producer's axioms.txt.
+After: 73 printouts, one per source theorem (checked name by name): 71 [propext, Classical.choice, Quot.sound], units_underived [propext, Quot.sound], partner_precludes_forcing none. axioms.txt updated to this run (byte-identical).
+exit 0
+
+$ lake env lean --run quarks/tools/ReadDeps.lean minimum-scale/reports/FUND-1/deps.json MinimumScale.Fundamental -- MinimumScale
+407 declarations of 1 modules written to minimum-scale/reports/FUND-1/deps.json. Every declaration's axiom set is inside {propext, Classical.choice, Quot.sound}.
+exit 0   (after the edit round)
+
+$ LEAN_NUM_THREADS=1 lake env leanchecker --verbose MinimumScale
+replaying MinimumScale, .Units, .Targets, .Pairing, .Geometric, .Fundamental, .Forms, .Bridge, .Action
+exit 0   (after the edit round)
+
+Scan of MinimumScale.lean and MinimumScale\*.lean: no sorry, admit, axiom declaration or native_decide.
+
+$ <python> -I -B minimum-scale\reports\FUND-1\check_numeric.py
+FUND-1 numeric PASS. numeric.json byte-identical to the producer's.
+exit 0   (before the review and after the edit round)
+
+The Quarks guard was not rerun: it does not apply to this side unit (G5 expected).

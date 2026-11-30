@@ -1,0 +1,5 @@
+# source: Computed by this agent, not published numbers. IMPORT: local special relativity (s = m_pi^2 + m_p^2 + 2 m_p E_pi; threshold at sqrt(s) = sum of final rest energies) and PDG 2025 rest energies (raw/pdg2025_listing_*.pdf).
+reaction,sum_of_final_rest_energies_MeV,rest_energies_used_MeV,threshold_T_pi_MeV_computed,threshold_p_pi_MeV_per_c_computed
+pi+ p -> pi+ pi0 p,1212.81928,139.57039 + 134.9768 + 938.27208816,164.76,270.44
+pi+ p -> pi+ pi+ n,1218.70620,2 x 139.57039 + 939.56542052,172.39,279.00
+pi+ p -> pi+ p gamma,,photon energy can be arbitrarily small; no threshold in beam energy,0,0

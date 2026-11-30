@@ -1,0 +1,143 @@
+{
+  "unit": "MIN-1",
+  "date": "2026-11-30",
+  "editor": "Receiving Claude agent (integrator)",
+  "review": "reports/review.json",
+  "review_verdict": "PASS WITH EDITS; audit text PASS; 0 blocking, 7 should-fix, 9 minor; no proposed edit weakens a result",
+  "round": "One consolidated round of edits, applied once. No Lean file was changed. No result was weakened.",
+  "integration_checks": {
+    "copy": "Staged folder copied unchanged into minimum-scale\\ (diff -r identical before the edit round).",
+    "mechanical_fixes": "none needed",
+    "build": "lake build MinimumScale MinimumScale.Targets: exit 0, 18368 jobs, lint warnings only; before and after the edit round",
+    "axioms": "70 #print axioms (68 authored theorems, 2 generated ext lemmas): all [propext, Classical.choice, Quot.sound]; byte-identical to axioms.txt; before and after the edit round",
+    "kernel": "leanchecker --verbose MinimumScale MinimumScale.Targets: all eight modules replayed, exit 0",
+    "forbidden": "no sorry, admit, axiom declaration or native_decide",
+    "numerics": "check_numeric.py functions rerun: identical to numeric.json (exact minimum 0.8, bound 0.3601265264628425, all excess maxima 0.0, PASS); before and after the edit round",
+    "readme_paths": "README.md has no local user path; the two Downloads manuscripts are cited by title and date only",
+    "guard": "Quarks guard not applicable; G5 expected"
+  },
+  "dispositions": [
+    {
+      "id": "S1",
+      "decision": "accepted, with one change",
+      "done": "README Appendix C now names the three GR premises the results touch (one shared metric; the light-cone spectral condition through A5; a body's history as a continuous curve) and notes MS (34) is unused. Changed from the proposal: for item 3 the sentence 'No observation supplied to MIN-1 decides between the two; the physical identifications G1-G5 come first' was replaced by the rule-8 form: the burden is on that premise, and the observation that bears on it is named (successive collapse configurations of one registered particle measured on one observer's rulers against the class floor); none was supplied. The sequencing phrase was dropped because it placed an ordering burden on the document. The same content went into sources_found.md, receipt.json gr_premise, laws.json gr, and the per-claim gr_premise of GEO, RULER, MS25 and MS26 in register.json and receipt.json ('none used; touches ...').",
+      "files": ["README.md", "reports/sources_found.md", "reports/receipt.json", "reports/register.json", "reports/laws.json"],
+      "weakens": false
+    },
+    {
+      "id": "S2",
+      "decision": "accepted, with one precision change",
+      "done": "README Appendix C gains 'Differences from established physics' (comparison only, IMPORT): no least step in standard quantum theory; MS (32) against Mandelstam-Tamm and Margolus-Levitin (no Hamiltonian; coefficient one on the whole positive mode energy against pi/2 on the mean energy above ground); the Planck length contains G and MIN-1's lengths do not; the SI three-anchor structure. Precision change: the SI sentence now says the SI fixes its units of time, length and energy by h, c and the caesium-133 hyperfine frequency (the SI has seven defining constants; three of them fix these units).",
+      "files": ["README.md"],
+      "weakens": false
+    },
+    {
+      "id": "S3",
+      "decision": "accepted",
+      "done": "A1 label in register.json and laws.json changed from bare DERIVED to 'Conditional (DERIVED on UNTRACED C-LIFT and C-DOMAIN, with the CAL anchor)', matching the README, II-granularity and the brief.",
+      "files": ["reports/register.json", "reports/laws.json"],
+      "weakens": false
+    },
+    {
+      "id": "S4",
+      "decision": "accepted in modified form; flagged for the author",
+      "done": "CAL is now recorded as 'OBSERVED, used as the anchor (the author's 7 November 2026 standing ruling: the floor is anchored by Planck's constant; an anchor, not a derivation)', with the value OBSERVED (Millikan, RED-M reductions IMPORT) and IMPORT (SI definition), and with both agreed appendices' labels stated side by side (II-collapse IMPORT; II-granularity OPL-0381 UNTRACED). The reviewer proposed HINT for the anchor; the integrator used OBSERVED-as-anchor instead, from the author's rule-10 words ('observations that can be used as anchors to fully numerically define the geometry'), so the ruling is not filed as a mere hint. The statement now says 'It is an anchor, not a derivation.' Applied in register.json, laws.json, receipt.json calibration_status, sources_found.md and the README A1 row. The anchor itself is unchanged, never called a proof, never corrected. This label differs from both agreed appendices; it is listed for the author's attention.",
+      "files": ["reports/register.json", "reports/laws.json", "reports/receipt.json", "reports/sources_found.md", "README.md"],
+      "weakens": false
+    },
+    {
+      "id": "S5",
+      "decision": "accepted (verified against II-collapse Interface 2, lines 585-592, and the M-change verdict, line 624)",
+      "done": "Gap G9 'The agreed CE event as a displacement' added to README Appendix D (four items), gaps.json and receipt.json stops; receipt physics_gaps 8 -> 9. It logs where the physical application is not yet understood and narrows no PROVED ON statement.",
+      "files": ["README.md", "reports/gaps.json", "reports/receipt.json"],
+      "weakens": false
+    },
+    {
+      "id": "S6",
+      "decision": "accepted, lightly reworded",
+      "done": "README line on the signed trips: 'sum' -> 'mean' (what signed_trip_limit proves), and the sentence now states that, read with negative counts as returns before the comparison and positive counts as returns after it, this is the formal form of the wave interfering with itself in the past and the future (msg_864): only whole turns survive and the least positive reading is s; the past/future reading is an identification, UNTRACED, with ROUTE-TURN and TRIP-DOMAIN. 'Least positive action' was written 'least positive reading' to match trip_least.",
+      "files": ["README.md"],
+      "weakens": false
+    },
+    {
+      "id": "S7",
+      "decision": "accepted, and extended to laws.json",
+      "done": "README premise-table cells 'Physical admission goes to Chris', 'Physical applications go to Chris' and 'A3-A8 go to Chris' rewritten as 'On the law list for the author's review' plus what is not yet understood and what would settle it; the P4 row names msg_864 and msg_865 as the HINT behind it ('a formal reading of those hints' in place of the proposed 'the formal reading'). The 27 laws.json dispositions 'to Chris, conditional wherever used' became 'on the law list for the author's review; conditional wherever used'.",
+      "files": ["README.md", "reports/laws.json"],
+      "weakens": false
+    },
+    {
+      "id": "M1",
+      "decision": "accepted",
+      "done": "README headline now states 'on its premises P1-P4' and 'on A1-A7', the sources' own conditional status (Iron Man 3). The body's PROVED ON statements are unchanged.",
+      "files": ["README.md"],
+      "weakens": false
+    },
+    {
+      "id": "M2",
+      "decision": "accepted",
+      "done": "Unformalized statements attributed: the ellipsoid (manuscript §5.2, (15), (23); excluded_near_zero carries the open neighbourhood); the phase cancellation and window caution (MS (16), (45)); the log-uncertainty propagation (first-order, not formalized).",
+      "files": ["README.md"],
+      "weakens": false
+    },
+    {
+      "id": "M3",
+      "decision": "accepted, condensed",
+      "done": "Omitted source results added (rule 9, no result left out): geometric §5.8 nonemptiness and closedness of {B<=eta}, §5.10 affine consistency, §6.5 extension (with its estimate (64) noted as not yet derived for actual candidates); MS (37)-(40) worded as the source words it ('a bounded domain and Q=hbar alone fix no uniform phase-separation time'), MS (35)-(36) and MS (46). MS (34) is in Appendix C (S1).",
+      "files": ["README.md"],
+      "weakens": false
+    },
+    {
+      "id": "M4",
+      "decision": "accepted",
+      "done": "HINT behind P4, P4b and A4 (msg_864, msg_865) named in sources_found.md, register.json, laws.json and the README premise table.",
+      "files": ["reports/sources_found.md", "reports/register.json", "reports/laws.json", "README.md"],
+      "weakens": false
+    },
+    {
+      "id": "M5",
+      "decision": "accepted (recomputed: -0.861%, -0.824%, 1.53 times 0.00568e-27 erg s)",
+      "done": "README Measured action states the two historical routes lie below SI hbar by 0.86% and 0.82%, the second 1.5 times its stated propagated uncertainty. The anchor is not corrected or weakened.",
+      "files": ["README.md"],
+      "weakens": false
+    },
+    {
+      "id": "M6",
+      "decision": "accepted",
+      "done": "sources_found.md: 'replaces' -> 'gives an alternative conditional route' (MS §2, §6.2).",
+      "files": ["reports/sources_found.md"],
+      "weakens": false
+    },
+    {
+      "id": "M7",
+      "decision": "accepted",
+      "done": "README tag for observation_partner: PROVED -> PROVED ON LEDGER and the original premises of the frozen edition-1 observation predicate, matching the receipt.",
+      "files": ["README.md"],
+      "weakens": false
+    },
+    {
+      "id": "M8",
+      "decision": "accepted (mechanical)",
+      "done": "Absolute local paths in guard.json (root, srcDir) and build.log (interpreter path) redacted to placeholders, with a note; the receiving agent's real-project run appended to build.log.",
+      "files": ["reports/guard.json", "reports/build.log"],
+      "weakens": false
+    },
+    {
+      "id": "M9",
+      "decision": "accepted",
+      "done": "README: 'IMPORT PAP1-1 summation (premise 1 of the all-paths run AP1; not paper 1)'.",
+      "files": ["README.md"],
+      "weakens": false
+    }
+  ],
+  "also_done": [
+    "README gains a short 'Integration and review' section linking review.json and this file.",
+    "receipt.json independent_review records the review and this disposition.",
+    "laws.json obligations_not_required gains the five obligations the review listed, each with its provenance; no claim is narrowed by any of them."
+  ],
+  "for_the_author": [
+    "S4: CAL is now labelled 'OBSERVED, used as the anchor' under the 7 November ruling; the agreed appendices label it IMPORT (II-collapse) and UNTRACED (II-granularity OPL-0381). The three labels sit side by side in the register.",
+    "S1: the page now states that the results touch three GR premises (one shared metric, the light-cone spectral condition through A5, the continuous-curve history), with the burden on the continuous-curve premise where the two part."
+  ],
+  "weakened": "nothing"
+}

@@ -1,0 +1,157 @@
+{
+  "unit": "FUND-1",
+  "date": "2026-11-30",
+  "editor": "Receiving Claude agent (integrator)",
+  "review": "reports/FUND-1/review.json",
+  "review_verdict": "PASS WITH EDITS; author's audit text PASS; 0 blocking, 11 should-fix, 12 minor; every finding marked weakens: false",
+  "round": "One consolidated round of edits, applied once. All 23 findings accepted; seven with a wording change by the integrator, each listed below. Four Lean theorems were added to the new module (as the review proposed), one private helper renamed and two doc comments corrected. No MIN-1 module and no file outside minimum-scale\\ was changed. No result was weakened (see rule9).",
+  "integration_checks": {
+    "copy": "The staged Fundamental.lean and the reports (except guard.json) copied byte-exact into minimum-scale\\ (cmp identical). The import `MinimumScale.Fundamental` and the new README section were merged into the reviewed MIN-1 MinimumScale.lean and README.md with the Edit tool; the merged files were byte-identical to the staged ones before the edit round (the staged versions had changed no reviewed MIN-1 text).",
+    "mechanical_fixes": "guard.json: the producer copy's absolute local paths redacted to <producer copy root>, as for MIN-1 (review M8). No Lean fix was needed to build.",
+    "build_before": "lake build MinimumScale: exit 0, 18378 jobs; MinimumScale.Fundamental built; warnings are lint only (module-system import note, copyright header).",
+    "build_after": "lake build MinimumScale after the edit round: exit 0, 18378 jobs; same lint warnings only.",
+    "axioms_before": "69 #print axioms (all 69 source theorems): 67 [propext, Classical.choice, Quot.sound], 1 [propext, Quot.sound], 1 none; byte-identical to the producer's axioms.txt.",
+    "axioms_after": "73 #print axioms, one per source theorem (checked name by name against the source): 71 [propext, Classical.choice, Quot.sound], 1 [propext, Quot.sound] (units_underived), 1 none (partner_precludes_forcing). axioms.txt updated by Edit to the new run and byte-identical to it.",
+    "deps": "quarks/tools/ReadDeps.lean rerun on MinimumScale.Fundamental after the edit round: 407 declarations, every one with an axiom set inside {propext, Classical.choice, Quot.sound}; no local path.",
+    "forbidden": "No sorry, admit, axiom declaration or native_decide in MinimumScale.lean or MinimumScale\\*.lean (open_keys_count uses decide +kernel).",
+    "numerics": "check_numeric.py rerun before and after the edit round: PASS; numeric.json byte-identical to the producer's both times.",
+    "paths": "No local user path in README.md, MinimumScale.lean, Fundamental.lean or any file in reports\\FUND-1\\ (deps.json included).",
+    "guard": "Quarks guard not applicable to this side unit; G5 expected (producer's run recorded, paths redacted).",
+    "kernel_replay": "LEAN_NUM_THREADS=1 lake env leanchecker --verbose MinimumScale after the edit round: all nine modules replayed (MinimumScale, .Units, .Targets, .Pairing, .Geometric, .Fundamental, .Forms, .Bridge, .Action), exit 0."
+  },
+  "dispositions": [
+    {
+      "id": "S1",
+      "decision": "accepted, with two integrator additions",
+      "applied": "README row 3 of the first FUND-1 table and the paragraph after it: the step from a distinguishing input to an observation is stated as PROVED ON the scope premise KINDS (HINT, rule 7). New Lean theorem distinguishing_input_is_observation carries the step with KINDS as its explicit hypothesis `kinds`. register.json premise KINDS added; receipt F2-ROOT status, claim, theorems and premises updated.",
+      "integrator_change": "Added to the README paragraph: '`distinguishing_input_is_observation` proves this step in Lean, with KINDS as its explicit hypothesis.' The register reference names the Lean hypothesis `kinds`.",
+      "rule9": "Reported to the caller in so many words. The producer's table filed the whole row under PROVED; its own sentence already conditioned the step on 'a physical derivation from the Forms and observations'. The mathematics keeps PROVED; the step to 'observation' is now labelled at its exact status, PROVED ON KINDS, and is newly carried in Lean. No premise of general relativity is assumed by the wording."
+    },
+    {
+      "id": "S2",
+      "decision": "accepted, with one citation change",
+      "applied": "README 'Which statements the observations force': the partner exists on every data set of the ledger's row kinds; no row reads v_Q; what the 2C witness does and does not show next to msg_872 and msg_860. New Lean theorem ledger_cannot_force_speed. receipt F4-SPEED claim and theorems updated; gaps.json D-SPEED status updated.",
+      "integrator_change": "The README citation reads '(`ledger_cannot_force_speed`, from `InternalWaveSpeed.speed_not_forced`)' instead of '(`double_speed_partner` with `partner_precludes_forcing`; `ledger_cannot_force_speed`)': the new theorem is proved from speed_not_forced, not from double_speed_partner.",
+      "rule9": "Widens the stated scope to what Lean proves. The sentence 'It does not show that an internal wave moves faster than C' states what the witness is, so that the not-forced result is not read against the author's hints; it narrows no result."
+    },
+    {
+      "id": "S3",
+      "decision": "accepted as drafted",
+      "applied": "README paragraph before the T506-T512 table: pilot_not_forced for every value of the three historical readings and every flavour-spacing bound (checked: Pilot.Fits.Constants v b reads v only on the three onFile observations, b on Con.flavourSpacing); frozen_replace_constant to any prescribed value on every data set of the ledger's row kinds. New Lean theorem ledger_cannot_force_constant. receipt F4-PILOT claim and theorems updated."
+    },
+    {
+      "id": "S4",
+      "decision": "accepted as drafted",
+      "applied": "README: new subsection 'What is shown, and what is not yet shown' before the FUND-1 Appendix D."
+    },
+    {
+      "id": "S5",
+      "decision": "accepted, last sentence reworded",
+      "applied": "README plain-words paragraph: 'An anchor is an observed value, not a proof ...' with the author's words of 27 November 2026 on constraints and anchors (checked word for word against PHYSICS_RULES.md rule 10).",
+      "integrator_change": "Drafted last sentence 'FUND-1 proves that only an observation whose reading changes when the units are rescaled can anchor a unit.' became 'Among observations, FUND-1 proves that only one whose reading changes when the units are rescaled can anchor a unit.' The drafted form also excluded non-observations, which holds only on KINDS; the reworded sentence is proved outright, and the KINDS step is stated in the same paragraph and in the table. Not a weakening: each claim keeps its exact status."
+    },
+    {
+      "id": "S6",
+      "decision": "accepted as drafted",
+      "applied": "README labels: the Millikan route of the Planck anchor (reductions IMPORT, primitive step UNTRACED, anchor still OBSERVED, used as the anchor); candidate forward maps UNTRACED (CAND) with IP3 and Ecan IMPORT; HIST-STEP in the edition-1 paragraph; AMPL on the modal action and energy; the value of C as a dimensional reading next to its HINT choice."
+    },
+    {
+      "id": "S7",
+      "decision": "accepted as drafted",
+      "applied": "register.json PLANCK label field and laws.json L-CAL label field now read 'OBSERVED, used as the anchor', with the value's provenance in the same form as MIN-1's register entry CAL (checked)."
+    },
+    {
+      "id": "S8",
+      "decision": "accepted, with references added",
+      "applied": "README Appendix D: gap IDs on the three rows; 'every frozen row' made exact; rows D-CLOCK, D-KINDS and D-CENSUS added. gaps.json: D-KINDS and D-CENSUS added (D-CENSUS checked against observations.json missing_maps).",
+      "integrator_change": "D-KINDS cites forms_at_units for 'no dimensional constant of their own' and distinguishing_input_is_observation; D-CENSUS cites the two new ledger theorems."
+    },
+    {
+      "id": "S9",
+      "decision": "accepted, three words made exact",
+      "applied": "README GR comparison: two further touched premises of general relativity (the light-cone bound; one metric shared by every observer) and the recorded difference that Planck units take the third unit from G.",
+      "integrator_change": "'*No speed exceeds c*' became '*No wave or signal is faster than c*' (the light-cone bound concerns waves and signals); 'an internal phase speed' became 'an internal wave's speed' (the speed in the Forms is the speed in the wave equation; 'phase speed' would invite the reply that phase speeds may exceed c, which is not the comparison here); 'the standard natural units' became 'Planck units' (the system that uses G).",
+      "rule8": "Neither premise is shown false here; the page states that the rows on file neither use nor test the first, that the second is neither used nor supported, and names the observation that would decide v_Q against C."
+    },
+    {
+      "id": "S10",
+      "decision": "accepted as drafted",
+      "applied": "README ratio paragraph: the hypothesis is one agreeing point; the family of readings may be empty, finite or infinite."
+    },
+    {
+      "id": "S11",
+      "decision": "accepted as drafted",
+      "applied": "receipt F2 and F3: FORMS (physical scope) and L-FORMS added; F3 also PLANCK (OBSERVED, used as the anchor) and C-UNIT (HINT)."
+    },
+    {
+      "id": "M1",
+      "decision": "accepted",
+      "applied": "README HINT headers name no person, as in MIN-1's section."
+    },
+    {
+      "id": "M2",
+      "decision": "accepted",
+      "applied": "laws.json: eleven dispositions now read 'On the law list for the author's review', each UNTRACED law with what is not yet understood (rule 10)."
+    },
+    {
+      "id": "M3",
+      "decision": "accepted",
+      "applied": "Lean private helper `stage` renamed `prereqDepth`; 'kernel stage' became 'kernel step' in the FUND-1 README text and the receipt; 'carry no experimental weight' became 'are not observations'.",
+      "not_applied": "MIN-1's own README line ('kernel stage' in its Producer checks) is reviewed MIN-1 text outside this unit; left unchanged and noted here."
+    },
+    {
+      "id": "M4",
+      "decision": "accepted",
+      "applied": "README and register: msg_75's first passage and msg_876's second passage quoted word for word (checked against the brief); register note on how msg_874 is recorded."
+    },
+    {
+      "id": "M5",
+      "decision": "accepted",
+      "applied": "README Needed and Independent rows state each clause as defined, with the theorem that proves it, and the known positive factor f."
+    },
+    {
+      "id": "M6",
+      "decision": "accepted",
+      "applied": "README: 'Fundamental' means exactly the three clauses of IsFundamental and does not say that no other set could serve; the invertible-map statement and the interval inverse marked 'not formalized'."
+    },
+    {
+      "id": "M7",
+      "decision": "accepted",
+      "applied": "README: 'readings that fix each constant' (sufficiency, Pilot.Fixes.Constants.<name>_by_candidates); the T506 energy cell follows the document's wording (checked in reports/pilot/P/tables/Constants.json, cQ_energy)."
+    },
+    {
+      "id": "M8",
+      "decision": "accepted",
+      "applied": "Lean doc comments of ratio_partner and double_speed_partner corrected."
+    },
+    {
+      "id": "M9",
+      "decision": "accepted",
+      "applied": "New Lean theorem no_reachable_underived_infinite_chain (msg_75 for one derivation); README row 1 updated."
+    },
+    {
+      "id": "M10",
+      "decision": "accepted",
+      "applied": "register.json SOUND: 'hypotheses of the theorem, not a derived physical statement'."
+    },
+    {
+      "id": "M11",
+      "decision": "accepted, dated",
+      "applied": "README: 'SPEED-2 (in review on 30 November 2026)'.",
+      "integrator_change": "Dated, so that the status does not read as permanent."
+    },
+    {
+      "id": "M12",
+      "decision": "accepted as drafted",
+      "applied": "README: premise table and law list for FUND-1 before the GR comparison."
+    }
+  ],
+  "integrator_additions": [
+    "README: an 'Integration and review (FUND-1)' paragraph after the producer checks.",
+    "receipt.json: counts and axiom printouts 73, declarations 407, independent_review filled, artifact_sha256_note (the producer's hashes are those at hand-off; SpeedUnit.lean in the receiving project carries SPEED-2's added theorem zero_store_iff_endpoint, and frozen_allows_C is unchanged).",
+    "build.log: receiving-agent section appended."
+  ],
+  "rule9": "Nothing was weakened. The one change of status is S1: the step from a distinguishing input to an observation is labelled PROVED ON KINDS where the producer's table filed it under PROVED; the producer's own sentence already conditioned it, and the step is now carried in Lean. Every other edit states a result at the strength Lean proves, widens a stated scope to the proved one (S2, S3), adds a label the register already gave, or adds a gap no theorem closes.",
+  "rule10": "No rule of physics is imposed or proposed. Where a derivation stops, the page and the law list say what is not yet understood.",
+  "gr_premises": "GR-LOCAL (one locally invariant optical speed), IP3 (IMPORT, T510 clock) and RP premise 2 (IMPORT, C with optical c), as the producer named; added by the review: the light-cone bound (not used or tested by the rows on file for an internal wave's speed; electric timing with an indexed wavelength and an independent C decides) and one metric shared by every observer (neither used nor supported: each anchor fixes one observer's units). No horizon identification enters."
+}

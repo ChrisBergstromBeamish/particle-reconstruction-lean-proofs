@@ -1,0 +1,16 @@
+{
+ "unit": "FUND-1",
+ "root": "<producer copy root>",
+ "srcDir": "<producer copy root>\\quarks",
+ "note": "Absolute local paths redacted by the receiving agent, as for MIN-1 (review M8). G5 is expected: the Quarks guard has no contract entry for this side unit and does not apply to it.",
+ "problems": [
+  {
+   "code": "G5",
+   "message": "unknown unit FUND-1"
+  }
+ ],
+ "codes": [
+  "G5"
+ ],
+ "passed": false
+}

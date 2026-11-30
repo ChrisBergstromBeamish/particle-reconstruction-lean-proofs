@@ -1,0 +1,5 @@
+{"unit": "QS-02A",
+ "note": "QS-02A writes no physics: no leaf, split, closure, construction, observable, packed field or instance, and no claimed theorem. The library root quarks/Quarks.lean imports nothing.",
+ "leaves": [], "splits": [], "closures": [], "constructions": [], "observables": [], "packed_fields": [], "instances": [],
+ "claimed": []
+}

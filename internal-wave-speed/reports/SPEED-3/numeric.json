@@ -1,0 +1,62 @@
+{
+  "unit": "SPEED-3",
+  "status": "PASS",
+  "domain": "Illustrative metric length and clock units. Synthetic inputs, except for the cited census and evaluated windows.",
+  "arithmetic": "Exact rational for ledger beats, symbols, moving states and histories. Angular factors use binary64 with relative and absolute tolerance 2e-14.",
+  "measurement": {
+    "tagged_mode_cases": 81,
+    "size_relative_half_width": "1/100",
+    "rate_relative_half_width": "1/50",
+    "held_out_comparison": "next harmonic in the same example"
+  },
+  "edition1": {
+    "census_rows": 14826,
+    "historical_anchors": 3,
+    "evaluated_beat_windows": 4,
+    "whole_charges": 41,
+    "whole_spins": 5,
+    "entered_rest_energies": 0,
+    "window_checks_at_two_geometries": 8
+  },
+  "product": {
+    "product_symbol_tests": 24,
+    "individual_forms": 14,
+    "C": "5",
+    "external_axis_coefficient": "25",
+    "mixed_electric_axis_coefficient": "100"
+  },
+  "inertia": {
+    "moving_states": 72,
+    "whole_centre_accounts": 216,
+    "example": {
+      "C": "5",
+      "V": "3",
+      "q": "4/5",
+      "s": "2",
+      "kappa": "3",
+      "omega": "3",
+      "amplitude": "2/3",
+      "radii_at_C_and_2C": [
+        "5/3",
+        "10/3"
+      ],
+      "lab_rate": "12/5",
+      "rest_energy": "6",
+      "inertia": "6/25",
+      "H": "15/2",
+      "P": "9/10",
+      "H_minus_PV": "24/5"
+    }
+  },
+  "collapse": {
+    "sector_time_samples": 280,
+    "joint_outcomes": 2,
+    "times_per_event": 5,
+    "external_velocities": [
+      "-3",
+      "3"
+    ],
+    "common_lab_rate": "12/5",
+    "unchanged_quantity": "entire post-event centre and sector phase histories across the two geometries"
+  }
+}

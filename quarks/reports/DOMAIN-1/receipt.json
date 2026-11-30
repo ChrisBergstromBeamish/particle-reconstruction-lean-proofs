@@ -1,0 +1,238 @@
+{
+  "unit": "DOMAIN-1",
+  "title": "The domain of the whole-unit test",
+  "date": "2026-11-30",
+  "role": "Codex producer",
+  "status": "Proofs, build, axiom scan, kernel replay and numeric checks complete. Quark contract audit stopped at G5. Independent Claude review pending.",
+  "scope": "Four certified modules in CollapseFromObservation. Six open proposition definitions are in the separate DomainTargets module. Integration and the independent review belong to Claude.",
+  "results": [
+    {
+      "id": "DOMAIN-1.1",
+      "status": "PROVED",
+      "claim": "The seven local whole-turn tests and the single joint test are distinct predicates. The forward and reversed repeats agree on closure. Each pure action phase closes exactly on its own lattice."
+    },
+    {
+      "id": "DOMAIN-1.2",
+      "status": "PROVED ON",
+      "claim": "On the finite free flavour wave's T_F repeat, E_F/ω₁ = Σ nJ_n is tested once. All integer modal actions imply the whole test. The first allowed up wave has fractional actions s_F/2 and s_F/4. The whole passes every step m, the two individual orbits every fourth step, and the two contributions on the common period every second step."
+    },
+    {
+      "id": "DOMAIN-1.3",
+      "status": "PROVED ON",
+      "claim": "At every clock reading of the QS-03 proton, the three signed electric circulations 2/3, 2/3, −1/3 total one. The whole electric coordinate passes in s_Q=1 units and none of the three values passes as a complete individual circulation."
+    },
+    {
+      "id": "DOMAIN-1.4",
+      "status": "PROVED ON",
+      "claim": "For a physical product return, exactly the extra waves have product +1 and at least one nonunit return. For phase coordinates the sum of dimensionless turns is integral and an individual turn is fractional. An electric −1 with five unit spectators is rescued exactly by a half-integer colour line on the specified circuit."
+    },
+    {
+      "id": "DOMAIN-1.5",
+      "status": "PROVED ON",
+      "claim": "Part-owned repeats construct ORTH-TRIPS from the occupied parts and give WHOLES-ARE-PARTS, FIBRE-DATA and exactly k one-unit placements. Under the photon joint return every one-unit split survives, including the concrete CE split for which all three part conditions fail."
+    },
+    {
+      "id": "DOMAIN-1.6",
+      "status": "PROVED ON",
+      "claim": "For one nonnegative terminal unit under the direct local-unit readout, exactly one click, a whole unit at one place, and whole terminal actions are equivalent. D-SPACE with tagged-part ownership meets this constraint. The unchanged CE split gives zero direct full-unit bins. With an actual terminal whole-unit transfer, D-JOINT can give one localized count for the same incoming split."
+    }
+  ],
+  "counts": {
+    "certified_modules": 4,
+    "declared_theorems": 45,
+    "certified_definitions": 14,
+    "open_targets": 6,
+    "generated_theorem_helpers_scanned": 25,
+    "axiom_scan_results": 70,
+    "elaborated_declarations_in_five_modules": 90,
+    "files": 19
+  },
+  "checks": {
+    "build": {
+      "Quarks": "PASS",
+      "CollapseFromObservation": "PASS",
+      "log": "build.log",
+      "diagnostics": "Successful builds include replayed import and style diagnostics. The build log retains command outcomes and warning-line counts."
+    },
+    "dependencies": {
+      "reader": "quarks/tools/ReadDeps.lean",
+      "status": "PASS",
+      "modules": [
+        {
+          "name": "CollapseFromObservation.DomainCollapse",
+          "declarations": 22
+        },
+        {
+          "name": "CollapseFromObservation.DomainObservation",
+          "declarations": 9
+        },
+        {
+          "name": "CollapseFromObservation.DomainReadings",
+          "declarations": 21
+        },
+        {
+          "name": "CollapseFromObservation.DomainTargets",
+          "declarations": 6
+        },
+        {
+          "name": "CollapseFromObservation.DomainWaves",
+          "declarations": 32
+        }
+      ]
+    },
+    "axioms": {
+      "status": "PASS",
+      "found": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "scope": "All 45 public source theorems and all 25 generated theorem helpers."
+    },
+    "forbidden_tokens": {
+      "status": "PASS",
+      "files": [
+        "collapse/collapse-from-observation/CollapseFromObservation/DomainReadings.lean",
+        "collapse/collapse-from-observation/CollapseFromObservation/DomainWaves.lean",
+        "collapse/collapse-from-observation/CollapseFromObservation/DomainCollapse.lean",
+        "collapse/collapse-from-observation/CollapseFromObservation/DomainObservation.lean",
+        "collapse/collapse-from-observation/CollapseFromObservation/DomainTargets.lean"
+      ],
+      "tokens": [
+        "sorry",
+        "admit",
+        "axiom declaration",
+        "native_decide"
+      ]
+    },
+    "direct_kernel": {
+      "status": "PASS",
+      "modules": [
+        "CollapseFromObservation.DomainReadings",
+        "CollapseFromObservation.DomainWaves",
+        "CollapseFromObservation.DomainCollapse",
+        "CollapseFromObservation.DomainObservation",
+        "CollapseFromObservation.DomainTargets"
+      ],
+      "command": "lakec.cmd env leanchecker -v <module>",
+      "targets_note": "Replaying the definitions in DomainTargets type-checks their statements. It proves none of its six targets."
+    },
+    "quark_guard": {
+      "command": "python -I -B quarks/tools/guard_quarks.py audit --unit DOMAIN-1 --deps quarks/reports/DOMAIN-1/deps.json --register quarks/reports/DOMAIN-1/register.json --claims quarks/reports/claims.json --observations quarks/reports/observations.json --axioms quarks/reports/DOMAIN-1/axioms.txt --kernel --json quarks/reports/DOMAIN-1/guard.json",
+      "exit": 1,
+      "status": "STOPPED AT G5 unknown unit DOMAIN-1",
+      "report": "guard.json",
+      "kernel_phase_reached": false,
+      "path_representation": "The guard root and srcDir metadata are rendered relative to the copy. Its exit code, finding, codes and pass flag are preserved."
+    },
+    "freeze": {
+      "command": "python -I -B quarks/tools/guard_quarks.py check quarks/reports/freeze.json",
+      "exit": 0,
+      "checked": 194,
+      "changed_or_missing": 0,
+      "manifest_digest_matches_sidecar": true
+    },
+    "numeric": {
+      "status": "PASS",
+      "groups": 7,
+      "output": "numeric.json",
+      "command": "python -I -B quarks/reports/DOMAIN-1/numeric_check.py",
+      "reproduction": "A second run reproduces all reported values."
+    }
+  },
+  "gr_premise": "Integration round (review R3): Parts 1–4 none (Part 2's action reading is independent of the flavour clock's registration, QS-05 Lemma.clock_registration). Parts 5–6 sit against general relativity's premise that a change moves at the speed of light (OPL-0658, comparison only); the common-time update of msg_714 stands in its place and no equation gives it a speed. The producer's entry read 'none for every part'.",
+  "integration_round": {
+    "role": "Claude integrator and review owner, 30 November 2026",
+    "note": "The producer's fields above (status, counts, checks, hashes) record the producer's run in the writable copy. The deliverables were then carried into the real project, reviewed once (review.json) and edited once (review_disposition.json). The sha256 values above are the producer's; the post-edit values are in review_disposition.json.",
+    "post_edit_counts": {
+      "certified_modules": 4,
+      "declared_theorems": 49,
+      "certified_definitions": 14,
+      "open_targets": 6,
+      "generated_theorem_helpers_scanned": 25,
+      "axiom_scan_results": 74,
+      "elaborated_declarations_in_five_modules": 94,
+      "numeric_groups": 8
+    }
+  },
+  "empirical_role": "AP1 A08 and A09 are qualitative constraints. No numerical anchor is fixed.",
+  "physical_stops": [
+    "The trip domain and the physical cycle/unit on tagged preparations.",
+    "A synchronized seven-space traversal and its total return.",
+    "Ownership of the trip by each photon-separated part or by the correlated whole.",
+    "The registered transfer from internal parts to terminal bins and the whole-unit readout."
+  ],
+  "inputs_sha256": {
+    "reports/quarks/QS-01_plan.md": "057572a8d1556cd05729c3a03f5945b476829d9fab8251a7b0d345d0f2f2d078",
+    "reports/quarks/RUN_DOMAIN-1.md": "93f7f0e814fe88b34d06e10f95932e4b0aa1390cce0111f9fc0404b0b00554fe",
+    "reports/quarks/RUN_DOMAIN-1_message.md": "b044b4aa8fa54de7b4836861c63ef1ab2c6d74b9044c27808431587fa30d145f",
+    "lean-toolchain": "f11739c25d1640e2b3fda8a98af6d64e97d7b2b1c99840535587a9079b3afee7",
+    "lakefile.toml": "cdde9139aa66d1c01411f97e0215cd417f9df7aabb683cd1e4ff1d1e2ace77b3",
+    "quarks/reports/contract.json": "cde0fb391e2a13ea9aece4e3d6762be97b1c0007f26f1ef0d5347247a7762bef",
+    "quarks/reports/freeze.json": "b3d66baaacef30befb984b0334710ea5d0db86aeb6adb26583c2e0776d902e6d",
+    "collapse/collapse-from-observation/WHOLE_TURN.md": "0d5393b64d7b2b92a569bae984fb60654994526f2ca1c596cd4ea97522f0ae05",
+    "collapse/collapse-from-observation/CollapseFromObservation/TripsMath.lean": "b4ee0ca098b4f2e971cbb8ae850c9dd6a2476d3a8e9be6a2951ab9a006d8e4f5",
+    "collapse/collapse-from-observation/CollapseFromObservation/TripsWholeTurn.lean": "6bb4cceb8b9f248e6d53a35cd9625a2ab6c6b0af2c8b4f6c7aaf1b5de2f16a42",
+    "collapse/collapse-from-observation/CollapseFromObservation/TripsCycles.lean": "bf662d46292814fd294801ec6f4ebcbbe5e8f027d47545a484ba6f4e563d687f",
+    "collapse/collapse-from-observation/CollapseFromObservation/TripsColour.lean": "3e8697cb827f0acd9ebbc4dce8c1b2135076cc6175de61d416d1b2cad6b3cc05",
+    "collapse/collapse-from-observation/CollapseFromObservation/TripsFibreData.lean": "4d2e7ebbf8e9bdbe445f647ed421368e15a582a15bbc54ab18cc25c5b3e36805",
+    "collapse/collapse-from-observation/CollapseFromObservation/Joint.lean": "2a47eff8a698fb5c3e0c694e9a33b9e3d8de5e5775e6345dcbfdb0d3f652dd5c",
+    "collapse/collapse-from-observation/CollapseFromObservation/Bridge.lean": "01f1c3073fc8f0c555c7fe811983917d5f4f293140d3f87295435caf341aa494",
+    "collapse/collapse-from-observation/CollapseFromObservation/Admission.lean": "f990f06d4922c4db11741c577e81818998061c8ecfbe6bc022404077ad50e7f3",
+    "collapse/collapse-from-observation/CollapseFromObservation/Placements.lean": "9fc79a9d148ac919fb1bb99d169062a90137392844730407f2e83d842c2468cb",
+    "quarks/Quarks/Up/Electric.lean": "f6a108976d9f094f268dd4a0d5a2f460701b286c52296815a8ea420011a266e9",
+    "quarks/reports/QS-03/gaps.json": "586f8ab03157343422f18b8a350f0ce61c2b68910edb67d03ff5a15f67efaed9",
+    "quarks/Quarks/Up/Colour.lean": "c3dc335e157bba86145014a8481e02e38a9978e344f08341e91dc9c39dfdb178",
+    "quarks/reports/QS-04/gaps.json": "ec851974e1c9ec995cdd591ce28fdb991fd18a6d900f3ae90323ddabb6022b1b",
+    "quarks/Quarks/Up/Flavour.lean": "52743b0508a4639dac285d53c412aef0fea688f4e46d6cdce68455abb362dbd3",
+    "quarks/reports/QS-05/gaps.json": "cd65461e5db9a7f82ac0606838982ec76e31fcfcd02d516547abc2022700bf59"
+  },
+  "external_inputs_sha256": {
+    "PREMISE_RULE.md": "44bd85d5016f7a7ae77d033dfc7eb8f1867c8943ecd6a674ac69dfe367188c8a",
+    "work/I-03.md (agreed appendices binding)": "3af32c82a3fabfbd2e627d3d6b971c0fb629a8dfd2b2590232c636605185e3f7",
+    "work/OP-02.md (agreed appendices binding)": "bc6abdd3183a21279e227815cd99555a89b135e8674887cab0475fd03d85a490",
+    "wp17_paths/AP1_RESULT_FOR_CHRIS_v0.1.md": "1e9fb0f172f73dcfa6a56a7de22a84bb6fb65acc721d23510ebd9dffdf186edb",
+    "wp17_paths/PATH_OBSERVATIONS_ON_FILE_2026-11-13.md": "c6eef24b41ce85ab152ce49b7e56bb63180bc957f5b28a336eac58dcdaaf4986"
+  },
+  "files": [
+    "collapse/collapse-from-observation/CollapseFromObservation.lean",
+    "collapse/collapse-from-observation/CollapseFromObservation/DomainReadings.lean",
+    "collapse/collapse-from-observation/CollapseFromObservation/DomainWaves.lean",
+    "collapse/collapse-from-observation/CollapseFromObservation/DomainCollapse.lean",
+    "collapse/collapse-from-observation/CollapseFromObservation/DomainObservation.lean",
+    "collapse/collapse-from-observation/CollapseFromObservation/DomainTargets.lean",
+    "collapse/collapse-from-observation/DOMAIN.md",
+    "collapse/collapse-from-observation/README.md",
+    "quarks/reports/DOMAIN-1/Axioms.lean",
+    "quarks/reports/DOMAIN-1/axioms.txt",
+    "quarks/reports/DOMAIN-1/build.log",
+    "quarks/reports/DOMAIN-1/deps.json",
+    "quarks/reports/DOMAIN-1/gaps.json",
+    "quarks/reports/DOMAIN-1/guard.json",
+    "quarks/reports/DOMAIN-1/laws.json",
+    "quarks/reports/DOMAIN-1/numeric_check.py",
+    "quarks/reports/DOMAIN-1/numeric.json",
+    "quarks/reports/DOMAIN-1/register.json",
+    "quarks/reports/DOMAIN-1/receipt.json"
+  ],
+  "sha256_of_deliverables_except_this_receipt": {
+    "collapse/collapse-from-observation/CollapseFromObservation.lean": "6984a81729d7f80bae3f1250d78cd05a5dab82239b9cfcc7253c2635dd870d00",
+    "collapse/collapse-from-observation/CollapseFromObservation/DomainReadings.lean": "26e284b20452210ad9183e74c2e203e5755488234946bf1b7607f50a724a0e03",
+    "collapse/collapse-from-observation/CollapseFromObservation/DomainWaves.lean": "329e2f11a825031f0807488860cc1137b7f8e04e21ff82115b599efc88961171",
+    "collapse/collapse-from-observation/CollapseFromObservation/DomainCollapse.lean": "ca3b6ecd7f2ab8cffe39b65f63981696e7551f207e6dc2b6fd7b3c43693e6108",
+    "collapse/collapse-from-observation/CollapseFromObservation/DomainObservation.lean": "7851b2fd65a909a8657bd71201a72175244161ac4eb67c72bf9b8f0da12e7c2d",
+    "collapse/collapse-from-observation/CollapseFromObservation/DomainTargets.lean": "47f2faeac0e5a6753970c76c540f68e83fe86942ef98c2f0a426ca34200842c7",
+    "collapse/collapse-from-observation/DOMAIN.md": "5ab893aec3ea606f70ea00d0a43b298d464adff4dc87ff3d48b92bcda8c060b8",
+    "collapse/collapse-from-observation/README.md": "2546e44f468b3e4f7dd80705a6f448da38d7c7381409f0a7e93ac496fd1d0b28",
+    "quarks/reports/DOMAIN-1/Axioms.lean": "7dcfd3edf7904c9433faea28f0f7350b50f64fa34e7e7d0d39b4e985b4e2e719",
+    "quarks/reports/DOMAIN-1/axioms.txt": "834591939d0c5cc1db2a844b972c6e19de7d7d135e2257da43f3f8c6212b115f",
+    "quarks/reports/DOMAIN-1/build.log": "75c83f46fd8dfefc7f75c9df9e786bc023b67b5a169f1e771f8f10e39ed48a36",
+    "quarks/reports/DOMAIN-1/deps.json": "3fc36cd60f3162c1617d3bf19f9b4d71863aa12ca1a05e9b0626ee0e60c9c9e2",
+    "quarks/reports/DOMAIN-1/gaps.json": "759b5006727f18a2800c0592f746dda70cdbe8bcb9625ae209cab0c58b5bf460",
+    "quarks/reports/DOMAIN-1/guard.json": "86a92644c2ae7057153af0aee3ffb82f67b659e28049fa0ad29398e6125b78f3",
+    "quarks/reports/DOMAIN-1/laws.json": "0d2128382910495767423ef91119744def22aa1799a32bb51c93882f33c6fd7c",
+    "quarks/reports/DOMAIN-1/numeric_check.py": "cd60770a07f8cd67df7a8313537687966464878ea56608b9c7c7d776703d4399",
+    "quarks/reports/DOMAIN-1/numeric.json": "65dbc8415fb190a5478ca80a28e464b9432a6d42ca7fa1bc9975580dedb7c5a5",
+    "quarks/reports/DOMAIN-1/register.json": "4b52db55ab197bfb367405b0a7e1d303c251b2ab624d24b7200fd0d7805b1821"
+  }
+}

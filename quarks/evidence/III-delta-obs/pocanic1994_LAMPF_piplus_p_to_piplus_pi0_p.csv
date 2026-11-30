@@ -1,0 +1,7 @@
+# source: D. Pocanic et al., Phys. Rev. Lett. 72 (1994) 1156, doi:10.1103/PhysRevLett.72.1156; HEPData ins364090 (doi:10.17182/hepdata.19682.v1) Table 1, reaction PI+ P --> PI+ PI0 P. (The INSPIRE/HEPData abstract text prints 'pi+p -> pi+pi-p'; the title, reaction keyword and data abstract say pi+ pi0 p.)
+T_pi_MeV,T_pi_low_MeV,T_pi_high_MeV,sigma_microbarn,uncertainty
+259.5,258.8,260.2,26.0,2.7
+239.5,238.8,240.2,14.6,2.6
+219.5,218.9,220.1,6.8,1.8
+199.5,198.9,200.1,2.7,1.2
+189.5,189.0,190.0,1.0,1.7

@@ -1,0 +1,310 @@
+{
+  "unit": "SPEED-3",
+  "laws": [
+    {
+      "id": "msg_878",
+      "label": "HINT",
+      "statement": "Two notes... I don't think an electric wave can travel independently. Also, if it's travelling in an internal dimension/space, it's possibly and probably fine. We can also look at what would fix the wave speed at C and not 2C. I don't think GR specifically requires C for internal dimensions, just m3,1.",
+      "reference": "msg_878 (2026-11-30), no ruling ID supplied.",
+      "what_rests_on_it": "Orientation for the tested setup. Mathematical results rest on the explicitly named predicates.",
+      "disposition": "Criterion 2 as a hint. The tested mathematical readings are registered separately."
+    },
+    {
+      "id": "msg_860",
+      "label": "HINT",
+      "statement": "My intuition is that the wave is vibrating at a speed of C, but this is just a guess.",
+      "reference": "msg_860 (2026-11-30), no ruling ID supplied.",
+      "what_rests_on_it": "Orientation for the tested setup. Mathematical results rest on the explicitly named predicates.",
+      "disposition": "Criterion 2 as a hint. The tested mathematical readings are registered separately."
+    },
+    {
+      "id": "msg_872",
+      "label": "HINT",
+      "statement": "C can be the units that all speed is expressed as. It defines speed as a measure between \"stopped\" and \"the fastest possible speed\".",
+      "reference": "msg_872 (2026-11-30), no ruling ID supplied.",
+      "what_rests_on_it": "Orientation for the tested setup. Mathematical results rest on the explicitly named predicates.",
+      "disposition": "Criterion 2 as a hint. The tested mathematical readings are registered separately."
+    },
+    {
+      "id": "msg_714",
+      "label": "HINT",
+      "statement": "Yes, and remember that our premise that it collapses everywhere at once and separately in each internal dimension",
+      "reference": "msg_714 (2026-11-28), no ruling ID supplied.",
+      "what_rests_on_it": "Orientation for the tested setup. Mathematical results rest on the explicitly named predicates.",
+      "disposition": "Criterion 2 as a hint. The tested mathematical readings are registered separately."
+    },
+    {
+      "id": "msg_871",
+      "label": "HINT",
+      "statement": "The collapse happens on either (a) every space, or (b) every dimension. So, if we have 26 dimensions, there would be 26 different collapses. Finally, remember that it happens in all times as well. This is how motion is carried to the next frame (t+1). When we collapse at t, we also collapse at t+1, t-1, etc. This allows collapse to know where to use as a center of mass for t+1. Otherwise, there's no way to encode motion in the geometry.  So, collapse is a massive event. I think we might need to include this other premsise (how collapse encoded velicity vectors) via collasing at all points in time. This also shapens the idea that the wave function cannot interfere with the past and future versions of itself.",
+      "reference": "msg_871 (2026-11-30), no ruling ID supplied.",
+      "what_rests_on_it": "Orientation for the tested setup. Mathematical results rest on the explicitly named predicates.",
+      "disposition": "Criterion 2 as a hint. The tested mathematical readings are registered separately."
+    },
+    {
+      "id": "msg_864",
+      "label": "HINT",
+      "statement": "We chose a minimum positive action before, and this twas derived from the wave function interferring with itself in thre past and future. We needed a minimum distance in space and time so that the internal spaces of the particle didn't interfere with themselves.",
+      "reference": "msg_864 (2026-11-30), no ruling ID supplied.",
+      "what_rests_on_it": "Nothing yet: the minimum length per minimum time step it points to is the open part of gap D-COLLAPSE.",
+      "disposition": "Criterion 2 as a hint. Added in the edit round (review finding F10)."
+    },
+    {
+      "id": "msg_856",
+      "label": "HINT",
+      "statement": "It's not a requirement to be able to read one internal space directly all the time. Check my logic, but we can only observe things by bouncing particles off them, and look at how the particle changed. So, our observations are limited by the particles that we can bounce off internal waves. Particles are standing waves in all the internal spaces, and I don't think we've often be able to observe just one interal wave or space.",
+      "reference": "msg_856 (2026-11-30), no ruling ID supplied.",
+      "what_rests_on_it": "Orientation for (a): the probe can act on the whole through a derived response map.",
+      "disposition": "Criterion 2 as a hint. Added in the edit round (review finding F14)."
+    },
+    {
+      "id": "msg_865",
+      "label": "HINT",
+      "statement": "The science can tell us, but we need a standing wave in all internal dimensions, and it can't interfere with itself in the past and future. There's a (very unlikely) chance that a pattern in a single dimension or space (a subset of the full standing wave)  can exist if and only iff it's part of a larger standing wave (frequency components cancel in that one wave but are carried by other internal spaces), but it doubt it. But, we need to allow for this idea.",
+      "reference": "msg_865 (2026-11-30), no ruling ID supplied.",
+      "what_rests_on_it": "Orientation for (b): the whole wave on the product.",
+      "disposition": "Criterion 2 as a hint. Added in the edit round (review finding F14)."
+    },
+    {
+      "id": "SPEED-UNIT",
+      "label": "HINT",
+      "statement": "C as the unit of speed, the author's anchor (msg_872). The proofs hold for every C > 0. It is the reference of every 'C versus 2C' statement.",
+      "reference": "msg_872. SPEED-2 SpeedUnit.",
+      "what_rests_on_it": "The reading of every comparison of an internal coefficient with C.",
+      "disposition": "The author's anchor (rule 10, second kind), HINT. Added in the edit round (review finding F5)."
+    },
+    {
+      "id": "COLLAPSE-HINT",
+      "label": "HINT",
+      "statement": "The author's collapse premise under test in (d): on every space or every dimension, everywhere at once and separately in each internal dimension, in all times as well (msg_714, msg_871).",
+      "reference": "msg_714 and msg_871 above.",
+      "what_rests_on_it": "D is a test of it. ALL-TIMES and KEEP-STEP are its UNTRACED formal readings.",
+      "disposition": "The author's premise, HINT; the test formalizes its time clause. Added in the edit round (review finding F7)."
+    },
+    {
+      "id": "CEILING",
+      "label": "HINT",
+      "statement": "Rule 10, first kind, a HINT reading of msg_872's second sentence on the internal coefficients: v_s ≤ C on every space.",
+      "reference": "msg_872. SpeedFix.ceiling_excludes_two_not_forces.",
+      "what_rests_on_it": "E1 only.",
+      "disposition": "Candidate under test, not adopted. Added in the edit round (review finding F2). Whether an internal coefficient is a speed in the sense of msg_872 is not yet understood."
+    },
+    {
+      "id": "FORM",
+      "label": "UNTRACED",
+      "statement": "Rule 10, first kind. A registered mode on its own-clock, positive-metric Form obeys ω²=v²λ/r². An index belongs to one space of one whole.",
+      "reference": "SPEED-1 Dispersion.lean, Mode.domain/eigenvalue/factor. Q P1–P4, CC-P01/02, F P1–P3, round-spin Form, IP1/2/4, GP2–4, EQP2.",
+      "what_rests_on_it": "A1, A2 (interpretation of the frequencies), DIL, B2, C, D, E2.",
+      "disposition": "To Chris at the stated provenance wherever this physical identification is used. The conditional mathematics is listed under the linked claim."
+    },
+    {
+      "id": "METRIC",
+      "label": "UNTRACED",
+      "statement": "Link the same whole's frequency and metric channels to the stated internally indexed mode in commensurable rulers and ticks. For spin, SIZE-S identifies a physical radius a_S with v_S=a_S Ω_S. Colour has v_C=a_C ν_C. Gravity uses the known frozen factor F>0.",
+      "reference": "SPEED-1 Dispersion.lean and README §A. Inertia/Patterns.md §N5. Edition-1 observations.json, missing_maps.",
+      "what_rests_on_it": "A1, A2, B1, B2, C, D, E. Every comparison of an internal coefficient with C. SIZE-S is needed only for a physical spin ruler.",
+      "disposition": "To Chris at the stated provenance wherever this physical identification is used. The conditional mathematics is listed under the linked claim."
+    },
+    {
+      "id": "HIST",
+      "label": "IMPORT",
+      "statement": "The archive uses three reduced logarithmic readings. Their registered rows read log κ_Q+log s_Q, −log κ_Q and log G. The reductions and calibrations enter here.",
+      "reference": "Quarks.Core.Evidence.Row.anchorValue and Obs.anchorRow. Millikan 1913, Millikan 1916, Cavendish 1798 as indexed in quarks/reports/observations.json.",
+      "what_rests_on_it": "A2, for the physical meaning of the three rows.",
+      "disposition": "To Chris at the stated provenance wherever this physical identification is used. The conditional mathematics is listed under the linked claim."
+    },
+    {
+      "id": "WINDOW",
+      "label": "IMPORT",
+      "statement": "Four evaluated neutral-meson beat windows in rad/ns and the MX-P05 rest-clock comparison, at the status of SPEED-1. An interval constrains gap times spacing.",
+      "reference": "Quarks.Core.Evidence.Row.mesonWindow and holds.window. SPEED-1 README §A and window analysis.",
+      "what_rests_on_it": "A2, for the interpretation of the four windows.",
+      "disposition": "To Chris at the stated provenance wherever this physical identification is used. The conditional mathematics is listed under the linked claim."
+    },
+    {
+      "id": "READOUT",
+      "label": "UNTRACED",
+      "statement": "MX-P06 identifies integer gaps with beats. The modal charge sum and spin-sector readout refer to the entire tagged whole. The registered total uses its owned stores and signed binding once. The archive has no entered rest-energy value.",
+      "reference": "Quarks.Core.Evidence.holds, Row.edition1, observations.json predicate_rows and missing_maps. Ownership identity OP02-E3 for identified terms.",
+      "what_rests_on_it": "A2. The simultaneous seed and dilation use the actual frozen predicate.",
+      "disposition": "To Chris at the stated provenance wherever this physical identification is used. The conditional mathematics is listed under the linked claim."
+    },
+    {
+      "id": "ROSTER",
+      "label": "OBSERVED",
+      "statement": "Reported whole charges for the 41 roster tags and reported whole spins for five, at the status of edition 1.",
+      "reference": "Quarks.Core.Evidence.Row.rosterQ and measuredTwiceSpin. observations.json ROSTER-…-Q and SPIN-… rows.",
+      "what_rests_on_it": "A2, archive domain.",
+      "disposition": "A reported observation at the level specified by its reference."
+    },
+    {
+      "id": "PRODUCT-EXT",
+      "label": "IMPORT",
+      "statement": "The external block τ² − C²|k|² of the whole wave's operator: the local light cone of M^{3,1} at the one invariant speed C. Local special relativity (RP premise 2, OPL-0010, and the IP3 clock, OPL-0195), general relativity's local premise on M^{3,1}. On a product mode it gives the IP3 clock and the centre equations of inertia §M (2) at any internal coefficient (external_block_gives_clock).",
+      "reference": "SpeedFix.symbol, external_block_gives_clock. Same content as CLOCK. Split out of PRODUCT in the edit round (review finding F1).",
+      "what_rests_on_it": "B1 (it fixes A=C²). Not derived from the conservation laws here (OP-G2).",
+      "disposition": "To Chris as IMPORT, as the IP3 clock in SPEED-2. A derivation from the objects would derive the IP3 clock (OP-G2)."
+    },
+    {
+      "id": "PRODUCT-ISO",
+      "label": "UNTRACED",
+      "statement": "Rule 10, first kind. One spatial coefficient for every internal direction of the normalized operator on the product, equal to the external one, in registered metric rulers and on the same registered clock. This unit's premise, not general relativity's (msg_878).",
+      "reference": "SPEED-3(b), operator proposed for this test. SpeedFix.OneSpeedProduct and WholeWaveEquation. Split out of PRODUCT in the edit round (review finding F1).",
+      "what_rests_on_it": "B1 only. With PRODUCT-EXT and METRIC it is equivalent to v_s=C on all seven spaces.",
+      "disposition": "To Chris at the stated provenance wherever this physical identification is used. The conditional mathematics is listed under the linked claim."
+    },
+    {
+      "id": "SEPARATE",
+      "label": "UNTRACED",
+      "statement": "Rule 10, first kind. Each registered Form may have its own positive coefficient. In particular, the one whole may have different electric and external coefficients.",
+      "reference": "SPEED-1 Dispersion.lean · SPEED-3(b) weak comparison, SeparateForms.",
+      "what_rests_on_it": "B2. No cross-space metric identity enters.",
+      "disposition": "To Chris at the stated provenance wherever this physical identification is used. The conditional mathematics is listed under the linked claim."
+    },
+    {
+      "id": "TURN-I",
+      "label": "UNTRACED",
+      "statement": "Select the fundamental inertia oscillator and the one-unit time/common-phase comparison on this pure mode, E/ω=s>0. The action is entirely on the inertia space. The choice of physical cycle and its application to a tagged wave retain the TRIP-1 premises.",
+      "reference": "TRIP-1 WHOLE_TURN.md §B, TripsCycles.circle_closings and inertia_cycles_differ. ROUTE-TURN, TRIP-PHASE, EXIST-READING and the registered domain on the provisional ANCHOR-EXT (OBSERVED on its external route domain). SPEED-1 WholeEnergy.ground_amplitude and time_return_energy. Inertia/Patterns.md §§M, D1.",
+      "what_rests_on_it": "C-ID only (the identity H−PV=sqω); the non-forcing claim C holds for every s>0 and does not rest on it. TRIP-1's integer result is conditional on its route premises. E=sω on this branch follows by multiplication. On a whole with B≠0 the closing applied to the inertia store inside the whole extends TRIP-1's TRIP-DOMAIN for an isolated wave (UNTRACED).",
+      "disposition": "To Chris at the stated provenance wherever this physical identification is used. The conditional mathematics is listed under the linked claim."
+    },
+    {
+      "id": "CAL",
+      "label": "OBSERVED, used as the anchor",
+      "statement": "Planck's constant is OBSERVED, used as the anchor (msg_874). The proofs quantify over any positive s in its own action units.",
+      "reference": "Author's decision, msg_874, 30 November 2026. MIN-1 Units and FUND-1 Fundamental.lean.",
+      "what_rests_on_it": "Optional numerical identification of s only. No numerical value of this anchor enters A–D.",
+      "disposition": "Second-kind anchor by msg_874. No numerical identification is needed for the symbolic proofs."
+    },
+    {
+      "id": "CLOCK",
+      "label": "IMPORT",
+      "statement": "IP3 local timelike centre clock q²=1−(V/C)², q>0, for the chosen external frame. Own-clock mode rate ω therefore reads qω in that frame.",
+      "reference": "Local special relativity as registered in I-in/IP3, OPL-0195, Inertia/Patterns.md §M (2) and §3. SPEED-2 SpeedUnit.ClockEnergy.",
+      "what_rests_on_it": "C-ID and the setting of C. Granting it leaves v_I free (C). D permits any q>0. Its worked example also satisfies this clock. PRODUCT-EXT has the same content.",
+      "disposition": "To Chris at the stated provenance wherever this physical identification is used. The conditional mathematics is listed under the linked claim."
+    },
+    {
+      "id": "COUPLING",
+      "label": "UNTRACED",
+      "statement": "Uniform IP3 coupling L=qL*(u,u_t/q). The centre variation gives Hq=E, P=EV/(C²q) and the small-velocity inertial coefficient E/C² for the specified carried energy.",
+      "reference": "Inertia/Patterns.md §M (1)–(2), §3 · SPEED-2 centre_from_momentum.",
+      "what_rests_on_it": "C. Extending the external account to an identified remainder B requires that it too runs on q.",
+      "disposition": "To Chris at the stated provenance wherever this physical identification is used. The conditional mathematics is listed under the linked claim."
+    },
+    {
+      "id": "INVENTORY",
+      "label": "DERIVED",
+      "statement": "Count each identified rest-energy contribution once in the external whole. In the extended account B is the fixed net remainder after removing this identified inertia store. The physical identification and carriage of B are hypotheses.",
+      "reference": "work/OP-02.md, OP02-E3. Inertia/Patterns.md §M (4) and D2.",
+      "what_rests_on_it": "C's optional whole-centre extension. No mixed internal mode action enters.",
+      "disposition": "Criterion 1 for identified stores, OP02-E3. The identification and clock of a physical remainder are stated conditions."
+    },
+    {
+      "id": "I03-TIME",
+      "label": "UNTRACED",
+      "statement": "The CE common-time construction is conditional on COL-P08–P16, C-LIFT, C-DOMAIN and the CE preparation. At every closed balance, a jump changing energy or momentum requires compensation at its own time unless supplied by continuous exchange. Equation (T) permits balanced intermediates and is blind to changes invisible to the totals.",
+      "reference": "Agreed work/I-03.md, 28 November 2026, I03-TIME §§ 'What can be used from conservation', 'Mathematical traceability'. OP-02 E2/P2 on their CE domains. OPL-0005.",
+      "what_rests_on_it": "D, physical event domain. The all-times extension is a separate premise.",
+      "disposition": "To Chris at the stated provenance wherever this physical identification is used. The conditional mathematics is listed under the linked claim."
+    },
+    {
+      "id": "I03-SPACE",
+      "label": "UNTRACED",
+      "statement": "On CE/DY the separate component maps on a permitted correlated outcome are conditionally constructed on GEO-E06, LT-P04–P09, FC57, COL-P17, the CE common event and the initiating premises where used. Equation (S) restricts equal-total endpoints. It leaves physical support and the component maps undetermined.",
+      "reference": "Agreed work/I-03.md, 28 November 2026, I03-SPACE. DY §9, CE §17, OPL-0007. OPL-0006 refers to the author's HINT.",
+      "what_rests_on_it": "D, physical event domain.",
+      "disposition": "To Chris at the stated provenance wherever this physical identification is used. The conditional mathematics is listed under the linked claim."
+    },
+    {
+      "id": "ALL-TIMES",
+      "label": "UNTRACED",
+      "statement": "Rule 10, first kind. At T one permitted joint outcome sets a centre and one phase origin per participating space, throughout their past and future histories. The example preserves incoming increments while recentering each history at T. This is an explicit realization of the temporal test. Each map can be indexed by space or by its participating dimension.",
+      "reference": "HINTs msg_714 and msg_871 above. Mathematical realization in SpeedFix.History.atOutcome and SupportedUpdate.",
+      "what_rests_on_it": "D. There is no probability, occurrence or spatial propagation prescription in the hypothesis.",
+      "disposition": "To Chris at the stated provenance wherever this physical identification is used. The conditional mathematics is listed under the linked claim."
+    },
+    {
+      "id": "KEEP-STEP",
+      "label": "UNTRACED",
+      "statement": "Rule 10, first kind. Centre displacement is V dt on the uniform-motion test. Each phase advances on the same centre time by ω_s q dt. The witness even admits ω_s=ω>0 on all seven modes.",
+      "reference": "SPEED-3(d) candidate. SpeedFix.KeepsStep and SameFrequency. Inertia/Patterns.md §4 gives the one-space own/lab clock conversion.",
+      "what_rests_on_it": "D. Equal rates and correlated origins can be chosen simultaneously.",
+      "disposition": "To Chris at the stated provenance wherever this physical identification is used. The conditional mathematics is listed under the linked claim."
+    },
+    {
+      "id": "INV",
+      "label": "DERIVED",
+      "statement": "The inverse and its interval enclosure",
+      "what_rests_on_it": "A1",
+      "reference": "InternalWaveSpeed.SpeedFix tagged_pair_iff, line_and_circle_inverses, pair_tests, pair_bounds.",
+      "disposition": "Criterion 1 on the named premises of the linked claims. The algebra supplies the indicated consequence."
+    },
+    {
+      "id": "LEDGER-SYMMETRY",
+      "label": "DERIVED",
+      "statement": "Dilation preserving every frozen row and every indexed phase rate in fixed units",
+      "what_rests_on_it": "A2",
+      "reference": "InternalWaveSpeed.SpeedFix dilate_onFile, dilate_readings, onFile_any_tagged_size, ledger_forms, onFile_no_tagged_pair, ledger_two_speeds.",
+      "disposition": "Criterion 1 on the named premises of the linked claims. The algebra supplies the indicated consequence."
+    },
+    {
+      "id": "PRINCIPAL",
+      "label": "DERIVED",
+      "statement": "External and internal basis evaluation fixes the principal coefficients, with a positive root; the isotropic symbol is equivalent to v_s=C on every space; the equation conjunct alone is idle; a product of modes has one rest frequency with Ω_0² = Σ_s ω_s²",
+      "what_rests_on_it": "B1, B2",
+      "reference": "InternalWaveSpeed.SpeedFix.one_speed_product_iff, whole_equation_forces, pde_conjunct_idle, product_mode_rest_frequency, separate_forms_not_forced",
+      "disposition": "Criterion 1 on the named premises of the linked claims. The algebra supplies the indicated consequence."
+    },
+    {
+      "id": "DILATION",
+      "label": "DERIVED",
+      "statement": "Doubling a speed and its size together leaves every Form's frequency relation unchanged; any premise on the indexed own-clock frequencies holds again at twice every speed and size",
+      "what_rests_on_it": "DIL, and the reading of B2, C, D and E2",
+      "reference": "InternalWaveSpeed.SpeedFix.dispersion_dilate, frequency_premise_not_forcing",
+      "disposition": "Criterion 1: mathematics on the Form relation. Added in the edit round (review findings F3, F5)."
+    },
+    {
+      "id": "EXTERNAL-BLOCK",
+      "label": "DERIVED",
+      "statement": "On a product mode with Ω² = C²k² + w², the external block gives q² = 1 − (V/C)², Hq = E, P = EV/(C²q) and H − PV = s q w, with V = C²k/Ω, q = w/Ω, H = sΩ, P = sk, E = sw, at any internal coefficient",
+      "what_rests_on_it": "B1's labelling of PRODUCT-EXT (same content as CLOCK); C (non-forcing on the product-mode reading)",
+      "reference": "InternalWaveSpeed.SpeedFix.external_block_gives_clock",
+      "disposition": "Criterion 1 on PRODUCT-EXT (IMPORT). Added in the edit round (review finding F1)."
+    },
+    {
+      "id": "CEILING-TEST",
+      "label": "DERIVED",
+      "statement": "A ceiling v_s ≤ C excludes 2C on every space; the frozen ledger admits every internal speed C/2 at the same C",
+      "what_rests_on_it": "E1, E2",
+      "reference": "InternalWaveSpeed.SpeedFix.ceiling_excludes_two_not_forces",
+      "disposition": "Criterion 1 on CEILING (HINT reading) for E1 and on the frozen predicate for E2. Added in the edit round (review finding F2)."
+    },
+    {
+      "id": "CENTRE-ID",
+      "label": "DERIVED",
+      "statement": "E=sω, H−PV=s qω, the positive-energy identity and the common-data family at fixed v_I/a_I=ω.",
+      "what_rests_on_it": "C, C-ID",
+      "reference": "InternalWaveSpeed.SpeedFix.moving_consistency, moving_family and whole_centre_account",
+      "disposition": "Criterion 1 on the named premises of the linked claims. The algebra supplies the indicated consequence."
+    },
+    {
+      "id": "CLOCK-HISTORY",
+      "label": "DERIVED",
+      "statement": "Jointly resetting origins on all times preserves increments. Any positive speed vector admits the same positive frequency on the selected modes.",
+      "what_rests_on_it": "D",
+      "reference": "InternalWaveSpeed.SpeedFix.update_keeps_step, same_frequency_any_speed, all_times_countermodels",
+      "disposition": "Criterion 1 on the named premises of the linked claims. The algebra supplies the indicated consequence."
+    },
+    {
+      "id": "OP02-BALANCE",
+      "label": "IMPORT",
+      "statement": "Unrestricted conservation of complete energy and momentum in a closed system is the RP input OPL-0003/0004 to the inherited tests (T) and (S). OP-02 derives the balances on its specified apparatus and transfer domains.",
+      "reference": "Agreed work/OP-02.md and work/I-03.md, section 'What can be used from conservation'. I03-TIME and I03-SPACE retain their stated conditional domains.",
+      "what_rests_on_it": "Provenance of the I-03 balance and its necessity stops. The SPEED-3 temporal witness uses only the explicitly given supported event and clock constraints.",
+      "disposition": "To Chris in unrestricted form, as in OP-02. Criterion 2 for the SPEED-3 counter-model calculation. The named OP-02 constructions retain criterion 1 on their own premises."
+    }
+  ],
+  "gr_comparison": "GR is a theory on M^{3,1} and makes no statement about the internal spaces or their speeds (msg_878). Its local premise on M^{3,1}, one invariant speed C (local special relativity, IMPORT), enters twice: as the IP3 clock in (c), and as the external block PRODUCT-EXT of the product symbol in (b), which has the same content (external_block_gives_clock). Granting it leaves every internal speed free ((c), (d)). Isotropy across internal directions (PRODUCT-ISO) is this unit's proposed Geometry premise, not general relativity's, and it alone carries C into the internal spaces. The local premise is not derived from the conservation laws here (OP-G2); the burden is on it."
+}

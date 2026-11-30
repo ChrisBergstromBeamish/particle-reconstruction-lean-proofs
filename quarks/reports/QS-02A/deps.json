@@ -1,0 +1,5 @@
+{"reader": "quarks/tools/ReadDeps.lean v1 (QS-02A)",
+ "readModules": [],
+ "prefixes": ["Quarks"],
+ "modules": ["Quarks"],
+ "declarations": []}

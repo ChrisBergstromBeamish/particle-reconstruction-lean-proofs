@@ -1,0 +1,14 @@
+# source: C. Amsler et al., Phys. Lett. B 57 (1975) 289, doi:10.1016/0370-2693(75)90078-7; HEPData ins103210 (doi:10.17182/hepdata.27848.v1) Table 1. Entry: 'SIN, POLARIZED PROTON TARGET'; abstract: butanol polarized proton target. SYS note: 'QUOTED ERRORS ARE THE QUADRATIC SUM OF CONTRIBUTIONS FROM STATISTICS (DOMINANT), TARGET POLARIZATION AND BACKGROUND SUBTRACTION'. Angle column printed as THETA [DEG] (frame not printed; the abstract says c.m.).
+T_pi_MeV,angle_deg_as_printed,P,uncertainty
+236.3,50.7,0.255,0.074
+236.3,57.5,0.206,0.07
+236.3,67.1,0.313,0.04
+236.3,73.9,0.386,0.045
+236.3,76.1,0.479,0.051
+236.3,82.7,0.55,0.06
+236.3,84.0,0.492,0.051
+236.3,90.4,0.533,0.056
+236.3,106.8,0.27,0.049
+236.3,112.5,0.227,0.047
+236.3,141.7,-0.072,0.032
+236.3,146.4,-0.063,0.03

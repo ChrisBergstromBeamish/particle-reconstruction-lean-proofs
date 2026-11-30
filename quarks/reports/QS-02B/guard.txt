@@ -1,0 +1,2 @@
+guard_quarks audit QS-02B: 0 problems
+exit 0

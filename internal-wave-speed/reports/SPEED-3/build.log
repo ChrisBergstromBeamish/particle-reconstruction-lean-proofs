@@ -1,0 +1,135 @@
+SPEED-3 final producer checks in the writable copy. All Lake invocations use lakec.cmd.
+
+$ .\lakec.cmd build InternalWaveSpeed
+Build completed successfully (18358 jobs).
+[22387 other Lake progress and dependency diagnostic lines omitted]
+exit 0
+
+$ .\lakec.cmd build InternalWaveSpeed.SpeedFix InternalWaveSpeed.Targets
+⚠ [18372/18373] Built InternalWaveSpeed.SpeedFix (9.5s)
+warning: internal-wave-speed/InternalWaveSpeed/SpeedFix.lean:380:100: This line exceeds the 100 character limit, please shorten it!
+warning: internal-wave-speed/InternalWaveSpeed/SpeedFix.lean:384:100: This line exceeds the 100 character limit, please shorten it!
+⚠ [18373/18373] Ran InternalWaveSpeed.SpeedFix:irArts
+Build completed successfully (18373 jobs).
+[67805 other Lake progress and dependency diagnostic lines omitted]
+exit 0
+
+$ .\lakec.cmd build Quarks
+Build completed successfully (18371 jobs).
+[17849 other Lake progress and dependency diagnostic lines omitted]
+exit 0
+
+$ .\lakec.cmd env lean internal-wave-speed/reports/SPEED-3/Axioms.lean
+'InternalWaveSpeed.SpeedFix.tagged_pair_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InternalWaveSpeed.SpeedFix.line_and_circle_inverses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InternalWaveSpeed.SpeedFix.pair_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InternalWaveSpeed.SpeedFix.pair_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InternalWaveSpeed.SpeedFix.dilate_onFile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InternalWaveSpeed.SpeedFix.dilate_readings' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InternalWaveSpeed.SpeedFix.onFile_any_tagged_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InternalWaveSpeed.SpeedFix.onFile_no_tagged_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InternalWaveSpeed.SpeedFix.ledger_forms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InternalWaveSpeed.SpeedFix.ledger_two_speeds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InternalWaveSpeed.SpeedFix.one_speed_product_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InternalWaveSpeed.SpeedFix.whole_equation_forces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InternalWaveSpeed.SpeedFix.separate_forms_any_speed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InternalWaveSpeed.SpeedFix.separate_forms_not_forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InternalWaveSpeed.SpeedFix.moving_consistency' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InternalWaveSpeed.SpeedFix.moving_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InternalWaveSpeed.SpeedFix.moving_two_speeds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InternalWaveSpeed.SpeedFix.whole_centre_account' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InternalWaveSpeed.SpeedFix.coefficient_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InternalWaveSpeed.SpeedFix.update_keeps_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InternalWaveSpeed.SpeedFix.same_frequency_any_speed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InternalWaveSpeed.SpeedFix.all_times_countermodels' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+
+$ .\lakec.cmd env lean --run quarks/tools/ReadDeps.lean internal-wave-speed/reports/SPEED-3/deps.json InternalWaveSpeed.SpeedFix InternalWaveSpeed.Targets -- InternalWaveSpeed.SpeedFix InternalWaveSpeed.Targets
+324 declarations of 2 modules written to internal-wave-speed/reports/SPEED-3/deps.json
+exit 0
+
+$ python -I -B internal-wave-speed/reports/SPEED-3/check_numeric.py
+SPEED-3 numeric PASS
+measurement: {'tagged_mode_cases': 81, 'size_relative_half_width': '1/100', 'rate_relative_half_width': '1/50', 'held_out_comparison': 'next harmonic in the same example'}
+edition1: {'census_rows': 14826, 'historical_anchors': 3, 'evaluated_beat_windows': 4, 'whole_charges': 41, 'whole_spins': 5, 'entered_rest_energies': 0, 'window_checks_at_two_geometries': 8}
+product: {'product_symbol_tests': 24, 'individual_forms': 14, 'C': '5', 'external_axis_coefficient': '25', 'mixed_electric_axis_coefficient': '100'}
+inertia: {'moving_states': 72, 'whole_centre_accounts': 216, 'example': {'C': '5', 'V': '3', 'q': '4/5', 's': '2', 'kappa': '3', 'omega': '3', 'amplitude': '2/3', 'radii_at_C_and_2C': ['5/3', '10/3'], 'lab_rate': '12/5', 'rest_energy': '6', 'inertia': '6/25', 'H': '15/2', 'P': '9/10', 'H_minus_PV': '24/5'}}
+collapse: {'sector_time_samples': 280, 'joint_outcomes': 2, 'times_per_event': 5, 'external_velocities': ['-3', '3'], 'common_lab_rate': '12/5', 'unchanged_quantity': 'entire post-event centre and sector phase histories across the two geometries'}
+exit 0
+
+$ python -I -B quarks/tools/guard_quarks.py check quarks/reports/freeze.json
+G1 frozen files: 194 checked, 0 changed or missing
+exit 0
+
+$ python -I -B quarks/tools/guard_quarks.py audit --unit SPEED-3 --deps internal-wave-speed/reports/SPEED-3/deps.json --register internal-wave-speed/reports/SPEED-3/register.json --claims quarks/reports/claims.json --observations quarks/reports/observations.json --axioms internal-wave-speed/reports/SPEED-3/axioms.txt --kernel --json internal-wave-speed/reports/SPEED-3/guard.json
+G5 unknown unit SPEED-3
+guard_quarks audit SPEED-3: 1 problems (codes G5)
+exit 1
+
+$ .\lakec.cmd env leanchecker --verbose InternalWaveSpeed.SpeedFix
+replaying InternalWaveSpeed.SpeedFix
+exit 0
+
+$ .\lakec.cmd env leanchecker --verbose InternalWaveSpeed.Targets
+replaying InternalWaveSpeed.Targets
+exit 0
+
+$ python -I -B internal-wave-speed/reports/SPEED-3/check_numeric.py
+SPEED-3 numeric PASS
+measurement: {'tagged_mode_cases': 81, 'size_relative_half_width': '1/100', 'rate_relative_half_width': '1/50', 'held_out_comparison': 'next harmonic in the same example'}
+edition1: {'census_rows': 14826, 'historical_anchors': 3, 'evaluated_beat_windows': 4, 'whole_charges': 41, 'whole_spins': 5, 'entered_rest_energies': 0, 'window_checks_at_two_geometries': 8}
+product: {'product_symbol_tests': 24, 'individual_forms': 14, 'C': '5', 'external_axis_coefficient': '25', 'mixed_electric_axis_coefficient': '100'}
+inertia: {'moving_states': 72, 'whole_centre_accounts': 216, 'example': {'C': '5', 'V': '3', 'q': '4/5', 's': '2', 'kappa': '3', 'omega': '3', 'amplitude': '2/3', 'radii_at_C_and_2C': ['5/3', '10/3'], 'lab_rate': '12/5', 'rest_energy': '6', 'inertia': '6/25', 'H': '15/2', 'P': '9/10', 'H_minus_PV': '24/5'}}
+collapse: {'sector_time_samples': 280, 'joint_outcomes': 2, 'times_per_event': 5, 'external_velocities': ['-3', '3'], 'common_lab_rate': '12/5', 'unchanged_quantity': 'entire post-event centre and sector phase histories across the two geometries'}
+exit 0
+
+$ python -I -B quarks/tools/guard_quarks.py audit --unit SPEED-3 --deps internal-wave-speed/reports/SPEED-3/deps.json --register internal-wave-speed/reports/SPEED-3/register.json --claims quarks/reports/claims.json --observations quarks/reports/observations.json --axioms internal-wave-speed/reports/SPEED-3/axioms.txt --kernel --json internal-wave-speed/reports/SPEED-3/guard.json
+G5 unknown unit SPEED-3
+guard_quarks audit SPEED-3: 1 problems (codes G5)
+exit 1
+Final numeric rerun read the four interval values directly from the frozen ledger. Its numeric.json matched byte-for-byte. The final register yielded the same G5 result.
+Source, elaborated declarations, claims and axiom file name the same 22 SPEED-3 proofs. All foundations fall in {propext, Classical.choice, Quot.sound}. Source scan clean for proof placeholders, added axioms, native_decide and certified imports of Targets.
+
+$ python -I -B quarks/tools/guard_quarks.py audit --unit SPEED-3 --deps internal-wave-speed/reports/SPEED-3/deps.json --register internal-wave-speed/reports/SPEED-3/register.json --claims quarks/reports/claims.json --observations quarks/reports/observations.json --axioms internal-wave-speed/reports/SPEED-3/axioms.txt --kernel --json internal-wave-speed/reports/SPEED-3/guard.json
+G5 unknown unit SPEED-3
+guard_quarks audit SPEED-3: 1 problems (codes G5)
+exit 1
+
+=== Integration in the real project (paths below are relative to the project root .), 30 November 2026, Claude integrator ===
+
+Carried: SpeedFix.lean and reports/SPEED-3/ byte for byte; the two SPEED-3 goals appended to Targets.lean (identical to Codex's file); Codex's README section merged after the reviewed SPEED-2 text (identical text; the inserted lines carry the file's CRLF endings); `import InternalWaveSpeed.SpeedFix` added to the root InternalWaveSpeed.lean. No mechanical breakage: the carried files built unchanged against the project's newer MinimumScale.Fundamental.
+
+Before the review:
+$ lake build InternalWaveSpeed InternalWaveSpeed.Targets
+Build completed successfully (18378 jobs).   [SpeedFix 9.0s, Targets 7.4s; diagnostics for SpeedFix: header style lint and two long verbatim quotation lines]
+exit 0
+$ lake env lean internal-wave-speed/reports/SPEED-3/Axioms.lean
+22 lines, each [propext, Classical.choice, Quot.sound], identical to the producer's axioms.txt
+exit 0
+$ python -I -B internal-wave-speed/reports/SPEED-3/check_numeric.py
+SPEED-3 numeric PASS; numeric.json byte-identical to the producer's
+exit 0
+Input hashes: quarks/reports/observations.json 07452bac...f793ff and Inertia/Patterns.md 913527c1...f9f70f match receipt.json.
+
+One independent Claude review under the Iron Man protocol: PASS WITH FINDINGS (0 blocking, 2 major, 13 minor). One consolidated round of edits (reports/SPEED-3/review_disposition.json). Six theorems added to SpeedFix.lean: dispersion_dilate, frequency_premise_not_forcing, product_mode_rest_frequency, pde_conjunct_idle, external_block_gives_clock, ceiling_excludes_two_not_forces.
+
+After the edits:
+$ lake build InternalWaveSpeed InternalWaveSpeed.Targets
+Build completed successfully (18378 jobs).   [SpeedFix 72s and Targets 70s under a concurrent job's load; same diagnostics]
+exit 0
+$ lake env lean internal-wave-speed/reports/SPEED-3/Axioms.lean
+28 lines, each [propext, Classical.choice, Quot.sound] (axioms.txt)
+exit 0
+$ lake env lean --run quarks/tools/ReadDeps.lean internal-wave-speed/reports/SPEED-3/deps.json InternalWaveSpeed.SpeedFix InternalWaveSpeed.Targets -- InternalWaveSpeed.SpeedFix InternalWaveSpeed.Targets
+338 declarations of 2 modules written to internal-wave-speed/reports/SPEED-3/deps.json
+exit 0
+$ python -I -B internal-wave-speed/reports/SPEED-3/check_numeric.py
+SPEED-3 numeric PASS; numeric.json byte-identical to the producer's
+exit 0
+$ python -I -B quarks/tools/guard_quarks.py check quarks/reports/freeze.json
+G1 frozen files: 194 checked, 0 changed or missing
+exit 0
+Final rerun after the disposition: build up to date (exit 0), the 28 axiom lines unchanged, numeric.json byte-identical.
+
+Source scan: no sorry, admit, axiom declaration or native_decide in SpeedFix.lean, Targets.lean or the root; no certified module imports InternalWaveSpeed.Targets.
+Not run in the project, by the brief: leanchecker (kernel replay) and the Quarks guard audit; the session runs those.

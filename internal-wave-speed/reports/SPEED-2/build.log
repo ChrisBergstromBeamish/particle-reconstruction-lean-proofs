@@ -1,0 +1,213 @@
+$ .\lakec.cmd build InternalWaveSpeed
+⚠ [18354/18358] Built InternalWaveSpeed.SpeedUnit (5.1s)
+⚠ [18356/18358] Built InternalWaveSpeed (4.4s)
+Build completed successfully (18358 jobs).
+warning: internal-wave-speed/InternalWaveSpeed/SpeedUnit.lean:1:1: * `-/`:
+Copyright too short! (mathlib header style linter)
+20937 warning lines including replayed dependency diagnostics. Build log retains unit jobs and the final Lake result.
+exit 0
+
+$ .\lakec.cmd build Quarks
+Build completed successfully (18357 jobs).
+13830 warning lines including replayed dependency diagnostics. Build log retains unit jobs and the final Lake result.
+exit 0
+
+$ .\lakec.cmd build InternalWaveSpeed.Targets
+Build completed successfully (18340 jobs).
+8644 warning lines including replayed dependency diagnostics. Build log retains unit jobs and the final Lake result.
+exit 0
+
+$ .\lakec.cmd env lean internal-wave-speed/InternalWaveSpeed/Targets.lean
+
+exit 0
+
+$ .\lakec.cmd env lean internal-wave-speed/reports/SPEED-2/Axioms.lean
+'InternalWaveSpeed.SpeedUnit.speed_coordinate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InternalWaveSpeed.SpeedUnit.zero_in_frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InternalWaveSpeed.SpeedUnit.rescale_reading' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InternalWaveSpeed.SpeedUnit.form_in_units' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InternalWaveSpeed.SpeedUnit.dispersion_rescale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InternalWaveSpeed.SpeedUnit.unit_orbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InternalWaveSpeed.SpeedUnit.sizes_in_units' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InternalWaveSpeed.SpeedUnit.spacing_in_units' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InternalWaveSpeed.SpeedUnit.archive_readbacks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InternalWaveSpeed.SpeedUnit.frozen_row_in_units' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InternalWaveSpeed.SpeedUnit.frozen_agrees_in_units' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InternalWaveSpeed.SpeedUnit.frozen_allows_C' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InternalWaveSpeed.SpeedUnit.finite_energy_domain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InternalWaveSpeed.SpeedUnit.finite_speed_supremum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InternalWaveSpeed.SpeedUnit.energy_tendsto_at_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InternalWaveSpeed.SpeedUnit.clock_speed_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InternalWaveSpeed.SpeedUnit.centre_from_momentum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InternalWaveSpeed.SpeedUnit.inertia_null_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InternalWaveSpeed.SpeedUnit.photon_group_speed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InternalWaveSpeed.SpeedUnit.photon_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InternalWaveSpeed.SpeedUnit.units_from_vibration' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InternalWaveSpeed.SpeedUnit.whole_speed_in_units' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+
+$ .\lakec.cmd env lean internal-wave-speed/reports/Axioms.lean
+'InternalWaveSpeed.anchor_readings' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InternalWaveSpeed.budget_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InternalWaveSpeed.cap_iff_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InternalWaveSpeed.colour_lowest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InternalWaveSpeed.colour_signed_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InternalWaveSpeed.complete_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InternalWaveSpeed.doublet_rest_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InternalWaveSpeed.electric_realization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InternalWaveSpeed.electric_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InternalWaveSpeed.electric_whole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InternalWaveSpeed.factor_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InternalWaveSpeed.factor_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InternalWaveSpeed.flavour_window_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InternalWaveSpeed.frequency' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InternalWaveSpeed.frequency_speedC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InternalWaveSpeed.ground_amplitude' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InternalWaveSpeed.historical_electric_numerator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InternalWaveSpeed.indexed_inverses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InternalWaveSpeed.lowest_le_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InternalWaveSpeed.minimum_energy_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InternalWaveSpeed.modal_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InternalWaveSpeed.neutrino_effective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InternalWaveSpeed.onFile_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InternalWaveSpeed.photon_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InternalWaveSpeed.photon_excludes_internal_spin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InternalWaveSpeed.published_rates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InternalWaveSpeed.rate_radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InternalWaveSpeed.rest_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InternalWaveSpeed.seed_agrees' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InternalWaveSpeed.shared_sizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InternalWaveSpeed.shared_sizes_with_windows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InternalWaveSpeed.signed_binding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InternalWaveSpeed.size_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InternalWaveSpeed.size_partner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InternalWaveSpeed.speed_not_forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InternalWaveSpeed.spin_energy_partner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InternalWaveSpeed.spin_lowest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InternalWaveSpeed.spin_whole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InternalWaveSpeed.subunit_ground' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InternalWaveSpeed.time_return_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InternalWaveSpeed.translation_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InternalWaveSpeed.trip_electric_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InternalWaveSpeed.twiceSize_agrees' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InternalWaveSpeed.twiceSize_lengths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InternalWaveSpeed.twiceSize_spacing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InternalWaveSpeed.twiceSize_speed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InternalWaveSpeed.unit_charge_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InternalWaveSpeed.whole_action_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+
+$ .\lakec.cmd env lean --run quarks/tools/ReadDeps.lean internal-wave-speed/reports/SPEED-2/deps.json InternalWaveSpeed.SpeedUnit InternalWaveSpeed.Targets -- InternalWaveSpeed InternalWaveSpeed.Targets
+105 declarations of 2 modules written to internal-wave-speed/reports/SPEED-2/deps.json
+exit 0
+
+$ python -I -B quarks/tools/guard_quarks.py audit --unit SPEED-2 --deps internal-wave-speed/reports/SPEED-2/deps.json --register internal-wave-speed/reports/SPEED-2/register.json --claims quarks/reports/claims.json --observations quarks/reports/observations.json --axioms internal-wave-speed/reports/SPEED-2/axioms.txt --kernel --json internal-wave-speed/reports/SPEED-2/guard.json
+G5 unknown unit SPEED-2
+guard_quarks audit SPEED-2: 1 problems (codes G5)
+exit 1
+
+$ python -I -B quarks/tools/guard_quarks.py check quarks/reports/freeze.json
+G1 frozen files: 194 checked, 0 changed or missing
+exit 0
+
+$ python -I -B internal-wave-speed/reports/SPEED-2/check_numeric.py
+SPEED-2 numeric PASS: 32 mode cases, 48 window comparisons, 128 finite-energy states, 64 optical secants, both fixed-momentum limits and 216 vibration inverses.
+exit 0
+
+$ LEAN_NUM_THREADS=1 .\lakec.cmd env leanchecker --verbose InternalWaveSpeed
+replaying InternalWaveSpeed
+replaying InternalWaveSpeed.WholeEnergy
+replaying InternalWaveSpeed.Targets
+replaying InternalWaveSpeed.SpeedUnit
+replaying InternalWaveSpeed.RestEnergy
+replaying InternalWaveSpeed.OnFile
+replaying InternalWaveSpeed.Identification
+replaying InternalWaveSpeed.Dispersion
+replaying InternalWaveSpeed.Branches
+exit 0
+
+=== Integration in the real project (paths below are relative to the project root), 30 November 2026, Claude integrator ===
+Toolchain lake: leanprover--lean4---v4.37.0-rc1. One Lean process at a time.
+
+--- Before the review round (Codex's files merged; msg_874 labels applied) ---
+$ lake build InternalWaveSpeed
+⚠ [18354/18358] Built InternalWaveSpeed.SpeedUnit (5.8s)
+⚠ [18356/18358] Built InternalWaveSpeed (4.7s)
+Build completed successfully (18358 jobs).
+warning: internal-wave-speed/InternalWaveSpeed/SpeedUnit.lean:1:1: Copyright too short! (mathlib header style linter; the only diagnostic for the unit)
+exit 0
+
+$ lake build InternalWaveSpeed.Targets
+Build completed successfully (18340 jobs).
+exit 0
+
+$ lake env lean internal-wave-speed/reports/SPEED-2/Axioms.lean
+22 printouts, each [propext, Classical.choice, Quot.sound]; identical to axioms.txt as produced.
+exit 0
+
+$ lake env lean internal-wave-speed/reports/Axioms.lean
+48 SPEED-1 printouts, each [propext, Classical.choice, Quot.sound]; identical to reports/axioms.txt.
+exit 0
+
+$ LEAN_NUM_THREADS=1 lake env leanchecker --verbose InternalWaveSpeed
+replaying the same nine modules
+exit 0
+
+$ python -I -B internal-wave-speed/reports/SPEED-2/check_numeric.py
+SPEED-2 numeric PASS: 32 mode cases, 48 window comparisons, 128 finite-energy states, 64 optical secants, both fixed-momentum limits and 216 vibration inverses.
+numeric.json byte-identical to the producer's.
+exit 0
+
+$ python -I -B quarks/tools/guard_quarks.py audit --unit SPEED-2 --deps internal-wave-speed/reports/SPEED-2/deps.json --register internal-wave-speed/reports/SPEED-2/register.json --claims quarks/reports/claims.json --observations quarks/reports/observations.json --axioms internal-wave-speed/reports/SPEED-2/axioms.txt
+G5 unknown unit SPEED-2
+guard_quarks audit SPEED-2: 1 problems (codes G5)
+exit 1 (expected: the Quarks guard registers QS units; SPEED-2 is a side proof)
+
+$ python -I -B quarks/tools/guard_quarks.py check quarks/reports/freeze.json
+G1 frozen files: 194 checked, 0 changed or missing
+exit 0
+
+--- After the one round of edits (review findings R1-R16; adds zero_store_iff_endpoint) ---
+$ lake build InternalWaveSpeed
+⚠ [18354/18358] Built InternalWaveSpeed.SpeedUnit (5.1s)
+⚠ [18356/18358] Built InternalWaveSpeed (6.4s)
+Build completed successfully (18358 jobs).
+warning: internal-wave-speed/InternalWaveSpeed/SpeedUnit.lean:1:1: Copyright too short! (the only diagnostic for the unit)
+exit 0
+
+$ lake build InternalWaveSpeed.Targets
+Build completed successfully (18340 jobs).
+exit 0
+
+$ lake env lean internal-wave-speed/reports/SPEED-2/Axioms.lean
+23 printouts, each [propext, Classical.choice, Quot.sound], including
+'InternalWaveSpeed.SpeedUnit.zero_store_iff_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+
+$ lake env lean internal-wave-speed/reports/Axioms.lean
+48 SPEED-1 printouts, unchanged, each [propext, Classical.choice, Quot.sound]
+exit 0
+
+$ LEAN_NUM_THREADS=1 lake env leanchecker --verbose InternalWaveSpeed
+replaying InternalWaveSpeed
+replaying InternalWaveSpeed.WholeEnergy
+replaying InternalWaveSpeed.Targets
+replaying InternalWaveSpeed.SpeedUnit
+replaying InternalWaveSpeed.RestEnergy
+replaying InternalWaveSpeed.OnFile
+replaying InternalWaveSpeed.Identification
+replaying InternalWaveSpeed.Dispersion
+replaying InternalWaveSpeed.Branches
+exit 0
+
+$ lake env lean --run quarks/tools/ReadDeps.lean internal-wave-speed/reports/SPEED-2/deps.json InternalWaveSpeed.SpeedUnit InternalWaveSpeed.Targets -- InternalWaveSpeed InternalWaveSpeed.Targets
+106 declarations of 2 modules written to internal-wave-speed/reports/SPEED-2/deps.json
+exit 0
+
+$ python -I -B internal-wave-speed/reports/SPEED-2/check_numeric.py
+SPEED-2 numeric PASS: 32 mode cases, 48 window comparisons, 128 finite-energy states, 64 optical secants, both fixed-momentum limits and 216 vibration inverses.
+numeric.json byte-identical to the producer's.
+exit 0
+
+Source scan: no sorry, admit, axiom declaration or native_decide in SpeedUnit.lean, Targets.lean or the root; no certified module imports InternalWaveSpeed.Targets.
+

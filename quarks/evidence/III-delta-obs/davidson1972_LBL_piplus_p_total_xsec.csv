@@ -1,0 +1,6 @@
+# source: D. Davidson et al., Phys. Rev. D 6 (1972) 1199, doi:10.1103/PhysRevD.6.1199; HEPData ins73938 (doi:10.17182/hepdata.22266.v1) Table 1, pi+ p block, rows 415 to 475 MeV/c only (rows 495 to 870 MeV/c are outside the 100-350 MeV scope and not transcribed). Entry note: CORRECTIONS FOR MUON CONTAMINATION AND FOR COULOMB EFFECTS ARE INCLUDED WITH STATISTICS IN THE QUOTED ERRORS. T_pi_MeV_computed = sqrt(p^2+m^2)-m with m = 139.57039 MeV (PDG 2025), IMPORT local special relativity, computed by this agent.
+p_beam_MeV_per_c,sigma_total_mb,uncertainty_mb,T_pi_MeV_computed
+415.0,64.31,0.18,298.3
+435.0,55.86,0.2,317.3
+455.0,46.63,0.14,336.4
+475.0,40.81,0.16,355.5

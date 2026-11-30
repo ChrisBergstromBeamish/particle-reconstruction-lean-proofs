@@ -1,0 +1,26 @@
+{
+ "unit": "QS-02A",
+ "by": "the Claude session controller, 30 November 2026",
+ "stop_closed": "QS-02A-D1 (assembler mismatch)",
+ "assembler": {
+  "file": "quarks/tools/assemble.py",
+  "edition": 2,
+  "changes": [
+   "(a)(b) obligations: III-up section 1's paragraph first in every prompt, then the species appendix's own list where it has one; the III-pat fallback dropped",
+   "(c) after the card: '=== Resolved bindings ===' (one line '<binding> | <absolute path> | sha256 <hex>' per existing file of every binding the card names, plus the species and Contract bindings), '=== Bindings not yet produced ===', '=== Namespaces of this prompt's steps ===', the atom allowlist pointer; the same map in the receipt under 'bindings'",
+   "(d) all 19 prompts written to reports/quarks/dispatch/ (assemble.py ALL)",
+   "(e) section 3's operating paragraph at the head of the plan's common instructions; '=== Evidence digest ===' with the Evidence and Event files and their sha256",
+   "(f) msg_853's decisions line read from its archive file and hashed; the session's sentence moved under its own heading, which names it as the session's words",
+   "D6: msg_847 as archived, whole, added after RUN_QS-01.md's words section (its last sentence is corrected by msg_849)"
+  ],
+  "audit": "python -I -B quarks/tools/audit_assembler.py --out quarks/reports/QS-02A/assembler_audit.json: exit 0, 19 of 19 prompts without mismatch"
+ },
+ "freeze": {
+  "edition": 3,
+  "files": 178,
+  "freeze_sha256": "3a1552ec08b88311d90b21ea858f8ae279b376fa2e874aed78b2ae5296b84ee2",
+  "note": "edition 2 (fc0f355e...) froze the first two dispatched prompts; edition 3 freezes the assembler only, because every dispatched prompt lists freeze.json among its Contract bindings (see freeze_spec.json not_frozen). Each prompt's sha256 is in its _receipt.json."
+ },
+ "reaudit": "guard_quarks.py audit --unit QS-02A --kernel on edition 3: 0 problems (quarks/reports/QS-02A/guard_real_edition3.json, freeze_sha256 3a1552ec...)",
+ "carried_to_QS-02B": "QS-02A-D5: create the reserved Core interface names and name QS-08's IN atoms in contract edition 2; D7: each unit's guard report's freeze_sha256 is compared with the latest freeze edition's value"
+}

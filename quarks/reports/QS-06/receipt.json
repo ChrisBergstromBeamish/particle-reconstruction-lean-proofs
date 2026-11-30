@@ -1,0 +1,268 @@
+{
+  "unit": "QS-06",
+  "title": "The spin of the up preparation inside one whole",
+  "date": "2026-11-30",
+  "runner": "Codex, producer in the writable patterns_codex copy (the author, msg_858: \"Feel free to ask Codex to do the proofs.\"); a Claude agent, integrator and review owner, in the real project . (dispatch INT-QS-06)",
+  "module": "Quarks.Up.Spin",
+  "status": "COMPLETE. All seven frozen targets proved by name with no hypothesis; one independent Claude Iron Man review (NOT READY before edits: 0 blocking, 1 major, 12 minor, all report-level or additive); one consolidated edit round, every finding addressed; build, axioms, numerics and guard with the kernel replay pass in the real project at freeze edition 6; the module's import added to the root and the root built.",
+  "setup": "The tagged proton of III-09 occupies one place in a flat local laboratory. Its lowest positive-frequency wave has right winding one on the round spin three-sphere and evolves on the spin clock. The corresponding signed preparations of III-22 use the same whole spin pair. The author's HINT msg_112 (OPL-0108, BN-E15, no ruling ID) is quoted whole in the module header and in laws.json. No Collapse is constructed, tested or used.",
+  "results": [
+    {
+      "claim": "III-09-SP",
+      "closure": "Quarks.Up.Spin.Closed.doublet_closed",
+      "mathematical_status": "PROVED",
+      "physical_status": "PROVED ON Spin A1, A2, A3, M1 and the positive-frequency preparation OPL-0179 (all UNTRACED), for the prepared doublet",
+      "result": "For b=(√s_S,0), Q_s=s_S, S=(0,0,s_S/2), E_s=√3 Ω_S s_S. The frozen equality covers s_S≥0 and all real Ω_S. The physical packet uses s_S>0 and Ω_S>0. Lemma.axial_wave_stores gives the wave-level action s_S and energy ω₁s_S from the two integrals N=1 (proved) and D=3 (proved for the integrand the pilot's MA goal writes out); the functionals are evaluated on the wave by hand (gap QS-06-D4) and by the numeric routes on the wave itself.",
+      "supporting_lean": ["Lemma.axial_gradient", "Lemma.axial_wave_stores", "Lemma.spin_length"],
+      "unreviewed_laws": ["SP_A1", "SP_A2", "SP_A3", "SP_M1", "OPL-0179"],
+      "imports": [],
+      "GR_premises": [],
+      "frozen_target": "Quarks.Up.Targets.Spin.doublet_goal"
+    },
+    {
+      "claim": "III-22-SP",
+      "closure": "Quarks.Up.Spin.Closed.coherent_shares_closed",
+      "mathematical_status": "PROVED",
+      "physical_status": "PROVED ON Spin A1, A2, A3, M1 and OPL-0179 (all UNTRACED) for the whole's occupied lowest doublet",
+      "result": "The whole has one coefficient pair and so no separate up spin reading (the card's result, a derived result and not a stop). Lemma.whole_wave_no_separate_up_spin: for a degree-one wave with the quarter-turn character, a pair reproduces the wave on the sphere if and only if it is the whole's pair b; no function of the whole wave on the sphere returns S_z of a labelled summand over all decompositions of that pair; and, for S_z b ≠ 0, none does so over the positive coherent subdivisions alone (first readings S_z/9 and S_z/4 at the identical whole). Three equal amplitude thirds carry Q_s/3 and S/3 in the sum of their individual readings; the cross terms give the remaining 2/3. The three unit phases 0, 2π/3 and 4π/3 cancel exactly.",
+      "supporting_lean": ["Lemma.linear_part_vanishes", "Lemma.one_coefficient_pair", "Lemma.profile_unique", "Lemma.profile_add", "Lemma.action_add", "Lemma.no_separate_up_spin", "Lemma.positive_subdivisions", "Lemma.whole_wave_no_separate_up_spin", "Lemma.coherent_thirds", "Lemma.thirds_cross_terms", "Lemma.three_phases_cancel"],
+      "unreviewed_laws": ["SP_A1", "SP_A2", "SP_A3", "SP_M1", "OPL-0179"],
+      "imports": [],
+      "GR_premises": [],
+      "comparison_premise_touched": "Additive constituent spins on a product of spaces (quark model, IMPORT, comparison only; III-up Appendix C); on the obligations list, not applied.",
+      "frozen_target": "Quarks.Up.Targets.Spin.coherent_shares_goal"
+    },
+    {
+      "claim": "SP-TURN",
+      "closure": "Quarks.Up.Spin.Closed.turn_closed",
+      "mathematical_status": "PROVED",
+      "physical_status": "PROVED ON M1, A1–A3 and the positive-frequency doublet OPL-0179 (all UNTRACED; I-sp verdict G-turn) for the registered turn on the selected doublet",
+      "result": "A 2π axial turn sends b to −b. A 4π turn restores b. The equal-arm constructive share is cos²(θ/4), with values 1, 0, 1 at 0, 2π, 4π.",
+      "supporting_lean": ["Lemma.fringe"],
+      "unreviewed_laws": ["SP_M1", "SP_A1", "SP_A2", "SP_A3", "OPL-0179"],
+      "imports": [],
+      "GR_premises": [],
+      "frozen_target": "Quarks.Up.Targets.Spin.turn_goal"
+    },
+    {
+      "claim": "III-14-SP",
+      "closure": "Quarks.Up.Spin.Closed.complete_packet_closed",
+      "mathematical_status": "PROVED",
+      "physical_status": "PROVED ON C-LIFT, C-DOMAIN and the positive-frequency spin Geometry (A1–A3, OPL-0179), all UNTRACED (I-sp verdict N-admission), for complete physical spin packets",
+      "result": "The curvature density computed from the chart connections is (Q/2) sin θ in both charts and its integral on a projective line is 2πQ, which gives the compared phase exp(2πiQ/s_S). For s_S>0, positive action and phase return hold exactly at Q=n s_S for positive integers n. The least such action is s_S. The return test excludes Q=s_S/3 and s_S/2 as complete packets and accepts s_S and 2s_S. The pilot split is instantiated with the equatorial return predicate, whose two leaves are proved here; on this instance it returns positive_index rescaled, and the pilot's M leaves for the geometric lift stay open in Pilot.MF and are not needed, because the frozen C_LIFT atom states the equatorial return. Its separate physical H leaf is cited. Lemma.complete_domain_iff states both frozen predicates in integer units for every family; the complete-family predicate is left free (gap QS-06-D2).",
+      "supporting_lean": ["Lemma.phase_from_curvature", "Lemma.positive_index", "Lemma.packet_return", "Lemma.least_packet_action", "Lemma.complete_domain_iff", "Lemma.phase_examples"],
+      "unreviewed_laws": ["C_LIFT", "C_DOMAIN", "SP_A1", "SP_A2", "SP_A3", "OPL-0179"],
+      "imports": [],
+      "GR_premises": [],
+      "comparison_premise_touched": "One action unit for every internal space (quantum mechanics); on the obligations list, not applied; s_S stays in its own units.",
+      "frozen_target": "Quarks.Up.Targets.Spin.complete_packet_goal"
+    },
+    {
+      "claim": "III-20-SCALAR",
+      "closure": "Quarks.Up.Spin.Closed.scalar_store_closed",
+      "mathematical_status": "PROVED",
+      "physical_status": "PROVED ON Spin A1 and A3 (UNTRACED) for the bounded rotation-invariant pion branch",
+      "result": "At k=ℓ=0, invariance under every left turn gives spatial constancy. The wave equation gives zero acceleration. Boundedness at every real epoch gives zero velocity. The spatially constant amplitude can be nonzero. The spin wave then has Q_s=E_s=0 and every axial spin reading is zero. The parent has no spin packet (Lemma.scalar_no_spin_packet): its action equals no n s with n≥1 and fails the complete-packet test for every positive spin unit.",
+      "supporting_lean": ["Lemma.scalar_readings", "Lemma.scalar_no_spin_packet", "Lemma.scalar_constant"],
+      "unreviewed_laws": ["SP_A1", "SP_A3"],
+      "imports": [],
+      "GR_premises": [],
+      "frozen_target": "Quarks.Up.Targets.Spin.scalar_store_goal"
+    },
+    {
+      "claim": "III-19-SP",
+      "closure": "Quarks.Up.Spin.Closed.degree_three_closed",
+      "mathematical_status": "PROVED",
+      "physical_status": "PROVED ON Spin A1, A2, A3 and OPL-0179 (UNTRACED) for matched spin waves in one k=1 family; its application to the proton and the up-only whole is conditional on UP-N2 (UNTRACED, III-up §5)",
+      "result": "ω₁=√3 Ω_S, ω₃=√15 Ω_S, ω₃/ω₁=√5 at positive scale, and ω₃−ω₁=(√15−√3)Ω_S. The exact coefficient lies within 10⁻⁶ of 2.140932. At common action s the spin-store energy difference is (√15−√3)Ω_S s. The proposed resonance anchor (UNTRACED) stays with the author; nothing is fixed from it.",
+      "supporting_lean": ["Lemma.frequencies", "Lemma.degree_three_stores"],
+      "unreviewed_laws": ["SP_A1", "SP_A2", "SP_A3", "OPL-0179", "UP-N2 for the application to the proton and the up-only whole"],
+      "imports": [],
+      "GR_premises": [],
+      "frozen_target": "Quarks.Up.Targets.Spin.degree_three_goal"
+    },
+    {
+      "claim": "UP-T04",
+      "closure": "Quarks.Up.Spin.Closed.measured_parity_closed",
+      "mathematical_status": "PROVED",
+      "physical_status": "PROVED ON the five reported whole-spin rows (OBSERVED as reported, evaluated) and the BNC-E01 classifications (IMPORT), with A1, A2 and M1 for 2j = |k| + 2h and A3 for the pions' zero store (UNTRACED); STOPPED AT the Δ⁺⁺ magnitude",
+      "result": "The proton and neutron realize (k,ℓ,h)=(1,1,0) and j=1/2. The three pions realize (0,0,0) and j=0. Each has the measured magnitude, the sector floor and (−1)^{2j}=(−1)^B. The index argument gives ℓ=|k|+2h. The proposed degree-three Δ⁺⁺ has the classified sign; its measured magnitude is STOPPED AT the absent calibrated π⁺p angular distribution and the missing map from the degree-three wave to that distribution (gap QS-06-D1, O/R). The fractional up share is outside this integer whole-spin test.",
+      "supporting_lean": ["Lemma.sector_floor_parity", "Lemma.degree_three_parity"],
+      "observations": ["SPIN-H01a", "SPIN-H01b", "SPIN-H15a", "SPIN-H15b", "SPIN-H15c"],
+      "unreviewed_laws": ["SP_A1", "SP_A2", "SP_M1", "SP_A3 for the pion rows"],
+      "imports": ["BNC_E01_class for the sign comparison", "the five whole spins at the source's 'OBSERVED, evaluated', reductions not traced in edition 1"],
+      "source_condition": "Conditional on II-unification (II-B and II-U) where published BN supplies these rows.",
+      "GR_premises": [],
+      "frozen_target": "Quarks.Up.Targets.Spin.measured_parity_goal"
+    }
+  ],
+  "source_conditions": "The physical applications inherit the appendix's cumulative Part II handover SW-II-H, U-II. The classified whole-spin comparison also inherits the named II-unification condition. No RP premise and no held OP-G premise is used. The formal implications on the stated mathematical Forms have no external physics axioms.",
+  "unreviewed_laws_and_imports_the_results_rest_on": "Spin A1–A3, M1, OPL-0179 (positive-frequency preparation), C-LIFT and C-DOMAIN (all UNTRACED); UP-N2 for the III-19 application (UNTRACED); the BNC-E01 classifications (IMPORT) and the whole spins at 'OBSERVED, evaluated' for UP-T04. Per claim: laws.json per_claim.",
+  "stop": "STOPPED AT the measured Δ⁺⁺ magnitude (UP-T04's extension): the calibrated π⁺p angular data through the resonance (O) and the derived map from the degree-three spin wave to that angular distribution (R), gap QS-06-D1. All seven frozen claims and the absence of a separate up spin reading are proved.",
+  "general_relativity_contact": "none on every QS-06 claim (the review agrees: no metric, radial coordinate, horizon, held frame or propagation speed enters; rule 8 has no target here)",
+  "evidence": "Evidence edition 1. The card supplies no additional primary extract (evidence digest: none). The five measured-whole rows are used as reported. The B classifications are IMPORT. No dimensional constant is fixed from a classification or a resonance energy.",
+  "reuse_status": "register.json gives the use and original source status of the pilot declarations; the review inspected each one individually and found each faithful for the use made of it. The MF mathematical split is instantiated on the explicit period predicate; its physical identification remains C-LIFT on C-DOMAIN.",
+  "carry_over": {
+    "source": "the session's staged snapshot reports\\quarks\\codex_out\\QS-06\\ (the copy patterns_codex is being reused and now matches the real project)",
+    "copied": "quarks/Quarks/Up/Spin.lean and the 11 files of quarks/reports/QS-06/ (Axioms.lean, axioms.txt, build.log, deps.json, gaps.json, guard.json, laws.json, numeric.json, numeric_check.py, receipt.json, register.json), byte for byte (the shell's cp; every sha256 equal to the producer receipt's outputs_sha256); no frozen file, lakefile.toml, earlier unit's file or root carried",
+    "codex_outside_its_unit": "none found: Codex's event log (exchanges/qqs06/01/events.jsonl) records file changes only to quarks/Quarks/Up/Spin.lean and quarks/reports/QS-06/ (14 changes), and its shell commands wrote only build.log, axioms.txt, Axioms.lean, deps.json, guard.json, numeric.json and receipt.json in that folder; it ran no lake update, lake clean or lake exe cache",
+    "mechanical_fixes": "none needed: the carried module built unchanged in the real project at freeze edition 6"
+  },
+  "producer_record": {
+    "environment": "patterns_codex, freeze edition 5 (freeze_sha256 178507d6260e44c5cc1b1bd1436f780b9a438b495e5ab98403b615e3dc4f7a61), lake through lakec.cmd",
+    "guard": "0 problems on 194 frozen files with the kernel replay (kept as guard_producer.json)",
+    "axioms": "34 unit theorems, standard axioms only",
+    "module_sha256": "8db03a2fc4097a688f5d3527246eb13013a4172db6d5743bd82f6b6eec201097",
+    "receipt": "the producer's receipt is in the staged snapshot, reports/quarks/codex_out/QS-06/quarks/reports/QS-06/receipt.json"
+  },
+  "review": {
+    "reviewer": "one independent Claude agent (general-purpose), Iron Man protocol, given review_brief.md, the unit's whole prompt as the producer received it (common block, card, bindings, evidence digest), the produced files, the frozen inputs, the reused upstream and the sources",
+    "verdict_before_edits": "NOT READY: 13 findings (0 blocking, 1 major, 12 minor). Every closure concludes its frozen target by name with no hypothesis, none vacuous or self-assuming, every frozen statement true; the card's result proved at the appendix's strength; 13 groups of independent recomputations (RC1-RC12 and RC1b: hyperspherical-chart Gauss-Legendre quadrature, finite differences of the wave, Taylor-series matrix exponentials, exact rationals, rows parsed from Evidence.lean) all pass; every reused declaration inspected and faithful for its use. NOT READY only for R1, the per-claim premise reporting (report edits, no Lean change).",
+    "edit_round": "one consolidated round (review_disposition.json): 11 findings fixed in the unit's files, R12 and R13 upstream with no change in QS-06 and reported to the session, none declined. New theorems: Lemma.linear_part_vanishes, Lemma.whole_wave_no_separate_up_spin (R2), Lemma.scalar_no_spin_packet (R5); Lemma.phase_from_curvature restated with the computed curvature (R3). Reports: laws.json edition 2 (R1, R10), gaps.json edition 2 (R7, R8, R4 and the new D4 for R6), register.json edition 2, numeric_check.py with the scalar branch against two controls (R9), this receipt (R11).",
+    "verdict_after_edits": "every finding addressed; the build, axioms, numerics and guard with the kernel replay pass again",
+    "surviving_discrepancies": "none"
+  },
+  "to_the_session": [
+    "claims.json edition 1 h_heads for SP-TURN, III-14-SP and UP-T04 (and the positive-frequency preparation for III-09-SP, III-22-SP and III-19-SP) are narrower than the source verdicts; no atom was frozen for OPL-0179 (A4). No Lean change follows: the closures assume no hypothesis.",
+    "The frozen SPIN-H rows carry OBSERVED; the source gives 'OBSERVED, evaluated' (III-22), and the plan keeps an evaluation IMPORT as an evaluation.",
+    "The frozen atom SP_M1 states M1 for the registered axis only; the source's M1 covers every laboratory turn.",
+    "III-up §3 cites C-LIFT and C-DOMAIN as OPL-0030; I-sp §3 gives OPL-0031/0032.",
+    "R12: the frozen C_LIFT and C_DOMAIN atoms elaborate through Quarks.Core.H.CU_P02_P13._proof_1 (a numeral proof, no physics); for the next Premises.lean edition.",
+    "R13: Pilot.R.SS.Saxis pairs the generator with Φ, not ∂_τΦ (S_z/ω₁ on a doublet); for the pilot's next audit. QS-06 uses it only where it is zero.",
+    "The kernel replay of the root in the first post-edit guard run stopped on an allocation failure of the machine (guard_postedit_oom.json), not on a rejected declaration; the rerun passed."
+  ],
+  "inputs_read": {
+    "source_passages": [
+      "QS-06_codex_message.md whole (the unit's prompt, common block, Iron Man protocol, card 06, bindings, evidence digest none) and the producer's reply",
+      "III-up: setup, III-09, III-14, III-19, III-20, III-21, III-22, III-33, Appendix C, Appendix D (D11), §3 and §5 (UP-N2), the program's block 8",
+      "I-sp: G-turn and N-admission verdicts, lines 99, 104, 242, §3 (OPL-0179), Appendix D line 930; III-hadrons 'Magnitude as well as spin sign'",
+      "Contract, freeze edition 6, claims edition 1, observations edition 1, Core types, premises and evidence, the frozen spin targets; Pilot.R.SpinChart, Pilot.R.SpinScalar, Pilot.MF.Splits"
+    ],
+    "sha256": {
+      "lean-toolchain": "f11739c25d1640e2b3fda8a98af6d64e97d7b2b1c99840535587a9079b3afee7",
+      "lake-manifest.json": "bf09192f3aeafb64bc7c1a347e4d60dba87ccbeae07442108889b8486ccc0a08",
+      "lakefile.toml": "cdde9139aa66d1c01411f97e0215cd417f9df7aabb683cd1e4ff1d1e2ace77b3",
+      "reports/quarks/QS-01_plan.md": "057572a8d1556cd05729c3a03f5945b476829d9fab8251a7b0d345d0f2f2d078",
+      "quarks/reports/freeze.json": "b3d66baaacef30befb984b0334710ea5d0db86aeb6adb26583c2e0776d902e6d",
+      "quarks/reports/contract.json": "cde0fb391e2a13ea9aece4e3d6762be97b1c0007f26f1ef0d5347247a7762bef",
+      "quarks/reports/claims.json": "1a0ee935f31ca5e5227b0a835ed792c1b05c1a80afbca90371e6c53688be01d3",
+      "quarks/reports/observations.json": "07452bac0d9a9c22165f6f115790aae24e5dbfbb3f765f6b049edd6720f793ff",
+      "quarks/Quarks/Core/Types.lean": "c0330ccfaf3e27c4945c881387dfedd6485774a969c9a8a59e29b85e532e5e61",
+      "quarks/Quarks/Core/Premises.lean": "f3edf7dba968665332a116fa52a276ccde51a01548cf5ac2ef9b2d55f94dc198",
+      "quarks/Quarks/Core/Evidence.lean": "3110fb1c8781c64a1f11a8c4937988776742425ba49cada33ac67abc52815e4f",
+      "quarks/Quarks/Up/Targets/Spin.lean": "400bcd326818af96891de622e43f0d1c0eb68703fb64ecc39cf97f8ae9f195af",
+      "quarks/tools/guard_quarks.py": "d2de1fdbef4d3ea24ad93ff9a53caf263532b6c98dc8e6fdc115604f6984348f",
+      "quarks/tools/ReadDeps.lean": "2e842501a6fdb646115375099d47dc7ffadfedf563aec58d1fd86e167abf74ed"
+    },
+    "evidence_edition": 1,
+    "claims_edition": 1,
+    "freeze_edition": 6,
+    "contract_edition": 3,
+    "frozen_target_source_sha256": "400bcd326818af96891de622e43f0d1c0eb68703fb64ecc39cf97f8ae9f195af",
+    "evidence_sha256": "07452bac0d9a9c22165f6f115790aae24e5dbfbb3f765f6b049edd6720f793ff"
+  },
+  "counts": {
+    "frozen_claims": 7,
+    "closed_theorems": 7,
+    "supporting_theorems": 30,
+    "unit_public_theorems": 37,
+    "unit_handwritten_definitions": 3,
+    "unit_elaborated_declarations_including_generated": 164,
+    "quarks_declarations_read": 1681,
+    "modules_read": 18,
+    "library_public_theorems_in_the_axiom_audit": 244,
+    "review_findings": {"blocking": 0, "major": 1, "minor": 12},
+    "findings_fixed_in_unit": 11,
+    "findings_upstream_to_session": 2
+  },
+  "checks": {
+    "build": {
+      "status": "PASS",
+      "toolchain": "leanprover/lean4:v4.37.0-rc1",
+      "commands": ["lake build Quarks.Up.Targets.Spin Quarks.Up.Spin", "lake build Quarks", "lake build of every frozen Quarks.Up.Targets module", "after the root import: lake build Quarks"],
+      "log": "build.log (the integrator's runs in the real project: before the review, after the edit round, after the layout wrap, the guard reruns and the root import)",
+      "warnings_on_the_unit": "only the style linter's long-line warning on module lines 16 and 17, msg_112 quoted word for word in its two original lines"
+    },
+    "by_name": "PASS: each of the seven closures has typeCanon (C Quarks.Up.Targets.Spin.<goal> []) in deps.json, with no propositional, packed or other binders",
+    "axioms": {
+      "status": "PASS",
+      "driver": "Axioms.lean (generated by guard_quarks.py axioms-file)",
+      "output": "axioms.txt",
+      "lines": 244,
+      "unit_theorems": 37,
+      "union_for_the_unit": ["propext", "Classical.choice", "Quot.sound"]
+    },
+    "kernel": {
+      "status": "PASS",
+      "module_replay": "python -I -B quarks/tools/guard_quarks.py kernel Quarks.Up.Spin: 1 module, 0 rejected (before the review and after the edit round)",
+      "root_replay": "inside the guard audit with --kernel"
+    },
+    "numeric": {
+      "status": "PASS",
+      "command": "python -I -B quarks/reports/QS-06/numeric_check.py",
+      "output": "numeric.json",
+      "exact": "Four-quadrature spin projections, subdivisions, cross terms, distinct labelled readings on one wave, cube-root cancellation, all five reported spins and classified signs.",
+      "wave_check": "Independent Haar quadrature of displacement and derivatives in the round metric, including recovery of both complex coefficients; two preparations at 32, 64, 128 and 256 cells, second-order convergence asserted; largest final relative error 6.27e-6 against the tolerance 1e-5.",
+      "scalar_branch": "The scalar constant and two k = 1 controls through one finite-difference code path (Q, E, three axis readings, Laplace-Beltrami at three probes, wave-equation residual, left-turn invariance); controls within 6.3e-6 of Q = |b|², S = b†σb/2, E = √3 Ω Q and Δ = −3; the constant gives exact zeros and is invariant."
+    }
+  },
+  "guard": {
+    "status": "PASS",
+    "command": "python -I -B quarks/tools/guard_quarks.py audit --unit QS-06 --deps quarks/reports/QS-06/deps.json --register quarks/reports/QS-02B/register.json --register quarks/reports/QS-03/register.json --register quarks/reports/QS-04/register.json --register quarks/reports/QS-05/register.json --register quarks/reports/QS-06/register.json --claims quarks/reports/claims.json --observations quarks/reports/observations.json --axioms quarks/reports/QS-06/axioms.txt --kernel --json quarks/reports/QS-06/<output>",
+    "freeze_sha256": "b3d66baaacef30befb984b0334710ea5d0db86aeb6adb26583c2e0776d902e6d",
+    "freeze_edition": 6,
+    "frozen_files_checked": 194,
+    "runs": [
+      {"output": "guard_prereview.json", "when": "before the review, carried files unchanged", "result": "0 problems, passed (1678 declarations read, 161 in the unit)"},
+      {"output": "guard_postedit_oom.json", "when": "after the edit round, first run", "result": "1 problem G13: the kernel replay of the root stopped on 'failed to allocate 1492600 bytes' reading a mathlib .olean (machine memory), not on a rejected declaration; the separate replay of Quarks.Up.Spin in the same run passed"},
+      {"output": "guard.json", "when": "after the edit round, rerun", "result": "0 problems, passed (1681 declarations read, 164 in the unit)"},
+      {"output": "guard_final.json", "when": "after the root import (an extra check, not the binding audit)", "result": "1 problem G4, 'the root imports Quarks.Up.Spin, which is not a certified module of a unit that has passed'. This is the guard's sequencing rule (guard_quarks.py check_import, certified_ok: a module counts as certified in the root only for the audit of a later unit), which is why the root's own rule puts the import after the unit's passing audit; QS-07's audit will accept it. Every other check passed, including the kernel replay of the root, which now imports Quarks.Up.Spin (no G13)."}
+    ],
+    "binding_result": "guard.json: 0 problems, passed, freeze edition 6, freeze_sha256 b3d66baaacef30befb984b0334710ea5d0db86aeb6adb26583c2e0776d902e6d, with the kernel replay, before the root import as the root's rule requires"
+  },
+  "root": "quarks/Quarks.lean imports Quarks.Up.Spin, added after guard.json passed, with a comment line in the root's own form; lake build Quarks completed (18371 jobs). The root is listed under not_frozen in freeze.json.",
+  "outputs": [
+    "quarks/Quarks/Up/Spin.lean",
+    "quarks/Quarks.lean (one import and its comment)",
+    "quarks/reports/QS-06/Axioms.lean",
+    "quarks/reports/QS-06/axioms.txt",
+    "quarks/reports/QS-06/build.log",
+    "quarks/reports/QS-06/deps.json",
+    "quarks/reports/QS-06/gaps.json",
+    "quarks/reports/QS-06/guard_producer.json",
+    "quarks/reports/QS-06/guard_prereview.json",
+    "quarks/reports/QS-06/guard_postedit_oom.json",
+    "quarks/reports/QS-06/guard.json",
+    "quarks/reports/QS-06/guard_final.json",
+    "quarks/reports/QS-06/laws.json",
+    "quarks/reports/QS-06/numeric.json",
+    "quarks/reports/QS-06/numeric_check.py",
+    "quarks/reports/QS-06/receipt.json",
+    "quarks/reports/QS-06/register.json",
+    "quarks/reports/QS-06/review_brief.md",
+    "quarks/reports/QS-06/review.json",
+    "quarks/reports/QS-06/review_disposition.json",
+    "quarks/reports/QS-06/review_work/ (the reviewer's recompute.py, recompute.json, ReviewCorollaries.lean; scratch, imported by nothing)"
+  ],
+  "outputs_sha256": {
+    "quarks/Quarks/Up/Spin.lean": "57853e8a974dff5acf92d8017a03ab970757b23263f7327c2b94f9e9ef017feb",
+    "quarks/Quarks.lean": "97f6b7921e3371fc5545e57b210407919508d696a0c3e48e9c6b2365bcb22edd",
+    "quarks/reports/QS-06/Axioms.lean": "9a152ce8f19e028888ea42a496b7b9f8186e436b20661a05fc3c2d80cad0b4ac",
+    "quarks/reports/QS-06/axioms.txt": "c745f1ba82766aee006e44cd32bff4af7e78d3474accd47e71543b56297bd5f5",
+    "quarks/reports/QS-06/build.log": "133b6d92a3f3181d6e2f523ac0d936f06126f97ee54acb99e8412c69ea1dffa9",
+    "quarks/reports/QS-06/deps.json": "ca77c3f0510d713971a0be5c6ba5a6bc8e2cf9815e2a40c63eb3742bed1f5f21",
+    "quarks/reports/QS-06/gaps.json": "efe15b2f27cea3ec68c5cb1a2c765100502685f0527bdc3a43202f55ff708005",
+    "quarks/reports/QS-06/guard_producer.json": "d649efd49d9ce4c3e9ab4f82ee0145c5e270e9b9a5e6b41329ef59768267b8a9",
+    "quarks/reports/QS-06/guard_prereview.json": "ddcef52b021615e31683fb126bb82101a02dc5fb4263f5054e6a6bafffcc478a",
+    "quarks/reports/QS-06/guard_postedit_oom.json": "dc6e5ce03ed8c2921ecc0913fce836e22de5896f1e12cd69fd02c303b3646d5c",
+    "quarks/reports/QS-06/guard.json": "86ba913eb3481982ae0265e6fd1589525e5c105ae284fa0a2847fc2c2a5880d5",
+    "quarks/reports/QS-06/guard_final.json": "502a827e03b7c194dcb78d2b5dbecb922a28b40fe6a10221f5b220b8dfae32b1",
+    "quarks/reports/QS-06/laws.json": "6dbac7a452b16ed2df085735990a9da973aa45b4af0f823ffbf914957c0b04cb",
+    "quarks/reports/QS-06/numeric.json": "883ff6c07008380525fbac0fb3d99f83544384524b744716fbe902d93f0e3abb",
+    "quarks/reports/QS-06/numeric_check.py": "6fad4aedf6fd4dcdc19181f216ba1d08e37d36a4c18378970d908457c02b45dc",
+    "quarks/reports/QS-06/register.json": "7f410197917fa4227aa53aca7d13958d591c13795f0732847c5286231679460f",
+    "quarks/reports/QS-06/review_brief.md": "656b44dfdbeb355cdde389e153f3b4beca95d1e8a955ba3d886201577dbb2a6a",
+    "quarks/reports/QS-06/review.json": "a745a9ee0fb1819ae4614a2ad8d49f1b948b08ddecc740d51ab9d8289757fa60",
+    "quarks/reports/QS-06/review_disposition.json": "a50c50e191db704224cac05d03c3a12d69ee54402c7eda6cc3aa053c9b524c5d"
+  }
+}

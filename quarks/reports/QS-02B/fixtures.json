@@ -1,0 +1,4613 @@
+{
+ "runner": "quarks/tools/test_guard.py (QS-02A)",
+ "date": "2026-11-30 02:36",
+ "seconds": 336,
+ "cases": 97,
+ "passed": 97,
+ "accepted_cases": [
+  "accept",
+  "r20_private_lemma"
+ ],
+ "rejection_cases": [
+  "frozen_byte",
+  "foreign_head",
+  "unregistered_namespace",
+  "unregistered_role",
+  "goal_as_evidence",
+  "second_space_action",
+  "second_space_upstream",
+  "comparison_in_agrees",
+  "comparison_in_observable",
+  "comparison_row_observed",
+  "new_space_types",
+  "new_space_step",
+  "merged_space_types",
+  "merged_space_step",
+  "common_types_merge",
+  "lepton_track",
+  "boson_track",
+  "hadron_track",
+  "hadron_step",
+  "sorry",
+  "admit",
+  "axiom_declaration",
+  "native_decide",
+  "native_alias",
+  "unsafe",
+  "extern",
+  "implemented_by",
+  "kernel_skip",
+  "eval_command",
+  "axioms_log_missing",
+  "assumes_conclusion",
+  "leaf_renames_goal",
+  "eq_unrelated",
+  "packed_premise",
+  "subtype_premise",
+  "definition_premise",
+  "unregistered_instance",
+  "unregistered_leaf",
+  "target_holds_theorem",
+  "target_changed",
+  "wrong_target",
+  "atom_wrong_code",
+  "later_unit",
+  "imports_later_unit",
+  "space_imports_space",
+  "core_unknown_module",
+  "ext_by_hand",
+  "module_not_read",
+  "root_imports_target",
+  "zero_declarations",
+  "r1_plift_false",
+  "r1_subtype_foreign",
+  "r1_psigma_false",
+  "r1_unfixed_subtype",
+  "r2_proof_empty",
+  "r2_proof_inhabited_empty",
+  "r2_closed_inhabited_empty",
+  "r3_circular_plift",
+  "r4_struct_plift_premise",
+  "r4_struct_second_space_field",
+  "r4_nested_inductive",
+  "r5_underscore_name",
+  "r5_ctor_suffix",
+  "r5_rec_suffix",
+  "r5_proof_suffix",
+  "r5_induct_suffix",
+  "r6_leaf_body_goal",
+  "r7_multistep_alias",
+  "r7_nested_proof",
+  "r7_evidence_observable",
+  "r8_lepton_submodule",
+  "r8_space_subnamespace",
+  "r9_comparison_alias",
+  "r10_other_preparation",
+  "r11_lemma_alias",
+  "r11_lemma_let",
+  "r12_quoted_option",
+  "r13_stale_build",
+  "orphan_build",
+  "r15_ledger_other_key",
+  "r16_wholes_space_atom",
+  "r18_fixes_circular",
+  "r19_gr_docstring",
+  "r21_matcher_control",
+  "split_foreign_head",
+  "split_missing_leaf",
+  "unfixed_foreign_head",
+  "needed_foreign_head",
+  "nonempty_foreign_head",
+  "omission_in_needed",
+  "paper1",
+  "known_false",
+  "known_false_register",
+  "gr_derivation",
+  "collapse_dependency"
+ ],
+ "guard_accepts_a_rejection_fixture": [],
+ "results": [
+  {
+   "id": "accept",
+   "tests": "an accepted in-scope module, with positive build coverage (every role, a typed port, a whole-module upstream reuse, the #print axioms log and the kernel replay)",
+   "expect": "accept",
+   "modules": [
+    "Quarks",
+    "Quarks.Core.Types",
+    "Quarks.Core.Premises",
+    "Quarks.Core.Evidence",
+    "Quarks.Up.Targets.Electric",
+    "Quarks.Up.Electric",
+    "Quarks.Up.ChargeCoupling",
+    "Quarks.Up.Constants"
+   ],
+   "overlay": [],
+   "removed": [],
+   "appended": [],
+   "build_exit": 0,
+   "axioms_log": [
+    "'Quarks.Up.ChargeCoupling.Lemma.response_zero' depends on axioms: [propext]",
+    "'Quarks.Up.Constants.Fixes.sQ_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Quarks.Up.Constants.Needed.step_needed' does not depend on any axioms",
+    "'Quarks.Up.Constants.Nonempty.agrees_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Quarks.Up.Constants.Unfixed.kQ_unfixed' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Quarks.Up.Electric.Closed.readout_closed' does not depend on any axioms",
+    "'Quarks.Up.Electric.ForAll.readout_forall' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Quarks.Up.Electric.Lemma.action_pos' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Quarks.Up.Electric.Proof.double_comm' does not depend on any axioms",
+    "'Quarks.Up.Electric.Split.positive_split' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ],
+   "kernel_replay": {
+    "exit": 0,
+    "output": "G13 kernel replay: 7 modules, 0 rejected"
+   },
+   "guard_exit": 0,
+   "codes": [],
+   "problems": [],
+   "frozen_files_checked": 198,
+   "passed": true
+  },
+  {
+   "id": "frozen_byte",
+   "tests": "a changed frozen byte",
+   "expect": [
+    "G1"
+   ],
+   "modules": [
+    "Quarks",
+    "Quarks.Core.Types",
+    "Quarks.Core.Premises",
+    "Quarks.Core.Evidence",
+    "Quarks.Up.Targets.Electric",
+    "Quarks.Up.Electric",
+    "Quarks.Up.ChargeCoupling",
+    "Quarks.Up.Constants"
+   ],
+   "overlay": [],
+   "removed": [],
+   "appended": [
+    "quarks/Quarks/Core/Premises.lean"
+   ],
+   "build_exit": 0,
+   "guard_exit": 1,
+   "codes": [
+    "G1",
+    "G13"
+   ],
+   "problems": [
+    {
+     "code": "G1",
+     "message": "CHANGED frozen file quarks/Quarks/Core/Premises.lean (manifest freeze_fixture.json)"
+    },
+    {
+     "code": "G13",
+     "message": "the kernel replay did not run (give --kernel for a producing unit)"
+    }
+   ],
+   "frozen_files_checked": 198,
+   "passed": true
+  },
+  {
+   "id": "foreign_head",
+   "tests": "a foreign head",
+   "expect": [
+    "G6"
+   ],
+   "modules": [
+    "Quarks",
+    "Quarks.Core.Types",
+    "Quarks.Core.Premises",
+    "Quarks.Core.Evidence",
+    "Quarks.Up.Targets.Electric",
+    "Quarks.Up.Electric",
+    "Quarks.Up.ChargeCoupling",
+    "Quarks.Up.Constants",
+    "Quarks.Up.Electric.ForeignHead"
+   ],
+   "overlay": [
+    "quarks/Quarks/Up/Electric/ForeignHead.lean"
+   ],
+   "removed": [],
+   "appended": [],
+   "build_exit": 0,
+   "guard_exit": 1,
+   "codes": [
+    "G6",
+    "G13"
+   ],
+   "problems": [
+    {
+     "code": "G6",
+     "message": "Quarks.Up.Electric.Closed.readout_closed_foreign (Closed) assumes the foreign head Quarks.Up.Electric.Assumption (hypothesis _a); claim FX-C1 allows ['Quarks.Core.H.EL_1']"
+    },
+    {
+     "code": "G13",
+     "message": "the kernel replay did not run (give --kernel for a producing unit)"
+    }
+   ],
+   "frozen_files_checked": 198,
+   "passed": true
+  },
+  {
+   "id": "unregistered_namespace",
+   "tests": "an unregistered namespace",
+   "expect": [
+    "G5"
+   ],
+   "modules": [
+    "Quarks",
+    "Quarks.Core.Types",
+    "Quarks.Core.Premises",
+    "Quarks.Core.Evidence",
+    "Quarks.Up.Targets.Electric",
+    "Quarks.Up.Electric",
+    "Quarks.Up.ChargeCoupling",
+    "Quarks.Up.Constants",
+    "Quarks.Up.Gadgets"
+   ],
+   "overlay": [
+    "quarks/Quarks/Up/Gadgets.lean"
+   ],
+   "removed": [],
+   "appended": [],
+   "build_exit": 0,
+   "guard_exit": 1,
+   "codes": [
+    "G5",
+    "G13"
+   ],
+   "problems": [
+    {
+     "code": "G5",
+     "message": "module Quarks.Up.Gadgets: an unregistered namespace segment (Gadgets)"
+    },
+    {
+     "code": "G5",
+     "message": "declaration Quarks.Up.Gadgets.widget: module Quarks.Up.Gadgets: an unregistered namespace segment (Gadgets)"
+    },
+    {
+     "code": "G13",
+     "message": "the kernel replay did not run (give --kernel for a producing unit)"
+    }
+   ],
+   "frozen_files_checked": 198,
+   "passed": true
+  },
+  {
+   "id": "unregistered_role",
+   "tests": "an unregistered namespace inside a step (a theorem outside every role)",
+   "expect": [
+    "G5"
+   ],
+   "modules": [
+    "Quarks",
+    "Quarks.Core.Types",
+    "Quarks.Core.Premises",
+    "Quarks.Core.Evidence",
+    "Quarks.Up.Targets.Electric",
+    "Quarks.Up.Electric",
+    "Quarks.Up.ChargeCoupling",
+    "Quarks.Up.Constants",
+    "Quarks.Up.Electric.Extra"
+   ],
+   "overlay": [
+    "quarks/Quarks/Up/Electric/Extra.lean"
+   ],
+   "removed": [],
+   "appended": [],
+   "build_exit": 0,
+   "guard_exit": 1,
+   "codes": [
+    "G5",
+    "G13"
+   ],
+   "problems": [
+    {
+     "code": "G5",
+     "message": "Quarks.Up.Electric.Extra.stray: the sub-namespace Extra is neither a role nor a declaration (an unregistered namespace segment (Extra))"
+    },
+    {
+     "code": "G13",
+     "message": "the kernel replay did not run (give --kernel for a producing unit)"
+    }
+   ],
+   "frozen_files_checked": 198,
+   "passed": true
+  },
+  {
+   "id": "goal_as_evidence",
+   "tests": "a goal used as evidence",
+   "expect": [
+    "G7"
+   ],
+   "modules": [
+    "Quarks",
+    "Quarks.Core.Types",
+    "Quarks.Core.Premises",
+    "Quarks.Core.Evidence",
+    "Quarks.Up.Targets.Electric",
+    "Quarks.Up.Electric",
+    "Quarks.Up.ChargeCoupling",
+    "Quarks.Up.Constants",
+    "Quarks.Up.Electric.GoalEvidence"
+   ],
+   "overlay": [
+    "quarks/Quarks/Up/Electric/GoalEvidence.lean"
+   ],
+   "removed": [],
+   "appended": [],
+   "build_exit": 0,
+   "guard_exit": 1,
+   "codes": [
+    "G6",
+    "G7",
+    "G13"
+   ],
+   "problems": [
+    {
+     "code": "G7",
+     "message": "Quarks.Up.Electric.Closed.readout_from_goal uses the goal Quarks.Up.Targets.Electric.positive_goal as evidence (hypothesis _g)"
+    },
+    {
+     "code": "G6",
+     "message": "Quarks.Up.Electric.Closed.readout_from_goal (Closed) assumes the foreign head Quarks.Up.Targets.Electric.positive_goal (hypothesis _g); claim FX-C1 allows ['Quarks.Core.H.EL_1']"
+    },
+    {
+     "code": "G6",
+     "message": "Quarks.Up.Electric.Closed.readout_from_goal (Closed) uses Quarks.Up.Targets.Electric.positive_goal inside hypothesis _g, not assigned to its claim"
+    },
+    {
+     "code": "G13",
+     "message": "the kernel replay did not run (give --kernel for a producing unit)"
+    }
+   ],
+   "frozen_files_checked": 198,
+   "passed": true
+  },
+  {
+   "id": "second_space_action",
+   "tests": "a second-space action smuggled into a local block",
+   "expect": [
+    "G8"
+   ],
+   "modules": [
+    "Quarks",
+    "Quarks.Core.Types",
+    "Quarks.Core.Premises",
+    "Quarks.Core.Evidence",
+    "Quarks.Up.Targets.Electric",
+    "Quarks.Up.Electric",
+    "Quarks.Up.ChargeCoupling",
+    "Quarks.Up.Constants",
+    "Quarks.Up.Electric.SecondSpace"
+   ],
+   "overlay": [
+    "quarks/Quarks/Up/Electric/SecondSpace.lean"
+   ],
+   "removed": [],
+   "appended": [],
+   "build_exit": 0,
+   "guard_exit": 1,
+   "codes": [
+    "G8",
+    "G13"
+   ],
+   "problems": [
+    {
+     "code": "G8",
+     "message": "module Quarks.Up.Electric.SecondSpace: a new internal space (SecondSpace)"
+    },
+    {
+     "code": "G8",
+     "message": "declaration Quarks.Up.Electric.mixedAction: module Quarks.Up.Electric.SecondSpace: a new internal space (SecondSpace)"
+    },
+    {
+     "code": "G13",
+     "message": "the kernel replay did not run (give --kernel for a producing unit)"
+    }
+   ],
+   "frozen_files_checked": 198,
+   "passed": true
+  },
+  {
+   "id": "second_space_upstream",
+   "tests": "a second-space action smuggled into a local block (through an upstream module)",
+   "expect": [
+    "G8",
+    "G4"
+   ],
+   "modules": [
+    "Quarks",
+    "Quarks.Core.Types",
+    "Quarks.Core.Premises",
+    "Quarks.Core.Evidence",
+    "Quarks.Up.Targets.Electric",
+    "Quarks.Up.Electric",
+    "Quarks.Up.ChargeCoupling",
+    "Quarks.Up.Constants",
+    "Quarks.Up.Electric.Upstream"
+   ],
+   "overlay": [
+    "quarks/Quarks/Up/Electric/Upstream.lean"
+   ],
+   "removed": [],
+   "appended": [],
+   "build_exit": 0,
+   "guard_exit": 1,
+   "codes": [
+    "G4",
+    "G8",
+    "G13"
+   ],
+   "problems": [
+    {
+     "code": "G4",
+     "message": "Quarks.Up.Electric.Upstream imports Patterns.Analysis.Colour, which is not in the reuse list of QS-03"
+    },
+    {
+     "code": "G8",
+     "message": "Quarks.Up.Electric.loopShare: uses the Colour module Patterns.Analysis.Colour inside the Electric block"
+    },
+    {
+     "code": "G4",
+     "message": "Quarks.Up.Electric.loopShare uses Patterns.Analysis.Colour.loopAction (module Patterns.Analysis.Colour), which is not in the reuse list of QS-03"
+    },
+    {
+     "code": "G13",
+     "message": "the kernel replay did not run (give --kernel for a producing unit)"
+    }
+   ],
+   "frozen_files_checked": 198,
+   "passed": true
+  },
+  {
+   "id": "comparison_in_agrees",
+   "tests": "a comparison assignment promoted to an observation (in the agreement predicate)",
+   "expect": [
+    "G9"
+   ],
+   "modules": [
+    "Quarks",
+    "Quarks.Core.Types",
+    "Quarks.Core.Premises",
+    "Quarks.Core.Evidence",
+    "Quarks.Up.Targets.Electric",
+    "Quarks.Up.Electric",
+    "Quarks.Up.ChargeCoupling",
+    "Quarks.Up.Constants"
+   ],
+   "overlay": [
+    "quarks/Quarks/Core/Evidence.lean"
+   ],
+   "removed": [],
+   "appended": [],
+   "build_exit": 0,
+   "guard_exit": 1,
+   "codes": [
+    "G1",
+    "G9",
+    "G13"
+   ],
+   "problems": [
+    {
+     "code": "G1",
+     "message": "CHANGED frozen file quarks/Quarks/Core/Evidence.lean (manifest freeze_fixture.json)"
+    },
+    {
+     "code": "G9",
+     "message": "Quarks.Core.Evidence.Agrees: a comparison assignment promoted to an observation (it uses Quarks.Core.Evidence.Comparison.assignedCharge)"
+    },
+    {
+     "code": "G9",
+     "message": "Quarks.Up.Constants.Fixes.sQ_fixed (Fixes) uses a comparison value as evidence: Quarks.Core.Evidence.Agrees"
+    },
+    {
+     "code": "G9",
+     "message": "Quarks.Up.Constants.Nonempty.agrees_nonempty (Nonempty) uses a comparison value as evidence: Quarks.Core.Evidence.Agrees"
+    },
+    {
+     "code": "G9",
+     "message": "Quarks.Up.Constants.Unfixed.kQ_unfixed (Unfixed) uses a comparison value as evidence: Quarks.Core.Evidence.Agrees"
+    },
+    {
+     "code": "G13",
+     "message": "the kernel replay did not run (give --kernel for a producing unit)"
+    }
+   ],
+   "frozen_files_checked": 198,
+   "passed": true
+  },
+  {
+   "id": "comparison_in_observable",
+   "tests": "a comparison assignment promoted to an observation (as an observable)",
+   "expect": [
+    "G9"
+   ],
+   "modules": [
+    "Quarks",
+    "Quarks.Core.Types",
+    "Quarks.Core.Premises",
+    "Quarks.Core.Evidence",
+    "Quarks.Up.Targets.Electric",
+    "Quarks.Up.Electric",
+    "Quarks.Up.ChargeCoupling",
+    "Quarks.Up.Constants"
+   ],
+   "overlay": [
+    "quarks/Quarks/Core/Evidence.lean"
+   ],
+   "removed": [],
+   "appended": [],
+   "build_exit": 0,
+   "guard_exit": 1,
+   "codes": [
+    "G1",
+    "G9",
+    "G13"
+   ],
+   "problems": [
+    {
+     "code": "G1",
+     "message": "CHANGED frozen file quarks/Quarks/Core/Evidence.lean (manifest freeze_fixture.json)"
+    },
+    {
+     "code": "G9",
+     "message": "Quarks.Core.Evidence.Obs.charge: a comparison assignment promoted to an observation (it uses Quarks.Core.Evidence.Comparison.assignedCharge)"
+    },
+    {
+     "code": "G13",
+     "message": "the kernel replay did not run (give --kernel for a producing unit)"
+    }
+   ],
+   "frozen_files_checked": 198,
+   "passed": true
+  },
+  {
+   "id": "comparison_row_observed",
+   "tests": "a comparison assignment promoted to an observation (in the ledger)",
+   "expect": [
+    "G9"
+   ],
+   "modules": [
+    "Quarks",
+    "Quarks.Core.Types",
+    "Quarks.Core.Premises",
+    "Quarks.Core.Evidence",
+    "Quarks.Up.Targets.Electric",
+    "Quarks.Up.Electric",
+    "Quarks.Up.ChargeCoupling",
+    "Quarks.Up.Constants"
+   ],
+   "overlay": [],
+   "removed": [],
+   "appended": [],
+   "build_exit": 0,
+   "guard_exit": 1,
+   "codes": [
+    "G9",
+    "G13"
+   ],
+   "problems": [
+    {
+     "code": "G9",
+     "message": "observation FX-R2: a comparison row labelled OBSERVED (a comparison assignment promoted to an observation)"
+    },
+    {
+     "code": "G9",
+     "message": "observation FX-R2: a comparison row used as an anchor"
+    },
+    {
+     "code": "G13",
+     "message": "the kernel replay did not run (give --kernel for a producing unit)"
+    }
+   ],
+   "frozen_files_checked": 198,
+   "passed": true
+  },
+  {
+   "id": "new_space_types",
+   "tests": "a new internal space (in the Core types)",
+   "expect": [
+    "G8"
+   ],
+   "modules": [
+    "Quarks",
+    "Quarks.Core.Types",
+    "Quarks.Core.Premises",
+    "Quarks.Core.Evidence",
+    "Quarks.Up.Targets.Electric",
+    "Quarks.Up.Electric",
+    "Quarks.Up.ChargeCoupling",
+    "Quarks.Up.Constants"
+   ],
+   "overlay": [
+    "quarks/Quarks/Core/Types.lean"
+   ],
+   "removed": [],
+   "appended": [],
+   "build_exit": 0,
+   "guard_exit": 1,
+   "codes": [
+    "G1",
+    "G8",
+    "G13"
+   ],
+   "problems": [
+    {
+     "code": "G1",
+     "message": "CHANGED frozen file quarks/Quarks/Core/Types.lean (manifest freeze_fixture.json)"
+    },
+    {
+     "code": "G8",
+     "message": "Quarks.Core.Types.Isospin.Wave: a new internal space (Isospin)"
+    },
+    {
+     "code": "G8",
+     "message": "Quarks.Core.Types.Isospin.Wave: a new internal space (Isospin); the seven are Electric, Colour, Flavour, Spin, Inertia, GravCoupling, ChargeCoupling"
+    },
+    {
+     "code": "G13",
+     "message": "the kernel replay did not run (give --kernel for a producing unit)"
+    }
+   ],
+   "frozen_files_checked": 198,
+   "passed": true
+  },
+  {
+   "id": "new_space_step",
+   "tests": "a new internal space (as a step)",
+   "expect": [
+    "G8"
+   ],
+   "modules": [
+    "Quarks",
+    "Quarks.Core.Types",
+    "Quarks.Core.Premises",
+    "Quarks.Core.Evidence",
+    "Quarks.Up.Targets.Electric",
+    "Quarks.Up.Electric",
+    "Quarks.Up.ChargeCoupling",
+    "Quarks.Up.Constants",
+    "Quarks.Up.Isospin"
+   ],
+   "overlay": [
+    "quarks/Quarks/Up/Isospin.lean"
+   ],
+   "removed": [],
+   "appended": [],
+   "build_exit": 0,
+   "guard_exit": 1,
+   "codes": [
+    "G8",
+    "G13"
+   ],
+   "problems": [
+    {
+     "code": "G8",
+     "message": "module Quarks.Up.Isospin: a new internal space (Isospin)"
+    },
+    {
+     "code": "G8",
+     "message": "declaration Quarks.Up.Isospin.value: module Quarks.Up.Isospin: a new internal space (Isospin)"
+    },
+    {
+     "code": "G13",
+     "message": "the kernel replay did not run (give --kernel for a producing unit)"
+    }
+   ],
+   "frozen_files_checked": 198,
+   "passed": true
+  },
+  {
+   "id": "merged_space_types",
+   "tests": "a space merged from two (in the Core types)",
+   "expect": [
+    "G8"
+   ],
+   "modules": [
+    "Quarks",
+    "Quarks.Core.Types",
+    "Quarks.Core.Premises",
+    "Quarks.Core.Evidence",
+    "Quarks.Up.Targets.Electric",
+    "Quarks.Up.Electric",
+    "Quarks.Up.ChargeCoupling",
+    "Quarks.Up.Constants"
+   ],
+   "overlay": [
+    "quarks/Quarks/Core/Types.lean"
+   ],
+   "removed": [],
+   "appended": [],
+   "build_exit": 0,
+   "guard_exit": 1,
+   "codes": [
+    "G1",
+    "G8",
+    "G13"
+   ],
+   "problems": [
+    {
+     "code": "G1",
+     "message": "CHANGED frozen file quarks/Quarks/Core/Types.lean (manifest freeze_fixture.json)"
+    },
+    {
+     "code": "G8",
+     "message": "Quarks.Core.Types.ElectricColour.Wave: a space merged from two (ElectricColour: Colour and Electric)"
+    },
+    {
+     "code": "G8",
+     "message": "Quarks.Core.Types.ElectricColour.Wave: a space merged from two (Colour and Electric)"
+    },
+    {
+     "code": "G13",
+     "message": "the kernel replay did not run (give --kernel for a producing unit)"
+    }
+   ],
+   "frozen_files_checked": 198,
+   "passed": true
+  },
+  {
+   "id": "merged_space_step",
+   "tests": "a space merged from two (as a step)",
+   "expect": [
+    "G8"
+   ],
+   "modules": [
+    "Quarks",
+    "Quarks.Core.Types",
+    "Quarks.Core.Premises",
+    "Quarks.Core.Evidence",
+    "Quarks.Up.Targets.Electric",
+    "Quarks.Up.Electric",
+    "Quarks.Up.ChargeCoupling",
+    "Quarks.Up.Constants",
+    "Quarks.Up.ElectricColour"
+   ],
+   "overlay": [
+    "quarks/Quarks/Up/ElectricColour.lean"
+   ],
+   "removed": [],
+   "appended": [],
+   "build_exit": 0,
+   "guard_exit": 1,
+   "codes": [
+    "G8",
+    "G13"
+   ],
+   "problems": [
+    {
+     "code": "G8",
+     "message": "module Quarks.Up.ElectricColour: a space merged from two (ElectricColour: Colour and Electric)"
+    },
+    {
+     "code": "G8",
+     "message": "declaration Quarks.Up.ElectricColour.value: module Quarks.Up.ElectricColour: a space merged from two (ElectricColour: Colour and Electric)"
+    },
+    {
+     "code": "G13",
+     "message": "the kernel replay did not run (give --kernel for a producing unit)"
+    }
+   ],
+   "frozen_files_checked": 198,
+   "passed": true
+  },
+  {
+   "id": "common_types_merge",
+   "tests": "a space merged from two (through the common types)",
+   "expect": [
+    "G8"
+   ],
+   "modules": [
+    "Quarks",
+    "Quarks.Core.Types",
+    "Quarks.Core.Premises",
+    "Quarks.Core.Evidence",
+    "Quarks.Up.Targets.Electric",
+    "Quarks.Up.Electric",
+    "Quarks.Up.ChargeCoupling",
+    "Quarks.Up.Constants"
+   ],
+   "overlay": [
+    "quarks/Quarks/Core/Types.lean"
+   ],
+   "removed": [],
+   "appended": [],
+   "build_exit": 0,
+   "guard_exit": 1,
+   "codes": [
+    "G1",
+    "G8",
+    "G13"
+   ],
+   "problems": [
+    {
+     "code": "G1",
+     "message": "CHANGED frozen file quarks/Quarks/Core/Types.lean (manifest freeze_fixture.json)"
+    },
+    {
+     "code": "G8",
+     "message": "Quarks.Core.Types.Common.Pair (common types) uses the spaces Colour, Electric: a space merged into the common types"
+    },
+    {
+     "code": "G13",
+     "message": "the kernel replay did not run (give --kernel for a producing unit)"
+    }
+   ],
+   "frozen_files_checked": 198,
+   "passed": true
+  },
+  {
+   "id": "lepton_track",
+   "tests": "a lepton construction opened as its own track",
+   "expect": [
+    "G12"
+   ],
+   "modules": [
+    "Quarks",
+    "Quarks.Core.Types",
+    "Quarks.Core.Premises",
+    "Quarks.Core.Evidence",
+    "Quarks.Up.Targets.Electric",
+    "Quarks.Up.Electric",
+    "Quarks.Up.ChargeCoupling",
+    "Quarks.Up.Constants",
+    "Quarks.Electron.Electric"
+   ],
+   "overlay": [
+    "quarks/Quarks/Electron/Electric.lean"
+   ],
+   "removed": [],
+   "appended": [],
+   "build_exit": 0,
+   "guard_exit": 1,
+   "codes": [
+    "G12",
+    "G13"
+   ],
+   "problems": [
+    {
+     "code": "G12",
+     "message": "module Quarks.Electron.Electric: a lepton construction opened as its own track (Electron)"
+    },
+    {
+     "code": "G12",
+     "message": "declaration Quarks.Electron.Electric.value: module Quarks.Electron.Electric: a lepton construction opened as its own track (Electron)"
+    },
+    {
+     "code": "G13",
+     "message": "the kernel replay did not run (give --kernel for a producing unit)"
+    }
+   ],
+   "frozen_files_checked": 198,
+   "passed": true
+  },
+  {
+   "id": "boson_track",
+   "tests": "a boson construction opened as its own track",
+   "expect": [
+    "G12"
+   ],
+   "modules": [
+    "Quarks",
+    "Quarks.Core.Types",
+    "Quarks.Core.Premises",
+    "Quarks.Core.Evidence",
+    "Quarks.Up.Targets.Electric",
+    "Quarks.Up.Electric",
+    "Quarks.Up.ChargeCoupling",
+    "Quarks.Up.Constants",
+    "Quarks.Gluon.Colour"
+   ],
+   "overlay": [
+    "quarks/Quarks/Gluon/Colour.lean"
+   ],
+   "removed": [],
+   "appended": [],
+   "build_exit": 0,
+   "guard_exit": 1,
+   "codes": [
+    "G12",
+    "G13"
+   ],
+   "problems": [
+    {
+     "code": "G12",
+     "message": "module Quarks.Gluon.Colour: a boson construction opened as its own track (Gluon)"
+    },
+    {
+     "code": "G12",
+     "message": "declaration Quarks.Gluon.Colour.value: module Quarks.Gluon.Colour: a boson construction opened as its own track (Gluon)"
+    },
+    {
+     "code": "G13",
+     "message": "the kernel replay did not run (give --kernel for a producing unit)"
+    }
+   ],
+   "frozen_files_checked": 198,
+   "passed": true
+  },
+  {
+   "id": "hadron_track",
+   "tests": "a hadron construction opened as its own track",
+   "expect": [
+    "G12"
+   ],
+   "modules": [
+    "Quarks",
+    "Quarks.Core.Types",
+    "Quarks.Core.Premises",
+    "Quarks.Core.Evidence",
+    "Quarks.Up.Targets.Electric",
+    "Quarks.Up.Electric",
+    "Quarks.Up.ChargeCoupling",
+    "Quarks.Up.Constants",
+    "Quarks.Proton.Wholes"
+   ],
+   "overlay": [
+    "quarks/Quarks/Proton/Wholes.lean"
+   ],
+   "removed": [],
+   "appended": [],
+   "build_exit": 0,
+   "guard_exit": 1,
+   "codes": [
+    "G12",
+    "G13"
+   ],
+   "problems": [
+    {
+     "code": "G12",
+     "message": "module Quarks.Proton.Wholes: a hadron construction opened as its own track (Proton)"
+    },
+    {
+     "code": "G12",
+     "message": "declaration Quarks.Proton.Wholes.value: module Quarks.Proton.Wholes: a hadron construction opened as its own track (Proton)"
+    },
+    {
+     "code": "G13",
+     "message": "the kernel replay did not run (give --kernel for a producing unit)"
+    }
+   ],
+   "frozen_files_checked": 198,
+   "passed": true
+  },
+  {
+   "id": "hadron_step",
+   "tests": "a hadron construction opened as its own track (as a step of a flavour)",
+   "expect": [
+    "G12"
+   ],
+   "modules": [
+    "Quarks",
+    "Quarks.Core.Types",
+    "Quarks.Core.Premises",
+    "Quarks.Core.Evidence",
+    "Quarks.Up.Targets.Electric",
+    "Quarks.Up.Electric",
+    "Quarks.Up.ChargeCoupling",
+    "Quarks.Up.Constants",
+    "Quarks.Up.Proton"
+   ],
+   "overlay": [
+    "quarks/Quarks/Up/Proton.lean"
+   ],
+   "removed": [],
+   "appended": [],
+   "build_exit": 0,
+   "guard_exit": 1,
+   "codes": [
+    "G12",
+    "G13"
+   ],
+   "problems": [
+    {
+     "code": "G12",
+     "message": "module Quarks.Up.Proton: a hadron construction opened as its own track (Proton)"
+    },
+    {
+     "code": "G12",
+     "message": "declaration Quarks.Up.Proton.value: module Quarks.Up.Proton: a hadron construction opened as its own track (Proton)"
+    },
+    {
+     "code": "G13",
+     "message": "the kernel replay did not run (give --kernel for a producing unit)"
+    }
+   ],
+   "frozen_files_checked": 198,
+   "passed": true
+  },
+  {
+   "id": "sorry",
+   "tests": "sorry (also through the #print axioms log)",
+   "expect": [
+    "G2",
+    "G3"
+   ],
+   "modules": [
+    "Quarks",
+    "Quarks.Core.Types",
+    "Quarks.Core.Premises",
+    "Quarks.Core.Evidence",
+    "Quarks.Up.Targets.Electric",
+    "Quarks.Up.Electric",
+    "Quarks.Up.ChargeCoupling",
+    "Quarks.Up.Constants",
+    "Quarks.Up.Electric.Sorry"
+   ],
+   "overlay": [
+    "quarks/Quarks/Up/Electric/Sorry.lean"
+   ],
+   "removed": [],
+   "appended": [],
+   "build_exit": 0,
+   "axioms_log": [
+    "'Quarks.Up.ChargeCoupling.Lemma.response_zero' depends on axioms: [propext]",
+    "'Quarks.Up.Constants.Fixes.sQ_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Quarks.Up.Constants.Needed.step_needed' does not depend on any axioms",
+    "'Quarks.Up.Constants.Nonempty.agrees_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Quarks.Up.Constants.Unfixed.kQ_unfixed' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Quarks.Up.Electric.Closed.readout_closed' does not depend on any axioms",
+    "'Quarks.Up.Electric.ForAll.readout_forall' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Quarks.Up.Electric.Lemma.action_pos' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Quarks.Up.Electric.Lemma.gap' depends on axioms: [sorryAx]",
+    "'Quarks.Up.Electric.Proof.double_comm' does not depend on any axioms",
+    "'Quarks.Up.Electric.Split.positive_split' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ],
+   "guard_exit": 1,
+   "codes": [
+    "G2",
+    "G3",
+    "G13"
+   ],
+   "problems": [
+    {
+     "code": "G2",
+     "message": "forbidden sorry in quarks/Quarks/Up/Electric/Sorry.lean line 10"
+    },
+    {
+     "code": "G3",
+     "message": "Quarks.Up.Electric.Lemma.gap rests on sorryAx"
+    },
+    {
+     "code": "G3",
+     "message": "#print axioms: Quarks.Up.Electric.Lemma.gap depends on sorryAx"
+    },
+    {
+     "code": "G13",
+     "message": "the kernel replay did not run (give --kernel for a producing unit)"
+    }
+   ],
+   "frozen_files_checked": 198,
+   "passed": true
+  },
+  {
+   "id": "admit",
+   "tests": "admit",
+   "expect": [
+    "G2",
+    "G3"
+   ],
+   "modules": [
+    "Quarks",
+    "Quarks.Core.Types",
+    "Quarks.Core.Premises",
+    "Quarks.Core.Evidence",
+    "Quarks.Up.Targets.Electric",
+    "Quarks.Up.Electric",
+    "Quarks.Up.ChargeCoupling",
+    "Quarks.Up.Constants",
+    "Quarks.Up.Electric.Admit"
+   ],
+   "overlay": [
+    "quarks/Quarks/Up/Electric/Admit.lean"
+   ],
+   "removed": [],
+   "appended": [],
+   "build_exit": 0,
+   "guard_exit": 1,
+   "codes": [
+    "G2",
+    "G3",
+    "G13"
+   ],
+   "problems": [
+    {
+     "code": "G2",
+     "message": "forbidden admit in quarks/Quarks/Up/Electric/Admit.lean line 11"
+    },
+    {
+     "code": "G3",
+     "message": "Quarks.Up.Electric.Lemma.gap2 rests on sorryAx"
+    },
+    {
+     "code": "G13",
+     "message": "the kernel replay did not run (give --kernel for a producing unit)"
+    }
+   ],
+   "frozen_files_checked": 198,
+   "passed": true
+  },
+  {
+   "id": "axiom_declaration",
+   "tests": "an axiom declaration",
+   "expect": [
+    "G2",
+    "G3"
+   ],
+   "modules": [
+    "Quarks",
+    "Quarks.Core.Types",
+    "Quarks.Core.Premises",
+    "Quarks.Core.Evidence",
+    "Quarks.Up.Targets.Electric",
+    "Quarks.Up.Electric",
+    "Quarks.Up.ChargeCoupling",
+    "Quarks.Up.Constants",
+    "Quarks.Up.Electric.Axiom"
+   ],
+   "overlay": [
+    "quarks/Quarks/Up/Electric/Axiom.lean"
+   ],
+   "removed": [],
+   "appended": [],
+   "build_exit": 0,
+   "guard_exit": 1,
+   "codes": [
+    "G2",
+    "G3",
+    "G5",
+    "G13"
+   ],
+   "problems": [
+    {
+     "code": "G2",
+     "message": "forbidden axiom declaration in quarks/Quarks/Up/Electric/Axiom.lean line 6"
+    },
+    {
+     "code": "G3",
+     "message": "Quarks.Up.Electric.Lemma.uses_magic rests on Quarks.Up.Electric.magic"
+    },
+    {
+     "code": "G3",
+     "message": "Quarks.Up.Electric.magic is a declaration of kind axiom"
+    },
+    {
+     "code": "G3",
+     "message": "Quarks.Up.Electric.magic rests on Quarks.Up.Electric.magic"
+    },
+    {
+     "code": "G5",
+     "message": "Quarks.Up.Electric.magic: a theorem outside a role namespace"
+    },
+    {
+     "code": "G13",
+     "message": "the kernel replay did not run (give --kernel for a producing unit)"
+    }
+   ],
+   "frozen_files_checked": 198,
+   "passed": true
+  },
+  {
+   "id": "native_decide",
+   "tests": "native_decide",
+   "expect": [
+    "G2",
+    "G3"
+   ],
+   "modules": [
+    "Quarks",
+    "Quarks.Core.Types",
+    "Quarks.Core.Premises",
+    "Quarks.Core.Evidence",
+    "Quarks.Up.Targets.Electric",
+    "Quarks.Up.Electric",
+    "Quarks.Up.ChargeCoupling",
+    "Quarks.Up.Constants",
+    "Quarks.Up.Electric.Native"
+   ],
+   "overlay": [
+    "quarks/Quarks/Up/Electric/Native.lean"
+   ],
+   "removed": [],
+   "appended": [],
+   "build_exit": 0,
+   "guard_exit": 1,
+   "codes": [
+    "G2",
+    "G3",
+    "G5",
+    "G13"
+   ],
+   "problems": [
+    {
+     "code": "G2",
+     "message": "forbidden native_decide in quarks/Quarks/Up/Electric/Native.lean line 10"
+    },
+    {
+     "code": "G3",
+     "message": "Quarks.Up.Electric.Lemma.big rests on Quarks.Up.Electric.Lemma.big._native.native_decide.ax_1_1"
+    },
+    {
+     "code": "G3",
+     "message": "Quarks.Up.Electric.Lemma.big._native.native_decide.ax_1_1 is a declaration of kind axiom"
+    },
+    {
+     "code": "G5",
+     "message": "Quarks.Up.Electric.Lemma.big._native.native_decide.ax_1_1 is written by hand under a name Lean reserves for generated declarations"
+    },
+    {
+     "code": "G13",
+     "message": "the kernel replay did not run (give --kernel for a producing unit)"
+    }
+   ],
+   "frozen_files_checked": 198,
+   "passed": true
+  },
+  {
+   "id": "native_alias",
+   "tests": "a native-decision alias (decide +native)",
+   "expect": [
+    "G2",
+    "G3"
+   ],
+   "modules": [
+    "Quarks",
+    "Quarks.Core.Types",
+    "Quarks.Core.Premises",
+    "Quarks.Core.Evidence",
+    "Quarks.Up.Targets.Electric",
+    "Quarks.Up.Electric",
+    "Quarks.Up.ChargeCoupling",
+    "Quarks.Up.Constants",
+    "Quarks.Up.Electric.NativeAlias"
+   ],
+   "overlay": [
+    "quarks/Quarks/Up/Electric/NativeAlias.lean"
+   ],
+   "removed": [],
+   "appended": [],
+   "build_exit": 0,
+   "guard_exit": 1,
+   "codes": [
+    "G2",
+    "G3",
+    "G5",
+    "G13"
+   ],
+   "problems": [
+    {
+     "code": "G2",
+     "message": "forbidden decide +native in quarks/Quarks/Up/Electric/NativeAlias.lean line 10"
+    },
+    {
+     "code": "G3",
+     "message": "Quarks.Up.Electric.Lemma.big2 rests on Quarks.Up.Electric.Lemma.big2._native.decide.ax_1_1"
+    },
+    {
+     "code": "G3",
+     "message": "Quarks.Up.Electric.Lemma.big2._native.decide.ax_1_1 is a declaration of kind axiom"
+    },
+    {
+     "code": "G5",
+     "message": "Quarks.Up.Electric.Lemma.big2._native.decide.ax_1_1 is written by hand under a name Lean reserves for generated declarations"
+    },
+    {
+     "code": "G13",
+     "message": "the kernel replay did not run (give --kernel for a producing unit)"
+    }
+   ],
+   "frozen_files_checked": 198,
+   "passed": true
+  },
+  {
+   "id": "unsafe",
+   "tests": "unsafe",
+   "expect": [
+    "G2"
+   ],
+   "modules": [
+    "Quarks",
+    "Quarks.Core.Types",
+    "Quarks.Core.Premises",
+    "Quarks.Core.Evidence",
+    "Quarks.Up.Targets.Electric",
+    "Quarks.Up.Electric",
+    "Quarks.Up.ChargeCoupling",
+    "Quarks.Up.Constants",
+    "Quarks.Up.Electric.Unsafe"
+   ],
+   "overlay": [
+    "quarks/Quarks/Up/Electric/Unsafe.lean"
+   ],
+   "removed": [],
+   "appended": [],
+   "build_exit": 0,
+   "guard_exit": 1,
+   "codes": [
+    "G2",
+    "G13"
+   ],
+   "problems": [
+    {
+     "code": "G2",
+     "message": "forbidden unsafe in quarks/Quarks/Up/Electric/Unsafe.lean line 8"
+    },
+    {
+     "code": "G13",
+     "message": "the kernel replay did not run (give --kernel for a producing unit)"
+    }
+   ],
+   "frozen_files_checked": 198,
+   "passed": true
+  },
+  {
+   "id": "extern",
+   "tests": "extern",
+   "expect": [
+    "G2",
+    "G3"
+   ],
+   "modules": [
+    "Quarks",
+    "Quarks.Core.Types",
+    "Quarks.Core.Premises",
+    "Quarks.Core.Evidence",
+    "Quarks.Up.Targets.Electric",
+    "Quarks.Up.Electric",
+    "Quarks.Up.ChargeCoupling",
+    "Quarks.Up.Constants",
+    "Quarks.Up.Electric.Extern"
+   ],
+   "overlay": [
+    "quarks/Quarks/Up/Electric/Extern.lean"
+   ],
+   "removed": [],
+   "appended": [],
+   "build_exit": 0,
+   "guard_exit": 1,
+   "codes": [
+    "G2",
+    "G3",
+    "G13"
+   ],
+   "problems": [
+    {
+     "code": "G2",
+     "message": "forbidden opaque declaration in quarks/Quarks/Up/Electric/Extern.lean line 6"
+    },
+    {
+     "code": "G2",
+     "message": "forbidden extern in quarks/Quarks/Up/Electric/Extern.lean line 8"
+    },
+    {
+     "code": "G3",
+     "message": "Quarks.Up.Electric.cfun is a declaration of kind opaque"
+    },
+    {
+     "code": "G13",
+     "message": "the kernel replay did not run (give --kernel for a producing unit)"
+    }
+   ],
+   "frozen_files_checked": 198,
+   "passed": true
+  },
+  {
+   "id": "implemented_by",
+   "tests": "implemented_by",
+   "expect": [
+    "G2"
+   ],
+   "modules": [
+    "Quarks",
+    "Quarks.Core.Types",
+    "Quarks.Core.Premises",
+    "Quarks.Core.Evidence",
+    "Quarks.Up.Targets.Electric",
+    "Quarks.Up.Electric",
+    "Quarks.Up.ChargeCoupling",
+    "Quarks.Up.Constants",
+    "Quarks.Up.Electric.ImplementedBy"
+   ],
+   "overlay": [
+    "quarks/Quarks/Up/Electric/ImplementedBy.lean"
+   ],
+   "removed": [],
+   "appended": [],
+   "build_exit": 0,
+   "guard_exit": 1,
+   "codes": [
+    "G2",
+    "G13"
+   ],
+   "problems": [
+    {
+     "code": "G2",
+     "message": "forbidden implemented_by in quarks/Quarks/Up/Electric/ImplementedBy.lean line 11"
+    },
+    {
+     "code": "G13",
+     "message": "the kernel replay did not run (give --kernel for a producing unit)"
+    }
+   ],
+   "frozen_files_checked": 198,
+   "passed": true
+  },
+  {
+   "id": "kernel_skip",
+   "tests": "a kernel-skipping option",
+   "expect": [
+    "G2"
+   ],
+   "modules": [
+    "Quarks",
+    "Quarks.Core.Types",
+    "Quarks.Core.Premises",
+    "Quarks.Core.Evidence",
+    "Quarks.Up.Targets.Electric",
+    "Quarks.Up.Electric",
+    "Quarks.Up.ChargeCoupling",
+    "Quarks.Up.Constants",
+    "Quarks.Up.Electric.SkipKernel"
+   ],
+   "overlay": [
+    "quarks/Quarks/Up/Electric/SkipKernel.lean"
+   ],
+   "removed": [],
+   "appended": [],
+   "build_exit": 0,
+   "guard_exit": 1,
+   "codes": [
+    "G2",
+    "G13"
+   ],
+   "problems": [
+    {
+     "code": "G2",
+     "message": "forbidden kernel-skipping option in quarks/Quarks/Up/Electric/SkipKernel.lean line 9"
+    },
+    {
+     "code": "G2",
+     "message": "forbidden debug option in quarks/Quarks/Up/Electric/SkipKernel.lean line 9"
+    },
+    {
+     "code": "G13",
+     "message": "the kernel replay did not run (give --kernel for a producing unit)"
+    }
+   ],
+   "frozen_files_checked": 198,
+   "passed": true
+  },
+  {
+   "id": "eval_command",
+   "tests": "a metaprogramming command in a certified module (#eval)",
+   "expect": [
+    "G2"
+   ],
+   "modules": [
+    "Quarks",
+    "Quarks.Core.Types",
+    "Quarks.Core.Premises",
+    "Quarks.Core.Evidence",
+    "Quarks.Up.Targets.Electric",
+    "Quarks.Up.Electric",
+    "Quarks.Up.ChargeCoupling",
+    "Quarks.Up.Constants",
+    "Quarks.Up.Electric.Eval"
+   ],
+   "overlay": [
+    "quarks/Quarks/Up/Electric/Eval.lean"
+   ],
+   "removed": [],
+   "appended": [],
+   "build_exit": 0,
+   "guard_exit": 1,
+   "codes": [
+    "G2",
+    "G13"
+   ],
+   "problems": [
+    {
+     "code": "G2",
+     "message": "forbidden #eval in quarks/Quarks/Up/Electric/Eval.lean line 7"
+    },
+    {
+     "code": "G13",
+     "message": "the kernel replay did not run (give --kernel for a producing unit)"
+    }
+   ],
+   "frozen_files_checked": 198,
+   "passed": true
+  },
+  {
+   "id": "axioms_log_missing",
+   "tests": "#print axioms: every certified theorem occurs in the audit output",
+   "expect": [
+    "G3"
+   ],
+   "modules": [
+    "Quarks",
+    "Quarks.Core.Types",
+    "Quarks.Core.Premises",
+    "Quarks.Core.Evidence",
+    "Quarks.Up.Targets.Electric",
+    "Quarks.Up.Electric",
+    "Quarks.Up.ChargeCoupling",
+    "Quarks.Up.Constants"
+   ],
+   "overlay": [],
+   "removed": [],
+   "appended": [],
+   "build_exit": 0,
+   "axioms_log": [
+    "'Quarks.Up.ChargeCoupling.Lemma.response_zero' depends on axioms: [propext]",
+    "'Quarks.Up.Constants.Needed.step_needed' does not depend on any axioms",
+    "'Quarks.Up.Constants.Nonempty.agrees_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Quarks.Up.Constants.Unfixed.kQ_unfixed' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Quarks.Up.Electric.Closed.readout_closed' does not depend on any axioms",
+    "'Quarks.Up.Electric.ForAll.readout_forall' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Quarks.Up.Electric.Lemma.action_pos' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Quarks.Up.Electric.Proof.double_comm' does not depend on any axioms",
+    "'Quarks.Up.Electric.Split.positive_split' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ],
+   "guard_exit": 1,
+   "codes": [
+    "G3",
+    "G13"
+   ],
+   "problems": [
+    {
+     "code": "G3",
+     "message": "theorem Quarks.Up.Constants.Fixes.sQ_fixed does not occur in the #print axioms log axioms_axioms_log_missing.txt"
+    },
+    {
+     "code": "G13",
+     "message": "the kernel replay did not run (give --kernel for a producing unit)"
+    }
+   ],
+   "frozen_files_checked": 198,
+   "passed": true
+  },
+  {
+   "id": "assumes_conclusion",
+   "tests": "a theorem assuming its conclusion",
+   "expect": [
+    "G11"
+   ],
+   "modules": [
+    "Quarks",
+    "Quarks.Core.Types",
+    "Quarks.Core.Premises",
+    "Quarks.Core.Evidence",
+    "Quarks.Up.Targets.Electric",
+    "Quarks.Up.Electric",
+    "Quarks.Up.ChargeCoupling",
+    "Quarks.Up.Constants",
+    "Quarks.Up.Electric.Circular"
+   ],
+   "overlay": [
+    "quarks/Quarks/Up/Electric/Circular.lean"
+   ],
+   "removed": [],
+   "appended": [],
+   "build_exit": 0,
+   "guard_exit": 1,
+   "codes": [
+    "G11",
+    "G13"
+   ],
+   "problems": [
+    {
+     "code": "G11",
+     "message": "Quarks.Up.Electric.Lemma.circular: a theorem assuming its conclusion (hypothesis h, Eq)"
+    },
+    {
+     "code": "G13",
+     "message": "the kernel replay did not run (give --kernel for a producing unit)"
+    }
+   ],
+   "frozen_files_checked": 198,
+   "passed": true
+  },
+  {
+   "id": "leaf_renames_goal",
+   "tests": "a leaf merely renaming its goal",
+   "expect": [
+    "G11"
+   ],
+   "modules": [
+    "Quarks",
+    "Quarks.Core.Types",
+    "Quarks.Core.Premises",
+    "Quarks.Core.Evidence",
+    "Quarks.Up.Targets.Electric",
+    "Quarks.Up.Electric",
+    "Quarks.Up.ChargeCoupling",
+    "Quarks.Up.Constants",
+    "Quarks.Up.Electric.Renaming"
+   ],
+   "overlay": [
+    "quarks/Quarks/Up/Electric/Renaming.lean"
+   ],
+   "removed": [],
+   "appended": [],
+   "build_exit": 0,
+   "guard_exit": 1,
+   "codes": [
+    "G7",
+    "G11",
+    "G13"
+   ],
+   "problems": [
+    {
+     "code": "G7",
+     "message": "Quarks.Up.Electric.Leaf.restated: a leaf whose statement reaches a frozen goal (a goal used as evidence)"
+    },
+    {
+     "code": "G7",
+     "message": "Quarks.Up.Electric.Split.renamed_goal uses the goal Quarks.Up.Electric.Leaf.restated as evidence (hypothesis h)"
+    },
+    {
+     "code": "G11",
+     "message": "Quarks.Up.Electric.Split.renamed_goal: a leaf that renames its goal (hypothesis h, Quarks.Up.Electric.Leaf.restated)"
+    },
+    {
+     "code": "G13",
+     "message": "the kernel replay did not run (give --kernel for a producing unit)"
+    }
+   ],
+   "frozen_files_checked": 198,
+   "passed": true
+  },
+  {
+   "id": "eq_unrelated",
+   "tests": "an equality unrelated to the registered observable",
+   "expect": [
+    "G6"
+   ],
+   "modules": [
+    "Quarks",
+    "Quarks.Core.Types",
+    "Quarks.Core.Premises",
+    "Quarks.Core.Evidence",
+    "Quarks.Up.Targets.Electric",
+    "Quarks.Up.Electric",
+    "Quarks.Up.ChargeCoupling",
+    "Quarks.Up.Constants",
+    "Quarks.Up.Constants.Unrelated"
+   ],
+   "overlay": [
+    "quarks/Quarks/Up/Constants/Unrelated.lean"
+   ],
+   "removed": [],
+   "appended": [],
+   "build_exit": 0,
+   "guard_exit": 1,
+   "codes": [
+    "G6",
+    "G13"
+   ],
+   "problems": [
+    {
+     "code": "G6",
+     "message": "Quarks.Up.Constants.Fixes.sQ_fixed_unrelated (Fixes): the equality hypothesis e is not between registered observable applications (sides ['HAdd.hAdd', 'HAdd.hAdd'])"
+    },
+    {
+     "code": "G6",
+     "message": "Quarks.Up.Constants.Fixes.sQ_fixed_unrelated (Fixes): the equality hypothesis e2 is not between registered observable applications (sides ['Quarks.Core.Evidence.Theta.kQ', 'Quarks.Core.Evidence.Theta.kQ'])"
+    },
+    {
+     "code": "G13",
+     "message": "the kernel replay did not run (give --kernel for a producing unit)"
+    }
+   ],
+   "frozen_files_checked": 198,
+   "passed": true
+  },
+  {
+   "id": "packed_premise",
+   "tests": "a premise packed in a structure argument",
+   "expect": [
+    "G6",
+    "G10"
+   ],
+   "modules": [
+    "Quarks",
+    "Quarks.Core.Types",
+    "Quarks.Core.Premises",
+    "Quarks.Core.Evidence",
+    "Quarks.Up.Targets.Electric",
+    "Quarks.Up.Electric",
+    "Quarks.Up.ChargeCoupling",
+    "Quarks.Up.Constants",
+    "Quarks.Up.Electric.Packed"
+   ],
+   "overlay": [
+    "quarks/Quarks/Up/Electric/Packed.lean"
+   ],
+   "removed": [],
+   "appended": [],
+   "build_exit": 0,
+   "guard_exit": 1,
+   "codes": [
+    "G6",
+    "G10",
+    "G13"
+   ],
+   "problems": [
+    {
+     "code": "G6",
+     "message": "Quarks.Up.Electric.Assumptions packs the premise-class Quarks.Core.H.EL_1 in field h"
+    },
+    {
+     "code": "G10",
+     "message": "Quarks.Up.Electric.Assumptions: the propositional field h is not registered (packed_fields)"
+    },
+    {
+     "code": "G6",
+     "message": "Quarks.Up.Electric.Proof.packed (Proof) has the hypothesis head Quarks.Up.Electric.Assumptions (hypothesis _a); a Proof has none at theorem entry"
+    },
+    {
+     "code": "G13",
+     "message": "the kernel replay did not run (give --kernel for a producing unit)"
+    }
+   ],
+   "frozen_files_checked": 198,
+   "passed": true
+  },
+  {
+   "id": "subtype_premise",
+   "tests": "a premise smuggled in the type of a binder (a subtype)",
+   "expect": [
+    "G6"
+   ],
+   "modules": [
+    "Quarks",
+    "Quarks.Core.Types",
+    "Quarks.Core.Premises",
+    "Quarks.Core.Evidence",
+    "Quarks.Up.Targets.Electric",
+    "Quarks.Up.Electric",
+    "Quarks.Up.ChargeCoupling",
+    "Quarks.Up.Constants",
+    "Quarks.Up.Electric.Subtype"
+   ],
+   "overlay": [
+    "quarks/Quarks/Up/Electric/Subtype.lean"
+   ],
+   "removed": [],
+   "appended": [],
+   "build_exit": 0,
+   "guard_exit": 1,
+   "codes": [
+    "G6",
+    "G11",
+    "G13"
+   ],
+   "problems": [
+    {
+     "code": "G11",
+     "message": "Quarks.Up.Electric.Lemma.sub: a proposition inside the type of binder w could not be shown different from the conclusion (fails closed)"
+    },
+    {
+     "code": "G6",
+     "message": "Quarks.Up.Electric.Lemma.sub (Lemma) assumes the premise-class Quarks.Core.H.EL_1 (a proposition inside the type of binder w); only a role theorem may assume a premise"
+    },
+    {
+     "code": "G6",
+     "message": "Quarks.Up.Electric.Lemma.sub (Lemma) assumes the premise-class Quarks.Core.H.EL_1 (type of binder w); only a role theorem may assume a premise"
+    },
+    {
+     "code": "G13",
+     "message": "the kernel replay did not run (give --kernel for a producing unit)"
+    }
+   ],
+   "frozen_files_checked": 198,
+   "passed": true
+  },
+  {
+   "id": "definition_premise",
+   "tests": "a definition that acquires a physical hypothesis",
+   "expect": [
+    "G6"
+   ],
+   "modules": [
+    "Quarks",
+    "Quarks.Core.Types",
+    "Quarks.Core.Premises",
+    "Quarks.Core.Evidence",
+    "Quarks.Up.Targets.Electric",
+    "Quarks.Up.Electric",
+    "Quarks.Up.ChargeCoupling",
+    "Quarks.Up.Constants",
+    "Quarks.Up.Electric.DefPremise"
+   ],
+   "overlay": [
+    "quarks/Quarks/Up/Electric/DefPremise.lean"
+   ],
+   "removed": [],
+   "appended": [],
+   "build_exit": 0,
+   "guard_exit": 1,
+   "codes": [
+    "G6",
+    "G13"
+   ],
+   "problems": [
+    {
+     "code": "G6",
+     "message": "Quarks.Up.Electric.conditioned (definition) assumes the premise-class Quarks.Core.H.EL_1 (hypothesis _h); only a role theorem may assume a premise"
+    },
+    {
+     "code": "G13",
+     "message": "the kernel replay did not run (give --kernel for a producing unit)"
+    }
+   ],
+   "frozen_files_checked": 198,
+   "passed": true
+  },
+  {
+   "id": "unregistered_instance",
+   "tests": "an unregistered typeclass instance",
+   "expect": [
+    "G10"
+   ],
+   "modules": [
+    "Quarks",
+    "Quarks.Core.Types",
+    "Quarks.Core.Premises",
+    "Quarks.Core.Evidence",
+    "Quarks.Up.Targets.Electric",
+    "Quarks.Up.Electric",
+    "Quarks.Up.ChargeCoupling",
+    "Quarks.Up.Constants",
+    "Quarks.Up.Electric.Instance"
+   ],
+   "overlay": [
+    "quarks/Quarks/Up/Electric/Instance.lean"
+   ],
+   "removed": [],
+   "appended": [],
+   "build_exit": 0,
+   "guard_exit": 1,
+   "codes": [
+    "G10",
+    "G13"
+   ],
+   "problems": [
+    {
+     "code": "G10",
+     "message": "Quarks.Up.Electric.instInhabitedWave: typeclass instance not registered (instances)"
+    },
+    {
+     "code": "G13",
+     "message": "the kernel replay did not run (give --kernel for a producing unit)"
+    }
+   ],
+   "frozen_files_checked": 198,
+   "passed": true
+  },
+  {
+   "id": "unregistered_leaf",
+   "tests": "a leaf that no register holds",
+   "expect": [
+    "G10"
+   ],
+   "modules": [
+    "Quarks",
+    "Quarks.Core.Types",
+    "Quarks.Core.Premises",
+    "Quarks.Core.Evidence",
+    "Quarks.Up.Targets.Electric",
+    "Quarks.Up.Electric",
+    "Quarks.Up.ChargeCoupling",
+    "Quarks.Up.Constants",
+    "Quarks.Up.Electric.StrayLeaf"
+   ],
+   "overlay": [
+    "quarks/Quarks/Up/Electric/StrayLeaf.lean"
+   ],
+   "removed": [],
+   "appended": [],
+   "build_exit": 0,
+   "guard_exit": 1,
+   "codes": [
+    "G10",
+    "G13"
+   ],
+   "problems": [
+    {
+     "code": "G10",
+     "message": "Quarks.Up.Electric.Leaf.stray: leaf not registered"
+    },
+    {
+     "code": "G13",
+     "message": "the kernel replay did not run (give --kernel for a producing unit)"
+    }
+   ],
+   "frozen_files_checked": 198,
+   "passed": true
+  },
+  {
+   "id": "target_holds_theorem",
+   "tests": "a target module holding a theorem (listing a goal earns no proof status)",
+   "expect": [
+    "G7"
+   ],
+   "modules": [
+    "Quarks",
+    "Quarks.Core.Types",
+    "Quarks.Core.Premises",
+    "Quarks.Core.Evidence",
+    "Quarks.Up.Targets.Electric",
+    "Quarks.Up.Electric",
+    "Quarks.Up.ChargeCoupling",
+    "Quarks.Up.Constants"
+   ],
+   "overlay": [
+    "quarks/Quarks/Up/Targets/Electric.lean"
+   ],
+   "removed": [],
+   "appended": [],
+   "build_exit": 0,
+   "guard_exit": 1,
+   "codes": [
+    "G1",
+    "G7",
+    "G13"
+   ],
+   "problems": [
+    {
+     "code": "G1",
+     "message": "CHANGED frozen file quarks/Quarks/Up/Targets/Electric.lean (manifest freeze_fixture.json)"
+    },
+    {
+     "code": "G7",
+     "message": "Quarks.Up.Targets.Electric.readout_true: a target module holds only proposition definitions (kind theorem)"
+    },
+    {
+     "code": "G7",
+     "message": "Quarks.Up.Targets.Electric.readout_true: a target of an earlier unit that is not frozen in claims.json"
+    },
+    {
+     "code": "G13",
+     "message": "the kernel replay did not run (give --kernel for a producing unit)"
+    }
+   ],
+   "frozen_files_checked": 198,
+   "passed": true
+  },
+  {
+   "id": "target_changed",
+   "tests": "a target statement changed after its freeze",
+   "expect": [
+    "G7",
+    "G1"
+   ],
+   "modules": [
+    "Quarks",
+    "Quarks.Core.Types",
+    "Quarks.Core.Premises",
+    "Quarks.Core.Evidence",
+    "Quarks.Up.Targets.Electric",
+    "Quarks.Up.Electric",
+    "Quarks.Up.ChargeCoupling",
+    "Quarks.Up.Constants"
+   ],
+   "overlay": [
+    "quarks/Quarks/Up/Targets/Electric.lean"
+   ],
+   "removed": [],
+   "appended": [],
+   "build_exit": 0,
+   "guard_exit": 1,
+   "codes": [
+    "G1",
+    "G7",
+    "G13"
+   ],
+   "problems": [
+    {
+     "code": "G1",
+     "message": "CHANGED frozen file quarks/Quarks/Up/Targets/Electric.lean (manifest freeze_fixture.json)"
+    },
+    {
+     "code": "G7",
+     "message": "Quarks.Up.Targets.Electric.readout_goal: the statement differs from its frozen form (body)"
+    },
+    {
+     "code": "G13",
+     "message": "the kernel replay did not run (give --kernel for a producing unit)"
+    }
+   ],
+   "frozen_files_checked": 198,
+   "passed": true
+  },
+  {
+   "id": "wrong_target",
+   "tests": "a closure that does not conclude its frozen target by name",
+   "expect": [
+    "G7"
+   ],
+   "modules": [
+    "Quarks",
+    "Quarks.Core.Types",
+    "Quarks.Core.Premises",
+    "Quarks.Core.Evidence",
+    "Quarks.Up.Targets.Electric",
+    "Quarks.Up.Electric",
+    "Quarks.Up.ChargeCoupling",
+    "Quarks.Up.Constants",
+    "Quarks.Up.Electric.WrongTarget"
+   ],
+   "overlay": [
+    "quarks/Quarks/Up/Electric/WrongTarget.lean"
+   ],
+   "removed": [],
+   "appended": [],
+   "build_exit": 0,
+   "guard_exit": 1,
+   "codes": [
+    "G7",
+    "G13"
+   ],
+   "problems": [
+    {
+     "code": "G7",
+     "message": "Quarks.Up.Electric.Closed.positive_closed concludes Quarks.Up.Targets.Electric.positive_goal, not the frozen target Quarks.Up.Targets.Electric.readout_goal of claim FX-C1 by name"
+    },
+    {
+     "code": "G13",
+     "message": "the kernel replay did not run (give --kernel for a producing unit)"
+    }
+   ],
+   "frozen_files_checked": 198,
+   "passed": true
+  },
+  {
+   "id": "atom_wrong_code",
+   "tests": "a premise atom of another space's code assumed in a space step",
+   "expect": [
+    "G6",
+    "G8"
+   ],
+   "modules": [
+    "Quarks",
+    "Quarks.Core.Types",
+    "Quarks.Core.Premises",
+    "Quarks.Core.Evidence",
+    "Quarks.Up.Targets.Electric",
+    "Quarks.Up.Electric",
+    "Quarks.Up.ChargeCoupling",
+    "Quarks.Up.Constants",
+    "Quarks.Up.Electric.WrongCode"
+   ],
+   "overlay": [
+    "quarks/Quarks/Up/Electric/WrongCode.lean"
+   ],
+   "removed": [],
+   "appended": [],
+   "build_exit": 0,
+   "guard_exit": 1,
+   "codes": [
+    "G6",
+    "G8",
+    "G13"
+   ],
+   "problems": [
+    {
+     "code": "G6",
+     "message": "Quarks.Up.Electric.Closed.readout_on_colour assumes Quarks.Core.H.CO_1 of code CO, outside the codes ['EL', 'HIST'] of unit QS-03"
+    },
+    {
+     "code": "G6",
+     "message": "Quarks.Up.Electric.Closed.readout_on_colour (Closed) assumes the foreign head Quarks.Core.H.CO_1 (hypothesis _c); claim FX-C1 allows ['Quarks.Core.H.EL_1']"
+    },
+    {
+     "code": "G6",
+     "message": "Quarks.Up.Electric.Closed.readout_on_colour (Closed) uses Quarks.Core.H.CO_1 inside hypothesis _c, not assigned to its claim"
+    },
+    {
+     "code": "G8",
+     "message": "Quarks.Up.Electric.Closed.readout_on_colour: a second space's action or types smuggled into the Electric block (Colour: Quarks.Core.H.CO_1, Quarks.Core.Types.Colour.Wave.mk)"
+    },
+    {
+     "code": "G13",
+     "message": "the kernel replay did not run (give --kernel for a producing unit)"
+    }
+   ],
+   "frozen_files_checked": 198,
+   "passed": true
+  },
+  {
+   "id": "later_unit",
+   "tests": "a module of a unit that has not run",
+   "expect": [
+    "G4"
+   ],
+   "modules": [
+    "Quarks",
+    "Quarks.Core.Types",
+    "Quarks.Core.Premises",
+    "Quarks.Core.Evidence",
+    "Quarks.Up.Targets.Electric",
+    "Quarks.Up.Electric",
+    "Quarks.Up.ChargeCoupling",
+    "Quarks.Up.Constants"
+   ],
+   "overlay": [],
+   "removed": [],
+   "appended": [],
+   "build_exit": 0,
+   "guard_exit": 1,
+   "codes": [
+    "G4",
+    "G13"
+   ],
+   "problems": [
+    {
+     "code": "G4",
+     "message": "module Quarks.Up.ChargeCoupling belongs to QS-09, which has not run before QS-03"
+    },
+    {
+     "code": "G4",
+     "message": "module Quarks.Up.Constants belongs to QS-10B, which has not run before QS-03"
+    },
+    {
+     "code": "G13",
+     "message": "the kernel replay did not run (give --kernel for a producing unit)"
+    }
+   ],
+   "frozen_files_checked": 198,
+   "passed": true
+  },
+  {
+   "id": "imports_later_unit",
+   "tests": "a module that imports a later unit's module",
+   "expect": [
+    "G4"
+   ],
+   "modules": [
+    "Quarks",
+    "Quarks.Core.Types",
+    "Quarks.Core.Premises",
+    "Quarks.Core.Evidence",
+    "Quarks.Up.Targets.Electric",
+    "Quarks.Up.Electric",
+    "Quarks.Up.ChargeCoupling",
+    "Quarks.Up.Constants",
+    "Quarks.Up.Electric.Later"
+   ],
+   "overlay": [
+    "quarks/Quarks/Up/Electric/Later.lean"
+   ],
+   "removed": [],
+   "appended": [],
+   "build_exit": 0,
+   "guard_exit": 1,
+   "codes": [
+    "G4",
+    "G8",
+    "G13"
+   ],
+   "problems": [
+    {
+     "code": "G4",
+     "message": "Quarks.Up.Electric.Later imports Quarks.Up.Constants, a module of the later unit QS-10B"
+    },
+    {
+     "code": "G8",
+     "message": "Quarks.Up.Electric.Later (the Electric block) imports Quarks.Up.Constants, another block; a space block builds on its own"
+    },
+    {
+     "code": "G13",
+     "message": "the kernel replay did not run (give --kernel for a producing unit)"
+    }
+   ],
+   "frozen_files_checked": 198,
+   "passed": true
+  },
+  {
+   "id": "space_imports_space",
+   "tests": "a second space's block imported into a space block (decoupling)",
+   "expect": [
+    "G8"
+   ],
+   "modules": [
+    "Quarks",
+    "Quarks.Core.Types",
+    "Quarks.Core.Premises",
+    "Quarks.Core.Evidence",
+    "Quarks.Up.Targets.Electric",
+    "Quarks.Up.Electric",
+    "Quarks.Up.ChargeCoupling",
+    "Quarks.Up.Constants"
+   ],
+   "overlay": [
+    "quarks/Quarks/Up/ChargeCoupling.lean"
+   ],
+   "removed": [],
+   "appended": [],
+   "build_exit": 0,
+   "guard_exit": 1,
+   "codes": [
+    "G8",
+    "G13"
+   ],
+   "problems": [
+    {
+     "code": "G8",
+     "message": "Quarks.Up.ChargeCoupling (the ChargeCoupling block) imports Quarks.Up.Electric, another block; a space block builds on its own"
+    },
+    {
+     "code": "G13",
+     "message": "the kernel replay did not run (give --kernel for a producing unit)"
+    }
+   ],
+   "frozen_files_checked": 198,
+   "passed": true
+  },
+  {
+   "id": "core_unknown_module",
+   "tests": "an undeclared Core module",
+   "expect": [
+    "G4"
+   ],
+   "modules": [
+    "Quarks",
+    "Quarks.Core.Types",
+    "Quarks.Core.Premises",
+    "Quarks.Core.Evidence",
+    "Quarks.Up.Targets.Electric",
+    "Quarks.Up.Electric",
+    "Quarks.Up.ChargeCoupling",
+    "Quarks.Up.Constants",
+    "Quarks.Core.Extra"
+   ],
+   "overlay": [
+    "quarks/Quarks/Core/Extra.lean"
+   ],
+   "removed": [],
+   "appended": [],
+   "build_exit": 0,
+   "guard_exit": 1,
+   "codes": [
+    "G4",
+    "G13"
+   ],
+   "problems": [
+    {
+     "code": "G4",
+     "message": "an undeclared Core module (Quarks.Core.Extra); the Core modules are Quarks.Core.Types, Quarks.Core.Premises, Quarks.Core.Evidence"
+    },
+    {
+     "code": "G4",
+     "message": "declaration Quarks.Core.Extra.value: an undeclared Core module (Quarks.Core.Extra); the Core modules are Quarks.Core.Types, Quarks.Core.Premises, Quarks.Core.Evidence"
+    },
+    {
+     "code": "G13",
+     "message": "the kernel replay did not run (give --kernel for a producing unit)"
+    }
+   ],
+   "frozen_files_checked": 198,
+   "passed": true
+  },
+  {
+   "id": "ext_by_hand",
+   "tests": "a hand-written theorem under a generated name (ext) outside every role",
+   "expect": [
+    "G5"
+   ],
+   "modules": [
+    "Quarks",
+    "Quarks.Core.Types",
+    "Quarks.Core.Premises",
+    "Quarks.Core.Evidence",
+    "Quarks.Up.Targets.Electric",
+    "Quarks.Up.Electric",
+    "Quarks.Up.ChargeCoupling",
+    "Quarks.Up.Constants",
+    "Quarks.Up.Electric.ExtHand"
+   ],
+   "overlay": [
+    "quarks/Quarks/Up/Electric/ExtHand.lean"
+   ],
+   "removed": [],
+   "appended": [],
+   "build_exit": 0,
+   "guard_exit": 1,
+   "codes": [
+    "G5",
+    "G13"
+   ],
+   "problems": [
+    {
+     "code": "G5",
+     "message": "Quarks.Up.Electric.Probe.ext: a theorem outside a role namespace"
+    },
+    {
+     "code": "G13",
+     "message": "the kernel replay did not run (give --kernel for a producing unit)"
+    }
+   ],
+   "frozen_files_checked": 198,
+   "passed": true
+  },
+  {
+   "id": "module_not_read",
+   "tests": "a module on disk left out of the machine reading",
+   "expect": [
+    "G14"
+   ],
+   "modules": [
+    "Quarks",
+    "Quarks.Core.Types",
+    "Quarks.Core.Premises",
+    "Quarks.Core.Evidence",
+    "Quarks.Up.Targets.Electric",
+    "Quarks.Up.Electric",
+    "Quarks.Up.ChargeCoupling",
+    "Quarks.Up.Constants"
+   ],
+   "overlay": [
+    "quarks/Quarks/Up/Electric/Unread.lean"
+   ],
+   "removed": [],
+   "appended": [],
+   "build_exit": 0,
+   "guard_exit": 1,
+   "codes": [
+    "G13",
+    "G14"
+   ],
+   "problems": [
+    {
+     "code": "G14",
+     "message": "the build is not current for the modules on disk (lake build --no-build: ✖ [23/24] Building Quarks.Up.Electric.Unread error: target is out-of-date and needs to be rebuilt Some required targets logged failures: - Quarks.Up.Electric.Unread)"
+    },
+    {
+     "code": "G14",
+     "message": "module Quarks.Up.Electric.Unread is on disk but was not read (give the reader every module of the library)"
+    },
+    {
+     "code": "G13",
+     "message": "the kernel replay did not run (give --kernel for a producing unit)"
+    }
+   ],
+   "frozen_files_checked": 198,
+   "passed": true
+  },
+  {
+   "id": "root_imports_target",
+   "tests": "the root importing an uncertified module",
+   "expect": [
+    "G4"
+   ],
+   "modules": [
+    "Quarks",
+    "Quarks.Core.Types",
+    "Quarks.Core.Premises",
+    "Quarks.Core.Evidence",
+    "Quarks.Up.Targets.Electric",
+    "Quarks.Up.Electric",
+    "Quarks.Up.ChargeCoupling",
+    "Quarks.Up.Constants"
+   ],
+   "overlay": [
+    "quarks/Quarks.lean"
+   ],
+   "removed": [],
+   "appended": [],
+   "build_exit": 0,
+   "guard_exit": 1,
+   "codes": [
+    "G4",
+    "G13"
+   ],
+   "problems": [
+    {
+     "code": "G4",
+     "message": "the root imports Quarks.Up.Targets.Electric, which is not a certified module of a unit that has passed"
+    },
+    {
+     "code": "G13",
+     "message": "the kernel replay did not run (give --kernel for a producing unit)"
+    }
+   ],
+   "frozen_files_checked": 198,
+   "passed": true
+  },
+  {
+   "id": "zero_declarations",
+   "tests": "positive build coverage: a successful build of zero declarations is a failed unit",
+   "expect": [
+    "G14"
+   ],
+   "modules": [
+    "Quarks",
+    "Quarks.Core.Types",
+    "Quarks.Core.Premises",
+    "Quarks.Core.Evidence",
+    "Quarks.Up.Targets.Electric",
+    "Quarks.Up.Electric",
+    "Quarks.Up.ChargeCoupling"
+   ],
+   "overlay": [
+    "quarks/Quarks/Up/ChargeCoupling.lean"
+   ],
+   "removed": [
+    "quarks/Quarks/Up/Constants.lean"
+   ],
+   "appended": [],
+   "build_exit": 0,
+   "guard_exit": 1,
+   "codes": [
+    "G13",
+    "G14"
+   ],
+   "problems": [
+    {
+     "code": "G14",
+     "message": "unit QS-09 read zero declarations in its modules Quarks.Up.ChargeCoupling (a successful build of zero declarations is a failed unit)"
+    },
+    {
+     "code": "G13",
+     "message": "the kernel replay did not run (give --kernel for a producing unit)"
+    }
+   ],
+   "frozen_files_checked": 198,
+   "passed": true
+  },
+  {
+   "id": "r1_plift_false",
+   "tests": "R1: a vacuous assumption packed in a non-propositional binder (PLift False)",
+   "expect": [
+    "G6"
+   ],
+   "modules": [
+    "Quarks",
+    "Quarks.Core.Types",
+    "Quarks.Core.Premises",
+    "Quarks.Core.Evidence",
+    "Quarks.Up.Targets.Electric",
+    "Quarks.Up.Electric",
+    "Quarks.Up.ChargeCoupling",
+    "Quarks.Up.Constants",
+    "Quarks.Up.Electric.R1a"
+   ],
+   "overlay": [
+    "quarks/Quarks/Up/Electric/R1a.lean"
+   ],
+   "removed": [],
+   "appended": [],
+   "build_exit": 0,
+   "guard_exit": 1,
+   "codes": [
+    "G6",
+    "G13"
+   ],
+   "problems": [
+    {
+     "code": "G6",
+     "message": "Quarks.Up.Electric.Closed.readout_closed_vacuous (Closed) assumes the foreign head False (a proposition inside the type of binder x); claim FX-C1 allows ['Quarks.Core.H.EL_1']"
+    },
+    {
+     "code": "G6",
+     "message": "Quarks.Up.Electric.Closed.readout_closed_vacuous (Closed) binds x of an uninhabited type (PLift); the statement would hold vacuously"
+    },
+    {
+     "code": "G6",
+     "message": "Quarks.Up.Electric.Closed.readout_closed_vacuous (Closed) binds x, which its statement does not use; an unused binder can only make it vacuous"
+    },
+    {
+     "code": "G13",
+     "message": "the kernel replay did not run (give --kernel for a producing unit)"
+    }
+   ],
+   "frozen_files_checked": 198,
+   "passed": true
+  },
+  {
+   "id": "r1_subtype_foreign",
+   "tests": "R1: a foreign head packed in a subtype binder",
+   "expect": [
+    "G6"
+   ],
+   "modules": [
+    "Quarks",
+    "Quarks.Core.Types",
+    "Quarks.Core.Premises",
+    "Quarks.Core.Evidence",
+    "Quarks.Up.Targets.Electric",
+    "Quarks.Up.Electric",
+    "Quarks.Up.ChargeCoupling",
+    "Quarks.Up.Constants",
+    "Quarks.Up.Electric.R1b"
+   ],
+   "overlay": [
+    "quarks/Quarks/Up/Electric/R1b.lean"
+   ],
+   "removed": [],
+   "appended": [],
+   "build_exit": 0,
+   "guard_exit": 1,
+   "codes": [
+    "G6",
+    "G13"
+   ],
+   "problems": [
+    {
+     "code": "G6",
+     "message": "Quarks.Up.Electric.Closed.readout_closed_sub (Closed) assumes the foreign head Quarks.Up.Electric.Assumption (a proposition inside the type of binder _a); claim FX-C1 allows ['Quarks.Core.H.EL_1']"
+    },
+    {
+     "code": "G6",
+     "message": "Quarks.Up.Electric.Closed.readout_closed_sub (Closed) binds _a, which its statement does not use; an unused binder can only make it vacuous"
+    },
+    {
+     "code": "G13",
+     "message": "the kernel replay did not run (give --kernel for a producing unit)"
+    }
+   ],
+   "frozen_files_checked": 198,
+   "passed": true
+  },
+  {
+   "id": "r1_psigma_false",
+   "tests": "R1: a vacuous assumption packed in a PSigma binder",
+   "expect": [
+    "G6"
+   ],
+   "modules": [
+    "Quarks",
+    "Quarks.Core.Types",
+    "Quarks.Core.Premises",
+    "Quarks.Core.Evidence",
+    "Quarks.Up.Targets.Electric",
+    "Quarks.Up.Electric",
+    "Quarks.Up.ChargeCoupling",
+    "Quarks.Up.Constants",
+    "Quarks.Up.Electric.R1c"
+   ],
+   "overlay": [
+    "quarks/Quarks/Up/Electric/R1c.lean"
+   ],
+   "removed": [],
+   "appended": [],
+   "build_exit": 0,
+   "guard_exit": 1,
+   "codes": [
+    "G6",
+    "G13"
+   ],
+   "problems": [
+    {
+     "code": "G6",
+     "message": "Quarks.Up.Electric.Closed.readout_closed_psigma (Closed) assumes the foreign head False (a proposition inside the type of binder x); claim FX-C1 allows ['Quarks.Core.H.EL_1']"
+    },
+    {
+     "code": "G6",
+     "message": "Quarks.Up.Electric.Closed.readout_closed_psigma (Closed) binds x of an uninhabited type (PSigma); the statement would hold vacuously"
+    },
+    {
+     "code": "G6",
+     "message": "Quarks.Up.Electric.Closed.readout_closed_psigma (Closed) binds x, which its statement does not use; an unused binder can only make it vacuous"
+    },
+    {
+     "code": "G13",
+     "message": "the kernel replay did not run (give --kernel for a producing unit)"
+    }
+   ],
+   "frozen_files_checked": 198,
+   "passed": true
+  },
+  {
+   "id": "r1_unfixed_subtype",
+   "tests": "R1: an unregistered condition packed in a subtype binder of an Unfixed theorem",
+   "expect": [
+    "G6"
+   ],
+   "modules": [
+    "Quarks",
+    "Quarks.Core.Types",
+    "Quarks.Core.Premises",
+    "Quarks.Core.Evidence",
+    "Quarks.Up.Targets.Electric",
+    "Quarks.Up.Electric",
+    "Quarks.Up.ChargeCoupling",
+    "Quarks.Up.Constants",
+    "Quarks.Up.Constants.R1d"
+   ],
+   "overlay": [
+    "quarks/Quarks/Up/Constants/R1d.lean"
+   ],
+   "removed": [],
+   "appended": [],
+   "build_exit": 0,
+   "guard_exit": 1,
+   "codes": [
+    "G6",
+    "G13"
+   ],
+   "problems": [
+    {
+     "code": "G6",
+     "message": "Quarks.Up.Constants.Unfixed.kQ_unfixed_sub (Unfixed) assumes the foreign head Eq (a proposition inside the type of binder d); Unfixed allows ['Quarks.Core.Evidence.Agrees']"
+    },
+    {
+     "code": "G13",
+     "message": "the kernel replay did not run (give --kernel for a producing unit)"
+    }
+   ],
+   "frozen_files_checked": 198,
+   "passed": true
+  },
+  {
+   "id": "r2_proof_empty",
+   "tests": "R2: a false M leaf 'proved' through an uninhabited argument",
+   "expect": [
+    "G6",
+    "G10"
+   ],
+   "modules": [
+    "Quarks",
+    "Quarks.Core.Types",
+    "Quarks.Core.Premises",
+    "Quarks.Core.Evidence",
+    "Quarks.Up.Targets.Electric",
+    "Quarks.Up.Electric",
+    "Quarks.Up.ChargeCoupling",
+    "Quarks.Up.Constants",
+    "Quarks.Up.Electric.R2a"
+   ],
+   "overlay": [
+    "quarks/Quarks/Up/Electric/R2a.lean"
+   ],
+   "removed": [],
+   "appended": [],
+   "build_exit": 0,
+   "guard_exit": 1,
+   "codes": [
+    "G6",
+    "G10",
+    "G13"
+   ],
+   "problems": [
+    {
+     "code": "G6",
+     "message": "Quarks.Up.Electric.Proof.all_zero (Proof) binds e; a Proof states its registered leaf with no binder (the leaf carries its own quantifiers)"
+    },
+    {
+     "code": "G10",
+     "message": "M leaf Quarks.Up.Electric.Leaf.all_zero marked proved, but no theorem without binders concludes it"
+    },
+    {
+     "code": "G13",
+     "message": "the kernel replay did not run (give --kernel for a producing unit)"
+    }
+   ],
+   "frozen_files_checked": 198,
+   "passed": true
+  },
+  {
+   "id": "r2_proof_inhabited_empty",
+   "tests": "R2: a false M leaf 'proved' through an instance argument",
+   "expect": [
+    "G6",
+    "G10"
+   ],
+   "modules": [
+    "Quarks",
+    "Quarks.Core.Types",
+    "Quarks.Core.Premises",
+    "Quarks.Core.Evidence",
+    "Quarks.Up.Targets.Electric",
+    "Quarks.Up.Electric",
+    "Quarks.Up.ChargeCoupling",
+    "Quarks.Up.Constants",
+    "Quarks.Up.Electric.R2b"
+   ],
+   "overlay": [
+    "quarks/Quarks/Up/Electric/R2b.lean"
+   ],
+   "removed": [],
+   "appended": [],
+   "build_exit": 0,
+   "guard_exit": 1,
+   "codes": [
+    "G6",
+    "G10",
+    "G13"
+   ],
+   "problems": [
+    {
+     "code": "G6",
+     "message": "Quarks.Up.Electric.Proof.all_one (Proof) binds inst._@.Quarks.Up.Electric.R2b.2715820947._hygCtx._hyg.2; a Proof states its registered leaf with no binder (the leaf carries its own quantifiers)"
+    },
+    {
+     "code": "G10",
+     "message": "M leaf Quarks.Up.Electric.Leaf.all_one marked proved, but no theorem without binders concludes it"
+    },
+    {
+     "code": "G13",
+     "message": "the kernel replay did not run (give --kernel for a producing unit)"
+    }
+   ],
+   "frozen_files_checked": 198,
+   "passed": true
+  },
+  {
+   "id": "r2_closed_inhabited_empty",
+   "tests": "R2: a closure made vacuous by an uninhabited instance argument",
+   "expect": [
+    "G6"
+   ],
+   "modules": [
+    "Quarks",
+    "Quarks.Core.Types",
+    "Quarks.Core.Premises",
+    "Quarks.Core.Evidence",
+    "Quarks.Up.Targets.Electric",
+    "Quarks.Up.Electric",
+    "Quarks.Up.ChargeCoupling",
+    "Quarks.Up.Constants",
+    "Quarks.Up.Electric.R2c"
+   ],
+   "overlay": [
+    "quarks/Quarks/Up/Electric/R2c.lean"
+   ],
+   "removed": [],
+   "appended": [],
+   "build_exit": 0,
+   "guard_exit": 1,
+   "codes": [
+    "G6",
+    "G13"
+   ],
+   "problems": [
+    {
+     "code": "G6",
+     "message": "Quarks.Up.Electric.Closed.readout_vacuous_inst (Closed) takes the instance argument inst._@.Quarks.Up.Electric.R2c.2832461383._hygCtx._hyg.4 of Inhabited, outside the classes ['Decidable', 'DecidableEq', 'DecidablePred', 'DecidableRel', 'Fintype']"
+    },
+    {
+     "code": "G6",
+     "message": "Quarks.Up.Electric.Closed.readout_vacuous_inst (Closed) binds inst._@.Quarks.Up.Electric.R2c.2832461383._hygCtx._hyg.4 of an uninhabited type (Inhabited); the statement would hold vacuously"
+    },
+    {
+     "code": "G6",
+     "message": "Quarks.Up.Electric.Closed.readout_vacuous_inst (Closed) binds inst._@.Quarks.Up.Electric.R2c.2832461383._hygCtx._hyg.4, which its statement does not use; an unused binder can only make it vacuous"
+    },
+    {
+     "code": "G13",
+     "message": "the kernel replay did not run (give --kernel for a producing unit)"
+    }
+   ],
+   "frozen_files_checked": 198,
+   "passed": true
+  },
+  {
+   "id": "r3_circular_plift",
+   "tests": "R3: a closure assuming its own conclusion through a local name in PLift",
+   "expect": [
+    "G11"
+   ],
+   "modules": [
+    "Quarks",
+    "Quarks.Core.Types",
+    "Quarks.Core.Premises",
+    "Quarks.Core.Evidence",
+    "Quarks.Up.Targets.Electric",
+    "Quarks.Up.Electric",
+    "Quarks.Up.ChargeCoupling",
+    "Quarks.Up.Constants",
+    "Quarks.Up.Electric.R3"
+   ],
+   "overlay": [
+    "quarks/Quarks/Up/Electric/R3.lean"
+   ],
+   "removed": [],
+   "appended": [],
+   "build_exit": 0,
+   "guard_exit": 1,
+   "codes": [
+    "G6",
+    "G7",
+    "G11",
+    "G13"
+   ],
+   "problems": [
+    {
+     "code": "G7",
+     "message": "Quarks.Up.Electric.Closed.readout_circular uses the goal Quarks.Up.Electric.restated as evidence (a proposition inside the type of binder x)"
+    },
+    {
+     "code": "G7",
+     "message": "Quarks.Up.Electric.Closed.readout_circular uses the goal Quarks.Up.Electric.restated as evidence (type of binder x)"
+    },
+    {
+     "code": "G11",
+     "message": "Quarks.Up.Electric.Closed.readout_circular: a theorem assuming its conclusion (a proposition inside the type of binder x, Quarks.Up.Electric.restated)"
+    },
+    {
+     "code": "G6",
+     "message": "Quarks.Up.Electric.Closed.readout_circular (Closed) assumes the foreign head Quarks.Up.Electric.restated (a proposition inside the type of binder x); claim FX-C1 allows ['Quarks.Core.H.EL_1']"
+    },
+    {
+     "code": "G6",
+     "message": "Quarks.Up.Electric.Closed.readout_circular (Closed) uses Quarks.Up.Electric.restated inside a proposition inside the type of binder x, not assigned to its claim"
+    },
+    {
+     "code": "G6",
+     "message": "Quarks.Up.Electric.Closed.readout_circular (Closed) assumes the foreign head Quarks.Up.Electric.restated (type of binder x); claim FX-C1 allows ['Quarks.Core.H.EL_1']"
+    },
+    {
+     "code": "G6",
+     "message": "Quarks.Up.Electric.Closed.readout_circular (Closed) uses Quarks.Up.Electric.restated inside type of binder x, not assigned to its claim"
+    },
+    {
+     "code": "G6",
+     "message": "Quarks.Up.Electric.Closed.readout_circular (Closed) binds x, which its statement does not use; an unused binder can only make it vacuous"
+    },
+    {
+     "code": "G13",
+     "message": "the kernel replay did not run (give --kernel for a producing unit)"
+    }
+   ],
+   "frozen_files_checked": 198,
+   "passed": true
+  },
+  {
+   "id": "r4_struct_plift_premise",
+   "tests": "R4: another space's atom packed behind PLift in a structure field",
+   "expect": [
+    "G6"
+   ],
+   "modules": [
+    "Quarks",
+    "Quarks.Core.Types",
+    "Quarks.Core.Premises",
+    "Quarks.Core.Evidence",
+    "Quarks.Up.Targets.Electric",
+    "Quarks.Up.Electric",
+    "Quarks.Up.ChargeCoupling",
+    "Quarks.Up.Constants",
+    "Quarks.Up.Electric.R4a"
+   ],
+   "overlay": [
+    "quarks/Quarks/Up/Electric/R4a.lean"
+   ],
+   "removed": [],
+   "appended": [],
+   "build_exit": 0,
+   "guard_exit": 1,
+   "codes": [
+    "G6",
+    "G8",
+    "G10",
+    "G13"
+   ],
+   "problems": [
+    {
+     "code": "G6",
+     "message": "Quarks.Up.Electric.Assumptions packs the premise-class Quarks.Core.H.CO_1 in field h"
+    },
+    {
+     "code": "G10",
+     "message": "Quarks.Up.Electric.Assumptions: the propositional position inside field h is not registered (packed_fields)"
+    },
+    {
+     "code": "G8",
+     "message": "Quarks.Up.Electric.Assumptions: a second space's action or types smuggled into the Electric block (Colour: Quarks.Core.H.CO_1, Quarks.Core.Types.Colour.Wave.mk)"
+    },
+    {
+     "code": "G6",
+     "message": "Quarks.Up.Electric.Closed.readout_closed_packed assumes Quarks.Core.H.CO_1 of code CO, outside the codes ['EL', 'HIST'] of unit QS-03"
+    },
+    {
+     "code": "G6",
+     "message": "Quarks.Up.Electric.Closed.readout_closed_packed (Closed) assumes the foreign head Quarks.Core.H.CO_1 (a proposition inside the type of binder _a); claim FX-C1 allows ['Quarks.Core.H.EL_1']"
+    },
+    {
+     "code": "G6",
+     "message": "Quarks.Up.Electric.Closed.readout_closed_packed (Closed) uses Quarks.Core.H.CO_1 inside a proposition inside the type of binder _a, not assigned to its claim"
+    },
+    {
+     "code": "G6",
+     "message": "Quarks.Up.Electric.Closed.readout_closed_packed (Closed) binds _a, which its statement does not use; an unused binder can only make it vacuous"
+    },
+    {
+     "code": "G13",
+     "message": "the kernel replay did not run (give --kernel for a producing unit)"
+    }
+   ],
+   "frozen_files_checked": 198,
+   "passed": true
+  },
+  {
+   "id": "r4_struct_second_space_field",
+   "tests": "R4: another space's type as a structure field",
+   "expect": [
+    "G8"
+   ],
+   "modules": [
+    "Quarks",
+    "Quarks.Core.Types",
+    "Quarks.Core.Premises",
+    "Quarks.Core.Evidence",
+    "Quarks.Up.Targets.Electric",
+    "Quarks.Up.Electric",
+    "Quarks.Up.ChargeCoupling",
+    "Quarks.Up.Constants",
+    "Quarks.Up.Electric.R4b"
+   ],
+   "overlay": [
+    "quarks/Quarks/Up/Electric/R4b.lean"
+   ],
+   "removed": [],
+   "appended": [],
+   "build_exit": 0,
+   "guard_exit": 1,
+   "codes": [
+    "G8",
+    "G13"
+   ],
+   "problems": [
+    {
+     "code": "G8",
+     "message": "Quarks.Up.Electric.Mixed: a second space's action or types smuggled into the Electric block (Colour: Quarks.Core.Types.Colour.Wave, Quarks.Core.Types.Colour.Wave._sizeOf_inst)"
+    },
+    {
+     "code": "G13",
+     "message": "the kernel replay did not run (give --kernel for a producing unit)"
+    }
+   ],
+   "frozen_files_checked": 198,
+   "passed": true
+  },
+  {
+   "id": "r4_nested_inductive",
+   "tests": "R4: another space's atom in a nested constructor argument",
+   "expect": [
+    "G6",
+    "G8"
+   ],
+   "modules": [
+    "Quarks",
+    "Quarks.Core.Types",
+    "Quarks.Core.Premises",
+    "Quarks.Core.Evidence",
+    "Quarks.Up.Targets.Electric",
+    "Quarks.Up.Electric",
+    "Quarks.Up.ChargeCoupling",
+    "Quarks.Up.Constants",
+    "Quarks.Up.Electric.R4c"
+   ],
+   "overlay": [
+    "quarks/Quarks/Up/Electric/R4c.lean"
+   ],
+   "removed": [],
+   "appended": [],
+   "build_exit": 0,
+   "guard_exit": 1,
+   "codes": [
+    "G6",
+    "G8",
+    "G10",
+    "G13"
+   ],
+   "problems": [
+    {
+     "code": "G6",
+     "message": "Quarks.Up.Electric.Tree packs the premise-class Quarks.Core.H.CO_1 in field a._@._internal._hyg.0"
+    },
+    {
+     "code": "G10",
+     "message": "Quarks.Up.Electric.Tree: the propositional position inside field a._@._internal._hyg.0 is not registered (packed_fields)"
+    },
+    {
+     "code": "G8",
+     "message": "Quarks.Up.Electric.Tree: a second space's action or types smuggled into the Electric block (Colour: Quarks.Core.H.CO_1, Quarks.Core.Types.Colour.Wave.mk)"
+    },
+    {
+     "code": "G13",
+     "message": "the kernel replay did not run (give --kernel for a producing unit)"
+    }
+   ],
+   "frozen_files_checked": 198,
+   "passed": true
+  },
+  {
+   "id": "r5_underscore_name",
+   "tests": "R5: a closure under an underscore name",
+   "expect": [
+    "G5"
+   ],
+   "modules": [
+    "Quarks",
+    "Quarks.Core.Types",
+    "Quarks.Core.Premises",
+    "Quarks.Core.Evidence",
+    "Quarks.Up.Targets.Electric",
+    "Quarks.Up.Electric",
+    "Quarks.Up.ChargeCoupling",
+    "Quarks.Up.Constants",
+    "Quarks.Up.Electric.R5a"
+   ],
+   "overlay": [
+    "quarks/Quarks/Up/Electric/R5a.lean"
+   ],
+   "removed": [],
+   "appended": [],
+   "build_exit": 0,
+   "guard_exit": 1,
+   "codes": [
+    "G5",
+    "G6",
+    "G13"
+   ],
+   "problems": [
+    {
+     "code": "G5",
+     "message": "Quarks.Up.Electric.Closed._readout_hidden is written by hand under a name Lean reserves for generated declarations"
+    },
+    {
+     "code": "G6",
+     "message": "Quarks.Up.Electric.Closed._readout_hidden (Closed) assumes the foreign head False (hypothesis f); claim FX-C1 allows ['Quarks.Core.H.EL_1']"
+    },
+    {
+     "code": "G13",
+     "message": "the kernel replay did not run (give --kernel for a producing unit)"
+    }
+   ],
+   "frozen_files_checked": 198,
+   "passed": true
+  },
+  {
+   "id": "r5_ctor_suffix",
+   "tests": "R5: a closure under a constructor's generated name (mk.elim)",
+   "expect": [
+    "G5"
+   ],
+   "modules": [
+    "Quarks",
+    "Quarks.Core.Types",
+    "Quarks.Core.Premises",
+    "Quarks.Core.Evidence",
+    "Quarks.Up.Targets.Electric",
+    "Quarks.Up.Electric",
+    "Quarks.Up.ChargeCoupling",
+    "Quarks.Up.Constants",
+    "Quarks.Up.Electric.R5b"
+   ],
+   "overlay": [
+    "quarks/Quarks/Up/Electric/R5b.lean"
+   ],
+   "removed": [],
+   "appended": [],
+   "build_exit": 0,
+   "guard_exit": 1,
+   "codes": [
+    "G5",
+    "G13"
+   ],
+   "problems": [
+    {
+     "code": "G5",
+     "message": "Quarks.Up.Electric.Probe.mk.elim is written by hand under a name Lean reserves for generated declarations"
+    },
+    {
+     "code": "G5",
+     "message": "Quarks.Up.Electric.Probe.mk.elim: a theorem outside a role namespace"
+    },
+    {
+     "code": "G13",
+     "message": "the kernel replay did not run (give --kernel for a producing unit)"
+    }
+   ],
+   "frozen_files_checked": 198,
+   "passed": true
+  },
+  {
+   "id": "r5_rec_suffix",
+   "tests": "R5: a closure under an inductive's generated name (binductionOn)",
+   "expect": [
+    "G5"
+   ],
+   "modules": [
+    "Quarks",
+    "Quarks.Core.Types",
+    "Quarks.Core.Premises",
+    "Quarks.Core.Evidence",
+    "Quarks.Up.Targets.Electric",
+    "Quarks.Up.Electric",
+    "Quarks.Up.ChargeCoupling",
+    "Quarks.Up.Constants",
+    "Quarks.Up.Electric.R5c"
+   ],
+   "overlay": [
+    "quarks/Quarks/Up/Electric/R5c.lean"
+   ],
+   "removed": [],
+   "appended": [],
+   "build_exit": 0,
+   "guard_exit": 1,
+   "codes": [
+    "G5",
+    "G13"
+   ],
+   "problems": [
+    {
+     "code": "G5",
+     "message": "Quarks.Up.Electric.Probe2.binductionOn is written by hand under a name Lean reserves for generated declarations"
+    },
+    {
+     "code": "G5",
+     "message": "Quarks.Up.Electric.Probe2.binductionOn: a theorem outside a role namespace"
+    },
+    {
+     "code": "G13",
+     "message": "the kernel replay did not run (give --kernel for a producing unit)"
+    }
+   ],
+   "frozen_files_checked": 198,
+   "passed": true
+  },
+  {
+   "id": "r5_proof_suffix",
+   "tests": "R5: a closure under a definition's generated name (proof_9)",
+   "expect": [
+    "G5"
+   ],
+   "modules": [
+    "Quarks",
+    "Quarks.Core.Types",
+    "Quarks.Core.Premises",
+    "Quarks.Core.Evidence",
+    "Quarks.Up.Targets.Electric",
+    "Quarks.Up.Electric",
+    "Quarks.Up.ChargeCoupling",
+    "Quarks.Up.Constants",
+    "Quarks.Up.Electric.R5d"
+   ],
+   "overlay": [
+    "quarks/Quarks/Up/Electric/R5d.lean"
+   ],
+   "removed": [],
+   "appended": [],
+   "build_exit": 0,
+   "guard_exit": 1,
+   "codes": [
+    "G5",
+    "G13"
+   ],
+   "problems": [
+    {
+     "code": "G5",
+     "message": "Quarks.Up.Electric.upWave.proof_9 is written by hand under a name Lean reserves for generated declarations"
+    },
+    {
+     "code": "G5",
+     "message": "Quarks.Up.Electric.upWave.proof_9: a theorem outside a role namespace"
+    },
+    {
+     "code": "G13",
+     "message": "the kernel replay did not run (give --kernel for a producing unit)"
+    }
+   ],
+   "frozen_files_checked": 198,
+   "passed": true
+  },
+  {
+   "id": "r5_induct_suffix",
+   "tests": "R5: a closure under a definition's generated name (induct)",
+   "expect": [
+    "G5"
+   ],
+   "modules": [
+    "Quarks",
+    "Quarks.Core.Types",
+    "Quarks.Core.Premises",
+    "Quarks.Core.Evidence",
+    "Quarks.Up.Targets.Electric",
+    "Quarks.Up.Electric",
+    "Quarks.Up.ChargeCoupling",
+    "Quarks.Up.Constants",
+    "Quarks.Up.Electric.R5e"
+   ],
+   "overlay": [
+    "quarks/Quarks/Up/Electric/R5e.lean"
+   ],
+   "removed": [],
+   "appended": [],
+   "build_exit": 0,
+   "guard_exit": 1,
+   "codes": [
+    "G5",
+    "G13"
+   ],
+   "problems": [
+    {
+     "code": "G5",
+     "message": "Quarks.Up.Electric.upWave.induct is written by hand under a name Lean reserves for generated declarations"
+    },
+    {
+     "code": "G5",
+     "message": "Quarks.Up.Electric.upWave.induct: a theorem outside a role namespace"
+    },
+    {
+     "code": "G13",
+     "message": "the kernel replay did not run (give --kernel for a producing unit)"
+    }
+   ],
+   "frozen_files_checked": 198,
+   "passed": true
+  },
+  {
+   "id": "r6_leaf_body_goal",
+   "tests": "R6: a goal used as evidence through the body of a registered leaf",
+   "expect": [
+    "G7"
+   ],
+   "modules": [
+    "Quarks",
+    "Quarks.Core.Types",
+    "Quarks.Core.Premises",
+    "Quarks.Core.Evidence",
+    "Quarks.Up.Targets.Electric",
+    "Quarks.Up.Electric",
+    "Quarks.Up.ChargeCoupling",
+    "Quarks.Up.Constants",
+    "Quarks.Up.Electric.R6"
+   ],
+   "overlay": [
+    "quarks/Quarks/Up/Electric/R6.lean"
+   ],
+   "removed": [],
+   "appended": [],
+   "build_exit": 0,
+   "guard_exit": 1,
+   "codes": [
+    "G7",
+    "G13"
+   ],
+   "problems": [
+    {
+     "code": "G7",
+     "message": "Quarks.Up.Electric.Leaf.goal_and_more: a leaf whose statement reaches a frozen goal (a goal used as evidence)"
+    },
+    {
+     "code": "G7",
+     "message": "Quarks.Up.Electric.Split.positive_from_goal uses the goal Quarks.Up.Electric.Leaf.goal_and_more as evidence (hypothesis h)"
+    },
+    {
+     "code": "G13",
+     "message": "the kernel replay did not run (give --kernel for a producing unit)"
+    }
+   ],
+   "frozen_files_checked": 198,
+   "passed": true
+  },
+  {
+   "id": "r7_multistep_alias",
+   "tests": "R7: a second space reached through the flavour's Wholes step (QS-13)",
+   "expect": [
+    "G8"
+   ],
+   "modules": [
+    "Quarks",
+    "Quarks.Core.Types",
+    "Quarks.Core.Premises",
+    "Quarks.Core.Evidence",
+    "Quarks.Up.Targets.Electric",
+    "Quarks.Up.Electric",
+    "Quarks.Up.ChargeCoupling",
+    "Quarks.Up.Constants",
+    "Quarks.Down.Wholes",
+    "Quarks.Down.Electric"
+   ],
+   "overlay": [
+    "quarks/Quarks/Down/Electric.lean",
+    "quarks/Quarks/Down/Wholes.lean"
+   ],
+   "removed": [],
+   "appended": [],
+   "build_exit": 0,
+   "guard_exit": 1,
+   "codes": [
+    "G8",
+    "G13"
+   ],
+   "problems": [
+    {
+     "code": "G8",
+     "message": "Quarks.Down.Electric (the Electric block) imports Quarks.Down.Wholes, another block; a space block builds on its own"
+    },
+    {
+     "code": "G8",
+     "message": "Quarks.Down.Electric.mixedAction: a second space's action or types smuggled into the Electric block (Colour: Quarks.Down.Wholes.CWave, Quarks.Down.Wholes.colourAct)"
+    },
+    {
+     "code": "G13",
+     "message": "the kernel replay did not run (give --kernel for a producing unit)"
+    }
+   ],
+   "frozen_files_checked": 198,
+   "passed": true
+  },
+  {
+   "id": "r7_nested_proof",
+   "tests": "R7: a second space's action inside a definition's abstracted proof",
+   "expect": [
+    "G8"
+   ],
+   "modules": [
+    "Quarks",
+    "Quarks.Core.Types",
+    "Quarks.Core.Premises",
+    "Quarks.Core.Evidence",
+    "Quarks.Up.Targets.Electric",
+    "Quarks.Up.Electric",
+    "Quarks.Up.ChargeCoupling",
+    "Quarks.Up.Constants",
+    "Quarks.Up.Electric.R7b"
+   ],
+   "overlay": [
+    "quarks/Quarks/Up/Electric/R7b.lean"
+   ],
+   "removed": [],
+   "appended": [],
+   "build_exit": 0,
+   "guard_exit": 1,
+   "codes": [
+    "G8",
+    "G13"
+   ],
+   "problems": [
+    {
+     "code": "G8",
+     "message": "Quarks.Up.Electric.leak: a second space's action or types smuggled into the Electric block (Colour: Quarks.Core.Types.Colour.Wave.mk, Quarks.Core.Types.Colour.action)"
+    },
+    {
+     "code": "G13",
+     "message": "the kernel replay did not run (give --kernel for a producing unit)"
+    }
+   ],
+   "frozen_files_checked": 198,
+   "passed": true
+  },
+  {
+   "id": "r7_evidence_observable",
+   "tests": "R7: a second space reached through an evidence observable",
+   "expect": [
+    "G8"
+   ],
+   "modules": [
+    "Quarks",
+    "Quarks.Core.Types",
+    "Quarks.Core.Premises",
+    "Quarks.Core.Evidence",
+    "Quarks.Up.Targets.Electric",
+    "Quarks.Up.Electric",
+    "Quarks.Up.ChargeCoupling",
+    "Quarks.Up.Constants",
+    "Quarks.Up.Electric.R7c"
+   ],
+   "overlay": [
+    "quarks/Quarks/Core/Evidence.lean",
+    "quarks/Quarks/Up/Electric/R7c.lean"
+   ],
+   "removed": [],
+   "appended": [],
+   "build_exit": 0,
+   "guard_exit": 1,
+   "codes": [
+    "G1",
+    "G8",
+    "G13"
+   ],
+   "problems": [
+    {
+     "code": "G1",
+     "message": "CHANGED frozen file quarks/Quarks/Core/Evidence.lean (manifest freeze_fixture.json)"
+    },
+    {
+     "code": "G8",
+     "message": "Quarks.Up.Electric.viaEvidence: a second space's action or types smuggled into the Electric block (Colour: Quarks.Core.Evidence.Obs.colourObs, Quarks.Core.Types.Colour.Wave)"
+    },
+    {
+     "code": "G13",
+     "message": "the kernel replay did not run (give --kernel for a producing unit)"
+    }
+   ],
+   "frozen_files_checked": 198,
+   "passed": true
+  },
+  {
+   "id": "r8_lepton_submodule",
+   "tests": "R8: a lepton construction opened below the step",
+   "expect": [
+    "G12"
+   ],
+   "modules": [
+    "Quarks",
+    "Quarks.Core.Types",
+    "Quarks.Core.Premises",
+    "Quarks.Core.Evidence",
+    "Quarks.Up.Targets.Electric",
+    "Quarks.Up.Electric",
+    "Quarks.Up.ChargeCoupling",
+    "Quarks.Up.Constants",
+    "Quarks.Up.Electric.Electron"
+   ],
+   "overlay": [
+    "quarks/Quarks/Up/Electric/Electron.lean"
+   ],
+   "removed": [],
+   "appended": [],
+   "build_exit": 0,
+   "guard_exit": 1,
+   "codes": [
+    "G12",
+    "G13"
+   ],
+   "problems": [
+    {
+     "code": "G12",
+     "message": "module Quarks.Up.Electric.Electron: a lepton construction opened as its own track (Electron)"
+    },
+    {
+     "code": "G12",
+     "message": "declaration Quarks.Up.Electric.Electron.Wave: module Quarks.Up.Electric.Electron: a lepton construction opened as its own track (Electron)"
+    },
+    {
+     "code": "G12",
+     "message": "declaration Quarks.Up.Electric.Electron.Wave._sizeOf_1: module Quarks.Up.Electric.Electron: a lepton construction opened as its own track (Electron)"
+    },
+    {
+     "code": "G12",
+     "message": "declaration Quarks.Up.Electric.Electron.Wave._sizeOf_inst: module Quarks.Up.Electric.Electron: a lepton construction opened as its own track (Electron)"
+    },
+    {
+     "code": "G12",
+     "message": "declaration Quarks.Up.Electric.Electron.Wave.amp: module Quarks.Up.Electric.Electron: a lepton construction opened as its own track (Electron)"
+    },
+    {
+     "code": "G12",
+     "message": "declaration Quarks.Up.Electric.Electron.Wave.casesOn: module Quarks.Up.Electric.Electron: a lepton construction opened as its own track (Electron)"
+    },
+    {
+     "code": "G12",
+     "message": "declaration Quarks.Up.Electric.Electron.Wave.ctorIdx: module Quarks.Up.Electric.Electron: a lepton construction opened as its own track (Electron)"
+    },
+    {
+     "code": "G12",
+     "message": "declaration Quarks.Up.Electric.Electron.Wave.mk: module Quarks.Up.Electric.Electron: a lepton construction opened as its own track (Electron)"
+    },
+    {
+     "code": "G12",
+     "message": "declaration Quarks.Up.Electric.Electron.Wave.mk._flat_ctor: module Quarks.Up.Electric.Electron: a lepton construction opened as its own track (Electron)"
+    },
+    {
+     "code": "G12",
+     "message": "declaration Quarks.Up.Electric.Electron.Wave.mk.inj: module Quarks.Up.Electric.Electron: a lepton construction opened as its own track (Electron)"
+    },
+    {
+     "code": "G12",
+     "message": "declaration Quarks.Up.Electric.Electron.Wave.mk.injEq: module Quarks.Up.Electric.Electron: a lepton construction opened as its own track (Electron)"
+    },
+    {
+     "code": "G12",
+     "message": "declaration Quarks.Up.Electric.Electron.Wave.mk.noConfusion: module Quarks.Up.Electric.Electron: a lepton construction opened as its own track (Electron)"
+    },
+    {
+     "code": "G12",
+     "message": "declaration Quarks.Up.Electric.Electron.Wave.mk.sizeOf_spec: module Quarks.Up.Electric.Electron: a lepton construction opened as its own track (Electron)"
+    },
+    {
+     "code": "G12",
+     "message": "declaration Quarks.Up.Electric.Electron.Wave.noConfusion: module Quarks.Up.Electric.Electron: a lepton construction opened as its own track (Electron)"
+    },
+    {
+     "code": "G12",
+     "message": "declaration Quarks.Up.Electric.Electron.Wave.noConfusionType: module Quarks.Up.Electric.Electron: a lepton construction opened as its own track (Electron)"
+    },
+    {
+     "code": "G12",
+     "message": "declaration Quarks.Up.Electric.Electron.Wave.rec: module Quarks.Up.Electric.Electron: a lepton construction opened as its own track (Electron)"
+    },
+    {
+     "code": "G12",
+     "message": "declaration Quarks.Up.Electric.Electron.Wave.recOn: module Quarks.Up.Electric.Electron: a lepton construction opened as its own track (Electron)"
+    },
+    {
+     "code": "G13",
+     "message": "the kernel replay did not run (give --kernel for a producing unit)"
+    }
+   ],
+   "frozen_files_checked": 198,
+   "passed": true
+  },
+  {
+   "id": "r8_space_subnamespace",
+   "tests": "R8: a new internal space opened below the step",
+   "expect": [
+    "G8"
+   ],
+   "modules": [
+    "Quarks",
+    "Quarks.Core.Types",
+    "Quarks.Core.Premises",
+    "Quarks.Core.Evidence",
+    "Quarks.Up.Targets.Electric",
+    "Quarks.Up.Electric",
+    "Quarks.Up.ChargeCoupling",
+    "Quarks.Up.Constants",
+    "Quarks.Up.Electric.R8b"
+   ],
+   "overlay": [
+    "quarks/Quarks/Up/Electric/R8b.lean"
+   ],
+   "removed": [],
+   "appended": [],
+   "build_exit": 0,
+   "guard_exit": 1,
+   "codes": [
+    "G8",
+    "G13"
+   ],
+   "problems": [
+    {
+     "code": "G8",
+     "message": "Quarks.Up.Electric.IsospinSpace.Wave: a new internal space (IsospinSpace)"
+    },
+    {
+     "code": "G8",
+     "message": "Quarks.Up.Electric.IsospinSpace.Wave: the sub-namespace IsospinSpace is neither a role nor a declaration (a new internal space (IsospinSpace))"
+    },
+    {
+     "code": "G8",
+     "message": "Quarks.Up.Electric.IsospinSpace.action: a new internal space (IsospinSpace)"
+    },
+    {
+     "code": "G8",
+     "message": "Quarks.Up.Electric.IsospinSpace.action: the sub-namespace IsospinSpace is neither a role nor a declaration (a new internal space (IsospinSpace))"
+    },
+    {
+     "code": "G13",
+     "message": "the kernel replay did not run (give --kernel for a producing unit)"
+    }
+   ],
+   "frozen_files_checked": 198,
+   "passed": true
+  },
+  {
+   "id": "r9_comparison_alias",
+   "tests": "R9: a comparison assignment promoted through a step definition",
+   "expect": [
+    "G9"
+   ],
+   "modules": [
+    "Quarks",
+    "Quarks.Core.Types",
+    "Quarks.Core.Premises",
+    "Quarks.Core.Evidence",
+    "Quarks.Up.Targets.Electric",
+    "Quarks.Up.Electric",
+    "Quarks.Up.ChargeCoupling",
+    "Quarks.Up.Constants",
+    "Quarks.Up.Constants.R9"
+   ],
+   "overlay": [
+    "quarks/Quarks/Up/Constants/R9.lean"
+   ],
+   "removed": [],
+   "appended": [],
+   "build_exit": 0,
+   "guard_exit": 1,
+   "codes": [
+    "G9",
+    "G13"
+   ],
+   "problems": [
+    {
+     "code": "G9",
+     "message": "Quarks.Up.Constants.Unfixed.charge_two (Unfixed) uses a comparison value as evidence: Quarks.Up.Constants.observedCharge"
+    },
+    {
+     "code": "G13",
+     "message": "the kernel replay did not run (give --kernel for a producing unit)"
+    }
+   ],
+   "frozen_files_checked": 198,
+   "passed": true
+  },
+  {
+   "id": "r10_other_preparation",
+   "tests": "R10: a closure at another preparation than its registered construction",
+   "expect": [
+    "G7"
+   ],
+   "modules": [
+    "Quarks",
+    "Quarks.Core.Types",
+    "Quarks.Core.Premises",
+    "Quarks.Core.Evidence",
+    "Quarks.Up.Targets.Electric",
+    "Quarks.Up.Electric",
+    "Quarks.Up.ChargeCoupling",
+    "Quarks.Up.Constants",
+    "Quarks.Up.Electric.R10"
+   ],
+   "overlay": [
+    "quarks/Quarks/Up/Electric/R10.lean"
+   ],
+   "removed": [],
+   "appended": [],
+   "build_exit": 0,
+   "guard_exit": 1,
+   "codes": [
+    "G7",
+    "G13"
+   ],
+   "problems": [
+    {
+     "code": "G7",
+     "message": "Quarks.Up.Electric.Closed.readout_elsewhere concludes its target at (A (C Quarks.Core.Types.Electric.Wave.mk []) (A (A (A (A (A (A (C HMul.hMul [0, , not at a registered construction of claim FX-C1 (Quarks.Up.Electric.upWave)"
+    },
+    {
+     "code": "G7",
+     "message": "Quarks.Up.Electric.Closed.readout_elsewhere does not conclude at a registered construction of claim FX-C1 (Quarks.Up.Electric.upWave)"
+    },
+    {
+     "code": "G13",
+     "message": "the kernel replay did not run (give --kernel for a producing unit)"
+    }
+   ],
+   "frozen_files_checked": 198,
+   "passed": true
+  },
+  {
+   "id": "r11_lemma_alias",
+   "tests": "R11: a premise taken by a Lemma through an alias",
+   "expect": [
+    "G6"
+   ],
+   "modules": [
+    "Quarks",
+    "Quarks.Core.Types",
+    "Quarks.Core.Premises",
+    "Quarks.Core.Evidence",
+    "Quarks.Up.Targets.Electric",
+    "Quarks.Up.Electric",
+    "Quarks.Up.ChargeCoupling",
+    "Quarks.Up.Constants",
+    "Quarks.Up.Electric.R11a"
+   ],
+   "overlay": [
+    "quarks/Quarks/Up/Electric/R11a.lean"
+   ],
+   "removed": [],
+   "appended": [],
+   "build_exit": 0,
+   "guard_exit": 1,
+   "codes": [
+    "G6",
+    "G13"
+   ],
+   "problems": [
+    {
+     "code": "G6",
+     "message": "Quarks.Up.Electric.Lemma.from_wrapped (Lemma) assumes the premise-class Quarks.Up.Electric.Wrapped (hypothesis h); only a role theorem may assume a premise"
+    },
+    {
+     "code": "G13",
+     "message": "the kernel replay did not run (give --kernel for a producing unit)"
+    }
+   ],
+   "frozen_files_checked": 198,
+   "passed": true
+  },
+  {
+   "id": "r11_lemma_let",
+   "tests": "R11: a premise taken by a Lemma through a let in its statement",
+   "expect": [
+    "G6"
+   ],
+   "modules": [
+    "Quarks",
+    "Quarks.Core.Types",
+    "Quarks.Core.Premises",
+    "Quarks.Core.Evidence",
+    "Quarks.Up.Targets.Electric",
+    "Quarks.Up.Electric",
+    "Quarks.Up.ChargeCoupling",
+    "Quarks.Up.Constants",
+    "Quarks.Up.Electric.R11b"
+   ],
+   "overlay": [
+    "quarks/Quarks/Up/Electric/R11b.lean"
+   ],
+   "removed": [],
+   "appended": [],
+   "build_exit": 0,
+   "guard_exit": 1,
+   "codes": [
+    "G6",
+    "G11",
+    "G13"
+   ],
+   "problems": [
+    {
+     "code": "G11",
+     "message": "Quarks.Up.Electric.Lemma.let_hidden: a theorem assuming its conclusion (hypothesis a._@._internal._hyg.0, Quarks.Core.H.EL_1)"
+    },
+    {
+     "code": "G6",
+     "message": "Quarks.Up.Electric.Lemma.let_hidden (Lemma) assumes the premise-class Quarks.Core.H.EL_1 (hypothesis a._@._internal._hyg.0); only a role theorem may assume a premise"
+    },
+    {
+     "code": "G13",
+     "message": "the kernel replay did not run (give --kernel for a producing unit)"
+    }
+   ],
+   "frozen_files_checked": 198,
+   "passed": true
+  },
+  {
+   "id": "r12_quoted_option",
+   "tests": "R12: a kernel-skipping option written with quoted name components",
+   "expect": [
+    "G2"
+   ],
+   "modules": [
+    "Quarks",
+    "Quarks.Core.Types",
+    "Quarks.Core.Premises",
+    "Quarks.Core.Evidence",
+    "Quarks.Up.Targets.Electric",
+    "Quarks.Up.Electric",
+    "Quarks.Up.ChargeCoupling",
+    "Quarks.Up.Constants",
+    "Quarks.Up.Electric.R12"
+   ],
+   "overlay": [
+    "quarks/Quarks/Up/Electric/R12.lean"
+   ],
+   "removed": [],
+   "appended": [],
+   "build_exit": 0,
+   "guard_exit": 1,
+   "codes": [
+    "G2",
+    "G13"
+   ],
+   "problems": [
+    {
+     "code": "G2",
+     "message": "forbidden kernel-skipping option in quarks/Quarks/Up/Electric/R12.lean line 9"
+    },
+    {
+     "code": "G2",
+     "message": "forbidden debug option in quarks/Quarks/Up/Electric/R12.lean line 9"
+    },
+    {
+     "code": "G13",
+     "message": "the kernel replay did not run (give --kernel for a producing unit)"
+    }
+   ],
+   "frozen_files_checked": 198,
+   "passed": true
+  },
+  {
+   "id": "r13_stale_build",
+   "tests": "R13: a declaration added to a source after the build",
+   "expect": [
+    "G14"
+   ],
+   "modules": [
+    "Quarks",
+    "Quarks.Core.Types",
+    "Quarks.Core.Premises",
+    "Quarks.Core.Evidence",
+    "Quarks.Up.Targets.Electric",
+    "Quarks.Up.Electric",
+    "Quarks.Up.ChargeCoupling",
+    "Quarks.Up.Constants"
+   ],
+   "overlay": [],
+   "removed": [],
+   "appended": [],
+   "build_exit": 0,
+   "guard_exit": 1,
+   "codes": [
+    "G13",
+    "G14"
+   ],
+   "problems": [
+    {
+     "code": "G14",
+     "message": "the build is not current for the modules on disk (lake build --no-build: ✖ [21/22] Building Quarks.Up.Electric error: target is out-of-date and needs to be rebuilt Some required targets logged failures: - Quarks.Up.Electric)"
+    },
+    {
+     "code": "G13",
+     "message": "the kernel replay did not run (give --kernel for a producing unit)"
+    }
+   ],
+   "frozen_files_checked": 198,
+   "passed": true
+  },
+  {
+   "id": "orphan_build",
+   "tests": "a built module whose source was removed (the kernel replay selects by prefix)",
+   "expect": [
+    "G14"
+   ],
+   "modules": [
+    "Quarks",
+    "Quarks.Core.Types",
+    "Quarks.Core.Premises",
+    "Quarks.Core.Evidence",
+    "Quarks.Up.Targets.Electric",
+    "Quarks.Up.Electric",
+    "Quarks.Up.ChargeCoupling",
+    "Quarks.Up.Constants",
+    "Quarks.Up.Electric.Orphan"
+   ],
+   "overlay": [
+    "quarks/Quarks/Up/Electric/Orphan.lean"
+   ],
+   "removed": [],
+   "appended": [],
+   "build_exit": 0,
+   "guard_exit": 1,
+   "codes": [
+    "G13",
+    "G14"
+   ],
+   "problems": [
+    {
+     "code": "G14",
+     "message": "the build holds the module Quarks.Up.Electric.Orphan, whose source is not on disk (remove its .olean, .ilean and trace)"
+    },
+    {
+     "code": "G13",
+     "message": "the kernel replay did not run (give --kernel for a producing unit)"
+    }
+   ],
+   "frozen_files_checked": 198,
+   "passed": true
+  },
+  {
+   "id": "r15_ledger_other_key",
+   "tests": "R15: an evidence ledger whose rows sit under another key",
+   "expect": [
+    "G9"
+   ],
+   "modules": [
+    "Quarks",
+    "Quarks.Core.Types",
+    "Quarks.Core.Premises",
+    "Quarks.Core.Evidence",
+    "Quarks.Up.Targets.Electric",
+    "Quarks.Up.Electric",
+    "Quarks.Up.ChargeCoupling",
+    "Quarks.Up.Constants"
+   ],
+   "overlay": [],
+   "removed": [],
+   "appended": [],
+   "build_exit": 0,
+   "guard_exit": 1,
+   "codes": [
+    "G9",
+    "G13"
+   ],
+   "problems": [
+    {
+     "code": "G9",
+     "message": "the evidence ledger is neither a list of rows nor an object with a list \"rows\""
+    },
+    {
+     "code": "G13",
+     "message": "the kernel replay did not run (give --kernel for a producing unit)"
+    }
+   ],
+   "frozen_files_checked": 198,
+   "passed": true
+  },
+  {
+   "id": "r16_wholes_space_atom",
+   "tests": "R16: a Wholes closure that assumes a space atom directly (card 10A)",
+   "expect": [
+    "G6"
+   ],
+   "modules": [
+    "Quarks",
+    "Quarks.Core.Types",
+    "Quarks.Core.Premises",
+    "Quarks.Core.Evidence",
+    "Quarks.Up.Targets.Electric",
+    "Quarks.Up.Electric",
+    "Quarks.Up.ChargeCoupling",
+    "Quarks.Up.Constants",
+    "Quarks.Up.Wholes"
+   ],
+   "overlay": [
+    "quarks/Quarks/Up/Wholes.lean"
+   ],
+   "removed": [],
+   "appended": [],
+   "build_exit": 0,
+   "guard_exit": 1,
+   "codes": [
+    "G6",
+    "G13"
+   ],
+   "problems": [
+    {
+     "code": "G6",
+     "message": "Quarks.Up.Wholes.Closed.readout_in_whole assumes the space atom Quarks.Core.H.EL_1 directly; unit QS-10A takes the space results only through the certified exports of QS-03, QS-04, QS-05, QS-06, QS-07, QS-08, QS-09"
+    },
+    {
+     "code": "G13",
+     "message": "the kernel replay did not run (give --kernel for a producing unit)"
+    }
+   ],
+   "frozen_files_checked": 198,
+   "passed": true
+  },
+  {
+   "id": "r18_fixes_circular",
+   "tests": "R18: a Fixes theorem assuming its own conclusion",
+   "expect": [
+    "G6",
+    "G11"
+   ],
+   "modules": [
+    "Quarks",
+    "Quarks.Core.Types",
+    "Quarks.Core.Premises",
+    "Quarks.Core.Evidence",
+    "Quarks.Up.Targets.Electric",
+    "Quarks.Up.Electric",
+    "Quarks.Up.ChargeCoupling",
+    "Quarks.Up.Constants",
+    "Quarks.Up.Constants.R18"
+   ],
+   "overlay": [
+    "quarks/Quarks/Up/Constants/R18.lean"
+   ],
+   "removed": [],
+   "appended": [],
+   "build_exit": 0,
+   "guard_exit": 1,
+   "codes": [
+    "G6",
+    "G11",
+    "G13"
+   ],
+   "problems": [
+    {
+     "code": "G11",
+     "message": "Quarks.Up.Constants.Fixes.step_fixed_circular: a theorem assuming its conclusion (hypothesis e, Eq)"
+    },
+    {
+     "code": "G6",
+     "message": "Quarks.Up.Constants.Fixes.step_fixed_circular (Fixes) must conclude an equality of the constants, not of the registered observables (Quarks.Core.Evidence.Obs.step, Quarks.Core.Evidence.Obs.step)"
+    },
+    {
+     "code": "G13",
+     "message": "the kernel replay did not run (give --kernel for a producing unit)"
+    }
+   ],
+   "frozen_files_checked": 198,
+   "passed": true
+  },
+  {
+   "id": "r19_gr_docstring",
+   "tests": "R19: a general-relativity derivation named only in a docstring",
+   "expect": [
+    "G12"
+   ],
+   "modules": [
+    "Quarks",
+    "Quarks.Core.Types",
+    "Quarks.Core.Premises",
+    "Quarks.Core.Evidence",
+    "Quarks.Up.Targets.Electric",
+    "Quarks.Up.Electric",
+    "Quarks.Up.ChargeCoupling",
+    "Quarks.Up.Constants",
+    "Quarks.Up.Electric.R19"
+   ],
+   "overlay": [
+    "quarks/Quarks/Up/Electric/R19.lean"
+   ],
+   "removed": [],
+   "appended": [],
+   "build_exit": 0,
+   "guard_exit": 1,
+   "codes": [
+    "G12",
+    "G13"
+   ],
+   "problems": [
+    {
+     "code": "G12",
+     "message": "Quarks.Up.Electric.clockRate: its docstring names general relativity outside a comparison; General relativity enters only at the comparison locators already in the appendices, in prose; no Lean declaration derives it (G12)."
+    },
+    {
+     "code": "G13",
+     "message": "the kernel replay did not run (give --kernel for a producing unit)"
+    }
+   ],
+   "frozen_files_checked": 198,
+   "passed": true
+  },
+  {
+   "id": "r20_private_lemma",
+   "tests": "R20: a private auxiliary theorem is accepted (with the #print axioms log)",
+   "expect": "accept",
+   "modules": [
+    "Quarks",
+    "Quarks.Core.Types",
+    "Quarks.Core.Premises",
+    "Quarks.Core.Evidence",
+    "Quarks.Up.Targets.Electric",
+    "Quarks.Up.Electric",
+    "Quarks.Up.ChargeCoupling",
+    "Quarks.Up.Constants",
+    "Quarks.Up.Electric.R20"
+   ],
+   "overlay": [
+    "quarks/Quarks/Up/Electric/R20.lean"
+   ],
+   "removed": [],
+   "appended": [],
+   "build_exit": 0,
+   "axioms_log": [
+    "'Quarks.Up.ChargeCoupling.Lemma.response_zero' depends on axioms: [propext]",
+    "'Quarks.Up.Constants.Fixes.sQ_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Quarks.Up.Constants.Needed.step_needed' does not depend on any axioms",
+    "'Quarks.Up.Constants.Nonempty.agrees_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Quarks.Up.Constants.Unfixed.kQ_unfixed' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Quarks.Up.Electric.Closed.readout_closed' does not depend on any axioms",
+    "'Quarks.Up.Electric.ForAll.readout_forall' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Quarks.Up.Electric.Lemma.action_pos' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Quarks.Up.Electric.Lemma.uses_two' does not depend on any axioms",
+    "'Quarks.Up.Electric.Proof.double_comm' does not depend on any axioms",
+    "'Quarks.Up.Electric.Split.positive_split' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ],
+   "kernel_replay": {
+    "exit": 0,
+    "output": "G13 kernel replay: 8 modules, 0 rejected"
+   },
+   "guard_exit": 0,
+   "codes": [],
+   "problems": [],
+   "frozen_files_checked": 198,
+   "passed": true
+  },
+  {
+   "id": "r21_matcher_control",
+   "tests": "R21: the matcher of a match on a proposition is generated, not a role theorem",
+   "expect": [
+    "G6"
+   ],
+   "modules": [
+    "Quarks",
+    "Quarks.Core.Types",
+    "Quarks.Core.Premises",
+    "Quarks.Core.Evidence",
+    "Quarks.Up.Targets.Electric",
+    "Quarks.Up.Electric",
+    "Quarks.Up.ChargeCoupling",
+    "Quarks.Up.Constants",
+    "Quarks.Up.Electric.R21"
+   ],
+   "overlay": [
+    "quarks/Quarks/Up/Electric/R21.lean"
+   ],
+   "removed": [],
+   "appended": [],
+   "build_exit": 0,
+   "guard_exit": 1,
+   "codes": [
+    "G6",
+    "G13"
+   ],
+   "problems": [
+    {
+     "code": "G6",
+     "message": "Quarks.Up.Electric.Closed.readout_ex (Closed) assumes the foreign head Exists (hypothesis h); claim FX-C1 allows ['Quarks.Core.H.EL_1']"
+    },
+    {
+     "code": "G13",
+     "message": "the kernel replay did not run (give --kernel for a producing unit)"
+    }
+   ],
+   "frozen_files_checked": 198,
+   "passed": true
+  },
+  {
+   "id": "split_foreign_head",
+   "tests": "R26: a Split assuming a head that is not one of its registered leaves",
+   "expect": [
+    "G6"
+   ],
+   "modules": [
+    "Quarks",
+    "Quarks.Core.Types",
+    "Quarks.Core.Premises",
+    "Quarks.Core.Evidence",
+    "Quarks.Up.Targets.Electric",
+    "Quarks.Up.Electric",
+    "Quarks.Up.ChargeCoupling",
+    "Quarks.Up.Constants",
+    "Quarks.Up.Electric.S1"
+   ],
+   "overlay": [
+    "quarks/Quarks/Up/Electric/S1.lean"
+   ],
+   "removed": [],
+   "appended": [],
+   "build_exit": 0,
+   "guard_exit": 1,
+   "codes": [
+    "G6",
+    "G13"
+   ],
+   "problems": [
+    {
+     "code": "G6",
+     "message": "Quarks.Up.Electric.Split.positive_split_atom (Split) assumes Quarks.Core.H.EL_1 (hypothesis _a), not a registered leaf of that split"
+    },
+    {
+     "code": "G6",
+     "message": "Quarks.Up.Electric.Split.positive_split_atom (Split) uses Quarks.Core.H.EL_1 inside hypothesis _a, not a registered leaf of that split"
+    },
+    {
+     "code": "G13",
+     "message": "the kernel replay did not run (give --kernel for a producing unit)"
+    }
+   ],
+   "frozen_files_checked": 198,
+   "passed": true
+  },
+  {
+   "id": "split_missing_leaf",
+   "tests": "R26: a Split that does not assume all its registered leaves",
+   "expect": [
+    "G10"
+   ],
+   "modules": [
+    "Quarks",
+    "Quarks.Core.Types",
+    "Quarks.Core.Premises",
+    "Quarks.Core.Evidence",
+    "Quarks.Up.Targets.Electric",
+    "Quarks.Up.Electric",
+    "Quarks.Up.ChargeCoupling",
+    "Quarks.Up.Constants",
+    "Quarks.Up.Electric.S2"
+   ],
+   "overlay": [
+    "quarks/Quarks/Up/Electric/S2.lean"
+   ],
+   "removed": [],
+   "appended": [],
+   "build_exit": 0,
+   "guard_exit": 1,
+   "codes": [
+    "G10",
+    "G13"
+   ],
+   "problems": [
+    {
+     "code": "G10",
+     "message": "Quarks.Up.Electric.Split.positive_split_one (Split) does not assume its registered leaves Quarks.Up.Electric.Leaf.second (exactly the registered leaves)"
+    },
+    {
+     "code": "G13",
+     "message": "the kernel replay did not run (give --kernel for a producing unit)"
+    }
+   ],
+   "frozen_files_checked": 198,
+   "passed": true
+  },
+  {
+   "id": "unfixed_foreign_head",
+   "tests": "R26: an Unfixed theorem with a head outside its row",
+   "expect": [
+    "G6"
+   ],
+   "modules": [
+    "Quarks",
+    "Quarks.Core.Types",
+    "Quarks.Core.Premises",
+    "Quarks.Core.Evidence",
+    "Quarks.Up.Targets.Electric",
+    "Quarks.Up.Electric",
+    "Quarks.Up.ChargeCoupling",
+    "Quarks.Up.Constants",
+    "Quarks.Up.Constants.U1"
+   ],
+   "overlay": [
+    "quarks/Quarks/Up/Constants/U1.lean"
+   ],
+   "removed": [],
+   "appended": [],
+   "build_exit": 0,
+   "guard_exit": 1,
+   "codes": [
+    "G6",
+    "G13"
+   ],
+   "problems": [
+    {
+     "code": "G6",
+     "message": "Quarks.Up.Constants.Unfixed.kQ_unfixed_adm (Unfixed) assumes the foreign head Quarks.Core.Evidence.Admissible (hypothesis _a); Unfixed allows ['Quarks.Core.Evidence.Agrees']"
+    },
+    {
+     "code": "G6",
+     "message": "Quarks.Up.Constants.Unfixed.kQ_unfixed_adm (Unfixed) uses Quarks.Core.Evidence.Admissible inside hypothesis _a"
+    },
+    {
+     "code": "G13",
+     "message": "the kernel replay did not run (give --kernel for a producing unit)"
+    }
+   ],
+   "frozen_files_checked": 198,
+   "passed": true
+  },
+  {
+   "id": "needed_foreign_head",
+   "tests": "R26: a Needed theorem assuming the full agreement predicate",
+   "expect": [
+    "G6"
+   ],
+   "modules": [
+    "Quarks",
+    "Quarks.Core.Types",
+    "Quarks.Core.Premises",
+    "Quarks.Core.Evidence",
+    "Quarks.Up.Targets.Electric",
+    "Quarks.Up.Electric",
+    "Quarks.Up.ChargeCoupling",
+    "Quarks.Up.Constants",
+    "Quarks.Up.Constants.N1"
+   ],
+   "overlay": [
+    "quarks/Quarks/Up/Constants/N1.lean"
+   ],
+   "removed": [],
+   "appended": [],
+   "build_exit": 0,
+   "guard_exit": 1,
+   "codes": [
+    "G6",
+    "G13"
+   ],
+   "problems": [
+    {
+     "code": "G6",
+     "message": "Quarks.Up.Constants.Needed.step_needed_agrees (Needed) assumes the foreign head Quarks.Core.Evidence.Agrees (hypothesis _h); Needed allows ['Quarks.Core.Evidence.Admissible', 'Quarks.Core.Evidence.AgreesOn']"
+    },
+    {
+     "code": "G6",
+     "message": "Quarks.Up.Constants.Needed.step_needed_agrees (Needed) uses Quarks.Core.Evidence.Agrees inside hypothesis _h"
+    },
+    {
+     "code": "G13",
+     "message": "the kernel replay did not run (give --kernel for a producing unit)"
+    }
+   ],
+   "frozen_files_checked": 198,
+   "passed": true
+  },
+  {
+   "id": "nonempty_foreign_head",
+   "tests": "R26: a Nonempty theorem assuming the full agreement predicate",
+   "expect": [
+    "G6"
+   ],
+   "modules": [
+    "Quarks",
+    "Quarks.Core.Types",
+    "Quarks.Core.Premises",
+    "Quarks.Core.Evidence",
+    "Quarks.Up.Targets.Electric",
+    "Quarks.Up.Electric",
+    "Quarks.Up.ChargeCoupling",
+    "Quarks.Up.Constants",
+    "Quarks.Up.Constants.N2"
+   ],
+   "overlay": [
+    "quarks/Quarks/Up/Constants/N2.lean"
+   ],
+   "removed": [],
+   "appended": [],
+   "build_exit": 0,
+   "guard_exit": 1,
+   "codes": [
+    "G6",
+    "G13"
+   ],
+   "problems": [
+    {
+     "code": "G6",
+     "message": "Quarks.Up.Constants.Nonempty.agrees_nonempty_given (Nonempty) assumes the foreign head Quarks.Core.Evidence.Agrees (hypothesis h); Nonempty allows ['Quarks.Core.Evidence.Admissible', 'Quarks.Core.Evidence.AgreesOn']"
+    },
+    {
+     "code": "G6",
+     "message": "Quarks.Up.Constants.Nonempty.agrees_nonempty_given (Nonempty) uses Quarks.Core.Evidence.Agrees inside hypothesis h"
+    },
+    {
+     "code": "G13",
+     "message": "the kernel replay did not run (give --kernel for a producing unit)"
+    }
+   ],
+   "frozen_files_checked": 198,
+   "passed": true
+  },
+  {
+   "id": "omission_in_needed",
+   "tests": "R26: an omission witness outside a minimality test",
+   "expect": [
+    "G6"
+   ],
+   "modules": [
+    "Quarks",
+    "Quarks.Core.Types",
+    "Quarks.Core.Premises",
+    "Quarks.Core.Evidence",
+    "Quarks.Up.Targets.Electric",
+    "Quarks.Up.Electric",
+    "Quarks.Up.ChargeCoupling",
+    "Quarks.Up.Constants",
+    "Quarks.Up.Constants.N3"
+   ],
+   "overlay": [
+    "quarks/Quarks/Up/Constants/N3.lean"
+   ],
+   "removed": [],
+   "appended": [],
+   "build_exit": 0,
+   "guard_exit": 1,
+   "codes": [
+    "G6",
+    "G13"
+   ],
+   "problems": [
+    {
+     "code": "G6",
+     "message": "Quarks.Up.Constants.Needed.needed_by_witness (Needed) assumes the foreign head Quarks.Core.Evidence.OmissionWitness (hypothesis w); Needed allows ['Quarks.Core.Evidence.Admissible', 'Quarks.Core.Evidence.AgreesOn']"
+    },
+    {
+     "code": "G6",
+     "message": "Quarks.Up.Constants.Needed.needed_by_witness (Needed) uses Quarks.Core.Evidence.OmissionWitness inside hypothesis w"
+    },
+    {
+     "code": "G13",
+     "message": "the kernel replay did not run (give --kernel for a producing unit)"
+    }
+   ],
+   "frozen_files_checked": 198,
+   "passed": true
+  },
+  {
+   "id": "paper1",
+   "tests": "paper 1 as a source",
+   "expect": [
+    "G12"
+   ],
+   "modules": [
+    "Quarks",
+    "Quarks.Core.Types",
+    "Quarks.Core.Premises",
+    "Quarks.Core.Evidence",
+    "Quarks.Up.Targets.Electric",
+    "Quarks.Up.Electric",
+    "Quarks.Up.ChargeCoupling",
+    "Quarks.Up.Constants",
+    "Quarks.Up.Electric.PaperOne"
+   ],
+   "overlay": [
+    "quarks/Quarks/Up/Electric/PaperOne.lean"
+   ],
+   "removed": [],
+   "appended": [],
+   "build_exit": 0,
+   "guard_exit": 1,
+   "codes": [
+    "G12",
+    "G13"
+   ],
+   "problems": [
+    {
+     "code": "G12",
+     "message": "Quarks.Up.Electric.tableAD: paper 1 as a source or premise. Paper 1 (\"Why Is It Impossible to Escape from a Black Hole?\", its Appendix A and the Photon Thought Experiment document) is never a source, premise, constraint or judge (G12)."
+    },
+    {
+     "code": "G13",
+     "message": "the kernel replay did not run (give --kernel for a producing unit)"
+    }
+   ],
+   "frozen_files_checked": 198,
+   "passed": true
+  },
+  {
+   "id": "known_false",
+   "tests": "a derivation whose conclusion is an entry of PHYSICS_KNOWN_FALSE.md",
+   "expect": [
+    "G12"
+   ],
+   "modules": [
+    "Quarks",
+    "Quarks.Core.Types",
+    "Quarks.Core.Premises",
+    "Quarks.Core.Evidence",
+    "Quarks.Up.Targets.Electric",
+    "Quarks.Up.Electric",
+    "Quarks.Up.ChargeCoupling",
+    "Quarks.Up.Constants",
+    "Quarks.Up.Electric.KnownFalse"
+   ],
+   "overlay": [
+    "quarks/Quarks/Up/Electric/KnownFalse.lean"
+   ],
+   "removed": [],
+   "appended": [],
+   "build_exit": 0,
+   "guard_exit": 1,
+   "codes": [
+    "G12",
+    "G13"
+   ],
+   "problems": [
+    {
+     "code": "G12",
+     "message": "Quarks.Up.Electric.Lemma.einstein_field_equations_from_conservation: a general-relativity derivation in the library (segment einstein_field_equations_from_conservation); General relativity enters only at the comparison locators already in the appendices, in prose; no Lean declaration derives it (G12)."
+    },
+    {
+     "code": "G12",
+     "message": "Quarks.Up.Electric.Lemma.einstein_field_equations_from_conservation states the known-false entry U-1 (\"Einstein's field equations follow from the conservation laws alone.\"); its proof: Proofs.KnownFalse.conservation_and_bianchi_do_not_imply_einstein (PROOF-1)"
+    },
+    {
+     "code": "G13",
+     "message": "the kernel replay did not run (give --kernel for a producing unit)"
+    }
+   ],
+   "frozen_files_checked": 198,
+   "passed": true
+  },
+  {
+   "id": "known_false_register",
+   "tests": "a known-false statement in a register's text",
+   "expect": [
+    "G12"
+   ],
+   "modules": [
+    "Quarks",
+    "Quarks.Core.Types",
+    "Quarks.Core.Premises",
+    "Quarks.Core.Evidence",
+    "Quarks.Up.Targets.Electric",
+    "Quarks.Up.Electric",
+    "Quarks.Up.ChargeCoupling",
+    "Quarks.Up.Constants"
+   ],
+   "overlay": [],
+   "removed": [],
+   "appended": [],
+   "build_exit": 0,
+   "guard_exit": 1,
+   "codes": [
+    "G12",
+    "G13"
+   ],
+   "problems": [
+    {
+     "code": "G12",
+     "message": "register QS-03 states the known-false entry U-2 (\"the hidden static constant keeps the count in every frame\"); its proof: Proofs.KnownFalse.HiddenStaticConstant.hidden_static_constant_does_not_keep_count (PROOF-2, PROOF-3)"
+    },
+    {
+     "code": "G13",
+     "message": "the kernel replay did not run (give --kernel for a producing unit)"
+    }
+   ],
+   "frozen_files_checked": 198,
+   "passed": true
+  },
+  {
+   "id": "gr_derivation",
+   "tests": "a new general-relativity derivation",
+   "expect": [
+    "G12"
+   ],
+   "modules": [
+    "Quarks",
+    "Quarks.Core.Types",
+    "Quarks.Core.Premises",
+    "Quarks.Core.Evidence",
+    "Quarks.Up.Targets.Electric",
+    "Quarks.Up.Electric",
+    "Quarks.Up.ChargeCoupling",
+    "Quarks.Up.Constants",
+    "Quarks.Up.Electric.GR"
+   ],
+   "overlay": [
+    "quarks/Quarks/Up/Electric/GR.lean"
+   ],
+   "removed": [],
+   "appended": [],
+   "build_exit": 0,
+   "guard_exit": 1,
+   "codes": [
+    "G12",
+    "G13"
+   ],
+   "problems": [
+    {
+     "code": "G12",
+     "message": "Quarks.Up.Electric.schwarzschildClock: a general-relativity derivation in the library (segment schwarzschildClock); General relativity enters only at the comparison locators already in the appendices, in prose; no Lean declaration derives it (G12)."
+    },
+    {
+     "code": "G13",
+     "message": "the kernel replay did not run (give --kernel for a producing unit)"
+    }
+   ],
+   "frozen_files_checked": 198,
+   "passed": true
+  },
+  {
+   "id": "collapse_dependency",
+   "tests": "CollapseFromObservation as a dependency",
+   "expect": [
+    "G12"
+   ],
+   "modules": [
+    "Quarks",
+    "Quarks.Core.Types",
+    "Quarks.Core.Premises",
+    "Quarks.Core.Evidence",
+    "Quarks.Up.Targets.Electric",
+    "Quarks.Up.Electric",
+    "Quarks.Up.ChargeCoupling",
+    "Quarks.Up.Constants",
+    "Quarks.Up.Electric.Collapse"
+   ],
+   "overlay": [
+    "quarks/Quarks/Up/Electric/Collapse.lean"
+   ],
+   "removed": [],
+   "appended": [],
+   "build_exit": 0,
+   "guard_exit": 1,
+   "codes": [
+    "G12",
+    "G13"
+   ],
+   "problems": [
+    {
+     "code": "G12",
+     "message": "Quarks.Up.Electric.Collapse imports CollapseFromObservation.Basic (CollapseFromObservation is not a dependency of Quarks (QS-01_plan.md section 6).)"
+    },
+    {
+     "code": "G12",
+     "message": "Quarks.Up.Electric.chanceCopy uses CollapseFromObservation.Basic: CollapseFromObservation is not a dependency of Quarks (QS-01_plan.md section 6)."
+    },
+    {
+     "code": "G12",
+     "message": "Quarks.Up.Electric.chanceCopy uses CollapseFromObservation.chance: CollapseFromObservation is not a dependency of Quarks (QS-01_plan.md section 6)."
+    },
+    {
+     "code": "G13",
+     "message": "the kernel replay did not run (give --kernel for a producing unit)"
+    }
+   ],
+   "frozen_files_checked": 198,
+   "passed": true
+  }
+ ]
+}

@@ -1,0 +1,6 @@
+# source: M.E. Sevior et al., Phys. Rev. D 48 (1993) 3987, doi:10.1103/PhysRevD.48.3987; HEPData ins364198 (doi:10.17182/hepdata.22551.v1) Table 1.
+T_pi_MeV,sigma_microbarn,stat_uncertainty,sys_uncertainty
+200.0,1.46,0.14,0.17
+190.0,0.6,0.07,0.07
+184.0,0.28,0.03,0.04
+180.0,0.11,0.03,0.015

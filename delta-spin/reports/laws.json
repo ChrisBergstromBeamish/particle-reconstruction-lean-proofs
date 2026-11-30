@@ -1,0 +1,287 @@
+{
+  "unit": "DELTA-1",
+  "scope": "Premise table and law list for the internal rotation, the two collapse readings, and the comparison to measured π⁺p elastic directions.",
+  "criteria": {
+    "1": "Mathematical consequence on the exact inputs stated in the entry. A conditional consequence retains the provenance of its physical inputs.",
+    "2": "Explanatory or comparison use only.",
+    "to_author": "Physical identification has no derivation on this encounter in the assigned sources. Claims using it name it explicitly."
+  },
+  "premises_and_laws": [
+    {
+      "id": "H-QUESTION",
+      "label": "HINT",
+      "statement": "Can you discuss this one with me? Let's solve it together",
+      "source": "Chris, 30 November 2026, msg_870. No ruling ID supplied.",
+      "rests_on_it": "none",
+      "disposition": "2"
+    },
+    {
+      "id": "H-COLLAPSE",
+      "label": "HINT",
+      "statement": "Yes, and remember that our premise that it collapses everywhere at once and separately in each internal dimension",
+      "source": "Chris, 28 November 2026, msg_714. OPL-0006 is a roster locator. No ruling ID supplied.",
+      "rests_on_it": "The setup to investigate. The timing and component-map calculations have their own mathematical inputs.",
+      "disposition": "2"
+    },
+    {
+      "id": "H-871",
+      "label": "HINT",
+      "statement": "The collapse happens on either (a) every space, or (b) every dimension. So, if we have 26 dimensions, there would be 26 different collapses.",
+      "second_passage": "When we collapse at t, we also collapse at t+1, t-1, etc.",
+      "source": "Chris, 30 November 2026, msg_871, answer 2 and following paragraph. Answer 1 authorized obtaining the observations. Full passage in README. No ruling ID supplied.",
+      "rests_on_it": "The two index choices and the question about velocity. Both physical readings are carried.",
+      "disposition": "2"
+    },
+    {
+      "id": "A1",
+      "label": "UNTRACED",
+      "statement": "The spin domain is the unit round S³ with normalized Haar measure.",
+      "source": "Spin-from-Internal-Geometry, A1 and Appendix A1. I-sp, G-wave. QS-06 Spin.",
+      "rests_on_it": "Physical interpretation of the harmonic norms, degree and response on this Geometry.",
+      "disposition": "to_author"
+    },
+    {
+      "id": "A2",
+      "label": "UNTRACED",
+      "statement": "The occupied right character is exp(−iξ), winding k=1.",
+      "source": "Spin A2, OPL-0379. Spin Patterns, equations (2)–(3).",
+      "rests_on_it": "Selecting the (0,1) and (1,2) bidegrees as candidate physical sectors.",
+      "disposition": "to_author"
+    },
+    {
+      "id": "A3",
+      "label": "UNTRACED",
+      "statement": "The positive phase-sensitive overlap energy has the stated isotropic continuum gradient term and quadratic temporal storage.",
+      "source": "Spin A3, OPL-0178. I-sp G-wave.",
+      "rests_on_it": "Interpreting the round harmonics as the free spin modes of this wave dynamics.",
+      "disposition": "to_author"
+    },
+    {
+      "id": "OPL-0179",
+      "label": "UNTRACED",
+      "statement": "Free positive-frequency wave preparation on its spin clock.",
+      "source": "I-sp and QS-06. Spin A4 preparation.",
+      "rests_on_it": "Reading the norm squared of free action-normalized coefficients as spin action. The projection arithmetic cancels the common action scale.",
+      "disposition": "to_author"
+    },
+    {
+      "id": "M1",
+      "label": "UNTRACED",
+      "statement": "A laboratory turn has the SU(2) left lift T_g Φ(U)=Φ(g⁻¹U).",
+      "source": "Spin Appendix M1, I-sp G-turn, and Spin Patterns §M.",
+      "rests_on_it": "Physical half-angle, internal left-turn sign and rotated harmonic response. Reading that angle in a daughter requires CENTRE.",
+      "disposition": "to_author"
+    },
+    {
+      "id": "C-LIFT",
+      "label": "UNTRACED",
+      "statement": "The scaled curvature on a complete packet gives the physical global phase comparison in one spin action unit.",
+      "source": "GT, OPL-0031. I-sp admission, QS-06-D2.",
+      "rests_on_it": "Upstream conditional complete-packet and CE analyser constructions. DELTA-1 uses normalized ratios and infers no absolute spin action.",
+      "disposition": "to_author"
+    },
+    {
+      "id": "C-DOMAIN",
+      "label": "UNTRACED",
+      "statement": "The complete-packet comparison applies on the admitted families and their projective lines.",
+      "source": "GT, OPL-0032. QS-06-D2.",
+      "rests_on_it": "Domain of the upstream C-LIFT statement. Neither the membership of a labelled fragment nor a Δ⁺⁺ preparation follows here.",
+      "disposition": "to_author"
+    },
+    {
+      "id": "TURN",
+      "label": "DERIVED",
+      "statement": "At winding one the two middle cubic harmonics have equal norm. Their projected meridian matrix has squared gain (1+3x²)/4. The linear matrix has squared gain 1. The two sectors have the same full-turn sign. Edit round (review R3): the two middle quintic harmonics (bidegree (2,3)) have equal norm 1/6, carry the doublet's axial characters, and their projected meridian matrix has squared gain (1−2x²+5x⁴)/4; all six quintic shares sum to 1.",
+      "source": "Spin Patterns (1)–(3). README §1. DeltaSpin.Harmonics, including cubic_turn, middle_radial_norms and projected_turn. DeltaSpin.Quintic, including quintic_turn, quintic_radial_norms, quintic_weights and projected_quintic. Harmonicity, character orthogonality and the Haar reduction to dt are hand steps on the page.",
+      "rests_on_it": "The two conditional shapes. Algebra on the declared domain needs no physical import.",
+      "disposition": "1"
+    },
+    {
+      "id": "RP-BALANCE",
+      "label": "IMPORT",
+      "statement": "RP §2 states conservation of complete energy and total linear momentum for the closed system.",
+      "source": "RP §§2–3, OPL-0003/0004. OP-02 and the agreed I-03 §6 specify the domains of the wave and branch derivations. III-19 gives the elastic pair.",
+      "rests_on_it": "Interpreting the back-to-back kinematic example as an elastic balance. The two equal-norm directions have identical energies on the III-19 elastic kinematics. No energy or momentum observation is used as an anchor.",
+      "disposition": "to_author"
+    },
+    {
+      "id": "CE-TIME",
+      "label": "UNTRACED",
+      "statement": "The point-laboratory event updates the complete correlated configuration at a common T*.",
+      "source": "CE §17, OPL-0005, I03-TIME. See receipt for the input hash and exact end state.",
+      "rests_on_it": "Conditional CE application. Its necessity for every change from conservation stops at balanced intermediate states and changes invisible to (T).",
+      "disposition": "to_author"
+    },
+    {
+      "id": "DY-SPACE",
+      "label": "UNTRACED",
+      "statement": "A common supported outcome has an event action on each participating space viewed separately. Correlations may restrict the joint support.",
+      "source": "DY §9, OPL-0007, I03-SPACE. GEO-E06, LT-P04–P09, FC57, COL-P14 and COL-P17 on their worked domains (I-03, I03-SPACE end state).",
+      "rests_on_it": "Typed interface used in reading (a). Under (b) the analogous index is a dimension within a space. The latter physical extension and the all-times dynamics are the questions in msg_871.",
+      "disposition": "to_author"
+    },
+    {
+      "id": "KINEMATIC-HISTORIES",
+      "label": "DERIVED",
+      "statement": "A specified centre history fixes its successive displacement (true by construction of the example history). On the common direction domain the same histories can carry positive normalized weights with different bin shares. The component index type is arbitrary. The theorems formalize the interface; they do not show that a Collapse produces the steps.",
+      "source": "README §2. DeltaSpin.Histories, next_centre, past_centre, ray_geometry, labelled_history and distinct_bin_shares.",
+      "rests_on_it": "The precise underdetermination by time labels, component maps as an interface, and kinematic balances alone. A physical realization of the example weights is outside the claim.",
+      "disposition": "1"
+    },
+    {
+      "id": "MS-STEP",
+      "label": "UNTRACED",
+      "statement": "MS's physical support and phase identifications yield a necessary displacement condition for an accepted successor on a single pattern.",
+      "source": "MS §2 and I-03 premises, OPL-0054 onward.",
+      "rests_on_it": "none in the angular calculation. Its test concerns displacement, with no occurrence odds or speed for updating the complete configuration.",
+      "disposition": "2"
+    },
+    {
+      "id": "V1-V2",
+      "label": "UNTRACED",
+      "statement": "In the specified analyser, isometric ports of equal calibration, nonnegative additive volumes and lossless mixing give quadratic port volumes. V2 identifies these with first-observation odds by equal sampling. CE realizes its sampling on its stated preparation.",
+      "source": "I-sp G-ports, OPL-0181/0182, CE worked analyser.",
+      "rests_on_it": "The upstream analyser claim only. A physical angular readout in π⁺p requires its own port, centre or interaction derivation.",
+      "disposition": "to_author"
+    },
+    {
+      "id": "ENTRANCE",
+      "label": "UNTRACED",
+      "statement": "Tested physical identification of the scalar-pion and proton-doublet preparation with the middle axial pair of an intermediate winding-one sector. Unpolarized incoming doublet means incoherent equal shares and no prepared relative phase, density I₂/2.",
+      "source": "Candidate registration in this unit, motivated by the doublet axial characters and III-19's formation gap. Source evidence supplies no measured parent density matrix.",
+      "rests_on_it": "Using B₁ or B₃ on the incident physical channels. Each pure two-component norm identity holds for arbitrary normalized central input. A uniform density on all four cubic components gives another prediction.",
+      "disposition": "to_author"
+    },
+    {
+      "id": "CENTRE",
+      "label": "UNTRACED",
+      "statement": "For each outgoing direction the registered pion and proton centre outcomes have rate proportional per unit solid angle to the rotated middle-pair squared norm, inclusive over both final channels with equal response.",
+      "source": "Candidate correspondence tested in README §§1–2. M1 rotates the wave. I03-TIME, I03-SPACE, V1/V2 and msg_871 do not derive this correspondence in π⁺p.",
+      "rests_on_it": "Identifying θ of the internal projection with θ measured relative to the beam, including the conversion from action share to a differential cross section. Applies only conditionally to readings (a) and (b).",
+      "disposition": "to_author"
+    },
+    {
+      "id": "SINGLE",
+      "label": "UNTRACED",
+      "statement": "One isolated sector accounts for the entire observed differential elastic yield at one energy with one angular-independent scale.",
+      "source": "Conditional pure-sector comparison in this unit. III-19 does not isolate a resonant sample.",
+      "rests_on_it": "Testing the whole measured distribution against K or K(1+3x²). Both fail the common-scale interval test (POINT-BOX) for each of the 18 sets, as does the degree-five shape.",
+      "disposition": "to_author"
+    },
+    {
+      "id": "COHERENCE",
+      "label": "UNTRACED",
+      "statement": "The two internal amplitudes share the same entrance and exit channels, sum coherently with constant complex coefficients at a fixed energy, and exhaust the specified comparison yield.",
+      "source": "Conditional calculation in this unit. The common phase and the sign of the relative imaginary part remain free.",
+      "rests_on_it": "Interpreting a,b,c as the summed two-component rate and as squared amplitudes and a real interference product. The form a+bx+cx² with b=2 Re(s̄p) further uses CHANNEL-ID.",
+      "disposition": "to_author"
+    },
+    {
+      "id": "CHANNEL-ID",
+      "label": "UNTRACED",
+      "statement": "The degree-one and degree-three amplitudes enter and leave through the same two channels identified as z̄↔P and w̄↔M in the bases of README §1, so the infinitesimal meridian turn acts on both middle pairs with the same sign. The axial intertwining of ENTRANCE allows any relative factor between the two components in each sector.",
+      "source": "Review R2 (edit round). Hidden inside COHERENCE in the producer's edition. With the reflected factor the interference term is Re(s̄p)(3x²−1): DeltaSpin.Response.reflected_quadratic.",
+      "rests_on_it": "The form a+bx+cx² with b=2 Re(s̄p), the inverse of README §3, the realizability margin, and the bound c/a ≤ 3/(1+9b²/16c²) (scalar_coherent_ratio). Not used by the cos²θ test.",
+      "disposition": "to_author"
+    },
+    {
+      "id": "AXIAL-ENTRANCE",
+      "label": "UNTRACED",
+      "statement": "Formation intertwines turns about the beam; the incident doublet is unpolarized, density I₂/2. This is the intertwining part of ENTRANCE, without the equal-response middle-pair readout.",
+      "source": "Review R3 (edit round). README §2, paragraph after the table.",
+      "rests_on_it": "The cos²θ test and the degree floor (receipt DELTA-DEGREE-FLOOR).",
+      "disposition": "to_author"
+    },
+    {
+      "id": "CENTRE-ANGLE",
+      "label": "UNTRACED",
+      "statement": "The internal turn angle is the pion angle in the centre-of-momentum frame, and the readout at that direction is diagonal in the axial characters, with any weights.",
+      "source": "Review R3 (edit round). The part of CENTRE that the degree floor needs. README §2.",
+      "rests_on_it": "The cos²θ test and the degree floor.",
+      "disposition": "to_author"
+    },
+    {
+      "id": "SPIN-MAP-ALL",
+      "label": "UNTRACED",
+      "statement": "The angular dependence of the whole elastic yield is the readout of k=1 spin amplitudes, in any number of sectors, coherent or not.",
+      "source": "Review R3 (edit round). README §2.",
+      "rests_on_it": "The degree floor: without it, a positive x² coefficient says only that some contribution has a response of degree three or higher.",
+      "disposition": "to_author"
+    },
+    {
+      "id": "POINT-BOX",
+      "label": "UNTRACED",
+      "statement": "A shape is compatible with a set when one common scale puts every value inside its own one-sigma band, with the shape's extrema over the ±0.1° angle range.",
+      "source": "Review R5 (edit round). The producer's convention behind 'empty common-scale interval in all 18 sets'. compare.py now also reports the minimax number of point errors per shape and set.",
+      "rests_on_it": "Every 'miss' statement for a pure shape. Its strength is reported beside it: flat 19.8 to 65.7, cubic 1.68 to 27.2, degree five 15.5 to 41.3 point errors.",
+      "disposition": "Named conditional convention for the comparison."
+    },
+    {
+      "id": "RP-PREMISE-2",
+      "label": "IMPORT",
+      "statement": "RP premise 2 (H2, OP-G2): local special relativity at one place. The centre-of-momentum angle is obtained from the laboratory angle by the special-relativistic two-body transformation.",
+      "source": "Review R4 (edit round). III-up III-19 end state ('constructed on RP premise 2 and the IMPORT rest energies'); I-fl and I-ec give OP-G2 as IMPORT where used. Pavan's laboratory-to-c.m. reduction.",
+      "rests_on_it": "The comparison angle θ of every data-dependent result; III-19 kinematics. GR shares local Lorentz kinematics as a premise (rule 8). Not shown false here; the laboratory arm angles in sources.md would allow a different frame transformation derived from the conservation laws to be tested on these rows.",
+      "disposition": "Held by the author; IMPORT where used."
+    },
+    {
+      "id": "INTERFERENCE",
+      "label": "DERIVED",
+      "statement": "The mean column norm of sB₁+pB₃ yields a+bx+cx² with |p|²=4c/3, |s|²=a−c/3, b=2 Re(s̄p). The functional a−rb+(4r²−1)c/3 equals |s−rp|². On this form 16c²+9b² ≤ 48ac. With the reflected identification the interference term is Re(s̄p)(3x²−1). A degree-one reading on any axially diagonal registration has no x² term.",
+      "source": "README §3. DeltaSpin.Response.mixed_quadratic, coefficient_constraints, coherent_square; edit round: scalar_coherent_ratio, reflected_quadratic, degree_one_no_square (the reviewer's corollaries).",
+      "rests_on_it": "Conditional two-amplitude inverse, feasibility margin and peak square-interval test.",
+      "disposition": "1"
+    },
+    {
+      "id": "PAVAN",
+      "label": "OBSERVED",
+      "statement": "Published π⁺p elastic differential cross sections after instrumental corrections and laboratory-to-centre-of-momentum reduction, with quoted point, normalization, angle and beam-energy uncertainties.",
+      "source": "Pavan et al., Phys. Rev. C 64, 064611 (2001), DOI 10.1103/PhysRevC.64.064611, Tables III–IX. CSV line locators in compare.json. III-delta sources.md §1.",
+      "rests_on_it": "Measured shape, numerical coefficient fixes and their independent-angle tests. The deleted 240.9 MeV point contributes zero values.",
+      "disposition": "Primary observation, no proposed universal law."
+    },
+    {
+      "id": "PAVAN-REDUCTION",
+      "label": "IMPORT",
+      "statement": "The publication's calibrated energy setting uses time-of-flight magnet calibration and Bethe–Bloch target energy loss. Effective angular acceptance uses GEANT transport, with instrumental and hadronic-loss corrections and a special-relativistic laboratory-to-centre-of-momentum Jacobian (RP-PREMISE-2). Electrodynamic theory enters through Bethe–Bloch (the energy label, about 2 MeV loss, ±10%) and GEANT's multiple Coulomb scattering in the effective solid angle (varied setups agree to about 1% at 168.8 MeV, outside the point errors). The pion–proton electric interaction is inside the measured yield.",
+      "source": "Pavan §§II A 1, IV A 3, Tables II–IX, III-delta sources.md §1. No radiative correction applied and no calculated Coulomb subtraction reported.",
+      "rests_on_it": "Use of the published energies, angles, dimensional cross sections and their quoted errors. No internal constant or absolute action is anchored on this reduction.",
+      "disposition": "External experimental reduction named on every data-dependent conclusion."
+    },
+    {
+      "id": "POINT-COVARIANCE",
+      "label": "UNTRACED",
+      "statement": "Use a diagonal covariance for quoted angle-dependent point errors within a set and a separate fully common multiplicative scale. The source supplies no full angle-to-angle or cross-target covariance.",
+      "source": "Producer's conditional statistical convention following Pavan's separation of angle-dependent and normalization errors.",
+      "rests_on_it": "Propagated point sigmas and standardized quadratic test residuals. The point-box incompatibility and existence statements are componentwise and require no independence.",
+      "disposition": "Named conditional convention for the uncertainty calculation."
+    },
+    {
+      "id": "ERROR-PROPAGATION",
+      "label": "DERIVED",
+      "statement": "Lagrange inversion fixes the coefficients from three distinct cosines. Linear covariance propagation is exact in the cross sections at fixed angles. Angle sensitivities are first order except for the pure-shape box bounds and the explicit peak feasibility examples, which evaluate the angles directly.",
+      "source": "README §4, compare.py. The scale-independent residual bound is DeltaSpin.remainder_bound.",
+      "rests_on_it": "All table entries, independent-angle residuals, interval comparisons and numerical limits on the differential remainder.",
+      "disposition": "1"
+    },
+    {
+      "id": "TEXTBOOK",
+      "label": "IMPORT",
+      "statement": "Textbook angular-momentum addition, Clebsch–Gordan coefficients and partial-wave scattering formulas. The conventional pure j=3/2 template is a comparison identified in III-19.",
+      "source": "Conventional quantum angular-momentum and pion–nucleon partial-wave analysis, as identified in III-up III-19, Complete outgoing states.",
+      "rests_on_it": "none",
+      "disposition": "2"
+    },
+    {
+      "id": "SECONDARY",
+      "label": "IMPORT",
+      "statement": "Bussey's published values are Coulomb-corrected. The Kelly version adds a calculated contribution back. Mukhin and SAID are compilations.",
+      "source": "III-delta sources.md §§2, 3 and the SAID database entry, edition 30 November 2026.",
+      "rests_on_it": "none",
+      "disposition": "2"
+    }
+  ],
+  "gr_premise_touched": "Local special relativity (RP premise 2, OP-G2; IMPORT in Pavan's laboratory-to-c.m. transformation and in III-19's kinematics), through the frame of the comparison angle only. GR's causal ordering (an event changes only its causal future) stands against msg_871's all-times update, carried as HINT; not tested by these time-integrated data; I-03's branch-resolved timing measurement could. No GR premise enters the internal turn, harmonics or interference algebra.",
+  "inherited_obligation_used": "none",
+  "setup_conflict_with_a_hint": "none"
+}

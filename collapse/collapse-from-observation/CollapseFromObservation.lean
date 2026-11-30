@@ -12,3 +12,19 @@ import CollapseFromObservation.Joint
 import CollapseFromObservation.Bridge
 import CollapseFromObservation.Chances
 import CollapseFromObservation.Targets
+-- TRIP-1, 30 November 2026: the whole turn from self-interference (a side proof). `TripsTargets`
+-- states goals that are not proved and is not certified; the other Trips modules are certified.
+import CollapseFromObservation.TripsMath
+import CollapseFromObservation.TripsWholeTurn
+import CollapseFromObservation.TripsCycles
+import CollapseFromObservation.TripsColour
+import CollapseFromObservation.TripsFibreData
+import CollapseFromObservation.TripsTargets
+-- DOMAIN-1, 30 November 2026: the domain of the whole-unit test, both readings (a side proof).
+-- `DomainTargets` states goals that are not proved and is not certified; the other Domain
+-- modules are certified.
+import CollapseFromObservation.DomainReadings
+import CollapseFromObservation.DomainWaves
+import CollapseFromObservation.DomainCollapse
+import CollapseFromObservation.DomainObservation
+import CollapseFromObservation.DomainTargets
